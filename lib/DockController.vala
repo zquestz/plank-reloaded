@@ -46,6 +46,7 @@ namespace Plank {
      * The window previews for this dock's applications.
      */
     internal PreviewManager preview_manager { get; private set; }
+    internal FolderGridManager folder_grid_manager { get; private set; }
 
     public DockItemProvider? default_provider { get; private set; }
 
@@ -114,6 +115,7 @@ namespace Plank {
       hover.position_manager = position_manager;
       renderer = new DockRenderer (this, window);
       preview_manager = new PreviewManager (this);
+      folder_grid_manager = new FolderGridManager (this);
     }
 
     ~DockController () {

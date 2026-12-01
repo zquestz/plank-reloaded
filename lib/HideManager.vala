@@ -266,9 +266,10 @@ namespace Plank {
                    && y >= dock_rect.y && y < dock_rect.y + dock_rect.height);
       }
 
-      // Open window previews keep the dock hovered, so it neither hides nor
-      // drops its zoom while the pointer crosses over to them
-      if (controller.preview_manager.is_open ())
+      // Open window previews and folder grids keep the dock hovered, so it
+      // neither hides nor drops its zoom while the pointer crosses over to them
+      if (controller.preview_manager.is_open ()
+          || (controller.folder_grid_manager != null && controller.folder_grid_manager.is_open ()))
         hovered = true;
 
       if (Hovered != hovered) {

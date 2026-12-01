@@ -425,6 +425,35 @@ namespace Plank {
   }
 
   /**
+   * Lays out a folder's grid popup: how many columns its tiles take. A few
+   * tiles share one row; more make a grid about as wide as it is tall,
+   * slightly wider, which reads like a stack spread out over the dock. The
+   * columns never exceed the maximum, nor the room along the dock, and there
+   * is always at least one. Pure math, testable in isolation.
+   *
+   * @param count the number of tiles
+   * @param max_columns the most columns wanted
+   * @param fitting_columns the most columns the room along the dock holds
+   * @return the number of columns
+   */
+  public static int compute_folder_grid_columns (int count, int max_columns, int fitting_columns) {
+    var limit = int.max (1, int.min (max_columns, fitting_columns));
+
+    if (count <= 0)
+      return 1;
+
+    if (count <= 4)
+      return int.min (count, limit);
+
+    var columns = (int) Math.ceil (Math.sqrt ((double) count));
+    // Between two squares, one more column keeps the grid from growing tall
+    if (columns * (columns - 1) < count)
+      columns++;
+
+    return int.min (columns, limit);
+  }
+
+  /**
    * Whether a point is where the pointer may be while a window preview
    * popup is open: on the popup, the hovered item or the dock, or in the
    * span between the item and the popup. Along the dock's edge the span

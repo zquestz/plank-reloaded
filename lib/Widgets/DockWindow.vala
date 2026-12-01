@@ -159,6 +159,13 @@ namespace Plank {
 
       ClickedItem = HoveredItem;
 
+      // A folder's grid closes on a press anywhere on the dock but on the
+      // folder itself, whose click toggles it. This is done on the press
+      // rather than the release: a release may reach the dock again after
+      // the click that opened the grid was handled
+      if (ClickedItem == null || ClickedItem != controller.folder_grid_manager.shown_item)
+        controller.folder_grid_manager.dismiss ();
+
       // Check and try to show the menu
       if (show_menu (HoveredItem, event))
         return Gdk.EVENT_STOP;
@@ -236,7 +243,9 @@ namespace Plank {
       if ((bool) event.send_event)
         return Gdk.EVENT_PROPAGATE;
 
-      unowned ApplicationDockItem? previewed_item = controller.preview_manager.shown_item;
+      unowned DockItem? previewed_item = controller.preview_manager.shown_item;
+      if (previewed_item == null)
+        previewed_item = controller.folder_grid_manager.shown_item;
 
       if (previewed_item != null) {
         // Open window previews keep their own item hovered, as the menu
@@ -291,6 +300,7 @@ namespace Plank {
 
       // Window previews close on a scroll anywhere on the dock, as on a click
       controller.preview_manager.dismiss ();
+      controller.folder_grid_manager.dismiss ();
 
       // Smooth scrolling (touchpads) is not supported
       if (event.direction >= 4)
@@ -396,6 +406,18 @@ namespace Plank {
         hover_reposition_timer_id = 0U;
       }
 
+      // An open folder grid closes once another item is hovered; empty dock
+      // space and the folder itself keep it, without a tooltip over it
+      unowned FolderGridManager folder_grid = controller.folder_grid_manager;
+      if (folder_grid != null && folder_grid.is_open ()) {
+        if (item != null && item != folder_grid.shown_item) {
+          folder_grid.dismiss ();
+        } else {
+          controller.hover.hide ();
+          return;
+        }
+      }
+
       if (controller.drag_manager.ExternalDragActive)
         return;
 
@@ -412,7 +434,9 @@ namespace Plank {
 
       // don't be that demanding this delay is still fast enough
       hover_reposition_timer_id = Gdk.threads_add_timeout (HOVER_DELAY_TIME, () => {
-        if (HoveredItem == null) {
+        // An item's folder grid may have opened while the tooltip waited,
+        // which the tooltip must not cover
+        if (HoveredItem == null || controller.folder_grid_manager.is_open ()) {
           hover_reposition_timer_id = 0U;
           return false;
         }
@@ -808,6 +832,7 @@ namespace Plank {
     void on_menu_show () {
       controller.hover.hide ();
       controller.preview_manager.dismiss ();
+      controller.folder_grid_manager.dismiss ();
       controller.renderer.animated_draw ();
     }
 
