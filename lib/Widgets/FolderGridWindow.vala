@@ -48,6 +48,8 @@ namespace Plank {
     const int LABEL_SIDE_PADDING = 5;
     const string LABEL_CLASS = "plank-folder-grid-name";
     const string HOVERED_CLASS = "hovered";
+    // The most launcher icons kept between openings
+    const int ICON_CACHE_LIMIT = 512;
     // The most columns a grid takes, however much room there is
     const int MAX_COLUMNS = 8;
     // The room the theme's frame and the scrollbar may take, kept free when
@@ -97,6 +99,10 @@ namespace Plank {
 
       get_style_context ().add_class (Gtk.STYLE_CLASS_BACKGROUND);
       install_style (screen);
+      // The theme outlives the popup, so the handler goes with the popup
+      unowned Gtk.IconTheme icon_theme = Gtk.IconTheme.get_for_screen (screen);
+      icon_theme.changed.connect (icon_theme_changed);
+      destroy.connect (() => icon_theme.changed.disconnect (icon_theme_changed));
 
       var layout = new Gtk.Box (Gtk.Orientation.VERTICAL, 6);
       layout.margin = PADDING;
@@ -230,9 +236,9 @@ namespace Plank {
       box.margin_bottom = TILE_PADDING;
       tile.add (box);
 
-      var pixbuf = DrawingService.load_icon (entry.icon, icon_size * scale, icon_size * scale);
-      var normal_icon = Gdk.cairo_surface_create_from_pixbuf (pixbuf, scale, null);
-      var hovered_icon = Gdk.cairo_surface_create_from_pixbuf (brighten (pixbuf, HOVER_BRIGHTEN), scale, null);
+      var icons = get_tile_icons (entry.icon, icon_size * scale);
+      var normal_icon = Gdk.cairo_surface_create_from_pixbuf (icons.normal, scale, null);
+      var hovered_icon = Gdk.cairo_surface_create_from_pixbuf (icons.hovered, scale, null);
       var image = new Gtk.Image.from_surface (normal_icon);
       image.set_size_request (icon_size, icon_size);
       box.pack_start (image, false, false, 0);
@@ -290,6 +296,40 @@ namespace Plank {
       });
 
       return tile;
+    }
+
+    /**
+     * A launcher's icon as a tile shows it, and lightened for hovering.
+     */
+    class TileIcons {
+      public Gdk.Pixbuf normal;
+      public Gdk.Pixbuf hovered;
+    }
+
+    // Loading an icon from the theme takes milliseconds, which a folder with
+    // many launchers would pay on every opening, so the icons are kept
+    Gee.HashMap<string, TileIcons> icon_cache = new Gee.HashMap<string, TileIcons> ();
+
+    TileIcons get_tile_icons (string icon, int size) {
+      var key = "%d:%s".printf (size, icon);
+      var icons = icon_cache.get (key);
+      if (icons != null)
+        return icons;
+
+      // A plain bound on the memory kept, rather than tracking use
+      if (icon_cache.size >= ICON_CACHE_LIMIT)
+        icon_cache.clear ();
+
+      icons = new TileIcons ();
+      icons.normal = DrawingService.load_icon (icon, size, size);
+      icons.hovered = brighten (icons.normal, HOVER_BRIGHTEN);
+      icon_cache.set (key, icons);
+
+      return icons;
+    }
+
+    void icon_theme_changed () {
+      icon_cache.clear ();
     }
 
     /**
