@@ -26,6 +26,11 @@ namespace Plank {
    */
   public class FileDockItem : DockItem {
     const string DEFAULT_ICONS = "inode-directory;;folder";
+    // Where KDE file managers keep a folder's own icon, and the GIO metadata
+    // the dock reads it from
+    const string DIRECTORY_FILE = ".directory";
+    const string CUSTOM_ICON_ATTRIBUTE = "metadata::custom-icon";
+    const string CUSTOM_ICON_NAME_ATTRIBUTE = "metadata::custom-icon-name";
 
     public File OwnedFile { get; protected construct set; }
 
@@ -69,6 +74,7 @@ namespace Plank {
         return;
 
       OwnedFile = File.new_for_uri (Prefs.Launcher);
+      sync_directory_icon (OwnedFile);
       Icon = DrawingService.get_icon_from_file (OwnedFile) ?? DEFAULT_ICONS;
 
       if (!OwnedFile.is_native ()) {
@@ -100,7 +106,80 @@ namespace Plank {
 
     [CCode (instance_pos = -1)]
     void handle_dir_changed (File f, File? other, FileMonitorEvent event) {
+      // A new icon chosen for the folder in a KDE file manager
+      if (f.get_basename () == DIRECTORY_FILE
+          && (event == FileMonitorEvent.CHANGES_DONE_HINT || event == FileMonitorEvent.CREATED
+              || event == FileMonitorEvent.DELETED)) {
+        sync_directory_icon (OwnedFile);
+        Icon = DrawingService.get_icon_from_file (OwnedFile) ?? DEFAULT_ICONS;
+      }
+
       reset_icon_buffer ();
+    }
+
+    /**
+     * Takes a folder's icon chosen in a KDE file manager, kept in the
+     * folder's .directory file, into the folder's GIO metadata, which is
+     * where the dock and GTK file managers look for a custom icon, as
+     * ``gio set <folder> metadata::custom-icon <icon>`` would. An icon file
+     * goes in metadata::custom-icon, a themed icon's name in
+     * metadata::custom-icon-name, and the other one is cleared, since a name
+     * takes precedence. The metadata is only written when it differs, and
+     * a folder without such an icon is left as it is.
+     *
+     * @param folder the folder
+     */
+    static void sync_directory_icon (File folder) {
+      if (!folder.is_native ())
+        return;
+
+      var directory_file = folder.get_child (DIRECTORY_FILE);
+      var path = directory_file.get_path ();
+      if (path == null || !FileUtils.test (path, FileTest.IS_REGULAR))
+        return;
+
+      string icon;
+      try {
+        var key_file = new KeyFile ();
+        key_file.load_from_file (path, KeyFileFlags.NONE);
+        icon = key_file.get_string (KeyFileDesktop.GROUP, KeyFileDesktop.KEY_ICON).strip ();
+      } catch {
+        return;
+      }
+
+      if (icon == "")
+        return;
+
+      string set_attribute, clear_attribute, value;
+      if (icon.has_prefix ("file://")) {
+        value = icon;
+      } else if (icon.contains ("/")) {
+        // A relative path is taken from the folder itself
+        value = (Path.is_absolute (icon) ? File.new_for_path (icon) : folder.resolve_relative_path (icon)).get_uri ();
+      } else {
+        value = icon;
+      }
+
+      if (value == icon && !icon.has_prefix ("file://")) {
+        set_attribute = CUSTOM_ICON_NAME_ATTRIBUTE;
+        clear_attribute = CUSTOM_ICON_ATTRIBUTE;
+      } else {
+        set_attribute = CUSTOM_ICON_ATTRIBUTE;
+        clear_attribute = CUSTOM_ICON_NAME_ATTRIBUTE;
+      }
+
+      try {
+        var info = folder.query_info (CUSTOM_ICON_ATTRIBUTE + "," + CUSTOM_ICON_NAME_ATTRIBUTE, 0);
+
+        if (info.get_attribute_string (set_attribute) != value)
+          folder.set_attribute_string (set_attribute, value, 0);
+
+        if (info.has_attribute (clear_attribute))
+          folder.set_attribute (clear_attribute, FileAttributeType.INVALID, null, 0);
+      } catch (Error e) {
+        // Without a metadata store the folder keeps the theme's icon
+        debug ("Could not set the icon of '%s': %s", folder.get_path () ?? "", e.message);
+      }
     }
 
     bool has_default_icon_match () {
