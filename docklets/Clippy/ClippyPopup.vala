@@ -63,7 +63,7 @@ namespace Docky {
     private const string CSS = """
       .clippy-popup { background-color: @theme_bg_color; border: 1px solid @borders; }
       .clippy-popup list { background: transparent; }
-      .clippy-popup row { padding: 8px 10px; border-radius: 6px; }
+      .clippy-popup row { padding: 8px 10px; border-radius: 0; }
       .clippy-popup .clippy-number { opacity: 0.5; font-size: 90%; }
       .clippy-popup .clippy-meta { opacity: 0.6; font-size: 85%; }
       .clippy-popup .clippy-title { font-weight: bold; }
