@@ -72,6 +72,7 @@ namespace Docky {
     // Header, hint and margins
     private const int CHROME_HEIGHT = 110;
     private const uint FOCUS_CHECK_DELAY = 400;
+    private const uint ZONE_CHECK_INTERVAL = 100;
 
     // Added to the screen once per process
     private static Gtk.CssProvider? css_provider = null;
@@ -92,6 +93,18 @@ namespace Docky {
 
     // Set when the window closed on focus loss (for the reopen guard)
     public bool closed_by_focus_loss { get; private set; default = false; }
+
+    // Opened from the dock icon, the pointer crosses a band between the icon
+    // and the window, where a window manager that focuses on pointer entry
+    // gives the focus to whatever lies under it. Focus lost there does not
+    // close the window until the pointer leaves the band, the icon and the
+    // dock without the focus coming back, as with hover previews
+    private bool has_zone = false;
+    private Gtk.PositionType zone_position;
+    private Gdk.Rectangle zone_window;
+    private Gdk.Rectangle zone_item;
+    private Gdk.Rectangle zone_dock;
+    private uint zone_check_id = 0U;
 
     // Enter, Space and 1-9 act on key release, so the key's auto-repeat cannot
     // reach the window the entry is pasted into
@@ -138,8 +151,15 @@ namespace Docky {
       key_press_event.connect (on_key_press);
       key_release_event.connect (on_key_release);
       focus_out_event.connect (() => {
-        closed_by_focus_loss = true;
-        close_popup ();
+        if (pointer_in_zone ()) {
+          watch_zone ();
+        } else {
+          close_on_focus_loss ();
+        }
+        return false;
+      });
+      focus_in_event.connect (() => {
+        stop_zone_watch ();
         return false;
       });
       destroy.connect (() => {
@@ -147,6 +167,7 @@ namespace Docky {
           GLib.Source.remove (focus_check_id);
           focus_check_id = 0U;
         }
+        stop_zone_watch ();
       });
     }
 
@@ -481,6 +502,14 @@ namespace Docky {
       x = x.clamp (area.x, int.max (area.x, area.x + area.width - width));
       y = y.clamp (area.y, int.max (area.y, area.y + area.height - height));
 
+      // Kept while rows are removed, so the window does not shrink away from
+      // where it was put
+      set_size_request (width, height);
+
+      if (placement == ClippyPlacement.DOCK_ICON && dock != null && item != null) {
+        record_zone (dock, item, x, y, width, height);
+      }
+
       set_position (Gtk.WindowPosition.NONE);
       move (x, y);
 
@@ -525,6 +554,97 @@ namespace Docky {
         });
         return false;
       });
+    }
+
+    private void record_zone (DockController dock, DockItem item,
+                              int x, int y, int width, int height) {
+      unowned PositionManager position_manager = dock.position_manager;
+      var origin = position_manager.get_dock_window_region ();
+
+      zone_item = position_manager.get_hover_region_for_element (item);
+      zone_item.x += origin.x;
+      zone_item.y += origin.y;
+      zone_dock = position_manager.get_cursor_region ();
+      zone_dock.x += origin.x;
+      zone_dock.y += origin.y;
+      zone_window = { x, y, width, height };
+      zone_position = position_manager.Position;
+      has_zone = true;
+    }
+
+    // The band between the icon and the window, the icon and the dock. Not the
+    // window itself: with the pointer on it, the focus was given away on
+    // purpose, by the keyboard say
+    private bool pointer_in_zone () {
+      if (!has_zone) {
+        return false;
+      }
+
+      int x, y;
+      get_display ().get_default_seat ().get_pointer ().get_position (null, out x, out y);
+
+      var shown = zone_window;
+      var icon = zone_item;
+      bool across, along;
+      switch (zone_position) {
+      case Gtk.PositionType.TOP:
+        across = y >= icon.y + icon.height && y < shown.y;
+        along = x >= int.min (shown.x, icon.x) && x < int.max (shown.x + shown.width, icon.x + icon.width);
+        break;
+      case Gtk.PositionType.LEFT:
+        across = x >= icon.x + icon.width && x < shown.x;
+        along = y >= int.min (shown.y, icon.y) && y < int.max (shown.y + shown.height, icon.y + icon.height);
+        break;
+      case Gtk.PositionType.RIGHT:
+        across = x >= shown.x + shown.width && x < icon.x;
+        along = y >= int.min (shown.y, icon.y) && y < int.max (shown.y + shown.height, icon.y + icon.height);
+        break;
+      default:
+        across = y >= shown.y + shown.height && y < icon.y;
+        along = x >= int.min (shown.x, icon.x) && x < int.max (shown.x + shown.width, icon.x + icon.width);
+        break;
+      }
+
+      return (across && along) || contains (zone_item, x, y) || contains (zone_dock, x, y);
+    }
+
+    private static bool contains (Gdk.Rectangle rect, int x, int y) {
+      return x >= rect.x && x < rect.x + rect.width && y >= rect.y && y < rect.y + rect.height;
+    }
+
+    // Checks until the focus comes back, or closes once the pointer leaves
+    // the zone without it
+    private void watch_zone () {
+      if (zone_check_id > 0U) {
+        return;
+      }
+
+      zone_check_id = GLib.Timeout.add (ZONE_CHECK_INTERVAL, () => {
+        if (is_active) {
+          zone_check_id = 0U;
+          return false;
+        }
+
+        if (pointer_in_zone ()) {
+          return true;
+        }
+
+        zone_check_id = 0U;
+        close_on_focus_loss ();
+        return false;
+      });
+    }
+
+    private void stop_zone_watch () {
+      if (zone_check_id > 0U) {
+        GLib.Source.remove (zone_check_id);
+        zone_check_id = 0U;
+      }
+    }
+
+    private void close_on_focus_loss () {
+      closed_by_focus_loss = true;
+      close_popup ();
     }
 
     private void close_popup () {
