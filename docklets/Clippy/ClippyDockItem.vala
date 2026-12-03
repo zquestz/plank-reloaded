@@ -641,6 +641,7 @@ namespace Docky {
 
       int attempts = 0;
       bool activation_asked = false;
+      bool was_active = false;
       paste_timer_id = GLib.Timeout.add(PASTE_RETRY_DELAY, () => {
         if (removed) {
           paste_timer_id = 0;
@@ -659,6 +660,16 @@ namespace Docky {
           return false;
         }
 
+        // A target that had the focus and lost it while a modifier was held
+        // was left on purpose, by a hotkey say: keep the entry copied rather
+        // than take the focus back
+        if (target.is_active()) {
+          was_active = true;
+        } else if (was_active) {
+          paste_timer_id = 0;
+          return false;
+        }
+
         if (!target.is_active() && !activation_asked) {
           target.activate(server_time());
           activation_asked = true;
@@ -673,7 +684,7 @@ namespace Docky {
       });
     }
 
-    private static bool modifiers_held() {
+    internal static bool modifiers_held() {
       var keymap = Gdk.Keymap.get_for_display(Gdk.Display.get_default());
       var held = (Gdk.ModifierType) keymap.get_modifier_state();
       var modifiers = Gdk.ModifierType.SHIFT_MASK | Gdk.ModifierType.CONTROL_MASK

@@ -535,11 +535,17 @@ namespace Docky {
 
       present_with_time (event_time);
 
-      // Without the focus the window would never close: retry once, then close
+      // Without the focus the window would never close: retry once, then close.
+      // A modifier still held from the hotkey can leave the keyboard with the
+      // window manager, so the tries wait until it is released
       focus_check_id = GLib.Timeout.add (FOCUS_CHECK_DELAY, () => {
         if (is_active) {
           focus_check_id = 0U;
           return false;
+        }
+
+        if (ClippyDockItem.modifiers_held ()) {
+          return true;
         }
 
         if (get_window () is Gdk.X11.Window) {
