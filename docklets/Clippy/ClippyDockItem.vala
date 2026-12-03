@@ -510,11 +510,22 @@ namespace Docky {
         }
       }
 
-      if (prefs.TrackImages) {
-        cb.request_image(handle_image_result);
-      } else {
-        request_clipboard_text(cb);
-      }
+      // Ask once this callback has returned and GTK has deleted the property
+      // that carried this reply: a request sent before that deletion breaks
+      // large entries the owner sends in chunks (INCR), such as big images
+      // copied in Brave
+      GLib.Idle.add(() => {
+        if (removed) {
+          return false;
+        }
+
+        if (prefs.TrackImages) {
+          cb.request_image(handle_image_result);
+        } else {
+          request_clipboard_text(cb);
+        }
+        return false;
+      });
     }
 
     private void request_clipboard_text(Gtk.Clipboard source_clipboard) {
