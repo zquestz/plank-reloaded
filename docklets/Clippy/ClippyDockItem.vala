@@ -58,16 +58,21 @@ namespace Docky {
 
   public delegate void ClippyChoiceSetter (uint choice);
 
-  public class ClippyEncodeJob : GLib.Object {
+  public class ClippyWriteJob : GLib.Object {
     public bool written = false;
+  }
+
+  // The entries the loader thread read back, oldest first
+  public class ClippyLoadJob : GLib.Object {
+    public Gee.ArrayList<ClippyClipboardItem> entries = new Gee.ArrayList<ClippyClipboardItem> ();
   }
 
   // Moves the callback into an idle source, so it runs and is freed on the
   // main thread, not in the worker
-  public class ClippyEncodeDone : GLib.Object {
+  public class ClippyWorkerDone : GLib.Object {
     private GLib.SourceFunc? callback;
 
-    public ClippyEncodeDone (owned GLib.SourceFunc callback) {
+    public ClippyWorkerDone (owned GLib.SourceFunc callback) {
       this.callback = (owned) callback;
     }
 
@@ -109,13 +114,17 @@ namespace Docky {
     private int64 popup_closed_at = 0;
     private uint paste_timer_id = 0U;
     private uint save_timer_id = 0U;
+    // Set while the loader thread runs: no save until it is done
     private bool loading_history = false;
+    // Bumped to drop the result of a load still running
+    private uint load_generation = 0U;
     // Set once the item is in a dock. A dropped duplicate launcher never loads
     // the history or joins the hotkey service
     private bool attached = false;
     // The .dockitem was deleted: never write the history again
     private bool history_discarded = false;
-    private Gee.HashSet<string> encoding = new Gee.HashSet<string> ();
+    // Entry files being written by a worker thread
+    private Gee.HashSet<string> writing = new Gee.HashSet<string> ();
 
     // The paste waits for the target window and for released modifiers
     private const uint PASTE_RETRY_DELAY = 60;
@@ -129,7 +138,6 @@ namespace Docky {
     private const uint DELETION_CHECK_DELAY = 1500;
     // Images are kept at full size in memory; cap their number
     private const int MAX_IMAGE_ENTRIES = 10;
-    private const int MAX_LOADED_TEXT = 16 * 1024 * 1024;
     private const uint EVDEV_KEYCODE_V = 55;
 
     // Terminals paste with Ctrl+Shift+V. Matched by whole word of the window
@@ -296,12 +304,7 @@ namespace Docky {
         removed_from_dock();
       } else if (!attached && !removed) {
         attached = true;
-        sweep_orphan_histories();
         load_history();
-        // Do not write back what was just loaded
-        loading_history = true;
-        update_display();
-        loading_history = false;
         register_instance();
       }
     }
@@ -830,8 +833,6 @@ namespace Docky {
 
       var index = new StringBuilder();
       var keep = new Gee.HashSet<string> ();
-      // Keep the files of images still being encoded
-      keep.add_all(encoding);
 
       // The directory is named after the .dockitem path, so its owner never
       // changes: write it once
@@ -849,27 +850,16 @@ namespace Docky {
 
       foreach (var clip in clips) {
         var name = entry_file_name(clip);
-        var path = GLib.Path.build_filename(dir, name);
 
-        try {
-          if (!GLib.FileUtils.test(path, GLib.FileTest.EXISTS)) {
-            if (clip.item_type == ClippyClipboardItem.Type.TEXT && clip.text != null) {
-              GLib.FileUtils.set_contents_full(path, clip.text, clip.text.length,
-                                               GLib.FileSetContentsFlags.CONSISTENT, 0600);
-            } else if (clip.item_type == ClippyClipboardItem.Type.IMAGE && clip.image != null) {
-              encode_image_later(clip.image, dir, name);
-              continue;
-            } else {
-              continue;
-            }
-          }
-
-          index.append("%c %s\n".printf(
-            clip.item_type == ClippyClipboardItem.Type.IMAGE ? 'I' : 'T', name));
-          keep.add(name);
-        } catch (Error e) {
-          warning("Clippy: cannot save an entry: %s", e.message);
+        // A new entry is listed by the save that follows its write
+        if (!GLib.FileUtils.test(GLib.Path.build_filename(dir, name), GLib.FileTest.EXISTS)) {
+          write_entry_later(clip, dir, name);
+          continue;
         }
+
+        index.append("%c %s\n".printf(
+          clip.item_type == ClippyClipboardItem.Type.IMAGE ? 'I' : 'T', name));
+        keep.add(name);
       }
 
       try {
@@ -881,24 +871,27 @@ namespace Docky {
         return false;
       }
 
+      // Files still being written stay, including those this save just started
+      keep.add_all(writing);
       delete_history_files(dir, keep, false);
       return true;
     }
 
-    // PNGs are encoded in a worker thread: a large screenshot would block the dock
-    private void encode_image_later(Gdk.Pixbuf image, string dir, string name) {
-      if (encoding.contains(name)) {
+    // Entry files are written in a worker thread: a large screenshot or text
+    // would block the dock
+    private void write_entry_later(ClippyClipboardItem clip, string dir, string name) {
+      if (writing.contains(name)) {
         return;
       }
 
-      encoding.add(name);
+      writing.add(name);
       var path = GLib.Path.build_filename(dir, name);
-      var job = new ClippyEncodeJob();
+      var job = new ClippyWriteJob();
 
       // Created and freed on the main thread, so the worker never drops the
       // last reference to this item
       GLib.SourceFunc done = () => {
-        encoding.remove(name);
+        writing.remove(name);
         if (history_discarded || !prefs.PersistHistory) {
           GLib.FileUtils.unlink(path);
           GLib.DirUtils.remove(dir);
@@ -908,22 +901,28 @@ namespace Docky {
         return false;
       };
 
-      encode_png(image, path, job, (owned) done);
+      write_entry(clip, path, job, (owned) done);
     }
 
     // Static, so the worker thread does not capture the item
-    private static void encode_png(Gdk.Pixbuf image, string path, ClippyEncodeJob job,
-                                   owned GLib.SourceFunc done) {
-      var finish = new ClippyEncodeDone((owned) done);
-      new GLib.Thread<bool> ("clippy-png", () => {
+    private static void write_entry(ClippyClipboardItem clip, string path, ClippyWriteJob job,
+                                    owned GLib.SourceFunc done) {
+      var finish = new ClippyWorkerDone((owned) done);
+      new GLib.Thread<bool> ("clippy-write", () => {
         try {
-          uint8[] png;
-          image.save_to_bufferv(out png, "png", null, null);
-          GLib.FileUtils.set_contents_full(path, (string) png, png.length,
-                                           GLib.FileSetContentsFlags.CONSISTENT, 0600);
-          job.written = true;
+          if (clip.item_type == ClippyClipboardItem.Type.IMAGE && clip.image != null) {
+            uint8[] png;
+            clip.image.save_to_bufferv(out png, "png", null, null);
+            GLib.FileUtils.set_contents_full(path, (string) png, png.length,
+                                             GLib.FileSetContentsFlags.CONSISTENT, 0600);
+            job.written = true;
+          } else if (clip.item_type == ClippyClipboardItem.Type.TEXT && clip.text != null) {
+            GLib.FileUtils.set_contents_full(path, clip.text, clip.text.length,
+                                             GLib.FileSetContentsFlags.CONSISTENT, 0600);
+            job.written = true;
+          }
         } catch (Error e) {
-          warning("Clippy: cannot save an image: %s", e.message);
+          warning("Clippy: cannot save an entry: %s", e.message);
         }
 
         finish.schedule();
@@ -932,8 +931,7 @@ namespace Docky {
     }
 
     // Removes histories whose .dockitem no longer exists
-    private static void sweep_orphan_histories() {
-      var root = history_root();
+    private static void sweep_orphan_histories(string root) {
       try {
         var handle = GLib.Dir.open(root);
         unowned string? name;
@@ -958,31 +956,97 @@ namespace Docky {
       }
     }
 
+    // Reading and hashing the saved entries, and the orphan sweep, run in a
+    // worker thread: decoding large images would block the dock. No save runs
+    // until the entries are back, since a save deletes every file it does not
+    // list
     private void load_history() {
+      var root = history_root();
       if (!prefs.PersistHistory) {
+        read_history_later(root, null, null, null);
         return;
       }
 
-      read_history(history_dir());
+      var job = new ClippyLoadJob();
+      var generation = ++load_generation;
+      loading_history = true;
+
+      // Created and freed on the main thread, so the worker never drops the
+      // last reference to this item
+      GLib.SourceFunc done = () => {
+        if (generation == load_generation) {
+          loading_history = false;
+          if (!removed) {
+            merge_loaded(job.entries);
+          }
+        }
+        return false;
+      };
+
+      read_history_later(root, history_dir(), job, (owned) done);
+    }
+
+    // Static, so the worker thread does not capture the item. With no dir,
+    // only sweeps
+    private static void read_history_later(string root, string? dir, ClippyLoadJob? job,
+                                           owned GLib.SourceFunc? done) {
+      ClippyWorkerDone? finish = null;
+      if (done != null) {
+        finish = new ClippyWorkerDone((owned) done);
+      }
+
+      new GLib.Thread<bool> ("clippy-load", () => {
+        sweep_orphan_histories(root);
+        if (dir != null && job != null) {
+          read_history(dir, job.entries);
+        }
+
+        if (finish != null) {
+          finish.schedule();
+        }
+        return true;
+      });
+    }
+
+    // Loaded entries are older than anything copied while they loaded, so
+    // they go first, unless copied again since
+    private void merge_loaded(Gee.List<ClippyClipboardItem> loaded) {
+      var present = new Gee.HashSet<string> ();
+      foreach (var clip in clips) {
+        present.add(clip.get_hash());
+      }
+
+      bool copied_meanwhile = clips.size > 0;
+      int position = 0;
+      foreach (var clip in loaded) {
+        if (present.add(clip.get_hash())) {
+          clips.insert(position++, clip);
+        }
+      }
 
       while (clips.size > prefs.MaxEntries) {
         clips.remove_at(0);
       }
       trim_images();
+
+      // What was loaded is on disk already: write only if entries were copied
+      // while it loaded
+      loading_history = !copied_meanwhile;
+      update_display();
+      loading_history = false;
     }
 
-    // Returns false when dir has no index
-    private bool read_history(string dir) {
+    // Reads the entries listed in dir's index, oldest first
+    private static void read_history(string dir, Gee.List<ClippyClipboardItem> entries) {
       string contents;
       try {
         if (!GLib.FileUtils.get_contents(GLib.Path.build_filename(dir, HISTORY_INDEX), out contents)) {
-          return false;
+          return;
         }
       } catch (Error e) {
-        return false;
+        return;
       }
 
-      loading_history = true;
       foreach (var line in contents.split("\n")) {
         if (line.length < 3 || line[1] != ' ') {
           continue;
@@ -999,19 +1063,16 @@ namespace Docky {
             string text;
             GLib.FileUtils.get_contents(path, out text);
             // Skip damaged files
-            if (text != "" && text.length <= MAX_LOADED_TEXT && text.validate()) {
-              clips.add(new ClippyClipboardItem.with_text(text));
+            if (text != "" && text.validate()) {
+              entries.add(new ClippyClipboardItem.with_text(text));
             }
           } else if (line[0] == 'I') {
-            clips.add(new ClippyClipboardItem.with_image(new Gdk.Pixbuf.from_file(path)));
+            entries.add(new ClippyClipboardItem.with_image(new Gdk.Pixbuf.from_file(path)));
           }
         } catch (Error e) {
           warning("Clippy: skipping a saved entry: %s", e.message);
         }
       }
-      loading_history = false;
-
-      return true;
     }
 
     // Removes only files this code writes that are not in keep; with keep
@@ -1055,6 +1116,9 @@ namespace Docky {
           GLib.Source.remove(save_timer_id);
           save_timer_id = 0;
         }
+        // Drop a load still running
+        load_generation++;
+        loading_history = false;
         delete_history_files(history_dir(), null, true);
       }
     }
@@ -1080,6 +1144,9 @@ namespace Docky {
       primary_clipboard.clear();
 
       clips.clear();
+      // Drop a load still running along with the rest
+      load_generation++;
+      loading_history = false;
       update_display();
 
       // Write at once, so cleared entries do not survive a crash or a logout
