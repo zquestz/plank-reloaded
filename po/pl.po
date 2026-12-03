@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plank-reloaded\n"
 "Report-Msgid-Bugs-To: https://github.com/zquestz/plank-reloaded/issues\n"
-"POT-Creation-Date: 2026-12-01 11:41-1000\n"
+"POT-Creation-Date: 2026-12-02 12:40-1000\n"
 "PO-Revision-Date: 2025-10-30 22:55\n"
 "Last-Translator: \n"
 "Language-Team: Polish\n"
@@ -34,10 +34,10 @@ msgid ""
 "Cinnamon, we now actively support multiple desktop environments including "
 "MATE and Xfce. Wayland is not supported at this time."
 msgstr ""
-"Plank Reloaded jest forkiem oryginalnego projektu Plank, zapewniającym prosty "
-"dok dla środowisk graficznych X11. Choć projekt na początku skoncentrowany "
-"był na Cinnamon, obecnie aktywnie wspiera wiele środowisk graficznych, w tym "
-"MATE i Xfce. Wayland nie jest obecnie obsługiwany."
+"Plank Reloaded jest forkiem oryginalnego projektu Plank, zapewniającym "
+"prosty dok dla środowisk graficznych X11. Choć projekt na początku "
+"skoncentrowany był na Cinnamon, obecnie aktywnie wspiera wiele środowisk "
+"graficznych, w tym MATE i Xfce. Wayland nie jest obecnie obsługiwany."
 
 #: data/plank.appdata.xml.in:12
 msgid ""
@@ -52,7 +52,7 @@ msgstr ""
 "tworzyć inne programy dokujące z bardziej zaawansowanymi funkcjami."
 
 #: data/plank.appdata.xml.in:141
-msgid "Dock with Matte theme"
+msgid "Dock with Matte Theme"
 msgstr "Dok z motywem Matte"
 
 #: data/plank.appdata.xml.in:146
@@ -184,15 +184,15 @@ msgid "Autohide"
 msgstr "Automatyczne ukrywanie"
 
 #: data/ui/preferences.ui:502
-msgid "Dodge maximized window"
+msgid "Dodge Maximized Window"
 msgstr "Unikaj zmaksymalizowanych okien"
 
 #: data/ui/preferences.ui:503
-msgid "Window Dodge"
-msgstr "Unikanie okien"
+msgid "Dodge All Windows"
+msgstr "Unikaj wszystkich okien"
 
 #: data/ui/preferences.ui:504
-msgid "Dodge active window"
+msgid "Dodge Active Window"
 msgstr "Unikaj aktywnego okna"
 
 #: data/ui/preferences.ui:530
@@ -232,8 +232,8 @@ msgid "Restrict to Workspace:"
 msgstr "Ogranicz do obszaru roboczego:"
 
 #: data/ui/preferences.ui:713
-msgid "Tooltips Enabled:"
-msgstr "Podpowiedzi włączone:"
+msgid "Tooltips:"
+msgstr "Podpowiedzi:"
 
 #: data/ui/preferences.ui:740
 msgid "Window Previews:"
@@ -281,7 +281,7 @@ msgstr ""
 "roboczego okna."
 
 #: data/ui/preferences.ui:938
-msgid "Behaviour"
+msgid "Behavior"
 msgstr "Zachowanie"
 
 #: data/ui/preferences.ui:958
@@ -367,8 +367,8 @@ msgid "Battery"
 msgstr "Bateria"
 
 #: docklets/Battery/BatteryDocklet.vala:31
-msgid "Displays battery information"
-msgstr "Wyświetla informacje o baterii"
+msgid "Displays battery information."
+msgstr "Wyświetla informacje o baterii."
 
 #. Shown whenever the list is empty, also once its last entry is removed
 #: docklets/Clippy/ClippyDockItem.vala:90 docklets/Clippy/ClippyPopup.vala:195
@@ -536,7 +536,7 @@ msgid "Desktop"
 msgstr "Pulpit"
 
 #: docklets/Desktop/DesktopDocklet.vala:35
-msgid "Show your Desktop."
+msgid "Show your desktop."
 msgstr "Pokaż swój pulpit."
 
 #: docklets/Notifications/NotificationsDockItem.vala:313
@@ -600,7 +600,7 @@ msgstr[2] "%u elementów w koszu"
 msgstr[3] "%u elementów w koszu"
 
 #: docklets/Trash/TrashDockItem.vala:458
-msgid "Empty all items from Trash?"
+msgid "Empty all items from the Trash?"
 msgstr "Opróżnić wszystkie elementy z kosza?"
 
 #: docklets/Trash/TrashDockItem.vala:462

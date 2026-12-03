@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plank-reloaded\n"
 "Report-Msgid-Bugs-To: https://github.com/zquestz/plank-reloaded/issues\n"
-"POT-Creation-Date: 2026-12-01 11:41-1000\n"
+"POT-Creation-Date: 2026-12-02 12:40-1000\n"
 "PO-Revision-Date: 2025-11-13 22:20\n"
 "Last-Translator: \n"
 "Language-Team: Swahili\n"
@@ -34,8 +34,8 @@ msgid ""
 msgstr ""
 "Plank Reloaded ni fork ya mradi wa asili wa Plank, unaotoa dock rahisi kwa "
 "mazingira ya desktop ya X11. Ingawa maendeleo yalianza kwa kuzingatia "
-"Cinnamon, sasa tunasaidia kikamilifu mazingira mbalimbali ya desktop "
-"ikiwa ni pamoja na MATE na Xfce. Wayland haijasaidiwa kwa sasa."
+"Cinnamon, sasa tunasaidia kikamilifu mazingira mbalimbali ya desktop ikiwa "
+"ni pamoja na MATE na Xfce. Wayland haijasaidiwa kwa sasa."
 
 #: data/plank.appdata.xml.in:12
 msgid ""
@@ -50,7 +50,7 @@ msgstr ""
 "za dock zenye vipengele vya hali ya juu zaidi."
 
 #: data/plank.appdata.xml.in:141
-msgid "Dock with Matte theme"
+msgid "Dock with Matte Theme"
 msgstr "Dock na mandhari ya Matte"
 
 #: data/plank.appdata.xml.in:146
@@ -182,15 +182,15 @@ msgid "Autohide"
 msgstr "Jificha"
 
 #: data/ui/preferences.ui:502
-msgid "Dodge maximized window"
+msgid "Dodge Maximized Window"
 msgstr "Epuka dirisha lililokuzwa"
 
 #: data/ui/preferences.ui:503
-msgid "Window Dodge"
-msgstr "Epuka dirisha"
+msgid "Dodge All Windows"
+msgstr "Epuka madirisha yote"
 
 #: data/ui/preferences.ui:504
-msgid "Dodge active window"
+msgid "Dodge Active Window"
 msgstr "Epuka dirisha hai"
 
 #: data/ui/preferences.ui:530
@@ -230,8 +230,8 @@ msgid "Restrict to Workspace:"
 msgstr "Zuia kwa eneo la kazi:"
 
 #: data/ui/preferences.ui:713
-msgid "Tooltips Enabled:"
-msgstr "Vidokezo vimewezeshwa:"
+msgid "Tooltips:"
+msgstr "Vidokezo:"
 
 #: data/ui/preferences.ui:740
 msgid "Window Previews:"
@@ -278,7 +278,7 @@ msgstr ""
 "la sasa la kazi badala ya kubadili hadi eneo la kazi la dirisha."
 
 #: data/ui/preferences.ui:938
-msgid "Behaviour"
+msgid "Behavior"
 msgstr "Tabia"
 
 #: data/ui/preferences.ui:958
@@ -364,8 +364,8 @@ msgid "Battery"
 msgstr "Betri"
 
 #: docklets/Battery/BatteryDocklet.vala:31
-msgid "Displays battery information"
-msgstr "Inaonyesha maelezo ya betri"
+msgid "Displays battery information."
+msgstr "Inaonyesha maelezo ya betri."
 
 #. Shown whenever the list is empty, also once its last entry is removed
 #: docklets/Clippy/ClippyDockItem.vala:90 docklets/Clippy/ClippyPopup.vala:195
@@ -531,7 +531,7 @@ msgid "Desktop"
 msgstr "Desktop"
 
 #: docklets/Desktop/DesktopDocklet.vala:35
-msgid "Show your Desktop."
+msgid "Show your desktop."
 msgstr "Onyesha desktop yako."
 
 #: docklets/Notifications/NotificationsDockItem.vala:313
@@ -589,7 +589,7 @@ msgstr[0] "kitu %u katika takataka"
 msgstr[1] "vitu %u katika takataka"
 
 #: docklets/Trash/TrashDockItem.vala:458
-msgid "Empty all items from Trash?"
+msgid "Empty all items from the Trash?"
 msgstr "Toa vitu vyote kutoka takataka?"
 
 #: docklets/Trash/TrashDockItem.vala:462

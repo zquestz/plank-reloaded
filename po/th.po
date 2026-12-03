@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plank-reloaded\n"
 "Report-Msgid-Bugs-To: https://github.com/zquestz/plank-reloaded/issues\n"
-"POT-Creation-Date: 2026-12-01 11:41-1000\n"
+"POT-Creation-Date: 2026-12-02 12:40-1000\n"
 "PO-Revision-Date: 2025-11-13 02:03\n"
 "Last-Translator: \n"
 "Language-Team: Thai\n"
@@ -49,7 +49,7 @@ msgstr ""
 "นอกจากนี้ยังคงเป็นไลบรารีที่สามารถขยายเพื่อสร้างโปรแกรมด็อกอื่นๆ ที่มีคุณสมบัติขั้นสูงกว่า"
 
 #: data/plank.appdata.xml.in:141
-msgid "Dock with Matte theme"
+msgid "Dock with Matte Theme"
 msgstr "ด็อกด้วยธีม Matte"
 
 #: data/plank.appdata.xml.in:146
@@ -180,15 +180,15 @@ msgid "Autohide"
 msgstr "ซ่อนอัตโนมัติ"
 
 #: data/ui/preferences.ui:502
-msgid "Dodge maximized window"
+msgid "Dodge Maximized Window"
 msgstr "หลบหน้าต่างที่แสดงเต็มจอ"
 
 #: data/ui/preferences.ui:503
-msgid "Window Dodge"
-msgstr "หลบหน้าต่าง"
+msgid "Dodge All Windows"
+msgstr "หลบหน้าต่างทั้งหมด"
 
 #: data/ui/preferences.ui:504
-msgid "Dodge active window"
+msgid "Dodge Active Window"
 msgstr "หลบหน้าต่างที่ใช้งาน"
 
 #: data/ui/preferences.ui:530
@@ -228,8 +228,8 @@ msgid "Restrict to Workspace:"
 msgstr "แสดงเฉพาะในพื้นที่ทำงาน:"
 
 #: data/ui/preferences.ui:713
-msgid "Tooltips Enabled:"
-msgstr "เปิดใช้คำแนะนำ:"
+msgid "Tooltips:"
+msgstr "คำแนะนำ:"
 
 #: data/ui/preferences.ui:740
 msgid "Window Previews:"
@@ -276,7 +276,7 @@ msgstr ""
 "ให้ย้ายหน้าต่างมายังพื้นที่ทำงานปัจจุบันแทนการสลับไปยังพื้นที่ทำงานของหน้าต่าง"
 
 #: data/ui/preferences.ui:938
-msgid "Behaviour"
+msgid "Behavior"
 msgstr "พฤติกรรม"
 
 #: data/ui/preferences.ui:958
@@ -362,7 +362,7 @@ msgid "Battery"
 msgstr "แบตเตอรี่"
 
 #: docklets/Battery/BatteryDocklet.vala:31
-msgid "Displays battery information"
+msgid "Displays battery information."
 msgstr "แสดงข้อมูลแบตเตอรี่"
 
 #. Shown whenever the list is empty, also once its last entry is removed
@@ -528,7 +528,7 @@ msgid "Desktop"
 msgstr "เดสก์ท็อป"
 
 #: docklets/Desktop/DesktopDocklet.vala:35
-msgid "Show your Desktop."
+msgid "Show your desktop."
 msgstr "แสดงเดสก์ท็อปของคุณ"
 
 #: docklets/Notifications/NotificationsDockItem.vala:313
@@ -583,7 +583,7 @@ msgid_plural "%u items in Trash"
 msgstr[0] "%u รายการในถังขยะ"
 
 #: docklets/Trash/TrashDockItem.vala:458
-msgid "Empty all items from Trash?"
+msgid "Empty all items from the Trash?"
 msgstr "ล้างรายการทั้งหมดจากถังขยะหรือไม่?"
 
 #: docklets/Trash/TrashDockItem.vala:462

@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plank-reloaded\n"
 "Report-Msgid-Bugs-To: https://github.com/zquestz/plank-reloaded/issues\n"
-"POT-Creation-Date: 2026-12-01 11:41-1000\n"
+"POT-Creation-Date: 2026-12-02 12:40-1000\n"
 "PO-Revision-Date: 2025-10-30 22:54\n"
 "Last-Translator: \n"
 "Language-Team: Chinese Traditional\n"
@@ -48,7 +48,7 @@ msgstr ""
 "充來建立具有更多進階功能的其他 Dock 程式。"
 
 #: data/plank.appdata.xml.in:141
-msgid "Dock with Matte theme"
+msgid "Dock with Matte Theme"
 msgstr "使用 Matte 主題的 Dock"
 
 #: data/plank.appdata.xml.in:146
@@ -179,15 +179,15 @@ msgid "Autohide"
 msgstr "自動隱藏"
 
 #: data/ui/preferences.ui:502
-msgid "Dodge maximized window"
+msgid "Dodge Maximized Window"
 msgstr "視窗最大化時閃避"
 
 #: data/ui/preferences.ui:503
-msgid "Window Dodge"
-msgstr "閃避視窗"
+msgid "Dodge All Windows"
+msgstr "閃避所有視窗"
 
 #: data/ui/preferences.ui:504
-msgid "Dodge active window"
+msgid "Dodge Active Window"
 msgstr "閃避使用中視窗"
 
 #: data/ui/preferences.ui:530
@@ -227,8 +227,8 @@ msgid "Restrict to Workspace:"
 msgstr "限制在工作區："
 
 #: data/ui/preferences.ui:713
-msgid "Tooltips Enabled:"
-msgstr "工具提示已啟用："
+msgid "Tooltips:"
+msgstr "工具提示："
 
 #: data/ui/preferences.ui:740
 msgid "Window Previews:"
@@ -275,7 +275,7 @@ msgstr ""
 "作區。"
 
 #: data/ui/preferences.ui:938
-msgid "Behaviour"
+msgid "Behavior"
 msgstr "行為"
 
 #: data/ui/preferences.ui:958
@@ -361,8 +361,8 @@ msgid "Battery"
 msgstr "電池"
 
 #: docklets/Battery/BatteryDocklet.vala:31
-msgid "Displays battery information"
-msgstr "顯示電池資訊"
+msgid "Displays battery information."
+msgstr "顯示電池資訊。"
 
 #. Shown whenever the list is empty, also once its last entry is removed
 #: docklets/Clippy/ClippyDockItem.vala:90 docklets/Clippy/ClippyPopup.vala:195
@@ -527,7 +527,7 @@ msgid "Desktop"
 msgstr "桌面"
 
 #: docklets/Desktop/DesktopDocklet.vala:35
-msgid "Show your Desktop."
+msgid "Show your desktop."
 msgstr "顯示您的桌面。"
 
 #: docklets/Notifications/NotificationsDockItem.vala:313
@@ -582,7 +582,7 @@ msgid_plural "%u items in Trash"
 msgstr[0] "%u 個項目在垃圾桶中"
 
 #: docklets/Trash/TrashDockItem.vala:458
-msgid "Empty all items from Trash?"
+msgid "Empty all items from the Trash?"
 msgstr "清空垃圾桶中的所有項目？"
 
 #: docklets/Trash/TrashDockItem.vala:462

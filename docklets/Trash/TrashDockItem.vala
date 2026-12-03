@@ -455,7 +455,7 @@ namespace Docky {
                                          Gtk.MessageType.WARNING,
                                          Gtk.ButtonsType.NONE,
                                          "%s",
-                                         _("Empty all items from Trash?")
+                                         _("Empty all items from the Trash?")
       );
       empty_trash_dialog = dialog;
 

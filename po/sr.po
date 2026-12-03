@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plank-reloaded\n"
 "Report-Msgid-Bugs-To: https://github.com/zquestz/plank-reloaded/issues\n"
-"POT-Creation-Date: 2026-12-01 11:41-1000\n"
+"POT-Creation-Date: 2026-12-02 12:40-1000\n"
 "PO-Revision-Date: 2025-11-13 04:30\n"
 "Last-Translator: \n"
 "Language-Team: Serbian (Cyrillic)\n"
@@ -51,7 +51,7 @@ msgstr ""
 "напреднијим могућностима."
 
 #: data/plank.appdata.xml.in:141
-msgid "Dock with Matte theme"
+msgid "Dock with Matte Theme"
 msgstr "Док са Matte темом"
 
 #: data/plank.appdata.xml.in:146
@@ -183,15 +183,15 @@ msgid "Autohide"
 msgstr "Самостално скривање"
 
 #: data/ui/preferences.ui:502
-msgid "Dodge maximized window"
+msgid "Dodge Maximized Window"
 msgstr "Избегавај увећан прозор"
 
 #: data/ui/preferences.ui:503
-msgid "Window Dodge"
-msgstr "Избегавање прозора"
+msgid "Dodge All Windows"
+msgstr "Избегавај све прозоре"
 
 #: data/ui/preferences.ui:504
-msgid "Dodge active window"
+msgid "Dodge Active Window"
 msgstr "Избегавај радни прозор"
 
 #: data/ui/preferences.ui:530
@@ -231,8 +231,8 @@ msgid "Restrict to Workspace:"
 msgstr "Ограничи на радни простор:"
 
 #: data/ui/preferences.ui:713
-msgid "Tooltips Enabled:"
-msgstr "Омогућени описи:"
+msgid "Tooltips:"
+msgstr "Описи:"
 
 #: data/ui/preferences.ui:740
 msgid "Window Previews:"
@@ -279,7 +279,7 @@ msgstr ""
 "га на тренутни радни простор уместо преласка на радни простор прозора."
 
 #: data/ui/preferences.ui:938
-msgid "Behaviour"
+msgid "Behavior"
 msgstr "Понашање"
 
 #: data/ui/preferences.ui:958
@@ -365,8 +365,8 @@ msgid "Battery"
 msgstr "Батерија"
 
 #: docklets/Battery/BatteryDocklet.vala:31
-msgid "Displays battery information"
-msgstr "Приказује информације о батерији"
+msgid "Displays battery information."
+msgstr "Приказује информације о батерији."
 
 #. Shown whenever the list is empty, also once its last entry is removed
 #: docklets/Clippy/ClippyDockItem.vala:90 docklets/Clippy/ClippyPopup.vala:195
@@ -533,7 +533,7 @@ msgid "Desktop"
 msgstr "Радна површина"
 
 #: docklets/Desktop/DesktopDocklet.vala:35
-msgid "Show your Desktop."
+msgid "Show your desktop."
 msgstr "Приказује вашу радну површину."
 
 #: docklets/Notifications/NotificationsDockItem.vala:313
@@ -594,7 +594,7 @@ msgstr[1] "%u ставке у корпи"
 msgstr[2] "%u ставки у корпи"
 
 #: docklets/Trash/TrashDockItem.vala:458
-msgid "Empty all items from Trash?"
+msgid "Empty all items from the Trash?"
 msgstr "Испразнити све ставке из корпе?"
 
 #: docklets/Trash/TrashDockItem.vala:462

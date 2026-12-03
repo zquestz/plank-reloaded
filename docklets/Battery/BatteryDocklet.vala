@@ -28,7 +28,7 @@ namespace Docky {
 
     public unowned string get_name () { return _("Battery"); }
 
-    public unowned string get_description () { return _("Displays battery information"); }
+    public unowned string get_description () { return _("Displays battery information."); }
 
     public unowned string get_icon () { return ICON; }
 

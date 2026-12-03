@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plank-reloaded\n"
 "Report-Msgid-Bugs-To: https://github.com/zquestz/plank-reloaded/issues\n"
-"POT-Creation-Date: 2026-12-01 11:41-1000\n"
+"POT-Creation-Date: 2026-12-02 12:40-1000\n"
 "PO-Revision-Date: 2025-11-13 22:29\n"
 "Last-Translator: \n"
 "Language-Team: Filipino\n"
@@ -51,8 +51,8 @@ msgstr ""
 "ibang dock programs na may mas advanced na features."
 
 #: data/plank.appdata.xml.in:141
-msgid "Dock with Matte theme"
-msgstr "Dock na may Matte theme"
+msgid "Dock with Matte Theme"
+msgstr "Dock na may Matte Theme"
 
 #: data/plank.appdata.xml.in:146
 msgid "Appearance Preferences"
@@ -176,23 +176,23 @@ msgstr "Hitsura"
 
 #: data/ui/preferences.ui:500
 msgid "Intellihide"
-msgstr "Matalinong pagtago"
+msgstr "Matalinong Pagtago"
 
 #: data/ui/preferences.ui:501
 msgid "Autohide"
-msgstr "Kusang pagtago"
+msgstr "Kusang Pagtago"
 
 #: data/ui/preferences.ui:502
-msgid "Dodge maximized window"
-msgstr "Iwasan ang maximized na window"
+msgid "Dodge Maximized Window"
+msgstr "Iwasan ang Maximized na Window"
 
 #: data/ui/preferences.ui:503
-msgid "Window Dodge"
-msgstr "Pag-iwas sa Window"
+msgid "Dodge All Windows"
+msgstr "Iwasan ang Lahat ng Window"
 
 #: data/ui/preferences.ui:504
-msgid "Dodge active window"
-msgstr "Iwasan ang active na window"
+msgid "Dodge Active Window"
+msgstr "Iwasan ang Active na Window"
 
 #: data/ui/preferences.ui:530
 msgid "Hide Dock"
@@ -231,8 +231,8 @@ msgid "Restrict to Workspace:"
 msgstr "Limitahan sa Workspace:"
 
 #: data/ui/preferences.ui:713
-msgid "Tooltips Enabled:"
-msgstr "Mga Tooltip ay Naka-enable:"
+msgid "Tooltips:"
+msgstr "Mga Tooltip:"
 
 #: data/ui/preferences.ui:740
 msgid "Window Previews:"
@@ -279,7 +279,7 @@ msgstr ""
 "kasalukuyang workspace sa halip na lumipat sa workspace ng window."
 
 #: data/ui/preferences.ui:938
-msgid "Behaviour"
+msgid "Behavior"
 msgstr "Pag-uugali"
 
 #: data/ui/preferences.ui:958
@@ -365,8 +365,8 @@ msgid "Battery"
 msgstr "Baterya"
 
 #: docklets/Battery/BatteryDocklet.vala:31
-msgid "Displays battery information"
-msgstr "Nagpapakita ng impormasyon ng baterya"
+msgid "Displays battery information."
+msgstr "Nagpapakita ng impormasyon ng baterya."
 
 #. Shown whenever the list is empty, also once its last entry is removed
 #: docklets/Clippy/ClippyDockItem.vala:90 docklets/Clippy/ClippyPopup.vala:195
@@ -532,8 +532,8 @@ msgid "Desktop"
 msgstr "Desktop"
 
 #: docklets/Desktop/DesktopDocklet.vala:35
-msgid "Show your Desktop."
-msgstr "Ipakita ang iyong Desktop."
+msgid "Show your desktop."
+msgstr "Ipakita ang iyong desktop."
 
 #: docklets/Notifications/NotificationsDockItem.vala:313
 #: docklets/Notifications/NotificationsDocklet.vala:28
@@ -590,7 +590,7 @@ msgstr[0] "%u item sa Basurahan"
 msgstr[1] "%u item sa Basurahan"
 
 #: docklets/Trash/TrashDockItem.vala:458
-msgid "Empty all items from Trash?"
+msgid "Empty all items from the Trash?"
 msgstr "Burahin lahat ng item mula sa Basurahan?"
 
 #: docklets/Trash/TrashDockItem.vala:462

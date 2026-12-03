@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plank-reloaded\n"
 "Report-Msgid-Bugs-To: https://github.com/zquestz/plank-reloaded/issues\n"
-"POT-Creation-Date: 2026-12-01 11:41-1000\n"
+"POT-Creation-Date: 2026-12-02 12:40-1000\n"
 "PO-Revision-Date: 2025-10-30 22:55\n"
 "Last-Translator: \n"
 "Language-Team: Hindi\n"
@@ -50,7 +50,7 @@ msgstr ""
 "सकता है।"
 
 #: data/plank.appdata.xml.in:141
-msgid "Dock with Matte theme"
+msgid "Dock with Matte Theme"
 msgstr "मैट थीम के साथ डॉक"
 
 #: data/plank.appdata.xml.in:146
@@ -182,15 +182,15 @@ msgid "Autohide"
 msgstr "ऑटो हाइड"
 
 #: data/ui/preferences.ui:502
-msgid "Dodge maximized window"
+msgid "Dodge Maximized Window"
 msgstr "मैक्सिमाइज्ड विंडो को डॉज करें"
 
 #: data/ui/preferences.ui:503
-msgid "Window Dodge"
-msgstr "विंडो डॉज"
+msgid "Dodge All Windows"
+msgstr "सभी विंडो को डॉज करें"
 
 #: data/ui/preferences.ui:504
-msgid "Dodge active window"
+msgid "Dodge Active Window"
 msgstr "सक्रिय विंडो को डॉज करें"
 
 #: data/ui/preferences.ui:530
@@ -230,8 +230,8 @@ msgid "Restrict to Workspace:"
 msgstr "वर्कस्पेस तक सीमित करें:"
 
 #: data/ui/preferences.ui:713
-msgid "Tooltips Enabled:"
-msgstr "टूलटिप्स सक्षम:"
+msgid "Tooltips:"
+msgstr "टूलटिप्स:"
 
 #: data/ui/preferences.ui:740
 msgid "Window Previews:"
@@ -278,7 +278,7 @@ msgstr ""
 "उसे वर्तमान वर्कस्पेस पर ले आएँ।"
 
 #: data/ui/preferences.ui:938
-msgid "Behaviour"
+msgid "Behavior"
 msgstr "व्यवहार"
 
 #: data/ui/preferences.ui:958
@@ -364,8 +364,8 @@ msgid "Battery"
 msgstr "बैटरी"
 
 #: docklets/Battery/BatteryDocklet.vala:31
-msgid "Displays battery information"
-msgstr "बैटरी जानकारी प्रदर्शित करता है"
+msgid "Displays battery information."
+msgstr "बैटरी जानकारी प्रदर्शित करता है।"
 
 #. Shown whenever the list is empty, also once its last entry is removed
 #: docklets/Clippy/ClippyDockItem.vala:90 docklets/Clippy/ClippyPopup.vala:195
@@ -531,7 +531,7 @@ msgid "Desktop"
 msgstr "डेस्कटॉप"
 
 #: docklets/Desktop/DesktopDocklet.vala:35
-msgid "Show your Desktop."
+msgid "Show your desktop."
 msgstr "अपना डेस्कटॉप दिखाएं।"
 
 #: docklets/Notifications/NotificationsDockItem.vala:313
@@ -589,7 +589,7 @@ msgstr[0] "%u आइटम कचरे में"
 msgstr[1] "%u आइटम कचरे में"
 
 #: docklets/Trash/TrashDockItem.vala:458
-msgid "Empty all items from Trash?"
+msgid "Empty all items from the Trash?"
 msgstr "क्या सभी आइटम कचरे से हटाए जाएं?"
 
 #: docklets/Trash/TrashDockItem.vala:462

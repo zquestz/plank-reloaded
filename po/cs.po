@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plank-reloaded\n"
 "Report-Msgid-Bugs-To: https://github.com/zquestz/plank-reloaded/issues\n"
-"POT-Creation-Date: 2026-12-01 11:41-1000\n"
+"POT-Creation-Date: 2026-12-02 12:40-1000\n"
 "PO-Revision-Date: 2025-11-13 03:12\n"
 "Last-Translator: \n"
 "Language-Team: Czech\n"
@@ -50,7 +50,7 @@ msgstr ""
 "vytvoření jiných dokovacích programů s pokročilejšími funkcemi."
 
 #: data/plank.appdata.xml.in:141
-msgid "Dock with Matte theme"
+msgid "Dock with Matte Theme"
 msgstr "Dok s motivem Matte"
 
 #: data/plank.appdata.xml.in:146
@@ -182,15 +182,15 @@ msgid "Autohide"
 msgstr "Automatické skrývání"
 
 #: data/ui/preferences.ui:502
-msgid "Dodge maximized window"
+msgid "Dodge Maximized Window"
 msgstr "Skrýt při maximalizovaném okně"
 
 #: data/ui/preferences.ui:503
-msgid "Window Dodge"
-msgstr "Uhnout oknům"
+msgid "Dodge All Windows"
+msgstr "Uhnout všem oknům"
 
 #: data/ui/preferences.ui:504
-msgid "Dodge active window"
+msgid "Dodge Active Window"
 msgstr "Uhnout aktivnímu oknu"
 
 #: data/ui/preferences.ui:530
@@ -230,8 +230,8 @@ msgid "Restrict to Workspace:"
 msgstr "Omezit na plochu:"
 
 #: data/ui/preferences.ui:713
-msgid "Tooltips Enabled:"
-msgstr "Nápovědy povoleny:"
+msgid "Tooltips:"
+msgstr "Nápovědy:"
 
 #: data/ui/preferences.ui:740
 msgid "Window Previews:"
@@ -278,7 +278,7 @@ msgstr ""
 "pracovní plochu namísto přepnutí na pracovní plochu okna."
 
 #: data/ui/preferences.ui:938
-msgid "Behaviour"
+msgid "Behavior"
 msgstr "Chování"
 
 #: data/ui/preferences.ui:958
@@ -364,8 +364,8 @@ msgid "Battery"
 msgstr "Baterie"
 
 #: docklets/Battery/BatteryDocklet.vala:31
-msgid "Displays battery information"
-msgstr "Zobrazuje informace o baterii"
+msgid "Displays battery information."
+msgstr "Zobrazuje informace o baterii."
 
 #. Shown whenever the list is empty, also once its last entry is removed
 #: docklets/Clippy/ClippyDockItem.vala:90 docklets/Clippy/ClippyPopup.vala:195
@@ -533,7 +533,7 @@ msgid "Desktop"
 msgstr "Plocha"
 
 #: docklets/Desktop/DesktopDocklet.vala:35
-msgid "Show your Desktop."
+msgid "Show your desktop."
 msgstr "Zobrazí vaši plochu."
 
 #: docklets/Notifications/NotificationsDockItem.vala:313
@@ -597,7 +597,7 @@ msgstr[2] "%u položek v koši"
 msgstr[3] "%u položek v koši"
 
 #: docklets/Trash/TrashDockItem.vala:458
-msgid "Empty all items from Trash?"
+msgid "Empty all items from the Trash?"
 msgstr "Vyprázdnit všechny položky z koše?"
 
 #: docklets/Trash/TrashDockItem.vala:462

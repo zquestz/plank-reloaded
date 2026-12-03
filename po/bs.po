@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plank-reloaded\n"
 "Report-Msgid-Bugs-To: https://github.com/zquestz/plank-reloaded/issues\n"
-"POT-Creation-Date: 2026-12-01 11:41-1000\n"
+"POT-Creation-Date: 2026-12-02 12:40-1000\n"
 "PO-Revision-Date: 2025-11-13 04:30\n"
 "Last-Translator: \n"
 "Language-Team: Bosnian\n"
@@ -51,7 +51,7 @@ msgstr ""
 "naprednijim mogućnostima."
 
 #: data/plank.appdata.xml.in:141
-msgid "Dock with Matte theme"
+msgid "Dock with Matte Theme"
 msgstr "Dok sa Matte temom"
 
 #: data/plank.appdata.xml.in:146
@@ -183,15 +183,15 @@ msgid "Autohide"
 msgstr "Automatsko sakrivanje"
 
 #: data/ui/preferences.ui:502
-msgid "Dodge maximized window"
+msgid "Dodge Maximized Window"
 msgstr "Izbjegni maksimizirani prozor"
 
 #: data/ui/preferences.ui:503
-msgid "Window Dodge"
-msgstr "Izbjegavanje prozora"
+msgid "Dodge All Windows"
+msgstr "Izbjegni sve prozore"
 
 #: data/ui/preferences.ui:504
-msgid "Dodge active window"
+msgid "Dodge Active Window"
 msgstr "Izbjegni aktivni prozor"
 
 #: data/ui/preferences.ui:530
@@ -231,8 +231,8 @@ msgid "Restrict to Workspace:"
 msgstr "Ograniči na radni prostor:"
 
 #: data/ui/preferences.ui:713
-msgid "Tooltips Enabled:"
-msgstr "Opisi omogućeni:"
+msgid "Tooltips:"
+msgstr "Opisi:"
 
 #: data/ui/preferences.ui:740
 msgid "Window Previews:"
@@ -280,7 +280,7 @@ msgstr ""
 "prozora."
 
 #: data/ui/preferences.ui:938
-msgid "Behaviour"
+msgid "Behavior"
 msgstr "Ponašanje"
 
 #: data/ui/preferences.ui:958
@@ -366,8 +366,8 @@ msgid "Battery"
 msgstr "Baterija"
 
 #: docklets/Battery/BatteryDocklet.vala:31
-msgid "Displays battery information"
-msgstr "Prikazuje informacije o bateriji"
+msgid "Displays battery information."
+msgstr "Prikazuje informacije o bateriji."
 
 #. Shown whenever the list is empty, also once its last entry is removed
 #: docklets/Clippy/ClippyDockItem.vala:90 docklets/Clippy/ClippyPopup.vala:195
@@ -534,7 +534,7 @@ msgid "Desktop"
 msgstr "Radna površina"
 
 #: docklets/Desktop/DesktopDocklet.vala:35
-msgid "Show your Desktop."
+msgid "Show your desktop."
 msgstr "Prikazuje vašu radnu površinu."
 
 #: docklets/Notifications/NotificationsDockItem.vala:313
@@ -595,7 +595,7 @@ msgstr[1] "%u stavke u smeću"
 msgstr[2] "%u stavki u smeću"
 
 #: docklets/Trash/TrashDockItem.vala:458
-msgid "Empty all items from Trash?"
+msgid "Empty all items from the Trash?"
 msgstr "Isprazniti sve stavke iz smeća?"
 
 #: docklets/Trash/TrashDockItem.vala:462

@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plank-reloaded\n"
 "Report-Msgid-Bugs-To: https://github.com/zquestz/plank-reloaded/issues\n"
-"POT-Creation-Date: 2026-12-01 11:41-1000\n"
+"POT-Creation-Date: 2026-12-02 12:40-1000\n"
 "PO-Revision-Date: 2025-11-13 01:33\n"
 "Last-Translator: \n"
 "Language-Team: Italian\n"
@@ -50,7 +50,7 @@ msgstr ""
 "altri programmi dock con funzionalità più avanzate."
 
 #: data/plank.appdata.xml.in:141
-msgid "Dock with Matte theme"
+msgid "Dock with Matte Theme"
 msgstr "Dock con tema Matte"
 
 #: data/plank.appdata.xml.in:146
@@ -182,15 +182,15 @@ msgid "Autohide"
 msgstr "Nascondi automaticamente"
 
 #: data/ui/preferences.ui:502
-msgid "Dodge maximized window"
+msgid "Dodge Maximized Window"
 msgstr "Nascondi su finestra massimizzata"
 
 #: data/ui/preferences.ui:503
-msgid "Window Dodge"
-msgstr "Evita finestre"
+msgid "Dodge All Windows"
+msgstr "Evita tutte le finestre"
 
 #: data/ui/preferences.ui:504
-msgid "Dodge active window"
+msgid "Dodge Active Window"
 msgstr "Evita finestra attiva"
 
 #: data/ui/preferences.ui:530
@@ -230,8 +230,8 @@ msgid "Restrict to Workspace:"
 msgstr "Limita ad area di lavoro:"
 
 #: data/ui/preferences.ui:713
-msgid "Tooltips Enabled:"
-msgstr "Suggerimenti abilitati:"
+msgid "Tooltips:"
+msgstr "Suggerimenti:"
 
 #: data/ui/preferences.ui:740
 msgid "Window Previews:"
@@ -279,7 +279,7 @@ msgstr ""
 "finestra."
 
 #: data/ui/preferences.ui:938
-msgid "Behaviour"
+msgid "Behavior"
 msgstr "Comportamento"
 
 #: data/ui/preferences.ui:958
@@ -365,8 +365,8 @@ msgid "Battery"
 msgstr "Batteria"
 
 #: docklets/Battery/BatteryDocklet.vala:31
-msgid "Displays battery information"
-msgstr "Mostra informazioni sulla batteria"
+msgid "Displays battery information."
+msgstr "Mostra informazioni sulla batteria."
 
 #. Shown whenever the list is empty, also once its last entry is removed
 #: docklets/Clippy/ClippyDockItem.vala:90 docklets/Clippy/ClippyPopup.vala:195
@@ -532,7 +532,7 @@ msgid "Desktop"
 msgstr "Desktop"
 
 #: docklets/Desktop/DesktopDocklet.vala:35
-msgid "Show your Desktop."
+msgid "Show your desktop."
 msgstr "Mostra il tuo desktop."
 
 #: docklets/Notifications/NotificationsDockItem.vala:313
@@ -590,7 +590,7 @@ msgstr[0] "%u elemento nel cestino"
 msgstr[1] "%u elementi nel cestino"
 
 #: docklets/Trash/TrashDockItem.vala:458
-msgid "Empty all items from Trash?"
+msgid "Empty all items from the Trash?"
 msgstr "Svuotare tutti gli elementi dal cestino?"
 
 #: docklets/Trash/TrashDockItem.vala:462

@@ -32,7 +32,7 @@ namespace Docky {
 
     public unowned string get_name () { return _("Desktop"); }
 
-    public unowned string get_description () { return _("Show your Desktop."); }
+    public unowned string get_description () { return _("Show your desktop."); }
 
     public unowned string get_icon () { return ICON_PATH; }
 

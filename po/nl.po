@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plank-reloaded\n"
 "Report-Msgid-Bugs-To: https://github.com/zquestz/plank-reloaded/issues\n"
-"POT-Creation-Date: 2026-12-01 11:41-1000\n"
+"POT-Creation-Date: 2026-12-02 12:40-1000\n"
 "PO-Revision-Date: 2025-10-30 22:54\n"
 "Last-Translator: \n"
 "Language-Team: Dutch\n"
@@ -32,8 +32,8 @@ msgid ""
 "Cinnamon, we now actively support multiple desktop environments including "
 "MATE and Xfce. Wayland is not supported at this time."
 msgstr ""
-"Plank Reloaded is een afsplitsing van het oorspronkelijke Plank-project, "
-"een eenvoudig dock voor werkomgevingen die gebruikmaken van X11. In eerste "
+"Plank Reloaded is een afsplitsing van het oorspronkelijke Plank-project, een "
+"eenvoudig dock voor werkomgevingen die gebruikmaken van X11. In eerste "
 "instantie lag de nadruk op het ondersteunen van Cinnamon, maar inmiddels "
 "worden ook andere omgevingen ondersteund, zoals MATE en Xfce. Let op: "
 "Wayland wordt nog niet ondersteund."
@@ -45,12 +45,12 @@ msgid ""
 "also remains a library which can be extended to create other dock programs "
 "with more advanced features."
 msgstr ""
-"Plank Reloaded is, net als zijn voorganger, gericht op het aanbieden van "
-"een zo eenvoudig mogelijk dock. Precies wat je nodig hebt en niets meer dan "
-"dat. Ook wordt een bibliotheek geboden om andere docks van te kunnen maken."
+"Plank Reloaded is, net als zijn voorganger, gericht op het aanbieden van een "
+"zo eenvoudig mogelijk dock. Precies wat je nodig hebt en niets meer dan dat. "
+"Ook wordt een bibliotheek geboden om andere docks van te kunnen maken."
 
 #: data/plank.appdata.xml.in:141
-msgid "Dock with Matte theme"
+msgid "Dock with Matte Theme"
 msgstr "Dock met Matte-thema"
 
 #: data/plank.appdata.xml.in:146
@@ -183,15 +183,15 @@ msgid "Autohide"
 msgstr "Automatisch verbergen"
 
 #: data/ui/preferences.ui:502
-msgid "Dodge maximized window"
+msgid "Dodge Maximized Window"
 msgstr "Gemaximaliseerde vensters ontwijken"
 
 #: data/ui/preferences.ui:503
-msgid "Window Dodge"
-msgstr "Vensters ontwijken"
+msgid "Dodge All Windows"
+msgstr "Alle vensters ontwijken"
 
 #: data/ui/preferences.ui:504
-msgid "Dodge active window"
+msgid "Dodge Active Window"
 msgstr "Actieve vensters ontwijken"
 
 #: data/ui/preferences.ui:530
@@ -231,8 +231,8 @@ msgid "Restrict to Workspace:"
 msgstr "Beperken tot één werkblad:"
 
 #: data/ui/preferences.ui:713
-msgid "Tooltips Enabled:"
-msgstr "Hulpballonnen tonen:"
+msgid "Tooltips:"
+msgstr "Hulpballonnen:"
 
 #: data/ui/preferences.ui:740
 msgid "Window Previews:"
@@ -280,7 +280,7 @@ msgstr ""
 "te schakelen."
 
 #: data/ui/preferences.ui:938
-msgid "Behaviour"
+msgid "Behavior"
 msgstr "Gedrag"
 
 #: data/ui/preferences.ui:958
@@ -366,8 +366,8 @@ msgid "Battery"
 msgstr "Accu"
 
 #: docklets/Battery/BatteryDocklet.vala:31
-msgid "Displays battery information"
-msgstr "Toon accu-informatie"
+msgid "Displays battery information."
+msgstr "Toon accu-informatie."
 
 #. Shown whenever the list is empty, also once its last entry is removed
 #: docklets/Clippy/ClippyDockItem.vala:90 docklets/Clippy/ClippyPopup.vala:195
@@ -533,7 +533,7 @@ msgid "Desktop"
 msgstr "Bureaublad"
 
 #: docklets/Desktop/DesktopDocklet.vala:35
-msgid "Show your Desktop."
+msgid "Show your desktop."
 msgstr "Toon uw bureaublad."
 
 #: docklets/Notifications/NotificationsDockItem.vala:313
@@ -591,7 +591,7 @@ msgstr[0] "Er is %u item in de prullenbak"
 msgstr[1] "Er zijn %u items in de prullenbak"
 
 #: docklets/Trash/TrashDockItem.vala:458
-msgid "Empty all items from Trash?"
+msgid "Empty all items from the Trash?"
 msgstr "Weet u zeker dat u de prullenbak wilt legen?"
 
 #: docklets/Trash/TrashDockItem.vala:462

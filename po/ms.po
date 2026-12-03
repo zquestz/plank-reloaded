@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plank-reloaded\n"
 "Report-Msgid-Bugs-To: https://github.com/zquestz/plank-reloaded/issues\n"
-"POT-Creation-Date: 2026-12-01 11:41-1000\n"
+"POT-Creation-Date: 2026-12-02 12:40-1000\n"
 "PO-Revision-Date: 2025-11-13 21:26\n"
 "Last-Translator: \n"
 "Language-Team: Malay\n"
@@ -46,12 +46,12 @@ msgid ""
 msgstr ""
 "Seperti pendahulunya, Plank Reloaded bertujuan untuk menjadi dok paling "
 "mudah di dunia, menyediakan hanya apa yang diperlukan oleh dok dan tidak "
-"lebih. Ia juga kekal sebagai pustaka yang boleh diperluaskan untuk "
-"mencipta program dok lain dengan ciri-ciri yang lebih canggih."
+"lebih. Ia juga kekal sebagai pustaka yang boleh diperluaskan untuk mencipta "
+"program dok lain dengan ciri-ciri yang lebih canggih."
 
 #: data/plank.appdata.xml.in:141
-msgid "Dock with Matte theme"
-msgstr "Dok dengan tema Matte"
+msgid "Dock with Matte Theme"
+msgstr "Dok dengan Tema Matte"
 
 #: data/plank.appdata.xml.in:146
 msgid "Appearance Preferences"
@@ -182,16 +182,16 @@ msgid "Autohide"
 msgstr "Sembunyi-Sendiri"
 
 #: data/ui/preferences.ui:502
-msgid "Dodge maximized window"
-msgstr "Elak tetingkap dimaksimumkan"
+msgid "Dodge Maximized Window"
+msgstr "Elak Tetingkap Dimaksimumkan"
 
 #: data/ui/preferences.ui:503
-msgid "Window Dodge"
-msgstr "Elak Tetingkap"
+msgid "Dodge All Windows"
+msgstr "Elak Semua Tetingkap"
 
 #: data/ui/preferences.ui:504
-msgid "Dodge active window"
-msgstr "Elak tetingkap aktif"
+msgid "Dodge Active Window"
+msgstr "Elak Tetingkap Aktif"
 
 #: data/ui/preferences.ui:530
 msgid "Hide Dock"
@@ -230,8 +230,8 @@ msgid "Restrict to Workspace:"
 msgstr "Hadkan ke Ruang Kerja:"
 
 #: data/ui/preferences.ui:713
-msgid "Tooltips Enabled:"
-msgstr "Tooltip Diaktifkan:"
+msgid "Tooltips:"
+msgstr "Tooltip:"
 
 #: data/ui/preferences.ui:740
 msgid "Window Previews:"
@@ -279,7 +279,7 @@ msgstr ""
 "tersebut."
 
 #: data/ui/preferences.ui:938
-msgid "Behaviour"
+msgid "Behavior"
 msgstr "Kelakuan"
 
 #: data/ui/preferences.ui:958
@@ -365,8 +365,8 @@ msgid "Battery"
 msgstr "Bateri"
 
 #: docklets/Battery/BatteryDocklet.vala:31
-msgid "Displays battery information"
-msgstr "Paparkan maklumat bateri"
+msgid "Displays battery information."
+msgstr "Paparkan maklumat bateri."
 
 #. Shown whenever the list is empty, also once its last entry is removed
 #: docklets/Clippy/ClippyDockItem.vala:90 docklets/Clippy/ClippyPopup.vala:195
@@ -531,8 +531,8 @@ msgid "Desktop"
 msgstr "Desktop"
 
 #: docklets/Desktop/DesktopDocklet.vala:35
-msgid "Show your Desktop."
-msgstr "Tunjukkan Desktop anda."
+msgid "Show your desktop."
+msgstr "Tunjukkan desktop anda."
 
 #: docklets/Notifications/NotificationsDockItem.vala:313
 #: docklets/Notifications/NotificationsDocklet.vala:28
@@ -586,7 +586,7 @@ msgid_plural "%u items in Trash"
 msgstr[0] "%u item dalam Tong Sampah"
 
 #: docklets/Trash/TrashDockItem.vala:458
-msgid "Empty all items from Trash?"
+msgid "Empty all items from the Trash?"
 msgstr "Kosongkan semua item dari Tong Sampah?"
 
 #: docklets/Trash/TrashDockItem.vala:462

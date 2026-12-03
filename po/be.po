@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plank-reloaded\n"
 "Report-Msgid-Bugs-To: https://github.com/zquestz/plank-reloaded/issues\n"
-"POT-Creation-Date: 2026-12-01 11:41-1000\n"
+"POT-Creation-Date: 2026-12-02 12:40-1000\n"
 "PO-Revision-Date: 2025-11-13 04:30\n"
 "Last-Translator: \n"
 "Language-Team: Belarusian\n"
@@ -53,7 +53,7 @@ msgstr ""
 "іншых праграм панэлі з больш прасунутымі функцыямі."
 
 #: data/plank.appdata.xml.in:141
-msgid "Dock with Matte theme"
+msgid "Dock with Matte Theme"
 msgstr "Панэль з тэмай Matte"
 
 #: data/plank.appdata.xml.in:146
@@ -185,15 +185,15 @@ msgid "Autohide"
 msgstr "Аўтахаванне"
 
 #: data/ui/preferences.ui:502
-msgid "Dodge maximized window"
+msgid "Dodge Maximized Window"
 msgstr "Хаваць пры разгорнутых вокнах"
 
 #: data/ui/preferences.ui:503
-msgid "Window Dodge"
-msgstr "Хаванне за вокны"
+msgid "Dodge All Windows"
+msgstr "Хаваць пры ўсіх вокнах"
 
 #: data/ui/preferences.ui:504
-msgid "Dodge active window"
+msgid "Dodge Active Window"
 msgstr "Хаваць пры актыўным акне"
 
 #: data/ui/preferences.ui:530
@@ -233,8 +233,8 @@ msgid "Restrict to Workspace:"
 msgstr "Абмежаваць працоўнай прасторай:"
 
 #: data/ui/preferences.ui:713
-msgid "Tooltips Enabled:"
-msgstr "Падказкі ўключаны:"
+msgid "Tooltips:"
+msgstr "Падказкі:"
 
 #: data/ui/preferences.ui:740
 msgid "Window Previews:"
@@ -282,7 +282,7 @@ msgstr ""
 "акна."
 
 #: data/ui/preferences.ui:938
-msgid "Behaviour"
+msgid "Behavior"
 msgstr "Паводзіны"
 
 #: data/ui/preferences.ui:958
@@ -368,8 +368,8 @@ msgid "Battery"
 msgstr "Батарэя"
 
 #: docklets/Battery/BatteryDocklet.vala:31
-msgid "Displays battery information"
-msgstr "Адлюстроўвае інфармацыю аб батарэі"
+msgid "Displays battery information."
+msgstr "Адлюстроўвае інфармацыю аб батарэі."
 
 #. Shown whenever the list is empty, also once its last entry is removed
 #: docklets/Clippy/ClippyDockItem.vala:90 docklets/Clippy/ClippyPopup.vala:195
@@ -537,7 +537,7 @@ msgid "Desktop"
 msgstr "Працоўны стол"
 
 #: docklets/Desktop/DesktopDocklet.vala:35
-msgid "Show your Desktop."
+msgid "Show your desktop."
 msgstr "Паказаць ваш працоўны стол."
 
 #: docklets/Notifications/NotificationsDockItem.vala:313
@@ -601,7 +601,7 @@ msgstr[2] "%u элементаў у сметніцы"
 msgstr[3] "%u элементаў у сметніцы"
 
 #: docklets/Trash/TrashDockItem.vala:458
-msgid "Empty all items from Trash?"
+msgid "Empty all items from the Trash?"
 msgstr "Ачысціць усе элементы са сметніцы?"
 
 #: docklets/Trash/TrashDockItem.vala:462

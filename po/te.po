@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plank-reloaded\n"
 "Report-Msgid-Bugs-To: https://github.com/zquestz/plank-reloaded/issues\n"
-"POT-Creation-Date: 2026-12-01 11:41-1000\n"
+"POT-Creation-Date: 2026-12-02 12:40-1000\n"
 "PO-Revision-Date: 2025-11-13 03:00\n"
 "Last-Translator: \n"
 "Language-Team: Telugu\n"
@@ -48,7 +48,7 @@ msgstr ""
 "ఇతర డాక్ ప్రోగ్రామ్‌లను సృష్టించడానికి విస్తరించగల లైబ్రరీగా కూడా మిగిలిపోయింది."
 
 #: data/plank.appdata.xml.in:141
-msgid "Dock with Matte theme"
+msgid "Dock with Matte Theme"
 msgstr "మాట్ థీమ్‌తో డాక్"
 
 #: data/plank.appdata.xml.in:146
@@ -180,15 +180,15 @@ msgid "Autohide"
 msgstr "స్వయంగా దాచు"
 
 #: data/ui/preferences.ui:502
-msgid "Dodge maximized window"
+msgid "Dodge Maximized Window"
 msgstr "మాగ్జిమైజ్ అయిన విండో నుంచి తప్పించుకో"
 
 #: data/ui/preferences.ui:503
-msgid "Window Dodge"
-msgstr "విండో తప్పించుకోవడం"
+msgid "Dodge All Windows"
+msgstr "అన్ని విండోల నుంచి తప్పించుకో"
 
 #: data/ui/preferences.ui:504
-msgid "Dodge active window"
+msgid "Dodge Active Window"
 msgstr "చురుకైన విండో నుండి తప్పించుకోండి"
 
 #: data/ui/preferences.ui:530
@@ -228,8 +228,8 @@ msgid "Restrict to Workspace:"
 msgstr "వర్క్‌స్పేస్‌లో మాత్రమే అనుమతించు:"
 
 #: data/ui/preferences.ui:713
-msgid "Tooltips Enabled:"
-msgstr "టూల్‌టిప్స్ ప్రారంభించబడింది:"
+msgid "Tooltips:"
+msgstr "టూల్‌టిప్స్:"
 
 #: data/ui/preferences.ui:740
 msgid "Window Previews:"
@@ -276,7 +276,7 @@ msgstr ""
 "ప్రస్తుత వర్క్‌స్పేస్‌కు తరలించండి."
 
 #: data/ui/preferences.ui:938
-msgid "Behaviour"
+msgid "Behavior"
 msgstr "ప్రవర్తన"
 
 #: data/ui/preferences.ui:958
@@ -362,8 +362,8 @@ msgid "Battery"
 msgstr "బ్యాటరీ"
 
 #: docklets/Battery/BatteryDocklet.vala:31
-msgid "Displays battery information"
-msgstr "బ్యాటరీ సమాచారాన్ని ప్రదర్శిస్తుంది"
+msgid "Displays battery information."
+msgstr "బ్యాటరీ సమాచారాన్ని ప్రదర్శిస్తుంది."
 
 #. Shown whenever the list is empty, also once its last entry is removed
 #: docklets/Clippy/ClippyDockItem.vala:90 docklets/Clippy/ClippyPopup.vala:195
@@ -529,7 +529,7 @@ msgid "Desktop"
 msgstr "డెస్క్‌టాప్"
 
 #: docklets/Desktop/DesktopDocklet.vala:35
-msgid "Show your Desktop."
+msgid "Show your desktop."
 msgstr "మీ డెస్క్‌టాప్‌ను చూపించండి."
 
 #: docklets/Notifications/NotificationsDockItem.vala:313
@@ -587,7 +587,7 @@ msgstr[0] "ట్రాష్‌లో %u అంశం"
 msgstr[1] "ట్రాష్‌లో %u అంశాలు"
 
 #: docklets/Trash/TrashDockItem.vala:458
-msgid "Empty all items from Trash?"
+msgid "Empty all items from the Trash?"
 msgstr "ట్రాష్ నుండి అన్ని అంశాలను ఖాళీ చేయాలా?"
 
 #: docklets/Trash/TrashDockItem.vala:462

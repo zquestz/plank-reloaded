@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plank-reloaded\n"
 "Report-Msgid-Bugs-To: https://github.com/zquestz/plank-reloaded/issues\n"
-"POT-Creation-Date: 2026-12-01 11:41-1000\n"
+"POT-Creation-Date: 2026-12-02 12:40-1000\n"
 "PO-Revision-Date: 2025-11-13 03:00\n"
 "Last-Translator: \n"
 "Language-Team: Tamil\n"
@@ -34,8 +34,8 @@ msgid ""
 msgstr ""
 "பிளாங்க் ரீலோடெட் என்பது அசல் பிளாங்க் திட்டத்தின் ஒரு கிளை ஆகும், இது X11 டெஸ்க்டாப் "
 "சூழல்களுக்கு எளிய டாக்கை வழங்குகிறது. சினமன் மீது கவனம் செலுத்தி வளர்ச்சி தொடங்கினாலும், "
-"நாங்கள் இப்போது MATE மற்றும் Xfce உட்பட பல டெஸ்க்டாப் சூழல்களைத் தீவிரமாக ஆதரிக்கிறோம். இந்த "
-"நேரத்தில் Wayland ஆதரிக்கப்படவில்லை."
+"நாங்கள் இப்போது MATE மற்றும் Xfce உட்பட பல டெஸ்க்டாப் சூழல்களைத் தீவிரமாக ஆதரிக்கிறோம். "
+"இந்த நேரத்தில் Wayland ஆதரிக்கப்படவில்லை."
 
 #: data/plank.appdata.xml.in:12
 msgid ""
@@ -50,7 +50,7 @@ msgstr ""
 "விரிவாக்கக்கூடிய ஒரு நூலகமாகவும் உள்ளது."
 
 #: data/plank.appdata.xml.in:141
-msgid "Dock with Matte theme"
+msgid "Dock with Matte Theme"
 msgstr "மேட் தீம் கொண்ட டாக்"
 
 #: data/plank.appdata.xml.in:146
@@ -182,15 +182,15 @@ msgid "Autohide"
 msgstr "தானாக மறைதல்"
 
 #: data/ui/preferences.ui:502
-msgid "Dodge maximized window"
+msgid "Dodge Maximized Window"
 msgstr "பெரிதாக்கப்பட்ட சாளரத்தைத் தவிர்"
 
 #: data/ui/preferences.ui:503
-msgid "Window Dodge"
-msgstr "சாளரத்தைத் தவிர்"
+msgid "Dodge All Windows"
+msgstr "எல்லா சாளரங்களையும் தவிர்"
 
 #: data/ui/preferences.ui:504
-msgid "Dodge active window"
+msgid "Dodge Active Window"
 msgstr "செயலில் உள்ள சாளரத்தைத் தவிர்"
 
 #: data/ui/preferences.ui:530
@@ -230,8 +230,8 @@ msgid "Restrict to Workspace:"
 msgstr "பணிப்பரப்புக்குக் கட்டுப்படுத்து:"
 
 #: data/ui/preferences.ui:713
-msgid "Tooltips Enabled:"
-msgstr "கருவிக்குறிப்புகள் இயக்கப்பட்டது:"
+msgid "Tooltips:"
+msgstr "கருவிக்குறிப்புகள்:"
 
 #: data/ui/preferences.ui:740
 msgid "Window Previews:"
@@ -278,7 +278,7 @@ msgstr ""
 "மாறுவதற்குப் பதிலாக அதைத் தற்போதைய பணிப்பரப்புக்கு நகர்த்தவும்."
 
 #: data/ui/preferences.ui:938
-msgid "Behaviour"
+msgid "Behavior"
 msgstr "நடத்தை"
 
 #: data/ui/preferences.ui:958
@@ -364,8 +364,8 @@ msgid "Battery"
 msgstr "பேட்டரி"
 
 #: docklets/Battery/BatteryDocklet.vala:31
-msgid "Displays battery information"
-msgstr "பேட்டரி தகவலைக் காட்டுகிறது"
+msgid "Displays battery information."
+msgstr "பேட்டரி தகவலைக் காட்டுகிறது."
 
 #. Shown whenever the list is empty, also once its last entry is removed
 #: docklets/Clippy/ClippyDockItem.vala:90 docklets/Clippy/ClippyPopup.vala:195
@@ -531,7 +531,7 @@ msgid "Desktop"
 msgstr "டெஸ்க்டாப்"
 
 #: docklets/Desktop/DesktopDocklet.vala:35
-msgid "Show your Desktop."
+msgid "Show your desktop."
 msgstr "உங்கள் டெஸ்க்டாப்பைக் காட்டு."
 
 #: docklets/Notifications/NotificationsDockItem.vala:313
@@ -589,7 +589,7 @@ msgstr[0] "குப்பையில் %u உருப்படி"
 msgstr[1] "குப்பையில் %u உருப்படிகள்"
 
 #: docklets/Trash/TrashDockItem.vala:458
-msgid "Empty all items from Trash?"
+msgid "Empty all items from the Trash?"
 msgstr "குப்பையிலிருந்து அனைத்து உருப்படிகளையும் காலி செய்யவா?"
 
 #: docklets/Trash/TrashDockItem.vala:462

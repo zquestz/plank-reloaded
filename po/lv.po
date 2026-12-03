@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plank-reloaded\n"
 "Report-Msgid-Bugs-To: https://github.com/zquestz/plank-reloaded/issues\n"
-"POT-Creation-Date: 2026-12-01 11:41-1000\n"
+"POT-Creation-Date: 2026-12-02 12:40-1000\n"
 "PO-Revision-Date: 2025-11-13 04:12\n"
 "Last-Translator: \n"
 "Language-Team: Latvian\n"
@@ -50,7 +50,7 @@ msgstr ""
 "doka programmas ar progresīvākām funkcijām."
 
 #: data/plank.appdata.xml.in:141
-msgid "Dock with Matte theme"
+msgid "Dock with Matte Theme"
 msgstr "Doks ar Matte tēmu"
 
 #: data/plank.appdata.xml.in:146
@@ -182,15 +182,15 @@ msgid "Autohide"
 msgstr "Automātiskā paslēpšana"
 
 #: data/ui/preferences.ui:502
-msgid "Dodge maximized window"
+msgid "Dodge Maximized Window"
 msgstr "Izvairīties no pilnekrāna logiem"
 
 #: data/ui/preferences.ui:503
-msgid "Window Dodge"
-msgstr "Izvairīšanās no logiem"
+msgid "Dodge All Windows"
+msgstr "Izvairīties no visiem logiem"
 
 #: data/ui/preferences.ui:504
-msgid "Dodge active window"
+msgid "Dodge Active Window"
 msgstr "Izvairīties no aktīvā loga"
 
 #: data/ui/preferences.ui:530
@@ -230,8 +230,8 @@ msgid "Restrict to Workspace:"
 msgstr "Norobežot uz darbvirsmas:"
 
 #: data/ui/preferences.ui:713
-msgid "Tooltips Enabled:"
-msgstr "Rīka padomi iespējoti:"
+msgid "Tooltips:"
+msgstr "Rīka padomi:"
 
 #: data/ui/preferences.ui:740
 msgid "Window Previews:"
@@ -278,7 +278,7 @@ msgstr ""
 "darbvirsmu, nevis pārslēgties uz loga darbvirsmu."
 
 #: data/ui/preferences.ui:938
-msgid "Behaviour"
+msgid "Behavior"
 msgstr "Darbība"
 
 #: data/ui/preferences.ui:958
@@ -364,8 +364,8 @@ msgid "Battery"
 msgstr "Baterija"
 
 #: docklets/Battery/BatteryDocklet.vala:31
-msgid "Displays battery information"
-msgstr "Parāda baterijas informāciju"
+msgid "Displays battery information."
+msgstr "Parāda baterijas informāciju."
 
 #. Shown whenever the list is empty, also once its last entry is removed
 #: docklets/Clippy/ClippyDockItem.vala:90 docklets/Clippy/ClippyPopup.vala:195
@@ -532,7 +532,7 @@ msgid "Desktop"
 msgstr "Darbvirsma"
 
 #: docklets/Desktop/DesktopDocklet.vala:35
-msgid "Show your Desktop."
+msgid "Show your desktop."
 msgstr "Rādīt jūsu darbvirsmu."
 
 #: docklets/Notifications/NotificationsDockItem.vala:313
@@ -593,7 +593,7 @@ msgstr[1] "%u vienumi atkritumtvertnē"
 msgstr[2] "%u vienumu atkritumtvertnē"
 
 #: docklets/Trash/TrashDockItem.vala:458
-msgid "Empty all items from Trash?"
+msgid "Empty all items from the Trash?"
 msgstr "Iztukšot visus vienumus no atkritumtvertnes?"
 
 #: docklets/Trash/TrashDockItem.vala:462

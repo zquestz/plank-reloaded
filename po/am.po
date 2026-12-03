@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plank-reloaded\n"
 "Report-Msgid-Bugs-To: https://github.com/zquestz/plank-reloaded/issues\n"
-"POT-Creation-Date: 2026-12-01 11:41-1000\n"
+"POT-Creation-Date: 2026-12-02 12:40-1000\n"
 "PO-Revision-Date: 2025-11-13 21:26\n"
 "Last-Translator: \n"
 "Language-Team: Amharic\n"
@@ -48,7 +48,7 @@ msgstr ""
 "ፕሮግራሞችን ለመፍጠር ሊራዘም ይችላል።"
 
 #: data/plank.appdata.xml.in:141
-msgid "Dock with Matte theme"
+msgid "Dock with Matte Theme"
 msgstr "መትከያ በ ማት ገጽታ"
 
 #: data/plank.appdata.xml.in:146
@@ -178,15 +178,15 @@ msgid "Autohide"
 msgstr "በራሱ መደበቂያ"
 
 #: data/ui/preferences.ui:502
-msgid "Dodge maximized window"
+msgid "Dodge Maximized Window"
 msgstr "ከ በ እጅጉ የ ተሞላ መስኮት መራቅ"
 
 #: data/ui/preferences.ui:503
-msgid "Window Dodge"
-msgstr "ከ መስኮት መራቅ"
+msgid "Dodge All Windows"
+msgstr "ከ ሁሉም መስኮቶች መራቅ"
 
 #: data/ui/preferences.ui:504
-msgid "Dodge active window"
+msgid "Dodge Active Window"
 msgstr "ከ ንቁ መስኮት መራቅ"
 
 #: data/ui/preferences.ui:530
@@ -226,8 +226,8 @@ msgid "Restrict to Workspace:"
 msgstr "ለ ስራ ቦታ ብቻ መገደቢያ:"
 
 #: data/ui/preferences.ui:713
-msgid "Tooltips Enabled:"
-msgstr "የ መሳሪያ ፍንጭ ማስቻያ:"
+msgid "Tooltips:"
+msgstr "የ መሳሪያ ፍንጭ:"
 
 #: data/ui/preferences.ui:740
 msgid "Window Previews:"
@@ -273,7 +273,7 @@ msgstr ""
 "በሌላ የስራ ቦታ ላይ ያለ መስኮት ሲነቃ፣ ወደ መስኮቱ የስራ ቦታ ከመቀየር ይልቅ ወደ አሁኑ የስራ ቦታ ያንቀሳቅሱት።"
 
 #: data/ui/preferences.ui:938
-msgid "Behaviour"
+msgid "Behavior"
 msgstr "ባህሪው"
 
 #: data/ui/preferences.ui:958
@@ -359,7 +359,7 @@ msgid "Battery"
 msgstr "ባትሪ"
 
 #: docklets/Battery/BatteryDocklet.vala:31
-msgid "Displays battery information"
+msgid "Displays battery information."
 msgstr "የ ባትሪ መረጃ ማሳያ"
 
 #. Shown whenever the list is empty, also once its last entry is removed
@@ -526,7 +526,7 @@ msgid "Desktop"
 msgstr "ዴስክቶፕ"
 
 #: docklets/Desktop/DesktopDocklet.vala:35
-msgid "Show your Desktop."
+msgid "Show your desktop."
 msgstr "የ እርስዎን ዴስክቶፕ ማሳያ"
 
 #: docklets/Notifications/NotificationsDockItem.vala:313
@@ -584,7 +584,7 @@ msgstr[0] "%u እቃ በ ቆሻሻ መጣያ ውስጥ"
 msgstr[1] "%u እቃዎች በ ቆሻሻ መጣያ ውስጥ"
 
 #: docklets/Trash/TrashDockItem.vala:458
-msgid "Empty all items from Trash?"
+msgid "Empty all items from the Trash?"
 msgstr "ሁሉንም እቃዎች ከ ቆሻሻ መጣያ ውስጥ ማጽጃ?"
 
 #: docklets/Trash/TrashDockItem.vala:462

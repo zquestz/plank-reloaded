@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plank-reloaded 0.11.178\n"
 "Report-Msgid-Bugs-To: https://github.com/zquestz/plank-reloaded/issues\n"
-"POT-Creation-Date: 2026-12-01 11:41-1000\n"
+"POT-Creation-Date: 2026-12-02 12:40-1000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -43,7 +43,7 @@ msgid ""
 msgstr ""
 
 #: data/plank.appdata.xml.in:141
-msgid "Dock with Matte theme"
+msgid "Dock with Matte Theme"
 msgstr ""
 
 #: data/plank.appdata.xml.in:146
@@ -173,15 +173,15 @@ msgid "Autohide"
 msgstr ""
 
 #: data/ui/preferences.ui:502
-msgid "Dodge maximized window"
+msgid "Dodge Maximized Window"
 msgstr ""
 
 #: data/ui/preferences.ui:503
-msgid "Window Dodge"
+msgid "Dodge All Windows"
 msgstr ""
 
 #: data/ui/preferences.ui:504
-msgid "Dodge active window"
+msgid "Dodge Active Window"
 msgstr ""
 
 #: data/ui/preferences.ui:530
@@ -221,7 +221,7 @@ msgid "Restrict to Workspace:"
 msgstr ""
 
 #: data/ui/preferences.ui:713
-msgid "Tooltips Enabled:"
+msgid "Tooltips:"
 msgstr ""
 
 #: data/ui/preferences.ui:740
@@ -267,7 +267,7 @@ msgid ""
 msgstr ""
 
 #: data/ui/preferences.ui:938
-msgid "Behaviour"
+msgid "Behavior"
 msgstr ""
 
 #: data/ui/preferences.ui:958
@@ -353,7 +353,7 @@ msgid "Battery"
 msgstr ""
 
 #: docklets/Battery/BatteryDocklet.vala:31
-msgid "Displays battery information"
+msgid "Displays battery information."
 msgstr ""
 
 #. Shown whenever the list is empty, also once its last entry is removed
@@ -520,7 +520,7 @@ msgid "Desktop"
 msgstr ""
 
 #: docklets/Desktop/DesktopDocklet.vala:35
-msgid "Show your Desktop."
+msgid "Show your desktop."
 msgstr ""
 
 #: docklets/Notifications/NotificationsDockItem.vala:313
@@ -578,7 +578,7 @@ msgstr[0] ""
 msgstr[1] ""
 
 #: docklets/Trash/TrashDockItem.vala:458
-msgid "Empty all items from Trash?"
+msgid "Empty all items from the Trash?"
 msgstr ""
 
 #: docklets/Trash/TrashDockItem.vala:462

@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plank-reloaded\n"
 "Report-Msgid-Bugs-To: https://github.com/zquestz/plank-reloaded/issues\n"
-"POT-Creation-Date: 2026-12-01 11:41-1000\n"
+"POT-Creation-Date: 2026-12-02 12:40-1000\n"
 "PO-Revision-Date: 2025-10-30 22:55\n"
 "Last-Translator: \n"
 "Language-Team: Korean\n"
@@ -50,7 +50,7 @@ msgstr ""
 "러리로 남아 있습니다."
 
 #: data/plank.appdata.xml.in:141
-msgid "Dock with Matte theme"
+msgid "Dock with Matte Theme"
 msgstr "매트 테마가 적용된 독"
 
 #: data/plank.appdata.xml.in:146
@@ -182,15 +182,15 @@ msgid "Autohide"
 msgstr "자동으로 숨기기"
 
 #: data/ui/preferences.ui:502
-msgid "Dodge maximized window"
+msgid "Dodge Maximized Window"
 msgstr "최대화된 창은 피하기"
 
 #: data/ui/preferences.ui:503
-msgid "Window Dodge"
-msgstr "창은 무조건 피하기"
+msgid "Dodge All Windows"
+msgstr "모든 창은 피하기"
 
 #: data/ui/preferences.ui:504
-msgid "Dodge active window"
+msgid "Dodge Active Window"
 msgstr "사용 중인 창은 피하기"
 
 #: data/ui/preferences.ui:530
@@ -230,8 +230,8 @@ msgid "Restrict to Workspace:"
 msgstr "작업공간으로 제한하기:"
 
 #: data/ui/preferences.ui:713
-msgid "Tooltips Enabled:"
-msgstr "툴팁 활성화:"
+msgid "Tooltips:"
+msgstr "툴팁:"
 
 #: data/ui/preferences.ui:740
 msgid "Window Previews:"
@@ -278,7 +278,7 @@ msgstr ""
 "업공간으로 이동합니다."
 
 #: data/ui/preferences.ui:938
-msgid "Behaviour"
+msgid "Behavior"
 msgstr "동작"
 
 #: data/ui/preferences.ui:958
@@ -364,8 +364,8 @@ msgid "Battery"
 msgstr "배터리"
 
 #: docklets/Battery/BatteryDocklet.vala:31
-msgid "Displays battery information"
-msgstr "배터리 정보 표시"
+msgid "Displays battery information."
+msgstr "배터리 정보를 표시합니다."
 
 #. Shown whenever the list is empty, also once its last entry is removed
 #: docklets/Clippy/ClippyDockItem.vala:90 docklets/Clippy/ClippyPopup.vala:195
@@ -530,7 +530,7 @@ msgid "Desktop"
 msgstr "바탕화면"
 
 #: docklets/Desktop/DesktopDocklet.vala:35
-msgid "Show your Desktop."
+msgid "Show your desktop."
 msgstr "바탕화면을 표시합니다."
 
 #: docklets/Notifications/NotificationsDockItem.vala:313
@@ -585,7 +585,7 @@ msgid_plural "%u items in Trash"
 msgstr[0] "휴지통에 %u개 항목"
 
 #: docklets/Trash/TrashDockItem.vala:458
-msgid "Empty all items from Trash?"
+msgid "Empty all items from the Trash?"
 msgstr "휴지통의 모든 항목을 비울까요?"
 
 #: docklets/Trash/TrashDockItem.vala:462

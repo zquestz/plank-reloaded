@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plank-reloaded\n"
 "Report-Msgid-Bugs-To: https://github.com/zquestz/plank-reloaded/issues\n"
-"POT-Creation-Date: 2026-12-01 11:41-1000\n"
+"POT-Creation-Date: 2026-12-02 12:40-1000\n"
 "PO-Revision-Date: 2025-11-13 22:20\n"
 "Last-Translator: \n"
 "Language-Team: Punjabi\n"
@@ -49,7 +49,7 @@ msgstr ""
 "ਰਹਿੰਦੀ ਹੈ ਜਿਸ ਨੂੰ ਹੋਰ ਉੱਨਤ ਵਿਸ਼ੇਸ਼ਤਾਵਾਂ ਨਾਲ ਹੋਰ ਡੌਕ ਪ੍ਰੋਗਰਾਮ ਬਣਾਉਣ ਲਈ ਵਧਾਇਆ ਜਾ ਸਕਦਾ ਹੈ।"
 
 #: data/plank.appdata.xml.in:141
-msgid "Dock with Matte theme"
+msgid "Dock with Matte Theme"
 msgstr "ਮੈਟ ਥੀਮ ਨਾਲ ਡੌਕ"
 
 #: data/plank.appdata.xml.in:146
@@ -181,15 +181,15 @@ msgid "Autohide"
 msgstr "ਆਪਣੇ-ਆਪ ਲੁਕਾਓ"
 
 #: data/ui/preferences.ui:502
-msgid "Dodge maximized window"
+msgid "Dodge Maximized Window"
 msgstr "ਵੱਧ ਤੋਂ ਵੱਧ ਵਿੰਡੋ ਤੋਂ ਬਚੋ"
 
 #: data/ui/preferences.ui:503
-msgid "Window Dodge"
-msgstr "ਵਿੰਡੋ ਬਚਾਅ"
+msgid "Dodge All Windows"
+msgstr "ਸਾਰੀਆਂ ਵਿੰਡੋਜ਼ ਤੋਂ ਬਚੋ"
 
 #: data/ui/preferences.ui:504
-msgid "Dodge active window"
+msgid "Dodge Active Window"
 msgstr "ਸਰਗਰਮ ਵਿੰਡੋ ਤੋਂ ਬਚੋ"
 
 #: data/ui/preferences.ui:530
@@ -229,8 +229,8 @@ msgid "Restrict to Workspace:"
 msgstr "ਵਰਕਸਪੇਸ ਤੱਕ ਸੀਮਿਤ ਕਰੋ:"
 
 #: data/ui/preferences.ui:713
-msgid "Tooltips Enabled:"
-msgstr "ਟੂਲਟਿਪਸ ਸਮਰੱਥ:"
+msgid "Tooltips:"
+msgstr "ਟੂਲਟਿਪਸ:"
 
 #: data/ui/preferences.ui:740
 msgid "Window Previews:"
@@ -277,7 +277,7 @@ msgstr ""
 "ਮੌਜੂਦਾ ਵਰਕਸਪੇਸ ਉੱਤੇ ਲਿਆਓ।"
 
 #: data/ui/preferences.ui:938
-msgid "Behaviour"
+msgid "Behavior"
 msgstr "ਵਿਵਹਾਰ"
 
 #: data/ui/preferences.ui:958
@@ -363,8 +363,8 @@ msgid "Battery"
 msgstr "ਬੈਟਰੀ"
 
 #: docklets/Battery/BatteryDocklet.vala:31
-msgid "Displays battery information"
-msgstr "ਬੈਟਰੀ ਜਾਣਕਾਰੀ ਪ੍ਰਦਰਸ਼ਿਤ ਕਰਦਾ ਹੈ"
+msgid "Displays battery information."
+msgstr "ਬੈਟਰੀ ਜਾਣਕਾਰੀ ਪ੍ਰਦਰਸ਼ਿਤ ਕਰਦਾ ਹੈ।"
 
 #. Shown whenever the list is empty, also once its last entry is removed
 #: docklets/Clippy/ClippyDockItem.vala:90 docklets/Clippy/ClippyPopup.vala:195
@@ -530,7 +530,7 @@ msgid "Desktop"
 msgstr "ਡੈਸਕਟਾਪ"
 
 #: docklets/Desktop/DesktopDocklet.vala:35
-msgid "Show your Desktop."
+msgid "Show your desktop."
 msgstr "ਆਪਣਾ ਡੈਸਕਟਾਪ ਦਿਖਾਓ।"
 
 #: docklets/Notifications/NotificationsDockItem.vala:313
@@ -588,7 +588,7 @@ msgstr[0] "ਰੱਦੀ ਵਿੱਚ %u ਆਈਟਮ"
 msgstr[1] "ਰੱਦੀ ਵਿੱਚ %u ਆਈਟਮਾਂ"
 
 #: docklets/Trash/TrashDockItem.vala:458
-msgid "Empty all items from Trash?"
+msgid "Empty all items from the Trash?"
 msgstr "ਰੱਦੀ ਤੋਂ ਸਾਰੀਆਂ ਆਈਟਮਾਂ ਖਾਲੀ ਕਰਨੀਆਂ ਹਨ?"
 
 #: docklets/Trash/TrashDockItem.vala:462

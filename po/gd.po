@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plank-reloaded\n"
 "Report-Msgid-Bugs-To: https://github.com/zquestz/plank-reloaded/issues\n"
-"POT-Creation-Date: 2026-12-01 11:41-1000\n"
+"POT-Creation-Date: 2026-12-02 12:40-1000\n"
 "PO-Revision-Date: 2025-11-13 21:04\n"
 "Last-Translator: \n"
 "Language-Team: Scottish Gaelic\n"
@@ -52,7 +52,7 @@ msgstr ""
 "gus prògraman doca eile a chruthachadh le feartan adhartaiche."
 
 #: data/plank.appdata.xml.in:141
-msgid "Dock with Matte theme"
+msgid "Dock with Matte Theme"
 msgstr "Doca le ùrlar Matte"
 
 #: data/plank.appdata.xml.in:146
@@ -185,15 +185,15 @@ msgid "Autohide"
 msgstr "Fèin-fhalaich"
 
 #: data/ui/preferences.ui:502
-msgid "Dodge maximized window"
+msgid "Dodge Maximized Window"
 msgstr "Sioft fo uinneagan làn-mheudaichte"
 
 #: data/ui/preferences.ui:503
-msgid "Window Dodge"
-msgstr "Sioft uinneagan"
+msgid "Dodge All Windows"
+msgstr "Sioft gach uinneag"
 
 #: data/ui/preferences.ui:504
-msgid "Dodge active window"
+msgid "Dodge Active Window"
 msgstr "Seachain uinneag ghnìomhach"
 
 #: data/ui/preferences.ui:530
@@ -233,8 +233,8 @@ msgid "Restrict to Workspace:"
 msgstr "Cuingich air an rum-obrach:"
 
 #: data/ui/preferences.ui:713
-msgid "Tooltips Enabled:"
-msgstr "Gliocasan-sgrìn an comas:"
+msgid "Tooltips:"
+msgstr "Gliocasan-sgrìn:"
 
 #: data/ui/preferences.ui:740
 msgid "Window Previews:"
@@ -281,7 +281,7 @@ msgstr ""
 "obrach làithreach an àite leum gu rum-obrach na h-uinneige."
 
 #: data/ui/preferences.ui:938
-msgid "Behaviour"
+msgid "Behavior"
 msgstr "Giùlan"
 
 #: data/ui/preferences.ui:958
@@ -367,8 +367,8 @@ msgid "Battery"
 msgstr "Bataraidh"
 
 #: docklets/Battery/BatteryDocklet.vala:31
-msgid "Displays battery information"
-msgstr "Seallaidh seo fiosrachadh mu bhataraidh"
+msgid "Displays battery information."
+msgstr "Seallaidh seo fiosrachadh mu bhataraidh."
 
 #. Shown whenever the list is empty, also once its last entry is removed
 #: docklets/Clippy/ClippyDockItem.vala:90 docklets/Clippy/ClippyPopup.vala:195
@@ -536,7 +536,7 @@ msgid "Desktop"
 msgstr "Deasg"
 
 #: docklets/Desktop/DesktopDocklet.vala:35
-msgid "Show your Desktop."
+msgid "Show your desktop."
 msgstr "Seall an deasg agad."
 
 #: docklets/Notifications/NotificationsDockItem.vala:313
@@ -600,7 +600,7 @@ msgstr[2] "%u nithean san sgudal"
 msgstr[3] "%u nì san sgudal"
 
 #: docklets/Trash/TrashDockItem.vala:458
-msgid "Empty all items from Trash?"
+msgid "Empty all items from the Trash?"
 msgstr "A bheil thu airson na nithean uile fhalamhachadh às an sgudal?"
 
 #: docklets/Trash/TrashDockItem.vala:462

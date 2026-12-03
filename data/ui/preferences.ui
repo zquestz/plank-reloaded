@@ -499,9 +499,9 @@ along with plank.  If not, see <http://www.gnu.org/licenses/>.
                 <items>
                   <item id="1" translatable="yes">Intellihide</item>
                   <item id="2" translatable="yes">Autohide</item>
-                  <item id="3" translatable="yes">Dodge maximized window</item>
-                  <item id="4" translatable="yes">Window Dodge</item>
-                  <item id="5" translatable="yes">Dodge active window</item>
+                  <item id="3" translatable="yes">Dodge Maximized Window</item>
+                  <item id="4" translatable="yes">Dodge All Windows</item>
+                  <item id="5" translatable="yes">Dodge Active Window</item>
                 </items>
               </object>
               <packing>
@@ -710,7 +710,7 @@ along with plank.  If not, see <http://www.gnu.org/licenses/>.
                 <property
                   name="label"
                   translatable="yes"
-                >Tooltips Enabled:</property>
+                >Tooltips:</property>
               </object>
               <packing>
                 <property name="left_attach">0</property>
@@ -935,7 +935,7 @@ along with plank.  If not, see <http://www.gnu.org/licenses/>.
           </object>
           <packing>
             <property name="name">grid_behaviour</property>
-            <property name="title" translatable="yes">Behaviour</property>
+            <property name="title" translatable="yes">Behavior</property>
             <property name="position">1</property>
           </packing>
         </child>

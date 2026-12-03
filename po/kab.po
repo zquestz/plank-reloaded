@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plank-reloaded\n"
 "Report-Msgid-Bugs-To: https://github.com/zquestz/plank-reloaded/issues\n"
-"POT-Creation-Date: 2026-12-01 11:41-1000\n"
+"POT-Creation-Date: 2026-12-02 12:40-1000\n"
 "PO-Revision-Date: 2025-11-13 21:06\n"
 "Last-Translator: \n"
 "Language-Team: Kabyle\n"
@@ -50,7 +50,7 @@ msgstr ""
 "tmahilin leqqayen."
 
 #: data/plank.appdata.xml.in:141
-msgid "Dock with Matte theme"
+msgid "Dock with Matte Theme"
 msgstr "Adukkar s usentel Matte"
 
 #: data/plank.appdata.xml.in:146
@@ -182,15 +182,15 @@ msgid "Autohide"
 msgstr "Ffer s wudem awurman"
 
 #: data/ui/preferences.ui:502
-msgid "Dodge maximized window"
+msgid "Dodge Maximized Window"
 msgstr "Zgel asfaylu yettwasemɣer"
 
 #: data/ui/preferences.ui:503
-msgid "Window Dodge"
-msgstr "Izgel asfaylu"
+msgid "Dodge All Windows"
+msgstr "Zgel akk isfuyla"
 
 #: data/ui/preferences.ui:504
-msgid "Dodge active window"
+msgid "Dodge Active Window"
 msgstr "Zgel asfaylu urmid"
 
 #: data/ui/preferences.ui:530
@@ -230,8 +230,8 @@ msgid "Restrict to Workspace:"
 msgstr "Qeyyed ar tallunt n leqdic:"
 
 #: data/ui/preferences.ui:713
-msgid "Tooltips Enabled:"
-msgstr "Tiwelhiwin yermden:"
+msgid "Tooltips:"
+msgstr "Tiwelhiwin:"
 
 #: data/ui/preferences.ui:740
 msgid "Window Previews:"
@@ -278,7 +278,7 @@ msgstr ""
 "tallunt n leqdic tamirant deg umḍiq n ubeddel ɣer tallunt n leqdic n usfaylu."
 
 #: data/ui/preferences.ui:938
-msgid "Behaviour"
+msgid "Behavior"
 msgstr "Tikli"
 
 #: data/ui/preferences.ui:958
@@ -364,8 +364,8 @@ msgid "Battery"
 msgstr "Tabaṭṭit"
 
 #: docklets/Battery/BatteryDocklet.vala:31
-msgid "Displays battery information"
-msgstr "Iskan-d talɣut n tbaṭṭit"
+msgid "Displays battery information."
+msgstr "Iskan-d talɣut n tbaṭṭit."
 
 #. Shown whenever the list is empty, also once its last entry is removed
 #: docklets/Clippy/ClippyDockItem.vala:90 docklets/Clippy/ClippyPopup.vala:195
@@ -531,7 +531,7 @@ msgid "Desktop"
 msgstr "Tanarit"
 
 #: docklets/Desktop/DesktopDocklet.vala:35
-msgid "Show your Desktop."
+msgid "Show your desktop."
 msgstr "Sken tanarit-ik."
 
 #: docklets/Notifications/NotificationsDockItem.vala:313
@@ -589,7 +589,7 @@ msgstr[0] "%u n uferdis di tqecwalt"
 msgstr[1] "%u n yiferdisen di tqecwalt"
 
 #: docklets/Trash/TrashDockItem.vala:458
-msgid "Empty all items from Trash?"
+msgid "Empty all items from the Trash?"
 msgstr "Silem akk iferdisen seg tqecwalt?"
 
 #: docklets/Trash/TrashDockItem.vala:462

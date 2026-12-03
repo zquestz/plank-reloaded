@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plank-reloaded\n"
 "Report-Msgid-Bugs-To: https://github.com/zquestz/plank-reloaded/issues\n"
-"POT-Creation-Date: 2026-12-01 11:41-1000\n"
+"POT-Creation-Date: 2026-12-02 12:40-1000\n"
 "PO-Revision-Date: 2025-11-13 02:38\n"
 "Last-Translator: \n"
 "Language-Team: English, Canada\n"
@@ -50,8 +50,8 @@ msgstr ""
 "with more advanced features."
 
 #: data/plank.appdata.xml.in:141
-msgid "Dock with Matte theme"
-msgstr "Dock with Matte theme"
+msgid "Dock with Matte Theme"
+msgstr "Dock with Matte Theme"
 
 #: data/plank.appdata.xml.in:146
 msgid "Appearance Preferences"
@@ -182,16 +182,16 @@ msgid "Autohide"
 msgstr "Autohide"
 
 #: data/ui/preferences.ui:502
-msgid "Dodge maximized window"
-msgstr "Dodge maximized window"
+msgid "Dodge Maximized Window"
+msgstr "Dodge Maximized Window"
 
 #: data/ui/preferences.ui:503
-msgid "Window Dodge"
-msgstr "Window Dodge"
+msgid "Dodge All Windows"
+msgstr "Dodge All Windows"
 
 #: data/ui/preferences.ui:504
-msgid "Dodge active window"
-msgstr "Dodge active window"
+msgid "Dodge Active Window"
+msgstr "Dodge Active Window"
 
 #: data/ui/preferences.ui:530
 msgid "Hide Dock"
@@ -230,8 +230,8 @@ msgid "Restrict to Workspace:"
 msgstr "Restrict to Workspace:"
 
 #: data/ui/preferences.ui:713
-msgid "Tooltips Enabled:"
-msgstr "Tooltips Enabled:"
+msgid "Tooltips:"
+msgstr "Tooltips:"
 
 #: data/ui/preferences.ui:740
 msgid "Window Previews:"
@@ -278,7 +278,7 @@ msgstr ""
 "current workspace instead of switching to the window's workspace."
 
 #: data/ui/preferences.ui:938
-msgid "Behaviour"
+msgid "Behavior"
 msgstr "Behaviour"
 
 #: data/ui/preferences.ui:958
@@ -364,8 +364,8 @@ msgid "Battery"
 msgstr "Battery"
 
 #: docklets/Battery/BatteryDocklet.vala:31
-msgid "Displays battery information"
-msgstr "Displays battery information"
+msgid "Displays battery information."
+msgstr "Displays battery information."
 
 #. Shown whenever the list is empty, also once its last entry is removed
 #: docklets/Clippy/ClippyDockItem.vala:90 docklets/Clippy/ClippyPopup.vala:195
@@ -531,8 +531,8 @@ msgid "Desktop"
 msgstr "Desktop"
 
 #: docklets/Desktop/DesktopDocklet.vala:35
-msgid "Show your Desktop."
-msgstr "Show your Desktop."
+msgid "Show your desktop."
+msgstr "Show your desktop."
 
 #: docklets/Notifications/NotificationsDockItem.vala:313
 #: docklets/Notifications/NotificationsDocklet.vala:28
@@ -589,8 +589,8 @@ msgstr[0] "%u item in Trash"
 msgstr[1] "%u items in Trash"
 
 #: docklets/Trash/TrashDockItem.vala:458
-msgid "Empty all items from Trash?"
-msgstr "Empty all items from Trash?"
+msgid "Empty all items from the Trash?"
+msgstr "Empty all items from the Trash?"
 
 #: docklets/Trash/TrashDockItem.vala:462
 msgid "All items in the Trash will be permanently deleted."

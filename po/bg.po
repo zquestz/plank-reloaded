@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plank-reloaded\n"
 "Report-Msgid-Bugs-To: https://github.com/zquestz/plank-reloaded/issues\n"
-"POT-Creation-Date: 2026-12-01 11:41-1000\n"
+"POT-Creation-Date: 2026-12-02 12:40-1000\n"
 "PO-Revision-Date: 2025-11-13 03:56\n"
 "Last-Translator: \n"
 "Language-Team: Bulgarian\n"
@@ -50,7 +50,7 @@ msgstr ""
 "създаване на други док програми с по-напреднали функции."
 
 #: data/plank.appdata.xml.in:141
-msgid "Dock with Matte theme"
+msgid "Dock with Matte Theme"
 msgstr "Док с Matte тема"
 
 #: data/plank.appdata.xml.in:146
@@ -182,15 +182,15 @@ msgid "Autohide"
 msgstr "Автоматично скриване"
 
 #: data/ui/preferences.ui:502
-msgid "Dodge maximized window"
+msgid "Dodge Maximized Window"
 msgstr "Да се избягват максимизирани прозорци"
 
 #: data/ui/preferences.ui:503
-msgid "Window Dodge"
-msgstr "Избягване на прозорци"
+msgid "Dodge All Windows"
+msgstr "Избягване на всички прозорци"
 
 #: data/ui/preferences.ui:504
-msgid "Dodge active window"
+msgid "Dodge Active Window"
 msgstr "Избягване на активния прозорец"
 
 #: data/ui/preferences.ui:530
@@ -230,8 +230,8 @@ msgid "Restrict to Workspace:"
 msgstr "Ограничи до работното пространство:"
 
 #: data/ui/preferences.ui:713
-msgid "Tooltips Enabled:"
-msgstr "Подсказки активирани:"
+msgid "Tooltips:"
+msgstr "Подсказки:"
 
 #: data/ui/preferences.ui:740
 msgid "Window Previews:"
@@ -279,7 +279,7 @@ msgstr ""
 "работното пространство на прозореца."
 
 #: data/ui/preferences.ui:938
-msgid "Behaviour"
+msgid "Behavior"
 msgstr "Поведение"
 
 #: data/ui/preferences.ui:958
@@ -365,8 +365,8 @@ msgid "Battery"
 msgstr "Батерия"
 
 #: docklets/Battery/BatteryDocklet.vala:31
-msgid "Displays battery information"
-msgstr "Показва информация за батерията"
+msgid "Displays battery information."
+msgstr "Показва информация за батерията."
 
 #. Shown whenever the list is empty, also once its last entry is removed
 #: docklets/Clippy/ClippyDockItem.vala:90 docklets/Clippy/ClippyPopup.vala:195
@@ -532,7 +532,7 @@ msgid "Desktop"
 msgstr "Работен плот"
 
 #: docklets/Desktop/DesktopDocklet.vala:35
-msgid "Show your Desktop."
+msgid "Show your desktop."
 msgstr "Покажете вашия работен плот."
 
 #: docklets/Notifications/NotificationsDockItem.vala:313
@@ -590,7 +590,7 @@ msgstr[0] "%u елемент в кошчето"
 msgstr[1] "%u елемента в кошчето"
 
 #: docklets/Trash/TrashDockItem.vala:458
-msgid "Empty all items from Trash?"
+msgid "Empty all items from the Trash?"
 msgstr "Изпразване на всички елементи от кошчето?"
 
 #: docklets/Trash/TrashDockItem.vala:462

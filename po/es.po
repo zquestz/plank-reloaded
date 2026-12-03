@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plank-reloaded\n"
 "Report-Msgid-Bugs-To: https://github.com/zquestz/plank-reloaded/issues\n"
-"POT-Creation-Date: 2026-12-01 11:41-1000\n"
+"POT-Creation-Date: 2026-12-02 12:40-1000\n"
 "PO-Revision-Date: 2025-10-30 22:56\n"
 "Last-Translator: \n"
 "Language-Team: Spanish\n"
@@ -33,10 +33,10 @@ msgid ""
 "MATE and Xfce. Wayland is not supported at this time."
 msgstr ""
 "Plank Reloaded es una bifurcación del proyecto original de Plank que "
-"proporciona un dock simple para entornos de escritorio X11. Mientras "
-"que el desarrollo comenzó con un enfoque en Cinnamon, ahora soportamos "
-"activamente múltiples entornos de escritorio, incluyendo MATE y Xfce. "
-"Wayland no está soportado en este momento."
+"proporciona un dock simple para entornos de escritorio X11. Mientras que el "
+"desarrollo comenzó con un enfoque en Cinnamon, ahora soportamos activamente "
+"múltiples entornos de escritorio, incluyendo MATE y Xfce. Wayland no está "
+"soportado en este momento."
 
 #: data/plank.appdata.xml.in:12
 msgid ""
@@ -45,14 +45,13 @@ msgid ""
 "also remains a library which can be extended to create other dock programs "
 "with more advanced features."
 msgstr ""
-"Al igual que su predecesor, Plank Reloaded pretende ser el dock más "
-"simple del planeta, proporcionando justo lo que un dock necesita y "
-"absolutamente nada más. También sigue siendo una biblioteca que se puede "
-"extender para crear otros programas de dock con características más "
-"avanzadas."
+"Al igual que su predecesor, Plank Reloaded pretende ser el dock más simple "
+"del planeta, proporcionando justo lo que un dock necesita y absolutamente "
+"nada más. También sigue siendo una biblioteca que se puede extender para "
+"crear otros programas de dock con características más avanzadas."
 
 #: data/plank.appdata.xml.in:141
-msgid "Dock with Matte theme"
+msgid "Dock with Matte Theme"
 msgstr "Dock con tema Matte"
 
 #: data/plank.appdata.xml.in:146
@@ -184,15 +183,15 @@ msgid "Autohide"
 msgstr "Ocultar automáticamente"
 
 #: data/ui/preferences.ui:502
-msgid "Dodge maximized window"
+msgid "Dodge Maximized Window"
 msgstr "Evitar ventanas maximizadas"
 
 #: data/ui/preferences.ui:503
-msgid "Window Dodge"
-msgstr "Esquivar ventanas"
+msgid "Dodge All Windows"
+msgstr "Evitar todas las ventanas"
 
 #: data/ui/preferences.ui:504
-msgid "Dodge active window"
+msgid "Dodge Active Window"
 msgstr "Evadir ventana activa"
 
 #: data/ui/preferences.ui:530
@@ -232,8 +231,8 @@ msgid "Restrict to Workspace:"
 msgstr "Restringir al área de trabajo:"
 
 #: data/ui/preferences.ui:713
-msgid "Tooltips Enabled:"
-msgstr "Descripciones emergentes habilitadas:"
+msgid "Tooltips:"
+msgstr "Descripciones emergentes:"
 
 #: data/ui/preferences.ui:740
 msgid "Window Previews:"
@@ -281,7 +280,7 @@ msgstr ""
 "trabajo actual en lugar de cambiar al área de trabajo de la ventana."
 
 #: data/ui/preferences.ui:938
-msgid "Behaviour"
+msgid "Behavior"
 msgstr "Comportamiento"
 
 #: data/ui/preferences.ui:958
@@ -367,8 +366,8 @@ msgid "Battery"
 msgstr "Batería"
 
 #: docklets/Battery/BatteryDocklet.vala:31
-msgid "Displays battery information"
-msgstr "Muestra información sobre la batería"
+msgid "Displays battery information."
+msgstr "Muestra información sobre la batería."
 
 #. Shown whenever the list is empty, also once its last entry is removed
 #: docklets/Clippy/ClippyDockItem.vala:90 docklets/Clippy/ClippyPopup.vala:195
@@ -534,7 +533,7 @@ msgid "Desktop"
 msgstr "Escritorio"
 
 #: docklets/Desktop/DesktopDocklet.vala:35
-msgid "Show your Desktop."
+msgid "Show your desktop."
 msgstr "Muestra tu escritorio."
 
 #: docklets/Notifications/NotificationsDockItem.vala:313
@@ -592,7 +591,7 @@ msgstr[0] "%u elemento en la papelera"
 msgstr[1] "%u elementos en la papelera"
 
 #: docklets/Trash/TrashDockItem.vala:458
-msgid "Empty all items from Trash?"
+msgid "Empty all items from the Trash?"
 msgstr "¿Vaciar todos los elementos de la papelera?"
 
 #: docklets/Trash/TrashDockItem.vala:462

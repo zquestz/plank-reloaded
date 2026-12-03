@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plank-reloaded\n"
 "Report-Msgid-Bugs-To: https://github.com/zquestz/plank-reloaded/issues\n"
-"POT-Creation-Date: 2026-12-01 11:41-1000\n"
+"POT-Creation-Date: 2026-12-02 12:40-1000\n"
 "PO-Revision-Date: 2025-11-13 03:32\n"
 "Last-Translator: \n"
 "Language-Team: Swedish\n"
@@ -50,7 +50,7 @@ msgstr ""
 "andra dockprogram med mer avancerade funktioner."
 
 #: data/plank.appdata.xml.in:141
-msgid "Dock with Matte theme"
+msgid "Dock with Matte Theme"
 msgstr "Docka med Matte-tema"
 
 #: data/plank.appdata.xml.in:146
@@ -182,15 +182,15 @@ msgid "Autohide"
 msgstr "Dölj automatiskt"
 
 #: data/ui/preferences.ui:502
-msgid "Dodge maximized window"
+msgid "Dodge Maximized Window"
 msgstr "Undvik maximerat fönster"
 
 #: data/ui/preferences.ui:503
-msgid "Window Dodge"
-msgstr "Undvik fönster"
+msgid "Dodge All Windows"
+msgstr "Undvik alla fönster"
 
 #: data/ui/preferences.ui:504
-msgid "Dodge active window"
+msgid "Dodge Active Window"
 msgstr "Undvik aktivt fönster"
 
 #: data/ui/preferences.ui:530
@@ -230,8 +230,8 @@ msgid "Restrict to Workspace:"
 msgstr "Begränsa till arbetsyta:"
 
 #: data/ui/preferences.ui:713
-msgid "Tooltips Enabled:"
-msgstr "Verktygstips aktiverade:"
+msgid "Tooltips:"
+msgstr "Verktygstips:"
 
 #: data/ui/preferences.ui:740
 msgid "Window Previews:"
@@ -278,7 +278,7 @@ msgstr ""
 "aktuella arbetsytan i stället för att växla till fönstrets arbetsyta."
 
 #: data/ui/preferences.ui:938
-msgid "Behaviour"
+msgid "Behavior"
 msgstr "Beteende"
 
 #: data/ui/preferences.ui:958
@@ -364,8 +364,8 @@ msgid "Battery"
 msgstr "Batteri"
 
 #: docklets/Battery/BatteryDocklet.vala:31
-msgid "Displays battery information"
-msgstr "Visar batteriinformation"
+msgid "Displays battery information."
+msgstr "Visar batteriinformation."
 
 #. Shown whenever the list is empty, also once its last entry is removed
 #: docklets/Clippy/ClippyDockItem.vala:90 docklets/Clippy/ClippyPopup.vala:195
@@ -531,7 +531,7 @@ msgid "Desktop"
 msgstr "Skrivbord"
 
 #: docklets/Desktop/DesktopDocklet.vala:35
-msgid "Show your Desktop."
+msgid "Show your desktop."
 msgstr "Visa ditt skrivbord."
 
 #: docklets/Notifications/NotificationsDockItem.vala:313
@@ -589,7 +589,7 @@ msgstr[0] "%u objekt i papperskorgen"
 msgstr[1] "%u objekt i papperskorgen"
 
 #: docklets/Trash/TrashDockItem.vala:458
-msgid "Empty all items from Trash?"
+msgid "Empty all items from the Trash?"
 msgstr "Töm alla objekt från papperskorgen?"
 
 #: docklets/Trash/TrashDockItem.vala:462
