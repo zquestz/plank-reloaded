@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plank-reloaded\n"
 "Report-Msgid-Bugs-To: https://github.com/zquestz/plank-reloaded/issues\n"
-"POT-Creation-Date: 2026-10-17 11:54-1000\n"
+"POT-Creation-Date: 2026-12-01 11:41-1000\n"
 "PO-Revision-Date: 2025-11-13 21:49\n"
 "Last-Translator: \n"
 "Language-Team: Esperanto\n"
@@ -367,34 +367,71 @@ msgstr "Baterio"
 msgid "Displays battery information"
 msgstr "Montras baterian informon"
 
-#: docklets/Clippy/ClippyDockItem.vala:22
+#. Shown whenever the list is empty, also once its last entry is removed
+#: docklets/Clippy/ClippyDockItem.vala:90 docklets/Clippy/ClippyPopup.vala:195
 msgid "Clipboard is currently empty."
 msgstr "Tondujo estas nun malplena."
 
-#: docklets/Clippy/ClippyDockItem.vala:23
-msgid "_Clear"
-msgstr "_Viŝi"
-
-#: docklets/Clippy/ClippyDockItem.vala:26
+#: docklets/Clippy/ClippyDockItem.vala:93
 msgid "Track Mouse Selections"
 msgstr "Spuri Musan Elektaĵojn"
 
-#: docklets/Clippy/ClippyDockItem.vala:27
+#: docklets/Clippy/ClippyDockItem.vala:94
 msgid "Track Images"
 msgstr "Spuri Bildojn"
 
-#: docklets/Clippy/ClippyDockItem.vala:28
+#: docklets/Clippy/ClippyDockItem.vala:95
 msgid "Enable Clipboard Tracking"
 msgstr "Ŝalti Tondujan Spuradon"
 
-#: docklets/Clippy/ClippyDockItem.vala:29
+#: docklets/Clippy/ClippyDockItem.vala:96
 msgid "Maximum Entries"
 msgstr "Maksimumaj Enskriboj"
 
-#: docklets/Clippy/ClippyDockItem.vala:291
-#: docklets/Clippy/ClippyClipboardItem.vala:158
+#: docklets/Clippy/ClippyDockItem.vala:587
+#: docklets/Clippy/ClippyClipboardItem.vala:288
 msgid "Image"
 msgstr "Bildo"
+
+#: docklets/Clippy/ClippyDockItem.vala:1267
+msgid "Preview Size"
+msgstr "Antaŭrigarda grando"
+
+#: docklets/Clippy/ClippyDockItem.vala:1268
+msgid "Small"
+msgstr "Malgranda"
+
+#: docklets/Clippy/ClippyDockItem.vala:1268
+msgid "Medium"
+msgstr "Meza"
+
+#: docklets/Clippy/ClippyDockItem.vala:1268
+msgid "Large"
+msgstr "Granda"
+
+#: docklets/Clippy/ClippyDockItem.vala:1271
+msgid "Hotkey Window Position"
+msgstr "Pozicio de la fenestro malfermita per klavkombino"
+
+#: docklets/Clippy/ClippyDockItem.vala:1272
+msgid "Center on Active Window"
+msgstr "Centrita sur la aktiva fenestro"
+
+#: docklets/Clippy/ClippyDockItem.vala:1272
+msgid "Next to Mouse Pointer"
+msgstr "Apud la musmontrilo"
+
+#: docklets/Clippy/ClippyDockItem.vala:1272
+msgid "Center on Screen"
+msgstr "Centrita sur la ekrano"
+
+#: docklets/Clippy/ClippyDockItem.vala:1277
+msgid "Paste Automatically"
+msgstr "Alglui aŭtomate"
+
+#: docklets/Clippy/ClippyDockItem.vala:1284
+msgid "Save History to Disk"
+msgstr "Konservi historion sur disko"
 
 #: docklets/Clippy/ClippyDocklet.vala:29
 msgid "Clippy"
@@ -404,10 +441,33 @@ msgstr "Clippy"
 msgid "Keep recent clipboard entries."
 msgstr "Konservi lastatempajn tondujajn enskribojn."
 
-#: docklets/Clippy/ClippyClipboardItem.vala:254
+#: docklets/Clippy/ClippyPopup.vala:127 docklets/Clippy/ClippyPopup.vala:173
+msgid "Clipboard"
+msgstr "Tondujo"
+
+#: docklets/Clippy/ClippyPopup.vala:178
+msgid "Clear All"
+msgstr "Viŝi ĉion"
+
+#: docklets/Clippy/ClippyPopup.vala:214
+msgid "Paste: Enter or 1-9 · Remove: Delete · Close: Esc"
+msgstr "Alglui: Enter aŭ 1-9 · Forigi: Delete · Fermi: Esc"
+
+#: docklets/Clippy/ClippyPopup.vala:215
+msgid "Copy: Enter or 1-9 · Remove: Delete · Close: Esc"
+msgstr "Kopii: Enter aŭ 1-9 · Forigi: Delete · Fermi: Esc"
+
+#: docklets/Clippy/ClippyPopup.vala:247
 #, c-format
-msgid "Image (%s)"
-msgstr "Bildo (%s)"
+msgid "Image %d×%d"
+msgstr "Bildo %d×%d"
+
+#: docklets/Clippy/ClippyPopup.vala:284
+#, c-format
+msgid "%d line"
+msgid_plural "%d lines"
+msgstr[0] "%d linio"
+msgstr[1] "%d linioj"
 
 #. Translators: strftime format for the 24h tooltip, e.g. "Tue, Jul 08 14:05"
 #: docklets/Clock/ClockDockItem.vala:241
@@ -755,6 +815,9 @@ msgstr "_Eliri"
 #: lib/Widgets/PreferencesWindow.vala:117
 msgid "Preferences"
 msgstr "Agordoj"
+
+#~ msgid "_Clear"
+#~ msgstr "_Viŝi"
 
 #~ msgid "dock"
 #~ msgstr "doksistemo"

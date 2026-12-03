@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plank-reloaded\n"
 "Report-Msgid-Bugs-To: https://github.com/zquestz/plank-reloaded/issues\n"
-"POT-Creation-Date: 2026-10-17 11:54-1000\n"
+"POT-Creation-Date: 2026-12-01 11:41-1000\n"
 "PO-Revision-Date: 2025-10-30 22:55\n"
 "Last-Translator: \n"
 "Language-Team: German\n"
@@ -369,34 +369,71 @@ msgstr "Akku"
 msgid "Displays battery information"
 msgstr "Zeigt Informationen zum Akku"
 
-#: docklets/Clippy/ClippyDockItem.vala:22
+#. Shown whenever the list is empty, also once its last entry is removed
+#: docklets/Clippy/ClippyDockItem.vala:90 docklets/Clippy/ClippyPopup.vala:195
 msgid "Clipboard is currently empty."
 msgstr "Zwischenablage ist momentan leer."
 
-#: docklets/Clippy/ClippyDockItem.vala:23
-msgid "_Clear"
-msgstr "_Leeren"
-
-#: docklets/Clippy/ClippyDockItem.vala:26
+#: docklets/Clippy/ClippyDockItem.vala:93
 msgid "Track Mouse Selections"
 msgstr "Mausauswahlen verfolgen"
 
-#: docklets/Clippy/ClippyDockItem.vala:27
+#: docklets/Clippy/ClippyDockItem.vala:94
 msgid "Track Images"
 msgstr "Bilder verfolgen"
 
-#: docklets/Clippy/ClippyDockItem.vala:28
+#: docklets/Clippy/ClippyDockItem.vala:95
 msgid "Enable Clipboard Tracking"
 msgstr "Zwischenablage-Verfolgung aktivieren"
 
-#: docklets/Clippy/ClippyDockItem.vala:29
+#: docklets/Clippy/ClippyDockItem.vala:96
 msgid "Maximum Entries"
 msgstr "Maximale Einträge"
 
-#: docklets/Clippy/ClippyDockItem.vala:291
-#: docklets/Clippy/ClippyClipboardItem.vala:158
+#: docklets/Clippy/ClippyDockItem.vala:587
+#: docklets/Clippy/ClippyClipboardItem.vala:288
 msgid "Image"
 msgstr "Bild"
+
+#: docklets/Clippy/ClippyDockItem.vala:1267
+msgid "Preview Size"
+msgstr "Vorschau-Größe"
+
+#: docklets/Clippy/ClippyDockItem.vala:1268
+msgid "Small"
+msgstr "Klein"
+
+#: docklets/Clippy/ClippyDockItem.vala:1268
+msgid "Medium"
+msgstr "Mittel"
+
+#: docklets/Clippy/ClippyDockItem.vala:1268
+msgid "Large"
+msgstr "Groß"
+
+#: docklets/Clippy/ClippyDockItem.vala:1271
+msgid "Hotkey Window Position"
+msgstr "Fensterposition bei Tastenkürzel"
+
+#: docklets/Clippy/ClippyDockItem.vala:1272
+msgid "Center on Active Window"
+msgstr "Zentriert über dem aktiven Fenster"
+
+#: docklets/Clippy/ClippyDockItem.vala:1272
+msgid "Next to Mouse Pointer"
+msgstr "Neben dem Mauszeiger"
+
+#: docklets/Clippy/ClippyDockItem.vala:1272
+msgid "Center on Screen"
+msgstr "Zentriert auf dem Bildschirm"
+
+#: docklets/Clippy/ClippyDockItem.vala:1277
+msgid "Paste Automatically"
+msgstr "Automatisch einfügen"
+
+#: docklets/Clippy/ClippyDockItem.vala:1284
+msgid "Save History to Disk"
+msgstr "Verlauf auf der Festplatte speichern"
 
 #: docklets/Clippy/ClippyDocklet.vala:29
 msgid "Clippy"
@@ -406,10 +443,33 @@ msgstr "Clippy"
 msgid "Keep recent clipboard entries."
 msgstr "Die letzten Inhalte der Zwischenablage behalten."
 
-#: docklets/Clippy/ClippyClipboardItem.vala:254
+#: docklets/Clippy/ClippyPopup.vala:127 docklets/Clippy/ClippyPopup.vala:173
+msgid "Clipboard"
+msgstr "Zwischenablage"
+
+#: docklets/Clippy/ClippyPopup.vala:178
+msgid "Clear All"
+msgstr "Alle löschen"
+
+#: docklets/Clippy/ClippyPopup.vala:214
+msgid "Paste: Enter or 1-9 · Remove: Delete · Close: Esc"
+msgstr "Einfügen: Enter oder 1-9 · Entfernen: Entf · Schließen: Esc"
+
+#: docklets/Clippy/ClippyPopup.vala:215
+msgid "Copy: Enter or 1-9 · Remove: Delete · Close: Esc"
+msgstr "Kopieren: Enter oder 1-9 · Entfernen: Entf · Schließen: Esc"
+
+#: docklets/Clippy/ClippyPopup.vala:247
 #, c-format
-msgid "Image (%s)"
-msgstr "Bild (%s)"
+msgid "Image %d×%d"
+msgstr "Bild %d×%d"
+
+#: docklets/Clippy/ClippyPopup.vala:284
+#, c-format
+msgid "%d line"
+msgid_plural "%d lines"
+msgstr[0] "%d Zeile"
+msgstr[1] "%d Zeilen"
 
 #. Translators: strftime format for the 24h tooltip, e.g. "Tue, Jul 08 14:05"
 #: docklets/Clock/ClockDockItem.vala:241
@@ -763,6 +823,9 @@ msgstr "_Beenden"
 #: lib/Widgets/PreferencesWindow.vala:117
 msgid "Preferences"
 msgstr "Einstellungen"
+
+#~ msgid "_Clear"
+#~ msgstr "_Leeren"
 
 #~ msgid "dock"
 #~ msgstr "dock"

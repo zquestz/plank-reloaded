@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plank-reloaded\n"
 "Report-Msgid-Bugs-To: https://github.com/zquestz/plank-reloaded/issues\n"
-"POT-Creation-Date: 2026-10-17 11:54-1000\n"
+"POT-Creation-Date: 2026-12-01 11:41-1000\n"
 "PO-Revision-Date: 2025-10-30 22:54\n"
 "Last-Translator: \n"
 "Language-Team: Chinese Traditional\n"
@@ -364,34 +364,71 @@ msgstr "電池"
 msgid "Displays battery information"
 msgstr "顯示電池資訊"
 
-#: docklets/Clippy/ClippyDockItem.vala:22
+#. Shown whenever the list is empty, also once its last entry is removed
+#: docklets/Clippy/ClippyDockItem.vala:90 docklets/Clippy/ClippyPopup.vala:195
 msgid "Clipboard is currently empty."
 msgstr "剪貼簿目前為空。"
 
-#: docklets/Clippy/ClippyDockItem.vala:23
-msgid "_Clear"
-msgstr "_清除"
-
-#: docklets/Clippy/ClippyDockItem.vala:26
+#: docklets/Clippy/ClippyDockItem.vala:93
 msgid "Track Mouse Selections"
 msgstr "追蹤滑鼠選取"
 
-#: docklets/Clippy/ClippyDockItem.vala:27
+#: docklets/Clippy/ClippyDockItem.vala:94
 msgid "Track Images"
 msgstr "追蹤圖像"
 
-#: docklets/Clippy/ClippyDockItem.vala:28
+#: docklets/Clippy/ClippyDockItem.vala:95
 msgid "Enable Clipboard Tracking"
 msgstr "啟用剪貼簿追蹤"
 
-#: docklets/Clippy/ClippyDockItem.vala:29
+#: docklets/Clippy/ClippyDockItem.vala:96
 msgid "Maximum Entries"
 msgstr "最大條目數"
 
-#: docklets/Clippy/ClippyDockItem.vala:291
-#: docklets/Clippy/ClippyClipboardItem.vala:158
+#: docklets/Clippy/ClippyDockItem.vala:587
+#: docklets/Clippy/ClippyClipboardItem.vala:288
 msgid "Image"
 msgstr "影像"
+
+#: docklets/Clippy/ClippyDockItem.vala:1267
+msgid "Preview Size"
+msgstr "預覽大小"
+
+#: docklets/Clippy/ClippyDockItem.vala:1268
+msgid "Small"
+msgstr "小"
+
+#: docklets/Clippy/ClippyDockItem.vala:1268
+msgid "Medium"
+msgstr "中"
+
+#: docklets/Clippy/ClippyDockItem.vala:1268
+msgid "Large"
+msgstr "大"
+
+#: docklets/Clippy/ClippyDockItem.vala:1271
+msgid "Hotkey Window Position"
+msgstr "以快速鍵開啟時的視窗位置"
+
+#: docklets/Clippy/ClippyDockItem.vala:1272
+msgid "Center on Active Window"
+msgstr "使用中視窗的中央"
+
+#: docklets/Clippy/ClippyDockItem.vala:1272
+msgid "Next to Mouse Pointer"
+msgstr "滑鼠指標旁邊"
+
+#: docklets/Clippy/ClippyDockItem.vala:1272
+msgid "Center on Screen"
+msgstr "螢幕中央"
+
+#: docklets/Clippy/ClippyDockItem.vala:1277
+msgid "Paste Automatically"
+msgstr "自動貼上"
+
+#: docklets/Clippy/ClippyDockItem.vala:1284
+msgid "Save History to Disk"
+msgstr "將歷史記錄儲存至磁碟"
 
 #: docklets/Clippy/ClippyDocklet.vala:29
 msgid "Clippy"
@@ -401,10 +438,32 @@ msgstr "剪貼"
 msgid "Keep recent clipboard entries."
 msgstr "保留最近的剪貼簿內容。"
 
-#: docklets/Clippy/ClippyClipboardItem.vala:254
+#: docklets/Clippy/ClippyPopup.vala:127 docklets/Clippy/ClippyPopup.vala:173
+msgid "Clipboard"
+msgstr "剪貼簿"
+
+#: docklets/Clippy/ClippyPopup.vala:178
+msgid "Clear All"
+msgstr "全部清除"
+
+#: docklets/Clippy/ClippyPopup.vala:214
+msgid "Paste: Enter or 1-9 · Remove: Delete · Close: Esc"
+msgstr "貼上：Enter 或 1-9 · 刪除：Delete · 關閉：Esc"
+
+#: docklets/Clippy/ClippyPopup.vala:215
+msgid "Copy: Enter or 1-9 · Remove: Delete · Close: Esc"
+msgstr "複製：Enter 或 1-9 · 刪除：Delete · 關閉：Esc"
+
+#: docklets/Clippy/ClippyPopup.vala:247
 #, c-format
-msgid "Image (%s)"
-msgstr "影像 (%s)"
+msgid "Image %d×%d"
+msgstr "影像 %d×%d"
+
+#: docklets/Clippy/ClippyPopup.vala:284
+#, c-format
+msgid "%d line"
+msgid_plural "%d lines"
+msgstr[0] "%d 行"
 
 #. Translators: strftime format for the 24h tooltip, e.g. "Tue, Jul 08 14:05"
 #: docklets/Clock/ClockDockItem.vala:241
@@ -748,6 +807,9 @@ msgstr "_離開"
 #: lib/Widgets/PreferencesWindow.vala:117
 msgid "Preferences"
 msgstr "偏好設定"
+
+#~ msgid "_Clear"
+#~ msgstr "_清除"
 
 #~ msgid "dock"
 #~ msgstr "停靠欄"

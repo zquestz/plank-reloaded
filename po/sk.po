@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plank-reloaded\n"
 "Report-Msgid-Bugs-To: https://github.com/zquestz/plank-reloaded/issues\n"
-"POT-Creation-Date: 2026-10-17 11:54-1000\n"
+"POT-Creation-Date: 2026-12-01 11:41-1000\n"
 "PO-Revision-Date: 2025-11-13 04:13\n"
 "Last-Translator: \n"
 "Language-Team: Slovak\n"
@@ -367,34 +367,71 @@ msgstr "Batéria"
 msgid "Displays battery information"
 msgstr "Zobrazuje informácie o batérii"
 
-#: docklets/Clippy/ClippyDockItem.vala:22
+#. Shown whenever the list is empty, also once its last entry is removed
+#: docklets/Clippy/ClippyDockItem.vala:90 docklets/Clippy/ClippyPopup.vala:195
 msgid "Clipboard is currently empty."
 msgstr "Schránka je momentálne prázdna."
 
-#: docklets/Clippy/ClippyDockItem.vala:23
-msgid "_Clear"
-msgstr "_Vymazať"
-
-#: docklets/Clippy/ClippyDockItem.vala:26
+#: docklets/Clippy/ClippyDockItem.vala:93
 msgid "Track Mouse Selections"
 msgstr "Sledovať výbery myšou"
 
-#: docklets/Clippy/ClippyDockItem.vala:27
+#: docklets/Clippy/ClippyDockItem.vala:94
 msgid "Track Images"
 msgstr "Sledovať obrázky"
 
-#: docklets/Clippy/ClippyDockItem.vala:28
+#: docklets/Clippy/ClippyDockItem.vala:95
 msgid "Enable Clipboard Tracking"
 msgstr "Povoliť sledovanie schránky"
 
-#: docklets/Clippy/ClippyDockItem.vala:29
+#: docklets/Clippy/ClippyDockItem.vala:96
 msgid "Maximum Entries"
 msgstr "Maximum položiek"
 
-#: docklets/Clippy/ClippyDockItem.vala:291
-#: docklets/Clippy/ClippyClipboardItem.vala:158
+#: docklets/Clippy/ClippyDockItem.vala:587
+#: docklets/Clippy/ClippyClipboardItem.vala:288
 msgid "Image"
 msgstr "Obrázok"
+
+#: docklets/Clippy/ClippyDockItem.vala:1267
+msgid "Preview Size"
+msgstr "Veľkosť náhľadu"
+
+#: docklets/Clippy/ClippyDockItem.vala:1268
+msgid "Small"
+msgstr "Malá"
+
+#: docklets/Clippy/ClippyDockItem.vala:1268
+msgid "Medium"
+msgstr "Stredná"
+
+#: docklets/Clippy/ClippyDockItem.vala:1268
+msgid "Large"
+msgstr "Veľká"
+
+#: docklets/Clippy/ClippyDockItem.vala:1271
+msgid "Hotkey Window Position"
+msgstr "Poloha okna otvoreného klávesovou skratkou"
+
+#: docklets/Clippy/ClippyDockItem.vala:1272
+msgid "Center on Active Window"
+msgstr "V strede aktívneho okna"
+
+#: docklets/Clippy/ClippyDockItem.vala:1272
+msgid "Next to Mouse Pointer"
+msgstr "Vedľa ukazovateľa myši"
+
+#: docklets/Clippy/ClippyDockItem.vala:1272
+msgid "Center on Screen"
+msgstr "V strede obrazovky"
+
+#: docklets/Clippy/ClippyDockItem.vala:1277
+msgid "Paste Automatically"
+msgstr "Automaticky vkladať"
+
+#: docklets/Clippy/ClippyDockItem.vala:1284
+msgid "Save History to Disk"
+msgstr "Ukladať históriu na disk"
 
 #: docklets/Clippy/ClippyDocklet.vala:29
 msgid "Clippy"
@@ -404,10 +441,35 @@ msgstr "Clippy"
 msgid "Keep recent clipboard entries."
 msgstr "Uchovať nedávne položky schránky."
 
-#: docklets/Clippy/ClippyClipboardItem.vala:254
+#: docklets/Clippy/ClippyPopup.vala:127 docklets/Clippy/ClippyPopup.vala:173
+msgid "Clipboard"
+msgstr "Schránka"
+
+#: docklets/Clippy/ClippyPopup.vala:178
+msgid "Clear All"
+msgstr "Vymazať všetko"
+
+#: docklets/Clippy/ClippyPopup.vala:214
+msgid "Paste: Enter or 1-9 · Remove: Delete · Close: Esc"
+msgstr "Vložiť: Enter alebo 1-9 · Odstrániť: Delete · Zavrieť: Esc"
+
+#: docklets/Clippy/ClippyPopup.vala:215
+msgid "Copy: Enter or 1-9 · Remove: Delete · Close: Esc"
+msgstr "Kopírovať: Enter alebo 1-9 · Odstrániť: Delete · Zavrieť: Esc"
+
+#: docklets/Clippy/ClippyPopup.vala:247
 #, c-format
-msgid "Image (%s)"
-msgstr "Obrázok (%s)"
+msgid "Image %d×%d"
+msgstr "Obrázok %d×%d"
+
+#: docklets/Clippy/ClippyPopup.vala:284
+#, c-format
+msgid "%d line"
+msgid_plural "%d lines"
+msgstr[0] "%d riadok"
+msgstr[1] "%d riadky"
+msgstr[2] "%d riadkov"
+msgstr[3] "%d riadkov"
 
 #. Translators: strftime format for the 24h tooltip, e.g. "Tue, Jul 08 14:05"
 #: docklets/Clock/ClockDockItem.vala:241
@@ -760,6 +822,9 @@ msgstr "_Ukončiť"
 #: lib/Widgets/PreferencesWindow.vala:117
 msgid "Preferences"
 msgstr "Nastavenia"
+
+#~ msgid "_Clear"
+#~ msgstr "_Vymazať"
 
 #~ msgid "dock"
 #~ msgstr "dok"

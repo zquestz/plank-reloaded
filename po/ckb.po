@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plank-reloaded\n"
 "Report-Msgid-Bugs-To: https://github.com/zquestz/plank-reloaded/issues\n"
-"POT-Creation-Date: 2026-10-17 11:54-1000\n"
+"POT-Creation-Date: 2026-12-01 11:41-1000\n"
 "PO-Revision-Date: 2025-11-13 04:58\n"
 "Last-Translator: \n"
 "Language-Team: Sorani (Kurdish)\n"
@@ -367,34 +367,71 @@ msgstr "باتری"
 msgid "Displays battery information"
 msgstr "زانیاری باتری پیشان دەدات"
 
-#: docklets/Clippy/ClippyDockItem.vala:22
+#. Shown whenever the list is empty, also once its last entry is removed
+#: docklets/Clippy/ClippyDockItem.vala:90 docklets/Clippy/ClippyPopup.vala:195
 msgid "Clipboard is currently empty."
 msgstr "کلیپبۆرد ئێستا بەتاڵە."
 
-#: docklets/Clippy/ClippyDockItem.vala:23
-msgid "_Clear"
-msgstr "_پاککردنەوە"
-
-#: docklets/Clippy/ClippyDockItem.vala:26
+#: docklets/Clippy/ClippyDockItem.vala:93
 msgid "Track Mouse Selections"
 msgstr "شوێن هەڵبژاردنەکانی مشک بکەوە"
 
-#: docklets/Clippy/ClippyDockItem.vala:27
+#: docklets/Clippy/ClippyDockItem.vala:94
 msgid "Track Images"
 msgstr "شوێن وێنەکان بکەوە"
 
-#: docklets/Clippy/ClippyDockItem.vala:28
+#: docklets/Clippy/ClippyDockItem.vala:95
 msgid "Enable Clipboard Tracking"
 msgstr "شوێنکەوتنی کلیپبۆرد چالاک بکە"
 
-#: docklets/Clippy/ClippyDockItem.vala:29
+#: docklets/Clippy/ClippyDockItem.vala:96
 msgid "Maximum Entries"
 msgstr "زۆرترین تۆمارکراوەکان"
 
-#: docklets/Clippy/ClippyDockItem.vala:291
-#: docklets/Clippy/ClippyClipboardItem.vala:158
+#: docklets/Clippy/ClippyDockItem.vala:587
+#: docklets/Clippy/ClippyClipboardItem.vala:288
 msgid "Image"
 msgstr "وێنە"
+
+#: docklets/Clippy/ClippyDockItem.vala:1267
+msgid "Preview Size"
+msgstr "قەبارەی پێشبینین"
+
+#: docklets/Clippy/ClippyDockItem.vala:1268
+msgid "Small"
+msgstr "بچووک"
+
+#: docklets/Clippy/ClippyDockItem.vala:1268
+msgid "Medium"
+msgstr "مامناوەند"
+
+#: docklets/Clippy/ClippyDockItem.vala:1268
+msgid "Large"
+msgstr "گەورە"
+
+#: docklets/Clippy/ClippyDockItem.vala:1271
+msgid "Hotkey Window Position"
+msgstr "شوێنی پەنجەرە لە کاتی کردنەوە بە کورتبڕی تەختەکلیل"
+
+#: docklets/Clippy/ClippyDockItem.vala:1272
+msgid "Center on Active Window"
+msgstr "لە ناوەڕاستی پەنجەرەی چالاک"
+
+#: docklets/Clippy/ClippyDockItem.vala:1272
+msgid "Next to Mouse Pointer"
+msgstr "لە تەنیشت نیشاندەری مشک"
+
+#: docklets/Clippy/ClippyDockItem.vala:1272
+msgid "Center on Screen"
+msgstr "لە ناوەڕاستی شاشە"
+
+#: docklets/Clippy/ClippyDockItem.vala:1277
+msgid "Paste Automatically"
+msgstr "لکاندنی خۆکار"
+
+#: docklets/Clippy/ClippyDockItem.vala:1284
+msgid "Save History to Disk"
+msgstr "پاشەکەوتکردنی مێژوو لەسەر دیسک"
 
 #: docklets/Clippy/ClippyDocklet.vala:29
 msgid "Clippy"
@@ -404,10 +441,33 @@ msgstr "کلیپپی"
 msgid "Keep recent clipboard entries."
 msgstr "تۆمارکراوە نوێیەکانی کلیپبۆرد هەڵبگرە."
 
-#: docklets/Clippy/ClippyClipboardItem.vala:254
+#: docklets/Clippy/ClippyPopup.vala:127 docklets/Clippy/ClippyPopup.vala:173
+msgid "Clipboard"
+msgstr "کلیپبۆرد"
+
+#: docklets/Clippy/ClippyPopup.vala:178
+msgid "Clear All"
+msgstr "پاککردنەوەی هەمووی"
+
+#: docklets/Clippy/ClippyPopup.vala:214
+msgid "Paste: Enter or 1-9 · Remove: Delete · Close: Esc"
+msgstr "لکاندن: Enter یان 1-9 · لابردن: Delete · داخستن: Esc"
+
+#: docklets/Clippy/ClippyPopup.vala:215
+msgid "Copy: Enter or 1-9 · Remove: Delete · Close: Esc"
+msgstr "لەبەرگرتنەوە: Enter یان 1-9 · لابردن: Delete · داخستن: Esc"
+
+#: docklets/Clippy/ClippyPopup.vala:247
 #, c-format
-msgid "Image (%s)"
-msgstr "وێنە (%s)"
+msgid "Image %d×%d"
+msgstr "وێنە %d×%d"
+
+#: docklets/Clippy/ClippyPopup.vala:284
+#, c-format
+msgid "%d line"
+msgid_plural "%d lines"
+msgstr[0] "%d دێڕ"
+msgstr[1] "%d دێڕ"
 
 #. Translators: strftime format for the 24h tooltip, e.g. "Tue, Jul 08 14:05"
 #: docklets/Clock/ClockDockItem.vala:241
@@ -749,6 +809,9 @@ msgstr "_دەرچوون"
 #: lib/Widgets/PreferencesWindow.vala:117
 msgid "Preferences"
 msgstr "ڕێکخستنەکان"
+
+#~ msgid "_Clear"
+#~ msgstr "_پاککردنەوە"
 
 #~ msgid "dock"
 #~ msgstr "دۆک"

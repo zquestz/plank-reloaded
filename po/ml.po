@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plank-reloaded\n"
 "Report-Msgid-Bugs-To: https://github.com/zquestz/plank-reloaded/issues\n"
-"POT-Creation-Date: 2026-10-17 11:54-1000\n"
+"POT-Creation-Date: 2026-12-01 11:41-1000\n"
 "PO-Revision-Date: 2025-11-13 03:00\n"
 "Last-Translator: \n"
 "Language-Team: Malayalam\n"
@@ -367,34 +367,71 @@ msgstr "ബാറ്ററി"
 msgid "Displays battery information"
 msgstr "ബാറ്ററി വിവരങ്ങൾ പ്രദർശിപ്പിക്കുന്നു"
 
-#: docklets/Clippy/ClippyDockItem.vala:22
+#. Shown whenever the list is empty, also once its last entry is removed
+#: docklets/Clippy/ClippyDockItem.vala:90 docklets/Clippy/ClippyPopup.vala:195
 msgid "Clipboard is currently empty."
 msgstr "ക്ലിപ്പ്‌ബോർഡ് നിലവിൽ ശൂന്യമാണ്."
 
-#: docklets/Clippy/ClippyDockItem.vala:23
-msgid "_Clear"
-msgstr "_മായ്ക്കുക"
-
-#: docklets/Clippy/ClippyDockItem.vala:26
+#: docklets/Clippy/ClippyDockItem.vala:93
 msgid "Track Mouse Selections"
 msgstr "മൗസ് തിരഞ്ഞെടുപ്പുകൾ ട്രാക്കുചെയ്യുക"
 
-#: docklets/Clippy/ClippyDockItem.vala:27
+#: docklets/Clippy/ClippyDockItem.vala:94
 msgid "Track Images"
 msgstr "ചിത്രങ്ങൾ ട്രാക്കുചെയ്യുക"
 
-#: docklets/Clippy/ClippyDockItem.vala:28
+#: docklets/Clippy/ClippyDockItem.vala:95
 msgid "Enable Clipboard Tracking"
 msgstr "ക്ലിപ്പ്‌ബോർഡ് ട്രാക്കിംഗ് പ്രവർത്തനക്ഷമമാക്കുക"
 
-#: docklets/Clippy/ClippyDockItem.vala:29
+#: docklets/Clippy/ClippyDockItem.vala:96
 msgid "Maximum Entries"
 msgstr "പരമാവധി എൻട്രികൾ"
 
-#: docklets/Clippy/ClippyDockItem.vala:291
-#: docklets/Clippy/ClippyClipboardItem.vala:158
+#: docklets/Clippy/ClippyDockItem.vala:587
+#: docklets/Clippy/ClippyClipboardItem.vala:288
 msgid "Image"
 msgstr "ചിത്രം"
+
+#: docklets/Clippy/ClippyDockItem.vala:1267
+msgid "Preview Size"
+msgstr "പ്രിവ്യൂ വലുപ്പം"
+
+#: docklets/Clippy/ClippyDockItem.vala:1268
+msgid "Small"
+msgstr "ചെറുത്"
+
+#: docklets/Clippy/ClippyDockItem.vala:1268
+msgid "Medium"
+msgstr "ഇടത്തരം"
+
+#: docklets/Clippy/ClippyDockItem.vala:1268
+msgid "Large"
+msgstr "വലുത്"
+
+#: docklets/Clippy/ClippyDockItem.vala:1271
+msgid "Hotkey Window Position"
+msgstr "ഹോട്ട്‌കീ വഴി തുറക്കുന്ന വിൻഡോയുടെ സ്ഥാനം"
+
+#: docklets/Clippy/ClippyDockItem.vala:1272
+msgid "Center on Active Window"
+msgstr "സജീവ വിൻഡോയുടെ മധ്യത്തിൽ"
+
+#: docklets/Clippy/ClippyDockItem.vala:1272
+msgid "Next to Mouse Pointer"
+msgstr "മൗസ് പോയിന്ററിന് അടുത്ത്"
+
+#: docklets/Clippy/ClippyDockItem.vala:1272
+msgid "Center on Screen"
+msgstr "സ്ക്രീനിന്റെ മധ്യത്തിൽ"
+
+#: docklets/Clippy/ClippyDockItem.vala:1277
+msgid "Paste Automatically"
+msgstr "സ്വയമേവ ഒട്ടിക്കുക"
+
+#: docklets/Clippy/ClippyDockItem.vala:1284
+msgid "Save History to Disk"
+msgstr "ചരിത്രം ഡിസ്കിൽ സംരക്ഷിക്കുക"
 
 #: docklets/Clippy/ClippyDocklet.vala:29
 msgid "Clippy"
@@ -404,10 +441,33 @@ msgstr "ക്ലിപ്പി"
 msgid "Keep recent clipboard entries."
 msgstr "സമീപകാല ക്ലിപ്പ്‌ബോർഡ് എൻട്രികൾ സൂക്ഷിക്കുക."
 
-#: docklets/Clippy/ClippyClipboardItem.vala:254
+#: docklets/Clippy/ClippyPopup.vala:127 docklets/Clippy/ClippyPopup.vala:173
+msgid "Clipboard"
+msgstr "ക്ലിപ്പ്‌ബോർഡ്"
+
+#: docklets/Clippy/ClippyPopup.vala:178
+msgid "Clear All"
+msgstr "എല്ലാം മായ്ക്കുക"
+
+#: docklets/Clippy/ClippyPopup.vala:214
+msgid "Paste: Enter or 1-9 · Remove: Delete · Close: Esc"
+msgstr "ഒട്ടിക്കുക: Enter അല്ലെങ്കിൽ 1-9 · നീക്കം ചെയ്യുക: Delete · അടയ്ക്കുക: Esc"
+
+#: docklets/Clippy/ClippyPopup.vala:215
+msgid "Copy: Enter or 1-9 · Remove: Delete · Close: Esc"
+msgstr "പകർത്തുക: Enter അല്ലെങ്കിൽ 1-9 · നീക്കം ചെയ്യുക: Delete · അടയ്ക്കുക: Esc"
+
+#: docklets/Clippy/ClippyPopup.vala:247
 #, c-format
-msgid "Image (%s)"
-msgstr "ചിത്രം (%s)"
+msgid "Image %d×%d"
+msgstr "ചിത്രം %d×%d"
+
+#: docklets/Clippy/ClippyPopup.vala:284
+#, c-format
+msgid "%d line"
+msgid_plural "%d lines"
+msgstr[0] "%d വരി"
+msgstr[1] "%d വരികൾ"
 
 #. Translators: strftime format for the 24h tooltip, e.g. "Tue, Jul 08 14:05"
 #: docklets/Clock/ClockDockItem.vala:241
@@ -754,6 +814,9 @@ msgstr "_പുറത്തുകടക്കുക"
 #: lib/Widgets/PreferencesWindow.vala:117
 msgid "Preferences"
 msgstr "മുൻഗണനകൾ"
+
+#~ msgid "_Clear"
+#~ msgstr "_മായ്ക്കുക"
 
 #~ msgid "dock"
 #~ msgstr "ഡോക്ക്"

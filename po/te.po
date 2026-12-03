@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plank-reloaded\n"
 "Report-Msgid-Bugs-To: https://github.com/zquestz/plank-reloaded/issues\n"
-"POT-Creation-Date: 2026-10-17 11:54-1000\n"
+"POT-Creation-Date: 2026-12-01 11:41-1000\n"
 "PO-Revision-Date: 2025-11-13 03:00\n"
 "Last-Translator: \n"
 "Language-Team: Telugu\n"
@@ -365,34 +365,71 @@ msgstr "బ్యాటరీ"
 msgid "Displays battery information"
 msgstr "బ్యాటరీ సమాచారాన్ని ప్రదర్శిస్తుంది"
 
-#: docklets/Clippy/ClippyDockItem.vala:22
+#. Shown whenever the list is empty, also once its last entry is removed
+#: docklets/Clippy/ClippyDockItem.vala:90 docklets/Clippy/ClippyPopup.vala:195
 msgid "Clipboard is currently empty."
 msgstr "క్లిప్‌బోర్డ్ ప్రస్తుతం ఖాళీగా ఉంది."
 
-#: docklets/Clippy/ClippyDockItem.vala:23
-msgid "_Clear"
-msgstr "_క్లియర్ చేయి"
-
-#: docklets/Clippy/ClippyDockItem.vala:26
+#: docklets/Clippy/ClippyDockItem.vala:93
 msgid "Track Mouse Selections"
 msgstr "మౌస్ ఎంపికలను ట్రాక్ చేయండి"
 
-#: docklets/Clippy/ClippyDockItem.vala:27
+#: docklets/Clippy/ClippyDockItem.vala:94
 msgid "Track Images"
 msgstr "చిత్రాలను ట్రాక్ చేయండి"
 
-#: docklets/Clippy/ClippyDockItem.vala:28
+#: docklets/Clippy/ClippyDockItem.vala:95
 msgid "Enable Clipboard Tracking"
 msgstr "క్లిప్‌బోర్డ్ ట్రాకింగ్‌ను ప్రారంభించండి"
 
-#: docklets/Clippy/ClippyDockItem.vala:29
+#: docklets/Clippy/ClippyDockItem.vala:96
 msgid "Maximum Entries"
 msgstr "గరిష్ట నమోదులు"
 
-#: docklets/Clippy/ClippyDockItem.vala:291
-#: docklets/Clippy/ClippyClipboardItem.vala:158
+#: docklets/Clippy/ClippyDockItem.vala:587
+#: docklets/Clippy/ClippyClipboardItem.vala:288
 msgid "Image"
 msgstr "చిత్రం"
+
+#: docklets/Clippy/ClippyDockItem.vala:1267
+msgid "Preview Size"
+msgstr "ప్రివ్యూ పరిమాణం"
+
+#: docklets/Clippy/ClippyDockItem.vala:1268
+msgid "Small"
+msgstr "చిన్నది"
+
+#: docklets/Clippy/ClippyDockItem.vala:1268
+msgid "Medium"
+msgstr "మధ్యస్థం"
+
+#: docklets/Clippy/ClippyDockItem.vala:1268
+msgid "Large"
+msgstr "పెద్దది"
+
+#: docklets/Clippy/ClippyDockItem.vala:1271
+msgid "Hotkey Window Position"
+msgstr "హాట్‌కీతో తెరిచే విండో స్థానం"
+
+#: docklets/Clippy/ClippyDockItem.vala:1272
+msgid "Center on Active Window"
+msgstr "చురుకైన విండో మధ్యలో"
+
+#: docklets/Clippy/ClippyDockItem.vala:1272
+msgid "Next to Mouse Pointer"
+msgstr "మౌస్ పాయింటర్ పక్కన"
+
+#: docklets/Clippy/ClippyDockItem.vala:1272
+msgid "Center on Screen"
+msgstr "స్క్రీన్ మధ్యలో"
+
+#: docklets/Clippy/ClippyDockItem.vala:1277
+msgid "Paste Automatically"
+msgstr "స్వయంచాలకంగా అతికించండి"
+
+#: docklets/Clippy/ClippyDockItem.vala:1284
+msgid "Save History to Disk"
+msgstr "చరిత్రను డిస్క్‌లో భద్రపరచండి"
 
 #: docklets/Clippy/ClippyDocklet.vala:29
 msgid "Clippy"
@@ -402,10 +439,33 @@ msgstr "క్లిప్పీ"
 msgid "Keep recent clipboard entries."
 msgstr "ఇటీవలి క్లిప్‌బోర్డ్ నమోదులను ఉంచండి."
 
-#: docklets/Clippy/ClippyClipboardItem.vala:254
+#: docklets/Clippy/ClippyPopup.vala:127 docklets/Clippy/ClippyPopup.vala:173
+msgid "Clipboard"
+msgstr "క్లిప్‌బోర్డ్"
+
+#: docklets/Clippy/ClippyPopup.vala:178
+msgid "Clear All"
+msgstr "అన్నీ క్లియర్ చేయి"
+
+#: docklets/Clippy/ClippyPopup.vala:214
+msgid "Paste: Enter or 1-9 · Remove: Delete · Close: Esc"
+msgstr "అతికించు: Enter లేదా 1-9 · తీసివేయి: Delete · మూసివేయి: Esc"
+
+#: docklets/Clippy/ClippyPopup.vala:215
+msgid "Copy: Enter or 1-9 · Remove: Delete · Close: Esc"
+msgstr "కాపీ చేయి: Enter లేదా 1-9 · తీసివేయి: Delete · మూసివేయి: Esc"
+
+#: docklets/Clippy/ClippyPopup.vala:247
 #, c-format
-msgid "Image (%s)"
-msgstr "చిత్రం (%s)"
+msgid "Image %d×%d"
+msgstr "చిత్రం %d×%d"
+
+#: docklets/Clippy/ClippyPopup.vala:284
+#, c-format
+msgid "%d line"
+msgid_plural "%d lines"
+msgstr[0] "%d పంక్తి"
+msgstr[1] "%d పంక్తులు"
 
 #. Translators: strftime format for the 24h tooltip, e.g. "Tue, Jul 08 14:05"
 #: docklets/Clock/ClockDockItem.vala:241
@@ -750,6 +810,9 @@ msgstr "_నిష్క్రమించు"
 #: lib/Widgets/PreferencesWindow.vala:117
 msgid "Preferences"
 msgstr "ప్రాధాన్యతలు"
+
+#~ msgid "_Clear"
+#~ msgstr "_క్లియర్ చేయి"
 
 #~ msgid "dock"
 #~ msgstr "డాక్"
