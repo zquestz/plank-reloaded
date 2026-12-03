@@ -637,7 +637,7 @@ msgstr "_خلا"
 #: docklets/Separator/SeparatorDockItem.vala:405
 #: docklets/Workspaces/WorkspacesDockItem.vala:656
 msgid "_Invert Color"
-msgstr "رنگ _الٹا کریں"
+msgstr "_رنگ الٹا کریں"
 
 #: docklets/Separator/SeparatorDocklet.vala:28
 msgid "Separator"
@@ -792,7 +792,7 @@ msgstr "آن لائن _مدد حاصل کریں..."
 
 #: lib/Items/PlankDockItem.vala:70
 msgid "_Translate This Application..."
-msgstr "اس ایپلیکیشن کا _ترجمہ کریں..."
+msgstr "اس _ایپلیکیشن کا ترجمہ کریں..."
 
 #: lib/Items/PlankDockItem.vala:76
 msgid "_Preferences"

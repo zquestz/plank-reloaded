@@ -611,7 +611,7 @@ msgstr "Усі елементи у смітнику будуть остаточ�
 
 #: docklets/Trash/TrashDockItem.vala:464 docklets/Trash/TrashDockItem.vala:612
 msgid "Empty _Trash"
-msgstr "Очистити _смітник"
+msgstr "_Очистити смітник"
 
 #: docklets/Trash/TrashDockItem.vala:567
 msgid "Drop to move to Trash"
@@ -811,7 +811,7 @@ msgstr "Отримати _допомогу..."
 
 #: lib/Items/PlankDockItem.vala:70
 msgid "_Translate This Application..."
-msgstr "_Перекласти цю програму..."
+msgstr "Пере_класти цю програму..."
 
 #: lib/Items/PlankDockItem.vala:76
 msgid "_Preferences"
@@ -819,7 +819,7 @@ msgstr "_Параметри"
 
 #: lib/Items/PlankDockItem.vala:80
 msgid "_About"
-msgstr "_Про програму"
+msgstr "П_ро програму"
 
 #: lib/Items/PlankDockItem.vala:88
 msgid "_Quit"

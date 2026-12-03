@@ -697,7 +697,7 @@ msgstr ""
 #: lib/Items/ApplicationDockItem.vala:690 lib/Items/FileDockItem.vala:285
 #: lib/Items/FileDockItem.vala:405
 msgid "_Keep in Dock"
-msgstr "_Mbaje në dok"
+msgstr "M_baje në dok"
 
 #: lib/Items/ApplicationDockItem.vala:698
 msgid "_Close All"
@@ -794,7 +794,7 @@ msgstr "_Merr ndihmë në linjë..."
 
 #: lib/Items/PlankDockItem.vala:70
 msgid "_Translate This Application..."
-msgstr "_Përkthe këtë program..."
+msgstr "Përkthe _këtë program..."
 
 #: lib/Items/PlankDockItem.vala:76
 msgid "_Preferences"

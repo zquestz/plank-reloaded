@@ -575,7 +575,7 @@ msgstr "Zobraziť _počet"
 
 #: docklets/Notifications/NotificationsDockItem.vala:1152
 msgid "Show _Transient"
-msgstr "Zobraziť _prechodné"
+msgstr "_Zobraziť prechodné"
 
 #: docklets/Notifications/NotificationsDockItem.vala:1168
 msgid "Clear Notifications"
@@ -799,11 +799,11 @@ msgstr "Pustiť aplikáciu alebo súbor sem"
 
 #: lib/Items/PlankDockItem.vala:66
 msgid "Get _Help Online..."
-msgstr "Získať _pomoc online..."
+msgstr "_Získať pomoc online..."
 
 #: lib/Items/PlankDockItem.vala:70
 msgid "_Translate This Application..."
-msgstr "_Preložiť túto aplikáciu..."
+msgstr "Preložiť túto _aplikáciu..."
 
 #: lib/Items/PlankDockItem.vala:76
 msgid "_Preferences"

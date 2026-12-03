@@ -740,7 +740,7 @@ msgstr "Roghanna amhairc"
 
 #: lib/Items/FileDockItem.vala:306
 msgid "_OK"
-msgstr "_Ceart go leor"
+msgstr "Ceart go _leor"
 
 #: lib/Items/FileDockItem.vala:320
 msgid "Sort By:"
@@ -812,7 +812,7 @@ msgstr "Déan _aistriúchán den chlár seo..."
 
 #: lib/Items/PlankDockItem.vala:76
 msgid "_Preferences"
-msgstr "_Sainroghanna"
+msgstr "Sain_roghanna"
 
 #: lib/Items/PlankDockItem.vala:80
 msgid "_About"

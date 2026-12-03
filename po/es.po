@@ -812,7 +812,7 @@ msgstr "Suelte aplicaciones o archivos aquí"
 
 #: lib/Items/PlankDockItem.vala:66
 msgid "Get _Help Online..."
-msgstr "Obtener _ayuda en línea..."
+msgstr "_Obtener ayuda en línea..."
 
 #: lib/Items/PlankDockItem.vala:70
 msgid "_Translate This Application..."

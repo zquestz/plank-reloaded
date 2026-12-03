@@ -600,7 +600,7 @@ msgstr "ചവറ്റുകുട്ടയിലെ എല്ലാ ഇനങ�
 
 #: docklets/Trash/TrashDockItem.vala:464 docklets/Trash/TrashDockItem.vala:612
 msgid "Empty _Trash"
-msgstr "_ചവറ്റുകുട്ട ശൂന്യമാക്കുക"
+msgstr "ചവറ്റുകുട്ട _ശൂന്യമാക്കുക"
 
 #: docklets/Trash/TrashDockItem.vala:567
 msgid "Drop to move to Trash"

@@ -606,7 +606,7 @@ msgstr "ట్రాష్‌కు తరలించడానికి వద�
 
 #: docklets/Trash/TrashDockItem.vala:608
 msgid "_Open Trash"
-msgstr "_ట్రాష్ తెరవండి"
+msgstr "ట్రాష్ _తెరవండి"
 
 #: docklets/Trash/TrashDocklet.vala:29
 msgid "Trash"
@@ -694,7 +694,7 @@ msgstr ""
 #: lib/Items/ApplicationDockItem.vala:690 lib/Items/FileDockItem.vala:285
 #: lib/Items/FileDockItem.vala:405
 msgid "_Keep in Dock"
-msgstr "డాక్‌లోనే ఉంచు"
+msgstr "_డాక్‌లోనే ఉంచు"
 
 #: lib/Items/ApplicationDockItem.vala:698
 msgid "_Close All"
@@ -715,7 +715,7 @@ msgstr "_వీక్షణ ఎంపికలు"
 
 #: lib/Items/FileDockItem.vala:291 lib/Items/FileDockItem.vala:568
 msgid "_Open in File Browser"
-msgstr "ఫైల్ బ్రౌజర్‌లో తెరువు"
+msgstr "ఫైల్ బ్రౌజర్‌లో _తెరువు"
 
 #: lib/Items/FileDockItem.vala:302
 msgid "View Options"
@@ -775,7 +775,7 @@ msgstr "తెరువు (_O)"
 
 #: lib/Items/FileDockItem.vala:415
 msgid "Open Containing _Folder"
-msgstr "కలిగి ఉన్న ఫోల్డర్‌ను తెరువు"
+msgstr "కలిగి ఉన్న _ఫోల్డర్‌ను తెరువు"
 
 #: lib/Items/FileDockItem.vala:550 lib/Items/FileDockItem.vala:552
 msgid "Empty Directory"
@@ -787,11 +787,11 @@ msgstr "అప్లికేషన్లు కానీ ఫైల్స్ క
 
 #: lib/Items/PlankDockItem.vala:66
 msgid "Get _Help Online..."
-msgstr "అంతర్జాలంలో సహాయాన్ని పొందు"
+msgstr "అంతర్జాలంలో _సహాయాన్ని పొందు"
 
 #: lib/Items/PlankDockItem.vala:70
 msgid "_Translate This Application..."
-msgstr "ఈ అప్లికేషన్‌ను తర్జుమా చేయి"
+msgstr "ఈ అప్లికేషన్‌ను _తర్జుమా చేయి"
 
 #: lib/Items/PlankDockItem.vala:76
 msgid "_Preferences"

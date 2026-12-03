@@ -722,7 +722,7 @@ msgstr "_Opcions de visualització"
 
 #: lib/Items/FileDockItem.vala:291 lib/Items/FileDockItem.vala:568
 msgid "_Open in File Browser"
-msgstr "_Obre al navegador de fitxers"
+msgstr "Obre al _navegador de fitxers"
 
 #: lib/Items/FileDockItem.vala:302
 msgid "View Options"

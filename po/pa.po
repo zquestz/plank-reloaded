@@ -607,7 +607,7 @@ msgstr "ਰੱਦੀ ਵਿੱਚ ਭੇਜਣ ਲਈ ਸੁੱਟੋ"
 
 #: docklets/Trash/TrashDockItem.vala:608
 msgid "_Open Trash"
-msgstr "ਰੱਦੀ _ਖੋਲ੍ਹੋ"
+msgstr "_ਰੱਦੀ ਖੋਲ੍ਹੋ"
 
 #: docklets/Trash/TrashDocklet.vala:29
 msgid "Trash"
@@ -803,7 +803,7 @@ msgstr "_ਬਾਰੇ"
 
 #: lib/Items/PlankDockItem.vala:88
 msgid "_Quit"
-msgstr "_ਬੰਦ ਕਰੋ"
+msgstr "ਬੰਦ _ਕਰੋ"
 
 #: lib/Widgets/PreferencesWindow.vala:117
 msgid "Preferences"

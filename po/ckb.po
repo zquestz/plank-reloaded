@@ -671,7 +671,7 @@ msgstr "شوێنی کار %d"
 
 #: docklets/Workspaces/WorkspacesDockItem.vala:663
 msgid "_Live Previews"
-msgstr "_پێشبینینی ڕاستەوخۆ"
+msgstr "پێشبینینی _ڕاستەوخۆ"
 
 #. *
 #. * Returns the description of this docklet.
@@ -794,7 +794,7 @@ msgstr "_ئەم بەرنامەیە وەربگێڕە..."
 
 #: lib/Items/PlankDockItem.vala:76
 msgid "_Preferences"
-msgstr "ڕێکخستنەکان"
+msgstr "_ڕێکخستنەکان"
 
 #: lib/Items/PlankDockItem.vala:80
 msgid "_About"
@@ -802,7 +802,7 @@ msgstr "_دەربارە"
 
 #: lib/Items/PlankDockItem.vala:88
 msgid "_Quit"
-msgstr "_دەرچوون"
+msgstr "دەر_چوون"
 
 #: lib/Widgets/PreferencesWindow.vala:117
 msgid "Preferences"

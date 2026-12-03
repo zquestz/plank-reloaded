@@ -564,7 +564,7 @@ msgstr "መቁጠሪያ _ማሳያ"
 
 #: docklets/Notifications/NotificationsDockItem.vala:1152
 msgid "Show _Transient"
-msgstr "ጊዜያዊውን _ማሳያ"
+msgstr "_ጊዜያዊውን ማሳያ"
 
 #: docklets/Notifications/NotificationsDockItem.vala:1168
 msgid "Clear Notifications"
@@ -595,7 +595,7 @@ msgstr "ሁሉም እቃዎች በ ቆሻሻ መጣያ ውስጥ ለ ዘላለ�
 
 #: docklets/Trash/TrashDockItem.vala:464 docklets/Trash/TrashDockItem.vala:612
 msgid "Empty _Trash"
-msgstr "ቆሻሻ _መጣያ ማጽጃ"
+msgstr "_ቆሻሻ መጣያ ማጽጃ"
 
 #: docklets/Trash/TrashDockItem.vala:567
 msgid "Drop to move to Trash"
@@ -691,7 +691,7 @@ msgstr ""
 #: lib/Items/ApplicationDockItem.vala:690 lib/Items/FileDockItem.vala:285
 #: lib/Items/FileDockItem.vala:405
 msgid "_Keep in Dock"
-msgstr "በ ማሳረፊያ ውስጥ ማስቀመጫ"
+msgstr "በ _ማሳረፊያ ውስጥ ማስቀመጫ"
 
 #: lib/Items/ApplicationDockItem.vala:698
 msgid "_Close All"
@@ -712,7 +712,7 @@ msgstr "የ _መመልከቻ ምርጫዎች"
 
 #: lib/Items/FileDockItem.vala:291 lib/Items/FileDockItem.vala:568
 msgid "_Open in File Browser"
-msgstr "በ ፋይል መቃኛ _መክፈቻ"
+msgstr "በ _ፋይል መቃኛ መክፈቻ"
 
 #: lib/Items/FileDockItem.vala:302
 msgid "View Options"
@@ -788,7 +788,7 @@ msgstr "በ መስመር ላይ _እርዳታ ያግኙ..."
 
 #: lib/Items/PlankDockItem.vala:70
 msgid "_Translate This Application..."
-msgstr "ይህን መተግበሪያ _መተርጎሚያ..."
+msgstr "_ይህን መተግበሪያ መተርጎሚያ..."
 
 #: lib/Items/PlankDockItem.vala:76
 msgid "_Preferences"

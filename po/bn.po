@@ -608,7 +608,7 @@ msgstr "ট্র্যাশে সরাতে ড্রপ করুন"
 
 #: docklets/Trash/TrashDockItem.vala:608
 msgid "_Open Trash"
-msgstr "_ট্র্যাশ খুলুন"
+msgstr "ট্র্যাশ _খুলুন"
 
 #: docklets/Trash/TrashDocklet.vala:29
 msgid "Trash"
@@ -786,7 +786,7 @@ msgstr "এখানে অ্যাপ্লিকেশন বা ফাইল
 
 #: lib/Items/PlankDockItem.vala:66
 msgid "Get _Help Online..."
-msgstr "অনলাইনে _সাহায্য পান..."
+msgstr "অনলাইনে সা_হায্য পান..."
 
 #: lib/Items/PlankDockItem.vala:70
 msgid "_Translate This Application..."
@@ -794,7 +794,7 @@ msgstr "এই অ্যাপ্লিকেশন _অনুবাদ কর�
 
 #: lib/Items/PlankDockItem.vala:76
 msgid "_Preferences"
-msgstr "_পছন্দসমূহ"
+msgstr "প_ছন্দসমূহ"
 
 #: lib/Items/PlankDockItem.vala:80
 msgid "_About"

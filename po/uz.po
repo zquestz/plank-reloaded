@@ -499,7 +499,7 @@ msgstr "24-soatli _soat"
 
 #: docklets/Clock/ClockDockItem.vala:417
 msgid "Show _Date"
-msgstr "_Sanani koʻrsatish"
+msgstr "Sanani _koʻrsatish"
 
 #: docklets/Clock/ClockDocklet.vala:31
 msgid "Clock"
@@ -602,7 +602,7 @@ msgstr "Chiqindilardagi barcha elementlar butunlay oʻchiriladi."
 
 #: docklets/Trash/TrashDockItem.vala:464 docklets/Trash/TrashDockItem.vala:612
 msgid "Empty _Trash"
-msgstr "_Chiqindilarni tozalash"
+msgstr "Chiqindilarni _tozalash"
 
 #: docklets/Trash/TrashDockItem.vala:567
 msgid "Drop to move to Trash"

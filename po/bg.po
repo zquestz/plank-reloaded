@@ -700,7 +700,7 @@ msgstr ""
 #: lib/Items/ApplicationDockItem.vala:690 lib/Items/FileDockItem.vala:285
 #: lib/Items/FileDockItem.vala:405
 msgid "_Keep in Dock"
-msgstr "_Запазване в дока"
+msgstr "Запазване в _дока"
 
 #: lib/Items/ApplicationDockItem.vala:698
 msgid "_Close All"

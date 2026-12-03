@@ -702,7 +702,7 @@ msgstr ""
 #: lib/Items/ApplicationDockItem.vala:690 lib/Items/FileDockItem.vala:285
 #: lib/Items/FileDockItem.vala:405
 msgid "_Keep in Dock"
-msgstr "_Zadrži na doku"
+msgstr "Zadrži na _doku"
 
 #: lib/Items/ApplicationDockItem.vala:698
 msgid "_Close All"
@@ -719,7 +719,7 @@ msgstr "Privuci da otvoriš sa %s"
 
 #: lib/Items/FileDockItem.vala:274
 msgid "_View Options"
-msgstr "_Opcije prikaza"
+msgstr "Opcije _prikaza"
 
 #: lib/Items/FileDockItem.vala:291 lib/Items/FileDockItem.vala:568
 msgid "_Open in File Browser"
@@ -795,11 +795,11 @@ msgstr "Privuci aplikacije ili fajlove ovde"
 
 #: lib/Items/PlankDockItem.vala:66
 msgid "Get _Help Online..."
-msgstr "Pronađi _pomoć na internetu..."
+msgstr "Pronađi po_moć na internetu..."
 
 #: lib/Items/PlankDockItem.vala:70
 msgid "_Translate This Application..."
-msgstr "_Prevedi ovu aplikaciju..."
+msgstr "Prevedi ovu _aplikaciju..."
 
 #: lib/Items/PlankDockItem.vala:76
 msgid "_Preferences"

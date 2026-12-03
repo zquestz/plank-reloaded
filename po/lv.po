@@ -604,7 +604,7 @@ msgstr "Visi vienumi atkritumtvertnē tiks neatgriezeniski dzēsti."
 
 #: docklets/Trash/TrashDockItem.vala:464 docklets/Trash/TrashDockItem.vala:612
 msgid "Empty _Trash"
-msgstr "Iztukšot _atkritumtvertni"
+msgstr "_Iztukšot atkritumtvertni"
 
 #: docklets/Trash/TrashDockItem.vala:567
 msgid "Drop to move to Trash"
@@ -702,7 +702,7 @@ msgstr ""
 #: lib/Items/ApplicationDockItem.vala:690 lib/Items/FileDockItem.vala:285
 #: lib/Items/FileDockItem.vala:405
 msgid "_Keep in Dock"
-msgstr "At_stāt panelī"
+msgstr "Atstāt _panelī"
 
 #: lib/Items/ApplicationDockItem.vala:698
 msgid "_Close All"
@@ -795,7 +795,7 @@ msgstr "Nometiet programmas vai failus šeit"
 
 #: lib/Items/PlankDockItem.vala:66
 msgid "Get _Help Online..."
-msgstr "Meklēt _palīdzību tiešsaitē..."
+msgstr "_Meklēt palīdzību tiešsaitē..."
 
 #: lib/Items/PlankDockItem.vala:70
 msgid "_Translate This Application..."
@@ -811,7 +811,7 @@ msgstr "_Par"
 
 #: lib/Items/PlankDockItem.vala:88
 msgid "_Quit"
-msgstr "_Iziet"
+msgstr "I_ziet"
 
 #: lib/Widgets/PreferencesWindow.vala:117
 msgid "Preferences"

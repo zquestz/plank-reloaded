@@ -491,15 +491,15 @@ msgstr "%b %d"
 
 #: docklets/Clock/ClockDockItem.vala:407
 msgid "Di_gital Clock"
-msgstr "_Horloge numérique"
+msgstr "Horloge _numérique"
 
 #: docklets/Clock/ClockDockItem.vala:412
 msgid "24-Hour _Clock"
-msgstr "Horloge 24 heures"
+msgstr "Horloge 24 _heures"
 
 #: docklets/Clock/ClockDockItem.vala:417
 msgid "Show _Date"
-msgstr "Afficher la date"
+msgstr "Afficher la _date"
 
 #: docklets/Clock/ClockDocklet.vala:31
 msgid "Clock"
@@ -602,7 +602,7 @@ msgstr "Tous les éléments de la corbeille seront supprimés définitivement."
 
 #: docklets/Trash/TrashDockItem.vala:464 docklets/Trash/TrashDockItem.vala:612
 msgid "Empty _Trash"
-msgstr "Vider la corbeille"
+msgstr "_Vider la corbeille"
 
 #: docklets/Trash/TrashDockItem.vala:567
 msgid "Drop to move to Trash"
@@ -733,7 +733,7 @@ msgstr "Relâcher pour ouvrir avec %s"
 
 #: lib/Items/FileDockItem.vala:274
 msgid "_View Options"
-msgstr "_Options d'affichage"
+msgstr "Options d'_affichage"
 
 #: lib/Items/FileDockItem.vala:291 lib/Items/FileDockItem.vala:568
 msgid "_Open in File Browser"
@@ -797,7 +797,7 @@ msgstr "_Ouvrir"
 
 #: lib/Items/FileDockItem.vala:415
 msgid "Open Containing _Folder"
-msgstr "Ouvrir le _dossier parent"
+msgstr "Ouvrir le dossier _parent"
 
 #: lib/Items/FileDockItem.vala:550 lib/Items/FileDockItem.vala:552
 msgid "Empty Directory"

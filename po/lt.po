@@ -641,7 +641,7 @@ msgstr "_Taškas"
 
 #: docklets/Separator/SeparatorDockItem.vala:392
 msgid "_Space"
-msgstr "_Tarpas"
+msgstr "Ta_rpas"
 
 #: docklets/Separator/SeparatorDockItem.vala:405
 #: docklets/Workspaces/WorkspacesDockItem.vala:656
@@ -787,7 +787,7 @@ msgstr "_Atverti"
 
 #: lib/Items/FileDockItem.vala:415
 msgid "Open Containing _Folder"
-msgstr "Atverti failo ap_lanką"
+msgstr "Atverti _failo aplanką"
 
 #: lib/Items/FileDockItem.vala:550 lib/Items/FileDockItem.vala:552
 msgid "Empty Directory"

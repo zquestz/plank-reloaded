@@ -691,11 +691,11 @@ msgstr ""
 #: lib/Items/ApplicationDockItem.vala:690 lib/Items/FileDockItem.vala:285
 #: lib/Items/FileDockItem.vala:405
 msgid "_Keep in Dock"
-msgstr "เก็บไว้ในด็อก"
+msgstr "เ_ก็บไว้ในด็อก"
 
 #: lib/Items/ApplicationDockItem.vala:698
 msgid "_Close All"
-msgstr "ปิดทั้งหมด"
+msgstr "ปิ_ดทั้งหมด"
 
 #: lib/Items/ApplicationDockItem.vala:698
 msgid "_Close"
@@ -708,11 +708,11 @@ msgstr "ลากวางเพื่อเปิดด้วย %s"
 
 #: lib/Items/FileDockItem.vala:274
 msgid "_View Options"
-msgstr "ตัวเลือก_การแสดงผล"
+msgstr "_ตัวเลือกการแสดงผล"
 
 #: lib/Items/FileDockItem.vala:291 lib/Items/FileDockItem.vala:568
 msgid "_Open in File Browser"
-msgstr "เปิดไฟล์เบราว์เซอร์"
+msgstr "เ_ปิดไฟล์เบราว์เซอร์"
 
 #: lib/Items/FileDockItem.vala:302
 msgid "View Options"
@@ -768,11 +768,11 @@ msgstr "แสดงไฟล์ที่ซ่อนอยู่:"
 
 #: lib/Items/FileDockItem.vala:411
 msgid "_Open"
-msgstr "เปิด"
+msgstr "เ_ปิด"
 
 #: lib/Items/FileDockItem.vala:415
 msgid "Open Containing _Folder"
-msgstr "เปิดโฟลเดอร์ที่เก็บไว้"
+msgstr "เปิดโ_ฟลเดอร์ที่เก็บไว้"
 
 #: lib/Items/FileDockItem.vala:550 lib/Items/FileDockItem.vala:552
 msgid "Empty Directory"
@@ -784,11 +784,11 @@ msgstr "ลากวางไฟล์ลงที่นี่"
 
 #: lib/Items/PlankDockItem.vala:66
 msgid "Get _Help Online..."
-msgstr "ขอความช่วยเหลือออนไลน์"
+msgstr "_ขอความช่วยเหลือออนไลน์"
 
 #: lib/Items/PlankDockItem.vala:70
 msgid "_Translate This Application..."
-msgstr "แปลแอปพลิเคชันนี้"
+msgstr "แป_ลแอปพลิเคชันนี้"
 
 #: lib/Items/PlankDockItem.vala:76
 msgid "_Preferences"

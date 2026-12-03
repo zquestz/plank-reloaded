@@ -558,15 +558,15 @@ msgstr[0] "%d 시간 전"
 
 #: docklets/Notifications/NotificationsDockItem.vala:1136
 msgid "Enable _Expiry"
-msgstr "_유효 기간 활성화"
+msgstr "유효 기간 활성화 (_E)"
 
 #: docklets/Notifications/NotificationsDockItem.vala:1144
 msgid "Show _Count"
-msgstr "_개수 표시"
+msgstr "개수 표시 (_C)"
 
 #: docklets/Notifications/NotificationsDockItem.vala:1152
 msgid "Show _Transient"
-msgstr "_임시 알림 표시"
+msgstr "임시 알림 표시 (_T)"
 
 #: docklets/Notifications/NotificationsDockItem.vala:1168
 msgid "Clear Notifications"
@@ -616,24 +616,24 @@ msgstr "휴지통을 확인해보세요!"
 
 #: docklets/Separator/SeparatorDockItem.vala:367
 msgid "_Style"
-msgstr "_스타일"
+msgstr "스타일 (_S)"
 
 #: docklets/Separator/SeparatorDockItem.vala:372
 msgid "_Line"
-msgstr "_선"
+msgstr "선 (_L)"
 
 #: docklets/Separator/SeparatorDockItem.vala:382
 msgid "_Dot"
-msgstr "_점"
+msgstr "점 (_D)"
 
 #: docklets/Separator/SeparatorDockItem.vala:392
 msgid "_Space"
-msgstr "_공백"
+msgstr "공백 (_S)"
 
 #: docklets/Separator/SeparatorDockItem.vala:405
 #: docklets/Workspaces/WorkspacesDockItem.vala:656
 msgid "_Invert Color"
-msgstr "_색상 반전"
+msgstr "색상 반전 (_I)"
 
 #: docklets/Separator/SeparatorDocklet.vala:28
 msgid "Separator"
@@ -667,7 +667,7 @@ msgstr "작업 공간 %d"
 
 #: docklets/Workspaces/WorkspacesDockItem.vala:663
 msgid "_Live Previews"
-msgstr "_실시간 미리보기"
+msgstr "실시간 미리보기 (_L)"
 
 #. *
 #. * Returns the description of this docklet.
@@ -715,7 +715,7 @@ msgstr "%s로 열려면 가져다 놓으세요"
 
 #: lib/Items/FileDockItem.vala:274
 msgid "_View Options"
-msgstr "_보기 옵션"
+msgstr "보기 옵션 (_V)"
 
 #: lib/Items/FileDockItem.vala:291 lib/Items/FileDockItem.vala:568
 msgid "_Open in File Browser"
@@ -727,7 +727,7 @@ msgstr "보기 옵션"
 
 #: lib/Items/FileDockItem.vala:306
 msgid "_OK"
-msgstr "_확인"
+msgstr "확인 (_O)"
 
 #: lib/Items/FileDockItem.vala:320
 msgid "Sort By:"

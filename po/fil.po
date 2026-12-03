@@ -562,7 +562,7 @@ msgstr[1] "%d oras ang nakalipas"
 
 #: docklets/Notifications/NotificationsDockItem.vala:1136
 msgid "Enable _Expiry"
-msgstr "I-enable ang _Pag-expire"
+msgstr "I-enable ang Pag-_expire"
 
 #: docklets/Notifications/NotificationsDockItem.vala:1144
 msgid "Show _Count"
@@ -601,7 +601,7 @@ msgstr "Lahat ng item sa Basurahan ay permanenteng mabubura."
 
 #: docklets/Trash/TrashDockItem.vala:464 docklets/Trash/TrashDockItem.vala:612
 msgid "Empty _Trash"
-msgstr "Burahin ang _Basurahan"
+msgstr "Bu_rahin ang Basurahan"
 
 #: docklets/Trash/TrashDockItem.vala:567
 msgid "Drop to move to Trash"
@@ -789,7 +789,7 @@ msgstr "I-drop ang mga application o file dito"
 
 #: lib/Items/PlankDockItem.vala:66
 msgid "Get _Help Online..."
-msgstr "Kumuha ng _Tulong Online..."
+msgstr "_Kumuha ng Tulong Online..."
 
 #: lib/Items/PlankDockItem.vala:70
 msgid "_Translate This Application..."

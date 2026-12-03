@@ -575,7 +575,7 @@ msgstr "Zobrazit _počet"
 
 #: docklets/Notifications/NotificationsDockItem.vala:1152
 msgid "Show _Transient"
-msgstr "Zobrazit _přechodné"
+msgstr "_Zobrazit přechodné"
 
 #: docklets/Notifications/NotificationsDockItem.vala:1168
 msgid "Clear Notifications"
@@ -730,7 +730,7 @@ msgstr "_Možnosti zobrazení"
 
 #: lib/Items/FileDockItem.vala:291 lib/Items/FileDockItem.vala:568
 msgid "_Open in File Browser"
-msgstr "Otevřít ve správci souborů"
+msgstr "_Otevřít ve správci souborů"
 
 #: lib/Items/FileDockItem.vala:302
 msgid "View Options"
@@ -802,11 +802,11 @@ msgstr "Zde přetáhněte vaše aplikace nebo soubory"
 
 #: lib/Items/PlankDockItem.vala:66
 msgid "Get _Help Online..."
-msgstr "Pomoc online"
+msgstr "Po_moc online"
 
 #: lib/Items/PlankDockItem.vala:70
 msgid "_Translate This Application..."
-msgstr "_Přeložit tuto aplikaci..."
+msgstr "Přeložit tuto _aplikaci..."
 
 #: lib/Items/PlankDockItem.vala:76
 msgid "_Preferences"

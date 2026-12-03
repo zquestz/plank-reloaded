@@ -792,7 +792,7 @@ msgstr "دریافت _راهنما آنلاین..."
 
 #: lib/Items/PlankDockItem.vala:70
 msgid "_Translate This Application..."
-msgstr "_ترجمه این برنامه..."
+msgstr "ترجمه این _برنامه..."
 
 #: lib/Items/PlankDockItem.vala:76
 msgid "_Preferences"

@@ -601,7 +601,7 @@ msgstr "A kukában lévő összes elem véglegesen törlődik."
 
 #: docklets/Trash/TrashDockItem.vala:464 docklets/Trash/TrashDockItem.vala:612
 msgid "Empty _Trash"
-msgstr "_Kuka ürítése"
+msgstr "Kuka _ürítése"
 
 #: docklets/Trash/TrashDockItem.vala:567
 msgid "Drop to move to Trash"
@@ -638,7 +638,7 @@ msgstr "_Szóköz"
 #: docklets/Separator/SeparatorDockItem.vala:405
 #: docklets/Workspaces/WorkspacesDockItem.vala:656
 msgid "_Invert Color"
-msgstr "_Szín invertálása"
+msgstr "Szín _invertálása"
 
 #: docklets/Separator/SeparatorDocklet.vala:28
 msgid "Separator"

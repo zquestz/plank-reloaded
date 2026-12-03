@@ -493,7 +493,7 @@ msgstr "Di_gitaalne kell"
 
 #: docklets/Clock/ClockDockItem.vala:412
 msgid "24-Hour _Clock"
-msgstr "24-tunnine _kell"
+msgstr "24-_tunnine kell"
 
 #: docklets/Clock/ClockDockItem.vala:417
 msgid "Show _Date"
@@ -561,7 +561,7 @@ msgstr[1] "%d tundi tagasi"
 
 #: docklets/Notifications/NotificationsDockItem.vala:1136
 msgid "Enable _Expiry"
-msgstr "Luba _aegumine"
+msgstr "_Luba aegumine"
 
 #: docklets/Notifications/NotificationsDockItem.vala:1144
 msgid "Show _Count"
@@ -569,7 +569,7 @@ msgstr "Kuva _arv"
 
 #: docklets/Notifications/NotificationsDockItem.vala:1152
 msgid "Show _Transient"
-msgstr "Kuva _ajutised"
+msgstr "_Kuva ajutised"
 
 #: docklets/Notifications/NotificationsDockItem.vala:1168
 msgid "Clear Notifications"
@@ -779,7 +779,7 @@ msgstr "_Ava"
 
 #: lib/Items/FileDockItem.vala:415
 msgid "Open Containing _Folder"
-msgstr "Ava faili _asukoht"
+msgstr "Ava _faili asukoht"
 
 #: lib/Items/FileDockItem.vala:550 lib/Items/FileDockItem.vala:552
 msgid "Empty Directory"
@@ -791,7 +791,7 @@ msgstr "Lohista rakendused või failid siia"
 
 #: lib/Items/PlankDockItem.vala:66
 msgid "Get _Help Online..."
-msgstr "Otsi _abi internetist..."
+msgstr "_Otsi abi internetist..."
 
 #: lib/Items/PlankDockItem.vala:70
 msgid "_Translate This Application..."

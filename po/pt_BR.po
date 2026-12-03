@@ -490,7 +490,7 @@ msgstr "%b %d"
 
 #: docklets/Clock/ClockDockItem.vala:407
 msgid "Di_gital Clock"
-msgstr "Relógio digital"
+msgstr "Relógio di_gital"
 
 #: docklets/Clock/ClockDockItem.vala:412
 msgid "24-Hour _Clock"
@@ -818,7 +818,7 @@ msgstr "_Preferências"
 
 #: lib/Items/PlankDockItem.vala:80
 msgid "_About"
-msgstr "_Sobre"
+msgstr "So_bre"
 
 #: lib/Items/PlankDockItem.vala:88
 msgid "_Quit"

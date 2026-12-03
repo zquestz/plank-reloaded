@@ -494,7 +494,7 @@ msgstr "Di_gital Saat"
 
 #: docklets/Clock/ClockDockItem.vala:412
 msgid "24-Hour _Clock"
-msgstr "24 Saat _Gösterimi"
+msgstr "24 _Saat Gösterimi"
 
 #: docklets/Clock/ClockDockItem.vala:417
 msgid "Show _Date"
@@ -562,7 +562,7 @@ msgstr[1] "%d saat önce"
 
 #: docklets/Notifications/NotificationsDockItem.vala:1136
 msgid "Enable _Expiry"
-msgstr "Süreyi Etkinleştir"
+msgstr "Süreyi _Etkinleştir"
 
 #: docklets/Notifications/NotificationsDockItem.vala:1144
 msgid "Show _Count"
@@ -601,7 +601,7 @@ msgstr "Çöp Kutusu'ndaki tüm öğeler kalıcı olarak silinecek."
 
 #: docklets/Trash/TrashDockItem.vala:464 docklets/Trash/TrashDockItem.vala:612
 msgid "Empty _Trash"
-msgstr "_Çöp Kutusu'nu Boşalt"
+msgstr "Çöp Kutusu'nu _Boşalt"
 
 #: docklets/Trash/TrashDockItem.vala:567
 msgid "Drop to move to Trash"

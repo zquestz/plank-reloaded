@@ -567,7 +567,7 @@ msgstr[2] "%d godzin nazŏd"
 
 #: docklets/Notifications/NotificationsDockItem.vala:1136
 msgid "Enable _Expiry"
-msgstr "Zaszaltuj _wygasanie"
+msgstr "_Zaszaltuj wygasanie"
 
 #: docklets/Notifications/NotificationsDockItem.vala:1144
 msgid "Show _Count"
@@ -639,7 +639,7 @@ msgstr "_Pōnkt"
 
 #: docklets/Separator/SeparatorDockItem.vala:392
 msgid "_Space"
-msgstr "_Plac"
+msgstr "P_lac"
 
 #: docklets/Separator/SeparatorDockItem.vala:405
 #: docklets/Workspaces/WorkspacesDockItem.vala:656
@@ -793,7 +793,7 @@ msgstr "Pusć tukej aplikacyje abo zbiory"
 
 #: lib/Items/PlankDockItem.vala:66
 msgid "Get _Help Online..."
-msgstr "Dostōń pōmoc ô_nline..."
+msgstr "_Dostōń pōmoc ônline..."
 
 #: lib/Items/PlankDockItem.vala:70
 msgid "_Translate This Application..."

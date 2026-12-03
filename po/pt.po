@@ -800,7 +800,7 @@ msgstr "Largue as aplicações ou ficheiros aqui"
 
 #: lib/Items/PlankDockItem.vala:66
 msgid "Get _Help Online..."
-msgstr "Obter _ajuda online..."
+msgstr "_Obter ajuda online..."
 
 #: lib/Items/PlankDockItem.vala:70
 msgid "_Translate This Application..."

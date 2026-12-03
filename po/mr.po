@@ -599,7 +599,7 @@ msgstr "कचरापेटीतील सर्व आयटम कायम
 
 #: docklets/Trash/TrashDockItem.vala:464 docklets/Trash/TrashDockItem.vala:612
 msgid "Empty _Trash"
-msgstr "कचरापेटी _रिकामी करा"
+msgstr "_कचरापेटी रिकामी करा"
 
 #: docklets/Trash/TrashDockItem.vala:567
 msgid "Drop to move to Trash"

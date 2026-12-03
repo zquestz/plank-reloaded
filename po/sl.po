@@ -500,7 +500,7 @@ msgstr "24-urna _ura"
 
 #: docklets/Clock/ClockDockItem.vala:417
 msgid "Show _Date"
-msgstr "Pokaži datum"
+msgstr "Pokaži _datum"
 
 #: docklets/Clock/ClockDocklet.vala:31
 msgid "Clock"
@@ -568,7 +568,7 @@ msgstr[3] "pred %d urami"
 
 #: docklets/Notifications/NotificationsDockItem.vala:1136
 msgid "Enable _Expiry"
-msgstr "Omogoči _potek"
+msgstr "_Omogoči potek"
 
 #: docklets/Notifications/NotificationsDockItem.vala:1144
 msgid "Show _Count"
@@ -641,7 +641,7 @@ msgstr "_Pika"
 
 #: docklets/Separator/SeparatorDockItem.vala:392
 msgid "_Space"
-msgstr "_Presledek"
+msgstr "P_resledek"
 
 #: docklets/Separator/SeparatorDockItem.vala:405
 #: docklets/Workspaces/WorkspacesDockItem.vala:656
@@ -706,7 +706,7 @@ msgstr ""
 #: lib/Items/ApplicationDockItem.vala:690 lib/Items/FileDockItem.vala:285
 #: lib/Items/FileDockItem.vala:405
 msgid "_Keep in Dock"
-msgstr "_Zasidraj"
+msgstr "Za_sidraj"
 
 #: lib/Items/ApplicationDockItem.vala:698
 msgid "_Close All"

@@ -320,7 +320,7 @@ msgstr "選擇自訂圖示"
 #: docklets/Separator/SeparatorDockItem.vala:287
 #: lib/Items/FileDockItem.vala:305
 msgid "_Cancel"
-msgstr "_取消"
+msgstr "取消(_C)"
 
 #: docklets/Applications/ApplicationsDockItem.vala:395
 #: docklets/Separator/SeparatorDockItem.vala:288
@@ -485,15 +485,15 @@ msgstr "%b %d"
 
 #: docklets/Clock/ClockDockItem.vala:407
 msgid "Di_gital Clock"
-msgstr "數位時鐘"
+msgstr "數位時鐘(_G)"
 
 #: docklets/Clock/ClockDockItem.vala:412
 msgid "24-Hour _Clock"
-msgstr "24小時制_時鐘"
+msgstr "24小時制時鐘(_C)"
 
 #: docklets/Clock/ClockDockItem.vala:417
 msgid "Show _Date"
-msgstr "顯示_日期"
+msgstr "顯示日期(_D)"
 
 #: docklets/Clock/ClockDocklet.vala:31
 msgid "Clock"
@@ -555,15 +555,15 @@ msgstr[0] "%d 小時前"
 
 #: docklets/Notifications/NotificationsDockItem.vala:1136
 msgid "Enable _Expiry"
-msgstr "啟用過期功能"
+msgstr "啟用過期功能(_E)"
 
 #: docklets/Notifications/NotificationsDockItem.vala:1144
 msgid "Show _Count"
-msgstr "顯示計數"
+msgstr "顯示計數(_C)"
 
 #: docklets/Notifications/NotificationsDockItem.vala:1152
 msgid "Show _Transient"
-msgstr "顯示臨時通知"
+msgstr "顯示臨時通知(_T)"
 
 #: docklets/Notifications/NotificationsDockItem.vala:1168
 msgid "Clear Notifications"
@@ -613,19 +613,19 @@ msgstr "看看您的垃圾桶！"
 
 #: docklets/Separator/SeparatorDockItem.vala:367
 msgid "_Style"
-msgstr "_樣式"
+msgstr "樣式(_S)"
 
 #: docklets/Separator/SeparatorDockItem.vala:372
 msgid "_Line"
-msgstr "_線條"
+msgstr "線條(_L)"
 
 #: docklets/Separator/SeparatorDockItem.vala:382
 msgid "_Dot"
-msgstr "_點"
+msgstr "點(_D)"
 
 #: docklets/Separator/SeparatorDockItem.vala:392
 msgid "_Space"
-msgstr "_空格"
+msgstr "空格(_S)"
 
 #: docklets/Separator/SeparatorDockItem.vala:405
 #: docklets/Workspaces/WorkspacesDockItem.vala:656
@@ -664,7 +664,7 @@ msgstr "工作區 %d"
 
 #: docklets/Workspaces/WorkspacesDockItem.vala:663
 msgid "_Live Previews"
-msgstr "_即時預覽"
+msgstr "即時預覽(_L)"
 
 #. *
 #. * Returns the description of this docklet.
@@ -708,7 +708,7 @@ msgstr "拖曳來用 %s 開啟"
 
 #: lib/Items/FileDockItem.vala:274
 msgid "_View Options"
-msgstr "_檢視選項"
+msgstr "檢視選項(_V)"
 
 #: lib/Items/FileDockItem.vala:291 lib/Items/FileDockItem.vala:568
 msgid "_Open in File Browser"
@@ -720,7 +720,7 @@ msgstr "檢視選項"
 
 #: lib/Items/FileDockItem.vala:306
 msgid "_OK"
-msgstr "_確定"
+msgstr "確定(_O)"
 
 #: lib/Items/FileDockItem.vala:320
 msgid "Sort By:"
@@ -792,15 +792,15 @@ msgstr "翻譯本應用程式(_T)..."
 
 #: lib/Items/PlankDockItem.vala:76
 msgid "_Preferences"
-msgstr "_偏好設定"
+msgstr "偏好設定(_P)"
 
 #: lib/Items/PlankDockItem.vala:80
 msgid "_About"
-msgstr "_關於"
+msgstr "關於(_A)"
 
 #: lib/Items/PlankDockItem.vala:88
 msgid "_Quit"
-msgstr "_離開"
+msgstr "離開(_Q)"
 
 #: lib/Widgets/PreferencesWindow.vala:117
 msgid "Preferences"

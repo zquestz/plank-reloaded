@@ -493,7 +493,7 @@ msgstr "Saa ya di_jitali"
 
 #: docklets/Clock/ClockDockItem.vala:412
 msgid "24-Hour _Clock"
-msgstr "Saa ya masaa 24"
+msgstr "_Saa ya masaa 24"
 
 #: docklets/Clock/ClockDockItem.vala:417
 msgid "Show _Date"
@@ -632,7 +632,7 @@ msgstr "_Nukta"
 
 #: docklets/Separator/SeparatorDockItem.vala:392
 msgid "_Space"
-msgstr "_Nafasi"
+msgstr "Na_fasi"
 
 #: docklets/Separator/SeparatorDockItem.vala:405
 #: docklets/Workspaces/WorkspacesDockItem.vala:656
@@ -776,7 +776,7 @@ msgstr "_Fungua"
 
 #: lib/Items/FileDockItem.vala:415
 msgid "Open Containing _Folder"
-msgstr "Fungua _folda iliyo na faili"
+msgstr "Fungua folda _iliyo na faili"
 
 #: lib/Items/FileDockItem.vala:550 lib/Items/FileDockItem.vala:552
 msgid "Empty Directory"
@@ -788,11 +788,11 @@ msgstr "Tupa programu au faili hapa"
 
 #: lib/Items/PlankDockItem.vala:66
 msgid "Get _Help Online..."
-msgstr "Pata _msaada mtandaoni..."
+msgstr "Pata m_saada mtandaoni..."
 
 #: lib/Items/PlankDockItem.vala:70
 msgid "_Translate This Application..."
-msgstr "_Tafsiri programu hii..."
+msgstr "Tafsiri _programu hii..."
 
 #: lib/Items/PlankDockItem.vala:76
 msgid "_Preferences"

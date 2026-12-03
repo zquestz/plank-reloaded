@@ -603,7 +603,7 @@ msgstr "Όλα τα στοιχεία στα απορρίμματα θα διαγ
 
 #: docklets/Trash/TrashDockItem.vala:464 docklets/Trash/TrashDockItem.vala:612
 msgid "Empty _Trash"
-msgstr "Άδειασμα _απορριμμάτων"
+msgstr "Ά_δειασμα απορριμμάτων"
 
 #: docklets/Trash/TrashDockItem.vala:567
 msgid "Drop to move to Trash"

@@ -706,7 +706,7 @@ msgstr ""
 #: lib/Items/ApplicationDockItem.vala:690 lib/Items/FileDockItem.vala:285
 #: lib/Items/FileDockItem.vala:405
 msgid "_Keep in Dock"
-msgstr "_Zachowaj w doku"
+msgstr "Zachowaj w _doku"
 
 #: lib/Items/ApplicationDockItem.vala:698
 msgid "_Close All"
@@ -723,7 +723,7 @@ msgstr "Upuść, aby otworzyć z %s"
 
 #: lib/Items/FileDockItem.vala:274
 msgid "_View Options"
-msgstr "_Opcje widoku"
+msgstr "Opcje _widoku"
 
 #: lib/Items/FileDockItem.vala:291 lib/Items/FileDockItem.vala:568
 msgid "_Open in File Browser"
@@ -799,11 +799,11 @@ msgstr "Upuść tutaj programy lub pliki"
 
 #: lib/Items/PlankDockItem.vala:66
 msgid "Get _Help Online..."
-msgstr "Uzyskaj _pomoc online..."
+msgstr "_Uzyskaj pomoc online..."
 
 #: lib/Items/PlankDockItem.vala:70
 msgid "_Translate This Application..."
-msgstr "_Przetłumacz ten program..."
+msgstr "Prze_tłumacz ten program..."
 
 #: lib/Items/PlankDockItem.vala:76
 msgid "_Preferences"

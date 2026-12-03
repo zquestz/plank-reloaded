@@ -601,7 +601,7 @@ msgstr "სანაგვე ყუთში არსებული ყვე
 
 #: docklets/Trash/TrashDockItem.vala:464 docklets/Trash/TrashDockItem.vala:612
 msgid "Empty _Trash"
-msgstr "სანაგვე ყუთის _გასუფთავება"
+msgstr "_სანაგვე ყუთის გასუფთავება"
 
 #: docklets/Trash/TrashDockItem.vala:567
 msgid "Drop to move to Trash"
@@ -697,7 +697,7 @@ msgstr ""
 #: lib/Items/ApplicationDockItem.vala:690 lib/Items/FileDockItem.vala:285
 #: lib/Items/FileDockItem.vala:405
 msgid "_Keep in Dock"
-msgstr "_დოკში შენახვა"
+msgstr "დოკში _შენახვა"
 
 #: lib/Items/ApplicationDockItem.vala:698
 msgid "_Close All"

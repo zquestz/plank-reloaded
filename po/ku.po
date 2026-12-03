@@ -498,7 +498,7 @@ msgstr "Demjimêra 24-_demjimêrî"
 
 #: docklets/Clock/ClockDockItem.vala:417
 msgid "Show _Date"
-msgstr "_Dîrok nîşan bide"
+msgstr "Dîrok _nîşan bide"
 
 #: docklets/Clock/ClockDocklet.vala:31
 msgid "Clock"
@@ -570,7 +570,7 @@ msgstr "_Hejmarê nîşan bide"
 
 #: docklets/Notifications/NotificationsDockItem.vala:1152
 msgid "Show _Transient"
-msgstr "_Demkî nîşan bide"
+msgstr "Demkî _nîşan bide"
 
 #: docklets/Notifications/NotificationsDockItem.vala:1168
 msgid "Clear Notifications"
@@ -601,7 +601,7 @@ msgstr "Hemû tiştên di çopê de dê bi temamî bêne jêbirin."
 
 #: docklets/Trash/TrashDockItem.vala:464 docklets/Trash/TrashDockItem.vala:612
 msgid "Empty _Trash"
-msgstr "Çopê _vala bike"
+msgstr "_Çopê vala bike"
 
 #: docklets/Trash/TrashDockItem.vala:567
 msgid "Drop to move to Trash"
@@ -629,7 +629,7 @@ msgstr "_Xêz"
 
 #: docklets/Separator/SeparatorDockItem.vala:382
 msgid "_Dot"
-msgstr "_Xal"
+msgstr "Xa_l"
 
 #: docklets/Separator/SeparatorDockItem.vala:392
 msgid "_Space"
@@ -694,7 +694,7 @@ msgstr "Wergerandin bo Kurmancî"
 #: lib/Items/ApplicationDockItem.vala:690 lib/Items/FileDockItem.vala:285
 #: lib/Items/FileDockItem.vala:405
 msgid "_Keep in Dock"
-msgstr "Di dokê de _bihêle"
+msgstr "Di dokê de bi_hêle"
 
 #: lib/Items/ApplicationDockItem.vala:698
 msgid "_Close All"
@@ -723,7 +723,7 @@ msgstr "Vebijarkên dîtinê"
 
 #: lib/Items/FileDockItem.vala:306
 msgid "_OK"
-msgstr "_Baş e"
+msgstr "Ba_ş e"
 
 #: lib/Items/FileDockItem.vala:320
 msgid "Sort By:"
@@ -799,7 +799,7 @@ msgstr "_Vebijark"
 
 #: lib/Items/PlankDockItem.vala:80
 msgid "_About"
-msgstr "_Der barê"
+msgstr "Der _barê"
 
 #: lib/Items/PlankDockItem.vala:88
 msgid "_Quit"

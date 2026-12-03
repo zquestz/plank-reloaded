@@ -809,7 +809,7 @@ msgstr "سحب تطبيقات أو ملفات هنا"
 
 #: lib/Items/PlankDockItem.vala:66
 msgid "Get _Help Online..."
-msgstr "ال_حصول على المساعدة عبر الشبكة..."
+msgstr "الحصول على ال_مساعدة عبر الشبكة..."
 
 #: lib/Items/PlankDockItem.vala:70
 msgid "_Translate This Application..."

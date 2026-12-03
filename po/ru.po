@@ -494,7 +494,7 @@ msgstr "%b %d"
 
 #: docklets/Clock/ClockDockItem.vala:407
 msgid "Di_gital Clock"
-msgstr "Ци_фровые часы"
+msgstr "_Цифровые часы"
 
 #: docklets/Clock/ClockDockItem.vala:412
 msgid "24-Hour _Clock"
@@ -611,7 +611,7 @@ msgstr "Все элементы в корзине будут безвозвра�
 
 #: docklets/Trash/TrashDockItem.vala:464 docklets/Trash/TrashDockItem.vala:612
 msgid "Empty _Trash"
-msgstr "_Очистить корзину"
+msgstr "Очистить _корзину"
 
 #: docklets/Trash/TrashDockItem.vala:567
 msgid "Drop to move to Trash"
@@ -717,7 +717,7 @@ msgstr ""
 #: lib/Items/ApplicationDockItem.vala:690 lib/Items/FileDockItem.vala:285
 #: lib/Items/FileDockItem.vala:405
 msgid "_Keep in Dock"
-msgstr "_Прикрепить к панели"
+msgstr "При_крепить к панели"
 
 #: lib/Items/ApplicationDockItem.vala:698
 msgid "_Close All"

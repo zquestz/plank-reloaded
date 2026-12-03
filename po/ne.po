@@ -599,7 +599,7 @@ msgstr "रद्दीटोकरीमा रहेका सबै वस्
 
 #: docklets/Trash/TrashDockItem.vala:464 docklets/Trash/TrashDockItem.vala:612
 msgid "Empty _Trash"
-msgstr "_रद्दीटोकरी खाली गर्नुहोस्"
+msgstr "रद्दीटोकरी _खाली गर्नुहोस्"
 
 #: docklets/Trash/TrashDockItem.vala:567
 msgid "Drop to move to Trash"
@@ -804,7 +804,7 @@ msgstr "_बारेमा"
 
 #: lib/Items/PlankDockItem.vala:88
 msgid "_Quit"
-msgstr "_बाहिर निस्कनुहोस्"
+msgstr "बाहिर _निस्कनुहोस्"
 
 #: lib/Widgets/PreferencesWindow.vala:117
 msgid "Preferences"

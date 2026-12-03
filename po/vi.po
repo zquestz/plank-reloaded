@@ -491,7 +491,7 @@ msgstr "%b %d"
 
 #: docklets/Clock/ClockDockItem.vala:407
 msgid "Di_gital Clock"
-msgstr "Đồng hồ k_ỹ thuật số"
+msgstr "Đồng hồ kỹ _thuật số"
 
 #: docklets/Clock/ClockDockItem.vala:412
 msgid "24-Hour _Clock"
@@ -561,7 +561,7 @@ msgstr[0] "%d giờ trước"
 
 #: docklets/Notifications/NotificationsDockItem.vala:1136
 msgid "Enable _Expiry"
-msgstr "Bật _thời gian hết hạn"
+msgstr "_Bật thời gian hết hạn"
 
 #: docklets/Notifications/NotificationsDockItem.vala:1144
 msgid "Show _Count"
@@ -623,7 +623,7 @@ msgstr "_Kiểu"
 
 #: docklets/Separator/SeparatorDockItem.vala:372
 msgid "_Line"
-msgstr "_Đường kẻ"
+msgstr "Đườ_ng kẻ"
 
 #: docklets/Separator/SeparatorDockItem.vala:382
 msgid "_Dot"
@@ -636,7 +636,7 @@ msgstr "_Khoảng trắng"
 #: docklets/Separator/SeparatorDockItem.vala:405
 #: docklets/Workspaces/WorkspacesDockItem.vala:656
 msgid "_Invert Color"
-msgstr "_Đảo ngược màu"
+msgstr "Đảo _ngược màu"
 
 #: docklets/Separator/SeparatorDocklet.vala:28
 msgid "Separator"
@@ -710,7 +710,7 @@ msgstr "Đó_ng tất cả"
 
 #: lib/Items/ApplicationDockItem.vala:698
 msgid "_Close"
-msgstr "_Đóng"
+msgstr "Đó_ng"
 
 #: lib/Items/ApplicationDockItem.vala:822
 #, c-format
@@ -795,7 +795,7 @@ msgstr "Thả ứng dụng hoặc tập tin ở đây"
 
 #: lib/Items/PlankDockItem.vala:66
 msgid "Get _Help Online..."
-msgstr "_Trợ giúp trực tuyến..."
+msgstr "T_rợ giúp trực tuyến..."
 
 #: lib/Items/PlankDockItem.vala:70
 msgid "_Translate This Application..."
@@ -803,7 +803,7 @@ msgstr "_Dịch ứng dụng..."
 
 #: lib/Items/PlankDockItem.vala:76
 msgid "_Preferences"
-msgstr "_Tùy chỉnh"
+msgstr "Tùy _chỉnh"
 
 #: lib/Items/PlankDockItem.vala:80
 msgid "_About"

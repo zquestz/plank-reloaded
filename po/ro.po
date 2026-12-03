@@ -723,7 +723,7 @@ msgstr "_Opțiuni de vizualizare"
 
 #: lib/Items/FileDockItem.vala:291 lib/Items/FileDockItem.vala:568
 msgid "_Open in File Browser"
-msgstr "Deschide în navigat_orul de fișiere"
+msgstr "_Deschide în navigatorul de fișiere"
 
 #: lib/Items/FileDockItem.vala:302
 msgid "View Options"
@@ -783,7 +783,7 @@ msgstr "_Deschide"
 
 #: lib/Items/FileDockItem.vala:415
 msgid "Open Containing _Folder"
-msgstr "Deschide _dosarul conținător"
+msgstr "Deschide dosarul _conținător"
 
 #: lib/Items/FileDockItem.vala:550 lib/Items/FileDockItem.vala:552
 msgid "Empty Directory"

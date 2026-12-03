@@ -697,7 +697,7 @@ msgstr ""
 #: lib/Items/ApplicationDockItem.vala:690 lib/Items/FileDockItem.vala:285
 #: lib/Items/FileDockItem.vala:405
 msgid "_Keep in Dock"
-msgstr "_Taruh di Dock"
+msgstr "Taruh di _Dock"
 
 #: lib/Items/ApplicationDockItem.vala:698
 msgid "_Close All"
@@ -794,7 +794,7 @@ msgstr "Dapatkan _Bantuan Online..."
 
 #: lib/Items/PlankDockItem.vala:70
 msgid "_Translate This Application..."
-msgstr "_Terjemahkan Aplikasi Ini..."
+msgstr "Terjemahkan _Aplikasi Ini..."
 
 #: lib/Items/PlankDockItem.vala:76
 msgid "_Preferences"

@@ -489,15 +489,15 @@ msgstr "%b %d"
 
 #: docklets/Clock/ClockDockItem.vala:407
 msgid "Di_gital Clock"
-msgstr "डिजिटल घड़ी"
+msgstr "_डिजिटल घड़ी"
 
 #: docklets/Clock/ClockDockItem.vala:412
 msgid "24-Hour _Clock"
-msgstr "24-घंटे की घड़ी"
+msgstr "24-_घंटे की घड़ी"
 
 #: docklets/Clock/ClockDockItem.vala:417
 msgid "Show _Date"
-msgstr "तारीख दिखाएं"
+msgstr "_तारीख दिखाएं"
 
 #: docklets/Clock/ClockDocklet.vala:31
 msgid "Clock"
@@ -600,7 +600,7 @@ msgstr "कचरे में सभी आइटम स्थायी रू�
 
 #: docklets/Trash/TrashDockItem.vala:464 docklets/Trash/TrashDockItem.vala:612
 msgid "Empty _Trash"
-msgstr "_कचरा खाली करें"
+msgstr "कचरा _खाली करें"
 
 #: docklets/Trash/TrashDockItem.vala:567
 msgid "Drop to move to Trash"
@@ -720,7 +720,7 @@ msgstr "_दृश्य विकल्प"
 
 #: lib/Items/FileDockItem.vala:291 lib/Items/FileDockItem.vala:568
 msgid "_Open in File Browser"
-msgstr "फाइल ब्राउज़र में खोलें"
+msgstr "फाइल ब्राउज़र में _खोलें"
 
 #: lib/Items/FileDockItem.vala:302
 msgid "View Options"

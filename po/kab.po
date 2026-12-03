@@ -569,7 +569,7 @@ msgstr "Sken _asiḍen"
 
 #: docklets/Notifications/NotificationsDockItem.vala:1152
 msgid "Show _Transient"
-msgstr "Sken _akudan"
+msgstr "Sken a_kudan"
 
 #: docklets/Notifications/NotificationsDockItem.vala:1168
 msgid "Clear Notifications"
@@ -632,7 +632,7 @@ msgstr "_Tinneqt"
 
 #: docklets/Separator/SeparatorDockItem.vala:392
 msgid "_Space"
-msgstr "_Tallunt"
+msgstr "Ta_llunt"
 
 #: docklets/Separator/SeparatorDockItem.vala:405
 #: docklets/Workspaces/WorkspacesDockItem.vala:656

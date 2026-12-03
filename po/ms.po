@@ -802,7 +802,7 @@ msgstr "_Perihal"
 
 #: lib/Items/PlankDockItem.vala:88
 msgid "_Quit"
-msgstr "_Keluar"
+msgstr "Ke_luar"
 
 #: lib/Widgets/PreferencesWindow.vala:117
 msgid "Preferences"

@@ -320,7 +320,7 @@ msgstr "选择自定义图标"
 #: docklets/Separator/SeparatorDockItem.vala:287
 #: lib/Items/FileDockItem.vala:305
 msgid "_Cancel"
-msgstr "_取消"
+msgstr "取消(_C)"
 
 #: docklets/Applications/ApplicationsDockItem.vala:395
 #: docklets/Separator/SeparatorDockItem.vala:288
@@ -485,15 +485,15 @@ msgstr "%b %d"
 
 #: docklets/Clock/ClockDockItem.vala:407
 msgid "Di_gital Clock"
-msgstr "数字时钟"
+msgstr "数字时钟(_G)"
 
 #: docklets/Clock/ClockDockItem.vala:412
 msgid "24-Hour _Clock"
-msgstr "24小时制时钟"
+msgstr "24小时制时钟(_C)"
 
 #: docklets/Clock/ClockDockItem.vala:417
 msgid "Show _Date"
-msgstr "显示日期"
+msgstr "显示日期(_D)"
 
 #: docklets/Clock/ClockDocklet.vala:31
 msgid "Clock"
@@ -555,15 +555,15 @@ msgstr[0] "%d 小时前"
 
 #: docklets/Notifications/NotificationsDockItem.vala:1136
 msgid "Enable _Expiry"
-msgstr "启用_过期"
+msgstr "启用过期(_E)"
 
 #: docklets/Notifications/NotificationsDockItem.vala:1144
 msgid "Show _Count"
-msgstr "显示_计数"
+msgstr "显示计数(_C)"
 
 #: docklets/Notifications/NotificationsDockItem.vala:1152
 msgid "Show _Transient"
-msgstr "显示临时通知"
+msgstr "显示临时通知(_T)"
 
 #: docklets/Notifications/NotificationsDockItem.vala:1168
 msgid "Clear Notifications"
@@ -593,7 +593,7 @@ msgstr "回收站中的所有项目将被永久删除！"
 
 #: docklets/Trash/TrashDockItem.vala:464 docklets/Trash/TrashDockItem.vala:612
 msgid "Empty _Trash"
-msgstr "清空回收站"
+msgstr "清空回收站(_T)"
 
 #: docklets/Trash/TrashDockItem.vala:567
 msgid "Drop to move to Trash"
@@ -601,7 +601,7 @@ msgstr "移至回收站"
 
 #: docklets/Trash/TrashDockItem.vala:608
 msgid "_Open Trash"
-msgstr "_打开回收站"
+msgstr "打开回收站(_O)"
 
 #: docklets/Trash/TrashDocklet.vala:29
 msgid "Trash"
@@ -613,24 +613,24 @@ msgstr "看看您的回收站。"
 
 #: docklets/Separator/SeparatorDockItem.vala:367
 msgid "_Style"
-msgstr "_样式"
+msgstr "样式(_S)"
 
 #: docklets/Separator/SeparatorDockItem.vala:372
 msgid "_Line"
-msgstr "_线条"
+msgstr "线条(_L)"
 
 #: docklets/Separator/SeparatorDockItem.vala:382
 msgid "_Dot"
-msgstr "_圆点"
+msgstr "圆点(_D)"
 
 #: docklets/Separator/SeparatorDockItem.vala:392
 msgid "_Space"
-msgstr "_空格"
+msgstr "空格(_S)"
 
 #: docklets/Separator/SeparatorDockItem.vala:405
 #: docklets/Workspaces/WorkspacesDockItem.vala:656
 msgid "_Invert Color"
-msgstr "_反转颜色"
+msgstr "反转颜色(_I)"
 
 #: docklets/Separator/SeparatorDocklet.vala:28
 msgid "Separator"
@@ -664,7 +664,7 @@ msgstr "工作区 %d"
 
 #: docklets/Workspaces/WorkspacesDockItem.vala:663
 msgid "_Live Previews"
-msgstr "_实时预览"
+msgstr "实时预览(_L)"
 
 #. *
 #. * Returns the description of this docklet.
@@ -695,15 +695,15 @@ msgstr ""
 #: lib/Items/ApplicationDockItem.vala:690 lib/Items/FileDockItem.vala:285
 #: lib/Items/FileDockItem.vala:405
 msgid "_Keep in Dock"
-msgstr "_收藏"
+msgstr "收藏(_K)"
 
 #: lib/Items/ApplicationDockItem.vala:698
 msgid "_Close All"
-msgstr "_全部关闭"
+msgstr "全部关闭(_C)"
 
 #: lib/Items/ApplicationDockItem.vala:698
 msgid "_Close"
-msgstr "_关闭"
+msgstr "关闭(_C)"
 
 #: lib/Items/ApplicationDockItem.vala:822
 #, c-format
@@ -712,11 +712,11 @@ msgstr "拖放以 %s 打开"
 
 #: lib/Items/FileDockItem.vala:274
 msgid "_View Options"
-msgstr "_查看选项"
+msgstr "查看选项(_V)"
 
 #: lib/Items/FileDockItem.vala:291 lib/Items/FileDockItem.vala:568
 msgid "_Open in File Browser"
-msgstr "_在文件浏览器中打开"
+msgstr "在文件浏览器中打开(_O)"
 
 #: lib/Items/FileDockItem.vala:302
 msgid "View Options"
@@ -724,7 +724,7 @@ msgstr "查看选项"
 
 #: lib/Items/FileDockItem.vala:306
 msgid "_OK"
-msgstr "_确定"
+msgstr "确定(_O)"
 
 #: lib/Items/FileDockItem.vala:320
 msgid "Sort By:"
@@ -772,11 +772,11 @@ msgstr "显示隐藏文件："
 
 #: lib/Items/FileDockItem.vala:411
 msgid "_Open"
-msgstr "_打开"
+msgstr "打开(_O)"
 
 #: lib/Items/FileDockItem.vala:415
 msgid "Open Containing _Folder"
-msgstr "打开所在文件夹"
+msgstr "打开所在文件夹(_F)"
 
 #: lib/Items/FileDockItem.vala:550 lib/Items/FileDockItem.vala:552
 msgid "Empty Directory"
@@ -788,23 +788,23 @@ msgstr "将程序或文件拖放到此处"
 
 #: lib/Items/PlankDockItem.vala:66
 msgid "Get _Help Online..."
-msgstr "获得在线帮助..."
+msgstr "获得在线帮助(_H)..."
 
 #: lib/Items/PlankDockItem.vala:70
 msgid "_Translate This Application..."
-msgstr "帮我国际化..."
+msgstr "翻译此应用程序(_T)..."
 
 #: lib/Items/PlankDockItem.vala:76
 msgid "_Preferences"
-msgstr "_设置"
+msgstr "设置(_P)"
 
 #: lib/Items/PlankDockItem.vala:80
 msgid "_About"
-msgstr "_关于"
+msgstr "关于(_A)"
 
 #: lib/Items/PlankDockItem.vala:88
 msgid "_Quit"
-msgstr "_退出"
+msgstr "退出(_Q)"
 
 #: lib/Widgets/PreferencesWindow.vala:117
 msgid "Preferences"

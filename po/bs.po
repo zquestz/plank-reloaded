@@ -699,7 +699,7 @@ msgstr "Zasluge prevoditeljima"
 #: lib/Items/ApplicationDockItem.vala:690 lib/Items/FileDockItem.vala:285
 #: lib/Items/FileDockItem.vala:405
 msgid "_Keep in Dock"
-msgstr "_Zadrži u doku"
+msgstr "Zadrži u _doku"
 
 #: lib/Items/ApplicationDockItem.vala:698
 msgid "_Close All"
@@ -716,7 +716,7 @@ msgstr "Ispustite da otvorite s %s"
 
 #: lib/Items/FileDockItem.vala:274
 msgid "_View Options"
-msgstr "_Opcije prikaza"
+msgstr "Opcije _prikaza"
 
 #: lib/Items/FileDockItem.vala:291 lib/Items/FileDockItem.vala:568
 msgid "_Open in File Browser"
@@ -792,11 +792,11 @@ msgstr "Ispustite aplikacije ili datoteke ovdje"
 
 #: lib/Items/PlankDockItem.vala:66
 msgid "Get _Help Online..."
-msgstr "Nabavite _pomoć na mreži..."
+msgstr "_Nabavite pomoć na mreži..."
 
 #: lib/Items/PlankDockItem.vala:70
 msgid "_Translate This Application..."
-msgstr "_Prevedi ovu aplikaciju..."
+msgstr "Prevedi ovu _aplikaciju..."
 
 #: lib/Items/PlankDockItem.vala:76
 msgid "_Preferences"

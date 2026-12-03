@@ -608,7 +608,7 @@ msgstr "குப்பைக்கு நகர்த்த விடவும�
 
 #: docklets/Trash/TrashDockItem.vala:608
 msgid "_Open Trash"
-msgstr "_குப்பையைத் திற"
+msgstr "குப்பையைத் _திற"
 
 #: docklets/Trash/TrashDocklet.vala:29
 msgid "Trash"
@@ -671,7 +671,7 @@ msgstr "பணிப்பரப்பு %d"
 
 #: docklets/Workspaces/WorkspacesDockItem.vala:663
 msgid "_Live Previews"
-msgstr "_நேரடி முன்னோட்டங்கள்"
+msgstr "நேரடி _முன்னோட்டங்கள்"
 
 #. *
 #. * Returns the description of this docklet.
@@ -807,7 +807,7 @@ msgstr "_பற்றி"
 
 #: lib/Items/PlankDockItem.vala:88
 msgid "_Quit"
-msgstr "_வெளியேறு"
+msgstr "வெ_ளியேறு"
 
 #: lib/Widgets/PreferencesWindow.vala:117
 msgid "Preferences"

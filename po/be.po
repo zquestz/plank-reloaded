@@ -495,7 +495,7 @@ msgstr "%b %d"
 
 #: docklets/Clock/ClockDockItem.vala:407
 msgid "Di_gital Clock"
-msgstr "Лічбавы _гадзіннік"
+msgstr "_Лічбавы гадзіннік"
 
 #: docklets/Clock/ClockDockItem.vala:412
 msgid "24-Hour _Clock"
@@ -612,7 +612,7 @@ msgstr "Усе элементы са сметніцы будуць незвар�
 
 #: docklets/Trash/TrashDockItem.vala:464 docklets/Trash/TrashDockItem.vala:612
 msgid "Empty _Trash"
-msgstr "Ачысціць _сметніцу"
+msgstr "А_чысціць сметніцу"
 
 #: docklets/Trash/TrashDockItem.vala:567
 msgid "Drop to move to Trash"
@@ -708,7 +708,7 @@ msgstr ""
 #: lib/Items/ApplicationDockItem.vala:690 lib/Items/FileDockItem.vala:285
 #: lib/Items/FileDockItem.vala:405
 msgid "_Keep in Dock"
-msgstr "_Прымацаваць да панэлі"
+msgstr "П_рымацаваць да панэлі"
 
 #: lib/Items/ApplicationDockItem.vala:698
 msgid "_Close All"
