@@ -221,7 +221,8 @@ namespace Docky {
     /**
      * The first line of the text, without surrounding blank space. Of a long
      * line only max_bytes of each end are kept, which is all truncate_middle
-     * shows of it.
+     * shows of it, joined by an ellipsis, which stays when emoji of many bytes
+     * leave the ends short enough to show whole.
      */
     private string get_first_line(int max_bytes) {
       int length = text.length;
@@ -240,7 +241,7 @@ namespace Docky {
 
       int head_end = char_start(start + max_bytes);
       int tail_start = char_start(end - max_bytes);
-      return text.substring(start, head_end - start)
+      return text.substring(start, head_end - start) + "…"
         + text.substring(tail_start, end - tail_start);
     }
 
