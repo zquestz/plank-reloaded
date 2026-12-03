@@ -548,7 +548,8 @@ namespace Docky {
 
         focus_check_id = GLib.Timeout.add (FOCUS_CHECK_DELAY, () => {
           focus_check_id = 0U;
-          if (!is_active) {
+          // A running zone watch closes the window once the pointer leaves
+          if (!is_active && zone_check_id == 0U) {
             close_popup ();
           }
           return false;
@@ -573,10 +574,12 @@ namespace Docky {
       has_zone = true;
     }
 
-    // The band between the icon and the window, the icon and the dock. Not the
-    // window itself: with the pointer on it, the focus was given away on
-    // purpose, by the keyboard say
-    private bool pointer_in_zone () {
+    // The band between the icon and the window, the icon and the dock, and
+    // with with_window the window itself. As the focus goes, the window doesn't
+    // count: with the pointer on it, the focus was given away on purpose, by
+    // the keyboard say. The watch counts it, since a focus-follows-mouse window
+    // manager can wait a moment before giving the focus back to it
+    private bool pointer_in_zone (bool with_window = false) {
       if (!has_zone) {
         return false;
       }
@@ -606,7 +609,8 @@ namespace Docky {
         break;
       }
 
-      return (across && along) || contains (zone_item, x, y) || contains (zone_dock, x, y);
+      return (across && along) || contains (zone_item, x, y) || contains (zone_dock, x, y)
+             || (with_window && contains (zone_window, x, y));
     }
 
     private static bool contains (Gdk.Rectangle rect, int x, int y) {
@@ -626,7 +630,7 @@ namespace Docky {
           return false;
         }
 
-        if (pointer_in_zone ()) {
+        if (pointer_in_zone (true)) {
           return true;
         }
 
