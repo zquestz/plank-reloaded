@@ -78,19 +78,23 @@ namespace Docky {
 
     public signal void item_chosen (ClippyClipboardItem item);
     public signal void clear_requested ();
+    public signal void remove_requested (ClippyClipboardItem item);
 
     private Gtk.ListBox list;
     private Gtk.ScrolledWindow scroller;
+    private Gtk.Button clear_button;
     private bool paste_mode;
     private uint focus_check_id = 0U;
     private Gee.ArrayList<ClippyClipboardItem> items;
+    // The rows' quick pick numbers, renumbered when a row is removed
+    private Gee.ArrayList<Gtk.Label> numbers = new Gee.ArrayList<Gtk.Label> ();
     private bool closing = false;
 
     // Set when the window closed on focus loss (for the reopen guard)
     public bool closed_by_focus_loss { get; private set; default = false; }
 
-    // Enter and 1-9 act on key release, so the key's auto-repeat cannot reach
-    // the window the entry is pasted into
+    // Enter, Space and 1-9 act on key release, so the key's auto-repeat cannot
+    // reach the window the entry is pasted into
     private uint pending_key = 0U;
     private int pending_index = -1;
 
@@ -171,7 +175,7 @@ namespace Docky {
       title_label.halign = Gtk.Align.START;
       header.pack_start (title_label, true, true, 0);
 
-      var clear_button = new Gtk.Button.with_label (_("Clear All"));
+      clear_button = new Gtk.Button.with_label (_("Clear All"));
       clear_button.relief = Gtk.ReliefStyle.NONE;
       clear_button.can_focus = false;
       clear_button.sensitive = items.size > 0;
@@ -187,13 +191,12 @@ namespace Docky {
       list.activate_on_single_click = true;
       list.row_activated.connect ((row) => choose (row.get_index ()));
 
-      if (items.size == 0) {
-        var empty = new Gtk.Label (_("Clipboard is currently empty."));
-        empty.margin = 16;
-        empty.get_style_context ().add_class ("clippy-meta");
-        list.set_placeholder (empty);
-        empty.show ();
-      }
+      // Shown whenever the list is empty, also once its last entry is removed
+      var empty = new Gtk.Label (_("Clipboard is currently empty."));
+      empty.margin = 16;
+      empty.get_style_context ().add_class ("clippy-meta");
+      list.set_placeholder (empty);
+      empty.show ();
 
       for (int i = 0; i < items.size; i++) {
         list.add (create_row (items[i], i));
@@ -225,6 +228,7 @@ namespace Docky {
       number.valign = Gtk.Align.START;
       number.width_chars = 1;
       box.pack_start (number, false, false, 0);
+      numbers.add (number);
 
       var content = new Gtk.Box (Gtk.Orientation.VERTICAL, 4);
 
@@ -296,13 +300,52 @@ namespace Docky {
       close_popup ();
     }
 
+    // Removes the selected entry and keeps the window open, with the next
+    // entry selected
+    private void remove_selected () {
+      var row = list.get_selected_row ();
+      if (row == null) {
+        return;
+      }
+
+      int index = row.get_index ();
+      var item = items[index];
+      items.remove_at (index);
+      numbers.remove_at (index);
+      row.destroy ();
+      // A held key now points at another row
+      pending_key = 0U;
+      pending_index = -1;
+
+      for (int i = index; i < numbers.size; i++) {
+        numbers[i].label = (i < 9) ? (i + 1).to_string () : "";
+      }
+
+      var next = list.get_row_at_index (int.min (index, items.size - 1));
+      if (next != null) {
+        list.select_row (next);
+        next.grab_focus ();
+      }
+
+      clear_button.sensitive = items.size > 0;
+      remove_requested (item);
+    }
+
     private bool on_key_press (Gdk.EventKey event) {
       switch (event.keyval) {
       case Gdk.Key.Escape:
         close_popup ();
         return true;
+      case Gdk.Key.Delete:
+      case Gdk.Key.KP_Delete:
+        remove_selected ();
+        return true;
+      // Space and ISO_Enter too: GTK's list would activate the row on press
       case Gdk.Key.Return:
       case Gdk.Key.KP_Enter:
+      case Gdk.Key.ISO_Enter:
+      case Gdk.Key.space:
+      case Gdk.Key.KP_Space:
         var row = list.get_selected_row ();
         if (row != null) {
           pending_key = event.hardware_keycode;

@@ -118,6 +118,8 @@ namespace Docky {
     private bool loading_history = false;
     // Bumped to drop the result of a load still running
     private uint load_generation = 0U;
+    // Entries deleted while a load runs, which the load must not bring back
+    private Gee.HashSet<string> removed_while_loading = new Gee.HashSet<string> ();
     // Set once the item is in a dock. A dropped duplicate launcher never loads
     // the history or joins the hotkey service
     private bool attached = false;
@@ -282,6 +284,7 @@ namespace Docky {
         }
       });
       popup.clear_requested.connect(clear_clipboard);
+      popup.remove_requested.connect(remove_item);
       popup.destroy.connect((window) => {
         if (((ClippyPopup) window).closed_by_focus_loss) {
           popup_closed_at = GLib.get_monotonic_time();
@@ -968,6 +971,7 @@ namespace Docky {
       var job = new ClippyLoadJob();
       var generation = ++load_generation;
       loading_history = true;
+      removed_while_loading.clear();
 
       // Created and freed on the main thread, so the worker never drops the
       // last reference to this item
@@ -1014,6 +1018,11 @@ namespace Docky {
         present.add(clip.get_hash());
       }
 
+      // Entries deleted while it loaded stay deleted
+      present.add_all(removed_while_loading);
+      bool removed_meanwhile = !removed_while_loading.is_empty;
+      removed_while_loading.clear();
+
       bool copied_meanwhile = clips.size > 0;
       int position = 0;
       foreach (var clip in loaded) {
@@ -1032,6 +1041,11 @@ namespace Docky {
       loading_history = !copied_meanwhile;
       update_display();
       loading_history = false;
+
+      // Their files go at once, as Delete does otherwise
+      if (removed_meanwhile && prefs.PersistHistory) {
+        flush_history();
+      }
     }
 
     // Reads the entries listed in dir's index, oldest first
@@ -1149,6 +1163,35 @@ namespace Docky {
 
       // Write at once, so cleared entries do not survive a crash or a logout
       if (prefs.PersistHistory) {
+        flush_history();
+      }
+    }
+
+    // Removes one entry, its file at once as Clear All does. Matched by
+    // content, since a newer copy of the same entry may have replaced the
+    // window's. While a load runs, saving waits for it and the load must not
+    // bring the entry back
+    private void remove_item(ClippyClipboardItem clip) {
+      var hash = clip.get_hash();
+      if (loading_history) {
+        removed_while_loading.add(hash);
+      }
+
+      ClippyClipboardItem? entry = null;
+      foreach (var item in clips) {
+        if (item.get_hash() == hash) {
+          entry = item;
+          break;
+        }
+      }
+
+      if (entry == null) {
+        return;
+      }
+
+      clips.remove(entry);
+      update_display();
+      if (prefs.PersistHistory && !loading_history) {
         flush_history();
       }
     }
