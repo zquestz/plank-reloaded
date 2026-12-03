@@ -682,7 +682,7 @@ msgstr "Penukar ruang kerja grafis."
 
 #: lib/DragManager.vala:474 lib/Items/PlaceholderDockItem.vala:51
 msgid "Drop to add to dock"
-msgstr "Jatuhkan untuk menambahkan ke dok"
+msgstr "Jatuhkan untuk menambahkan ke dock"
 
 #: lib/Factories/AbstractMain.vala:449 src/Main.vala:74
 msgid "translator-credits"
@@ -699,7 +699,7 @@ msgstr ""
 #: lib/Items/ApplicationDockItem.vala:690 lib/Items/FileDockItem.vala:285
 #: lib/Items/FileDockItem.vala:405
 msgid "_Keep in Dock"
-msgstr "_Taruh di Dok"
+msgstr "_Taruh di Dock"
 
 #: lib/Items/ApplicationDockItem.vala:698
 msgid "_Close All"
