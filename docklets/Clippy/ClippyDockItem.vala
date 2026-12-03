@@ -23,14 +23,23 @@ namespace ClippyXkb {
   // XkbUseCoreKbd from X11/extensions/XKB.h
   internal const uint USE_CORE_KBD = 0x0100;
 
-  // Fills an XkbStateRec: byte 0 is the effective group, byte 1 the locked one
+  // Fills an XkbStateRec: byte 0 is the effective group, byte 1 the locked
+  // one, byte 9 the locked modifiers
   internal const int STATE_SIZE = 64;
+  internal const int STATE_LOCKED_MODS = 9;
+
+  // ShiftMask and ControlMask from X11/X.h
+  internal const uint SHIFT_MASK = 1 << 0;
+  internal const uint CONTROL_MASK = 1 << 2;
 
   [CCode (cname = "XkbGetState")]
   internal extern int get_state (X.Display display, uint device_spec, void* state);
 
   [CCode (cname = "XkbLockGroup")]
   internal extern bool lock_group (X.Display display, uint device_spec, uint group);
+
+  [CCode (cname = "XkbLockModifiers")]
+  internal extern bool lock_modifiers (X.Display display, uint device_spec, uint affect, uint values);
 
   [CCode (cname = "XkbKeycodeToKeysym")]
   internal extern ulong keycode_to_keysym (X.Display display, uchar keycode, int group, int level);
@@ -145,13 +154,17 @@ namespace Docky {
     // Terminals paste with Ctrl+Shift+V. Matched by whole word of the window
     // class, or by the whole class
     private static string[] TERMINAL_WORDS = {
-      "kitty", "terminal", "xterm", "alacritty", "konsole", "tilix", "terminator",
-      "wezterm", "urxvt", "rxvt", "sakura", "guake", "tilda", "yakuake", "ghostty", "kgx",
+      "kitty", "terminal", "alacritty", "konsole", "tilix", "terminator",
+      "wezterm", "sakura", "guake", "tilda", "yakuake", "ghostty", "kgx",
       "qterminal", "lxterminal", "terminology", "ptyxis", "blackbox"
     };
     private static string[] TERMINAL_CLASSES = {
       "st-256color", "foot", "footclient", "org.gnome.console"
     };
+    // Terminals with no default key that pastes the clipboard: xterm sends
+    // Ctrl+V to the shell, and in urxvt Ctrl+Shift starts code point entry.
+    // The entry is copied but not pasted
+    private static string[] NO_PASTE_WORDS = { "xterm", "uxterm", "urxvt", "rxvt" };
 
     // One D-Bus service per process; the hotkey goes to the first attached Clippy
     private static GLib.List<unowned ClippyDockItem> instances = null;
@@ -596,7 +609,8 @@ namespace Docky {
     }
 
     // Paste only into the window the history was opened over, once it is
-    // active and no modifier is held; otherwise leave the entry copied
+    // active and no modifier is held; otherwise, or when no key pastes there,
+    // leave the entry copied
     private void paste_into(ulong xid) {
       if (paste_timer_id > 0) {
         GLib.Source.remove(paste_timer_id);
@@ -616,7 +630,7 @@ namespace Docky {
         }
 
         unowned Wnck.Window? target = find_wnck_window(xid);
-        if (target == null) {
+        if (target == null || cannot_paste(target)) {
           paste_timer_id = 0;
           return false;
         }
@@ -671,18 +685,28 @@ namespace Docky {
     }
 
     private static bool is_terminal(Wnck.Window window) {
-      string[] classes = {
+      return class_matches(window, TERMINAL_CLASSES, TERMINAL_WORDS);
+    }
+
+    private static bool cannot_paste(Wnck.Window window) {
+      return class_matches(window, new string[0], NO_PASTE_WORDS);
+    }
+
+    // Whether the window's class or instance name is one of classes, or has
+    // one of words as a whole word
+    private static bool class_matches(Wnck.Window window, string[] classes, string[] words) {
+      string[] names = {
         (window.get_class_group_name() ?? "").down(),
         (window.get_class_instance_name() ?? "").down()
       };
 
-      foreach (var window_class in classes) {
-        if (window_class in TERMINAL_CLASSES) {
+      foreach (var name in names) {
+        if (name in classes) {
           return true;
         }
 
-        foreach (var word in GLib.Regex.split_simple("[ ._-]+", window_class)) {
-          if (word in TERMINAL_WORDS) {
+        foreach (var word in GLib.Regex.split_simple("[ ._-]+", name)) {
+          if (word in words) {
             return true;
           }
         }
@@ -691,6 +715,10 @@ namespace Docky {
       return false;
     }
 
+    // Types Ctrl+V, or Ctrl+Shift+V for a terminal. The modifiers are XKB
+    // locks rather than pressed keys: a pressed Ctrl or Shift can switch the
+    // layout (grp:ctrl_shift_toggle, grp:lctrl_toggle and the like). The
+    // user's modifier locks and layout group are put back afterwards
     private static void send_paste_keys(bool terminal) {
       var display = Gdk.Display.get_default() as Gdk.X11.Display;
       if (display == null) {
@@ -698,59 +726,54 @@ namespace Docky {
       }
 
       unowned X.Display xdisplay = display.get_xdisplay();
-      uint ctrl = xdisplay.keysym_to_keycode(X.string_to_keysym("Control_L"));
-      uint shift = xdisplay.keysym_to_keycode(X.string_to_keysym("Shift_L"));
       ulong v_keysym = X.string_to_keysym("v");
       uint v = xdisplay.keysym_to_keycode(v_keysym);
       if (v == 0) {
         // No Latin "v" in the keymap: use the evdev keycode of the V key
         v = EVDEV_KEYCODE_V;
       }
-      if (ctrl == 0 || (terminal && shift == 0)) {
+
+      // Without the XKB state nothing could be put back: leave the entry copied
+      var state = new uint8[ClippyXkb.STATE_SIZE];
+      if (ClippyXkb.get_state(xdisplay, ClippyXkb.USE_CORE_KBD, (void*) state) != 0) {
         return;
       }
 
+      int current_group = state[0];
+      int locked_group = state[1];
+      uint locked_mods = state[ClippyXkb.STATE_LOCKED_MODS];
+
       // Under a non-Latin layout the V key gives another letter and many
       // programs miss Ctrl+V: lock the group that has a Latin "v" for the
-      // keystroke, then restore the user's group
-      var state = new uint8[ClippyXkb.STATE_SIZE];
-      int current_group = -1;
-      int locked_group = -1;
+      // keystroke
       int latin_group = -1;
-      if (ClippyXkb.get_state(xdisplay, ClippyXkb.USE_CORE_KBD, (void*) state) == 0) {
-        current_group = state[0];
-        locked_group = state[1];
-        if (ClippyXkb.keycode_to_keysym(xdisplay, (uchar) v, current_group, 0) != v_keysym) {
-          for (int group = 0; group < 4; group++) {
-            if (ClippyXkb.keycode_to_keysym(xdisplay, (uchar) v, group, 0) == v_keysym) {
-              latin_group = group;
-              break;
-            }
+      if (ClippyXkb.keycode_to_keysym(xdisplay, (uchar) v, current_group, 0) != v_keysym) {
+        for (int group = 0; group < 4; group++) {
+          if (ClippyXkb.keycode_to_keysym(xdisplay, (uchar) v, group, 0) == v_keysym) {
+            latin_group = group;
+            break;
           }
         }
+      }
+
+      uint modifiers = ClippyXkb.CONTROL_MASK;
+      if (terminal) {
+        modifiers |= ClippyXkb.SHIFT_MASK;
       }
 
       // GDK aborts on untrapped X errors
       display.error_trap_push();
 
+      ClippyXkb.lock_modifiers(xdisplay, ClippyXkb.USE_CORE_KBD, modifiers, modifiers);
       if (latin_group >= 0) {
         ClippyXkb.lock_group(xdisplay, ClippyXkb.USE_CORE_KBD, latin_group);
       }
 
-      XTest.fake_key_event(xdisplay, ctrl, true, 0);
-      if (terminal) {
-        XTest.fake_key_event(xdisplay, shift, true, 0);
-      }
       XTest.fake_key_event(xdisplay, v, true, 0);
       XTest.fake_key_event(xdisplay, v, false, 0);
-      if (terminal) {
-        XTest.fake_key_event(xdisplay, shift, false, 0);
-      }
-      XTest.fake_key_event(xdisplay, ctrl, false, 0);
 
-      if (latin_group >= 0) {
-        ClippyXkb.lock_group(xdisplay, ClippyXkb.USE_CORE_KBD, locked_group);
-      }
+      ClippyXkb.lock_modifiers(xdisplay, ClippyXkb.USE_CORE_KBD, modifiers, locked_mods & modifiers);
+      ClippyXkb.lock_group(xdisplay, ClippyXkb.USE_CORE_KBD, locked_group);
       xdisplay.flush();
       display.error_trap_pop_ignored();
     }
