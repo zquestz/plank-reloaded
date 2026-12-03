@@ -53,19 +53,19 @@ msgstr ""
 
 #: data/plank.appdata.xml.in:141
 msgid "Dock with Matte theme"
-msgstr "Matte mavzusidagi Dok"
+msgstr "Matte mavzusidagi dok"
 
 #: data/plank.appdata.xml.in:146
 msgid "Appearance Preferences"
-msgstr "Koʻrinish Parametrlari"
+msgstr "Koʻrinish parametrlari"
 
 #: data/plank.appdata.xml.in:151
 msgid "Behavior Preferences"
-msgstr "Xatti-harakat Parametrlari"
+msgstr "Xatti-harakat parametrlari"
 
 #: data/plank.appdata.xml.in:156
 msgid "Docklets Preferences"
-msgstr "Dokletlar Parametrlari"
+msgstr "Dokletlar parametrlari"
 
 #: data/net.launchpad.plank.desktop.in:3
 msgid "Dock"
@@ -97,7 +97,7 @@ msgstr "Pasti"
 
 #: data/ui/preferences.ui:163
 msgid "On Active Display:"
-msgstr "Faol Ekranda:"
+msgstr "Faol ekranda:"
 
 #: data/ui/preferences.ui:190
 msgid "Polling interval in seconds for active display detection"
@@ -125,7 +125,7 @@ msgstr "Markaz"
 
 #: data/ui/preferences.ui:239
 msgid "On Primary Display:"
-msgstr "Asosiy Ekranda:"
+msgstr "Asosiy ekranda:"
 
 #: data/ui/preferences.ui:265
 msgid "Offset in percent from the center of the screen-edge"
@@ -133,19 +133,19 @@ msgstr "Ekran qirrasi markazidan foizdagi siljish"
 
 #: data/ui/preferences.ui:285
 msgid "Icon Alignment:"
-msgstr "Nishoncha Tekislash:"
+msgstr "Nishoncha tekislash:"
 
 #: data/ui/preferences.ui:315
 msgid "Icon Size:"
-msgstr "Nishoncha Hajmi:"
+msgstr "Nishoncha hajmi:"
 
 #: data/ui/preferences.ui:381
 msgid "Icon Zoom:"
-msgstr "Nishoncha Masshtabi:"
+msgstr "Nishoncha masshtabi:"
 
 #: data/ui/preferences.ui:395
 msgid "Gap Size:"
-msgstr "Boʻshliq Hajmi:"
+msgstr "Boʻshliq hajmi:"
 
 #: data/ui/preferences.ui:436
 msgid "Screen Area:"
@@ -173,7 +173,7 @@ msgstr "Ish maydoni"
 
 #: data/ui/preferences.ui:480
 msgid "Appearance"
-msgstr "Tashqi Koʻrinishi"
+msgstr "Tashqi koʻrinishi"
 
 #: data/ui/preferences.ui:500
 msgid "Intellihide"
@@ -189,7 +189,7 @@ msgstr "Kattaytirilgan oynadan qochish"
 
 #: data/ui/preferences.ui:503
 msgid "Window Dodge"
-msgstr "Oynadan Qochish"
+msgstr "Oynadan qochish"
 
 #: data/ui/preferences.ui:504
 msgid "Dodge active window"
@@ -197,7 +197,7 @@ msgstr "Faol oynadan qochish"
 
 #: data/ui/preferences.ui:530
 msgid "Hide Dock"
-msgstr "Dokni Yashir"
+msgstr "Dokni yashir"
 
 #: data/ui/preferences.ui:546
 msgid "Hide Delay:"
@@ -217,27 +217,27 @@ msgstr "Tiklashdan oldingi kechikish mslarda"
 
 #: data/ui/preferences.ui:612
 msgid "Pressure Reveal:"
-msgstr "Bosim bilan Koʻrsatish:"
+msgstr "Bosim bilan koʻrsatish:"
 
 #: data/ui/preferences.ui:639
 msgid "Item Management"
-msgstr "Narsalarni Boshqarish"
+msgstr "Narsalarni boshqarish"
 
 #: data/ui/preferences.ui:658
 msgid "Show Unpinned:"
-msgstr "Mahkamlanmaganlarni Koʻrsatish:"
+msgstr "Mahkamlanmaganlarni koʻrsatish:"
 
 #: data/ui/preferences.ui:685
 msgid "Restrict to Workspace:"
-msgstr "Ish maydoniga Cheklash:"
+msgstr "Ish maydoniga cheklash:"
 
 #: data/ui/preferences.ui:713
 msgid "Tooltips Enabled:"
-msgstr "Maslahat Koʻrsatish Yoqilgan:"
+msgstr "Maslahat koʻrsatish yoqilgan:"
 
 #: data/ui/preferences.ui:740
 msgid "Window Previews:"
-msgstr "Oyna Koʻrinishlari:"
+msgstr "Oyna koʻrinishlari:"
 
 #: data/ui/preferences.ui:767
 msgid "Preview Delay:"
@@ -249,7 +249,7 @@ msgstr "Oyna koʻrinishlarini koʻrsatishdan oldingi kechikish mslarda"
 
 #: data/ui/preferences.ui:800
 msgid "Preview Size:"
-msgstr "Koʻrinish Hajmi:"
+msgstr "Koʻrinish hajmi:"
 
 #: data/ui/preferences.ui:814
 msgid "Largest width of a window preview in pixels"
@@ -257,15 +257,15 @@ msgstr "Oyna koʻrinishining eng katta kengligi piksellarda"
 
 #: data/ui/preferences.ui:830
 msgid "Lock Icons:"
-msgstr "Nishonchalarni Qulflash:"
+msgstr "Nishonchalarni qulflash:"
 
 #: data/ui/preferences.ui:857
 msgid "Anchor Docklets:"
-msgstr "Dokletlarni Mahkamlash:"
+msgstr "Dokletlarni mahkamlash:"
 
 #: data/ui/preferences.ui:884
 msgid "Anchor Files:"
-msgstr "Fayllarni Mahkamlash:"
+msgstr "Fayllarni mahkamlash:"
 
 #: data/ui/preferences.ui:911
 msgid "Bring to Workspace:"
@@ -298,27 +298,27 @@ msgstr "Dasturlar"
 
 #: docklets/Applications/ApplicationsDockItem.vala:341
 msgid "Edit Menu"
-msgstr "Menyuni Tahrirlash"
+msgstr "Menyuni tahrirlash"
 
 #: docklets/Applications/ApplicationsDockItem.vala:360
 #: docklets/Separator/SeparatorDockItem.vala:351
 msgid "Choose Custom Icon"
-msgstr "Maxsus Nishoncha Tanlash"
+msgstr "Maxsus nishoncha tanlash"
 
 #. If custom icon is set, add option to reset to default
 #: docklets/Applications/ApplicationsDockItem.vala:368
 #: docklets/Separator/SeparatorDockItem.vala:358
 msgid "Reset to Default Icon"
-msgstr "Standart Nishonchaga Qaytarish"
+msgstr "Standart nishonchaga qaytarish"
 
 #: docklets/Applications/ApplicationsDockItem.vala:378
 msgid "Large Icons"
-msgstr "Katta Nishonchalar"
+msgstr "Katta nishonchalar"
 
 #: docklets/Applications/ApplicationsDockItem.vala:391
 #: docklets/Separator/SeparatorDockItem.vala:284
 msgid "Select Custom Icon"
-msgstr "Maxsus Nishoncha Tanlash"
+msgstr "Maxsus nishoncha tanlash"
 
 #: docklets/Applications/ApplicationsDockItem.vala:394
 #: docklets/Separator/SeparatorDockItem.vala:287
@@ -333,7 +333,7 @@ msgstr "Tanlash"
 #: docklets/Applications/ApplicationsDockItem.vala:413
 #: docklets/Separator/SeparatorDockItem.vala:306
 msgid "Image Files"
-msgstr "Rasm Fayllari"
+msgstr "Rasm fayllari"
 
 #: docklets/Applications/ApplicationsDockItem.vala:532
 #: docklets/Applications/ApplicationsDockItem.vala:586
@@ -376,19 +376,19 @@ msgstr "Vaqtinchalik xotira hozirda boʻsh."
 
 #: docklets/Clippy/ClippyDockItem.vala:93
 msgid "Track Mouse Selections"
-msgstr "Sichqoncha Tanlovlarini Kuzatish"
+msgstr "Sichqoncha tanlovlarini kuzatish"
 
 #: docklets/Clippy/ClippyDockItem.vala:94
 msgid "Track Images"
-msgstr "Rasmlarni Kuzatish"
+msgstr "Rasmlarni kuzatish"
 
 #: docklets/Clippy/ClippyDockItem.vala:95
 msgid "Enable Clipboard Tracking"
-msgstr "Vaqtinchalik Xotira Kuzatuvini Yoqish"
+msgstr "Vaqtinchalik xotira kuzatuvini yoqish"
 
 #: docklets/Clippy/ClippyDockItem.vala:96
 msgid "Maximum Entries"
-msgstr "Maksimal Yozuvlar"
+msgstr "Maksimal yozuvlar"
 
 #: docklets/Clippy/ClippyDockItem.vala:587
 #: docklets/Clippy/ClippyClipboardItem.vala:288
@@ -489,15 +489,15 @@ msgstr "%b %d"
 
 #: docklets/Clock/ClockDockItem.vala:407
 msgid "Di_gital Clock"
-msgstr "Ri_qamli Soat"
+msgstr "Ri_qamli soat"
 
 #: docklets/Clock/ClockDockItem.vala:412
 msgid "24-Hour _Clock"
-msgstr "24-Soatli _Soat"
+msgstr "24-soatli _soat"
 
 #: docklets/Clock/ClockDockItem.vala:417
 msgid "Show _Date"
-msgstr "_Sanani Koʻrsatish"
+msgstr "_Sanani koʻrsatish"
 
 #: docklets/Clock/ClockDocklet.vala:31
 msgid "Clock"
@@ -518,7 +518,7 @@ msgstr "Protsessor: %.1f%% | Xotira: %.1f%%"
 
 #: docklets/CPUMonitor/CPUMonitorDocklet.vala:29
 msgid "CPU Monitor"
-msgstr "CPU Monitori"
+msgstr "CPU monitori"
 
 #: docklets/CPUMonitor/CPUMonitorDocklet.vala:32
 msgid "Keep an eye on that CPU. And when it gets out of line..."
@@ -526,11 +526,11 @@ msgstr "CPU ni nazorat qiling. Va u tartibdan chiqqanda..."
 
 #: docklets/Desktop/DesktopDockItem.vala:45
 msgid "Show Desktop"
-msgstr "Ish Stolini Koʻrsatish"
+msgstr "Ish stolini koʻrsatish"
 
 #: docklets/Desktop/DesktopDocklet.vala:33
 msgid "Desktop"
-msgstr "Ish Stoli"
+msgstr "Ish stoli"
 
 #: docklets/Desktop/DesktopDocklet.vala:35
 msgid "Show your Desktop."
@@ -561,19 +561,19 @@ msgstr[1] "%d soat oldin"
 
 #: docklets/Notifications/NotificationsDockItem.vala:1136
 msgid "Enable _Expiry"
-msgstr "_Muddatni Yoqish"
+msgstr "_Muddatni yoqish"
 
 #: docklets/Notifications/NotificationsDockItem.vala:1144
 msgid "Show _Count"
-msgstr "_Sonini Koʻrsatish"
+msgstr "_Sonini koʻrsatish"
 
 #: docklets/Notifications/NotificationsDockItem.vala:1152
 msgid "Show _Transient"
-msgstr "_Vaqtinchalikni Koʻrsatish"
+msgstr "_Vaqtinchalikni koʻrsatish"
 
 #: docklets/Notifications/NotificationsDockItem.vala:1168
 msgid "Clear Notifications"
-msgstr "Bildirishnomalarni Tozalash"
+msgstr "Bildirishnomalarni tozalash"
 
 #: docklets/Notifications/NotificationsDocklet.vala:29
 msgid "Simple notifications docklet."
@@ -604,7 +604,7 @@ msgstr "_Bekor qilish"
 
 #: docklets/Trash/TrashDockItem.vala:464 docklets/Trash/TrashDockItem.vala:612
 msgid "Empty _Trash"
-msgstr "_Chiqindilarni Tozalash"
+msgstr "_Chiqindilarni tozalash"
 
 #: docklets/Trash/TrashDockItem.vala:567
 msgid "Drop to move to Trash"
@@ -612,7 +612,7 @@ msgstr "Chiqindilarga oʻtkazish uchun tashlang"
 
 #: docklets/Trash/TrashDockItem.vala:608
 msgid "_Open Trash"
-msgstr "_Chiqindilarni Ochish"
+msgstr "_Chiqindilarni ochish"
 
 #: docklets/Trash/TrashDocklet.vala:29
 msgid "Trash"
@@ -641,7 +641,7 @@ msgstr "_Boʻshliq"
 #: docklets/Separator/SeparatorDockItem.vala:405
 #: docklets/Workspaces/WorkspacesDockItem.vala:656
 msgid "_Invert Color"
-msgstr "_Rangni Teskari Aylantirish"
+msgstr "_Rangni teskari aylantirish"
 
 #: docklets/Separator/SeparatorDocklet.vala:28
 msgid "Separator"
@@ -659,23 +659,23 @@ msgstr "Shunchaki ajratuvchi."
 #: docklets/Workspaces/WorkspacesDockItem.vala:59
 #: docklets/Workspaces/WorkspacesDocklet.vala:47
 msgid "Workspaces"
-msgstr "Ish Maydonlari"
+msgstr "Ish maydonlari"
 
 #: docklets/Workspaces/WorkspacesDockItem.vala:225
 #: docklets/Workspaces/WorkspacesDockItem.vala:251
 #: docklets/Workspaces/WorkspacesDockItem.vala:263
 #, c-format
 msgid "Workspace %d of %d"
-msgstr "Ish Maydoni %d / %d"
+msgstr "Ish maydoni %d / %d"
 
 #: docklets/Workspaces/WorkspacesDockItem.vala:634
 #, c-format
 msgid "Workspace %d"
-msgstr "Ish Maydoni %d"
+msgstr "Ish maydoni %d"
 
 #: docklets/Workspaces/WorkspacesDockItem.vala:663
 msgid "_Live Previews"
-msgstr "_Jonli Koʻrinishlar"
+msgstr "_Jonli koʻrinishlar"
 
 #. *
 #. * Returns the description of this docklet.
@@ -700,11 +700,11 @@ msgstr ""
 #: lib/Items/ApplicationDockItem.vala:690 lib/Items/FileDockItem.vala:285
 #: lib/Items/FileDockItem.vala:405
 msgid "_Keep in Dock"
-msgstr "_Dokda Saqlash"
+msgstr "_Dokda saqlash"
 
 #: lib/Items/ApplicationDockItem.vala:698
 msgid "_Close All"
-msgstr "_Barchasini Yopish"
+msgstr "_Barchasini yopish"
 
 #: lib/Items/ApplicationDockItem.vala:698
 msgid "_Close"
@@ -717,7 +717,7 @@ msgstr "%s bilan ochish uchun tashlang"
 
 #: lib/Items/FileDockItem.vala:274
 msgid "_View Options"
-msgstr "_Koʻrinish Parametrlari"
+msgstr "_Koʻrinish parametrlari"
 
 #: lib/Items/FileDockItem.vala:291 lib/Items/FileDockItem.vala:568
 msgid "_Open in File Browser"
@@ -725,7 +725,7 @@ msgstr "_Fayl boshqaruvchisida ochish"
 
 #: lib/Items/FileDockItem.vala:302
 msgid "View Options"
-msgstr "Koʻrinish Parametrlari"
+msgstr "Koʻrinish parametrlari"
 
 #: lib/Items/FileDockItem.vala:306
 msgid "_OK"
@@ -749,11 +749,11 @@ msgstr "Hajmi"
 
 #: lib/Items/FileDockItem.vala:327
 msgid "Date Created"
-msgstr "Yaratilgan Sana"
+msgstr "Yaratilgan sana"
 
 #: lib/Items/FileDockItem.vala:328
 msgid "Date Modified"
-msgstr "Oʻzgartirilgan Sana"
+msgstr "Oʻzgartirilgan sana"
 
 #: lib/Items/FileDockItem.vala:332
 msgid "Style:"
@@ -769,11 +769,11 @@ msgstr "Kafel"
 
 #: lib/Items/FileDockItem.vala:341
 msgid "Large Icons:"
-msgstr "Katta Nishonchalar:"
+msgstr "Katta nishonchalar:"
 
 #: lib/Items/FileDockItem.vala:348
 msgid "Show Hidden Files:"
-msgstr "Yashirin Fayllarni Koʻrsatish:"
+msgstr "Yashirin fayllarni koʻrsatish:"
 
 #: lib/Items/FileDockItem.vala:411
 msgid "_Open"
@@ -781,11 +781,11 @@ msgstr "_Ochish"
 
 #: lib/Items/FileDockItem.vala:415
 msgid "Open Containing _Folder"
-msgstr "Saqlangan _Jildni Ochish"
+msgstr "Saqlangan _jildni ochish"
 
 #: lib/Items/FileDockItem.vala:550 lib/Items/FileDockItem.vala:552
 msgid "Empty Directory"
-msgstr "Boʻsh Katalog"
+msgstr "Boʻsh katalog"
 
 #: lib/Items/PlaceholderDockItem.vala:37
 msgid "Drop applications or files here"
@@ -793,11 +793,11 @@ msgstr "Fayl yoki dasturlarni bu yerga tashlang"
 
 #: lib/Items/PlankDockItem.vala:66
 msgid "Get _Help Online..."
-msgstr "Onlayn Yordam _Olish"
+msgstr "Onlayn yordam _olish"
 
 #: lib/Items/PlankDockItem.vala:70
 msgid "_Translate This Application..."
-msgstr "_Ushbu Dasturni Tarjima qilish"
+msgstr "_Ushbu dasturni tarjima qilish"
 
 #: lib/Items/PlankDockItem.vala:76
 msgid "_Preferences"

@@ -52,7 +52,7 @@ msgstr ""
 
 #: data/plank.appdata.xml.in:141
 msgid "Dock with Matte theme"
-msgstr "Thanh Dock với chủ đề Matte"
+msgstr "Thanh dock với chủ đề Matte"
 
 #: data/plank.appdata.xml.in:146
 msgid "Appearance Preferences"
@@ -68,7 +68,7 @@ msgstr "Tùy chỉnh tiện ích"
 
 #: data/net.launchpad.plank.desktop.in:3
 msgid "Dock"
-msgstr "Thanh Dock"
+msgstr "Thanh dock"
 
 #: data/ui/preferences.ui:103
 msgid "Theme:"
@@ -198,7 +198,7 @@ msgstr "Tránh cửa sổ đang hoạt động"
 
 #: data/ui/preferences.ui:530
 msgid "Hide Dock"
-msgstr "Ẩn thanh Dock"
+msgstr "Ẩn thanh dock"
 
 #: data/ui/preferences.ui:546
 msgid "Hide Delay:"
@@ -206,7 +206,7 @@ msgstr "Thời gian trễ trước khi ẩn:"
 
 #: data/ui/preferences.ui:560
 msgid "Delay in ms before hiding the dock"
-msgstr "Thời gian trễ tính bằng ms trước khi ẩn thanh Dock"
+msgstr "Thời gian trễ tính bằng ms trước khi ẩn thanh dock"
 
 #: data/ui/preferences.ui:579
 msgid "Unhide Delay:"
@@ -214,7 +214,7 @@ msgstr "Thời gian trễ để hiện:"
 
 #: data/ui/preferences.ui:593
 msgid "Delay in ms before showing the dock"
-msgstr "Thời gian trễ tính bằng ms trước khi hiện thanh Dock"
+msgstr "Thời gian trễ tính bằng ms trước khi hiện thanh dock"
 
 #: data/ui/preferences.ui:612
 msgid "Pressure Reveal:"
@@ -299,7 +299,7 @@ msgstr "Ứng dụng"
 
 #: docklets/Applications/ApplicationsDockItem.vala:341
 msgid "Edit Menu"
-msgstr "Chỉnh sửa Menu"
+msgstr "Chỉnh sửa menu"
 
 #: docklets/Applications/ApplicationsDockItem.vala:360
 #: docklets/Separator/SeparatorDockItem.vala:351
@@ -389,7 +389,7 @@ msgstr "Bật theo dõi bảng nhớ tạm"
 
 #: docklets/Clippy/ClippyDockItem.vala:96
 msgid "Maximum Entries"
-msgstr "Mục Tối đa"
+msgstr "Mục tối đa"
 
 #: docklets/Clippy/ClippyDockItem.vala:587
 #: docklets/Clippy/ClippyClipboardItem.vala:288
@@ -493,11 +493,11 @@ msgstr "Đồng hồ k_ỹ thuật số"
 
 #: docklets/Clock/ClockDockItem.vala:412
 msgid "24-Hour _Clock"
-msgstr "Đồng hồ _24 Giờ"
+msgstr "Đồng hồ _24 giờ"
 
 #: docklets/Clock/ClockDockItem.vala:417
 msgid "Show _Date"
-msgstr "Hiện _Ngày"
+msgstr "Hiện _ngày"
 
 #: docklets/Clock/ClockDocklet.vala:31
 msgid "Clock"
@@ -559,15 +559,15 @@ msgstr[0] "%d giờ trước"
 
 #: docklets/Notifications/NotificationsDockItem.vala:1136
 msgid "Enable _Expiry"
-msgstr "Bật _Thời gian hết hạn"
+msgstr "Bật _thời gian hết hạn"
 
 #: docklets/Notifications/NotificationsDockItem.vala:1144
 msgid "Show _Count"
-msgstr "Hiển thị _Số lượng"
+msgstr "Hiển thị _số lượng"
 
 #: docklets/Notifications/NotificationsDockItem.vala:1152
 msgid "Show _Transient"
-msgstr "Hiển thị _Tạm thời"
+msgstr "Hiển thị _tạm thời"
 
 #: docklets/Notifications/NotificationsDockItem.vala:1168
 msgid "Clear Notifications"
@@ -575,7 +575,7 @@ msgstr "Xóa thông báo"
 
 #: docklets/Notifications/NotificationsDocklet.vala:29
 msgid "Simple notifications docklet."
-msgstr "Tiện ích thông báo đơn giản trên thanh Dock."
+msgstr "Tiện ích thông báo đơn giản trên thanh dock."
 
 #: docklets/Trash/TrashDockItem.vala:241
 msgid "No items in Trash"
@@ -704,7 +704,7 @@ msgstr ""
 #: lib/Items/ApplicationDockItem.vala:690 lib/Items/FileDockItem.vala:285
 #: lib/Items/FileDockItem.vala:405
 msgid "_Keep in Dock"
-msgstr "_Gắn vào thanh Dock"
+msgstr "_Gắn vào thanh dock"
 
 #: lib/Items/ApplicationDockItem.vala:698
 msgid "_Close All"
@@ -729,7 +729,7 @@ msgstr "_Mở thư mục"
 
 #: lib/Items/FileDockItem.vala:302
 msgid "View Options"
-msgstr "Tùy chọn Xem"
+msgstr "Tùy chọn xem"
 
 #: lib/Items/FileDockItem.vala:306
 msgid "_OK"

@@ -500,7 +500,7 @@ msgstr "_Zegar 24-godzinny"
 
 #: docklets/Clock/ClockDockItem.vala:417
 msgid "Show _Date"
-msgstr "Pokaż _Datę"
+msgstr "Pokaż _datę"
 
 #: docklets/Clock/ClockDocklet.vala:31
 msgid "Clock"
@@ -594,18 +594,18 @@ msgstr "Brak elementów w koszu"
 #, c-format
 msgid "%u item in Trash"
 msgid_plural "%u items in Trash"
-msgstr[0] "%u element w Koszu"
-msgstr[1] "%u elementy w Koszu"
+msgstr[0] "%u element w koszu"
+msgstr[1] "%u elementy w koszu"
 msgstr[2] "%u elementów w koszu"
 msgstr[3] "%u elementów w koszu"
 
 #: docklets/Trash/TrashDockItem.vala:458
 msgid "Empty all items from Trash?"
-msgstr "Opróżnić wszystkie elementy z Kosza?"
+msgstr "Opróżnić wszystkie elementy z kosza?"
 
 #: docklets/Trash/TrashDockItem.vala:462
 msgid "All items in the Trash will be permanently deleted."
-msgstr "Wszystkie elementy w Koszu zostaną trwale usunięte."
+msgstr "Wszystkie elementy w koszu zostaną trwale usunięte."
 
 #: docklets/Trash/TrashDockItem.vala:463 lib/Items/FileDockItem.vala:305
 msgid "_Cancel"
@@ -613,7 +613,7 @@ msgstr "_Anuluj"
 
 #: docklets/Trash/TrashDockItem.vala:464 docklets/Trash/TrashDockItem.vala:612
 msgid "Empty _Trash"
-msgstr "Opróżnij _Kosz"
+msgstr "Opróżnij _kosz"
 
 #: docklets/Trash/TrashDockItem.vala:567
 msgid "Drop to move to Trash"
@@ -621,7 +621,7 @@ msgstr "Upuść, aby przenieść do kosza"
 
 #: docklets/Trash/TrashDockItem.vala:608
 msgid "_Open Trash"
-msgstr "_Otwórz Kosz"
+msgstr "_Otwórz kosz"
 
 #: docklets/Trash/TrashDocklet.vala:29
 msgid "Trash"

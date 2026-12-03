@@ -56,15 +56,15 @@ msgstr "Dock cu tema Matte"
 
 #: data/plank.appdata.xml.in:146
 msgid "Appearance Preferences"
-msgstr "Preferințe de Aspect"
+msgstr "Preferințe de aspect"
 
 #: data/plank.appdata.xml.in:151
 msgid "Behavior Preferences"
-msgstr "Preferințe Comportament"
+msgstr "Preferințe comportament"
 
 #: data/plank.appdata.xml.in:156
 msgid "Docklets Preferences"
-msgstr "Preferințe Docklets"
+msgstr "Preferințe docklets"
 
 #: data/net.launchpad.plank.desktop.in:3
 msgid "Dock"
@@ -132,15 +132,15 @@ msgstr "Decalaj în procente din centrul ecranului"
 
 #: data/ui/preferences.ui:285
 msgid "Icon Alignment:"
-msgstr "Aliniere Pictogramă:"
+msgstr "Aliniere pictogramă:"
 
 #: data/ui/preferences.ui:315
 msgid "Icon Size:"
-msgstr "Dimensiune Pictogramă:"
+msgstr "Dimensiune pictogramă:"
 
 #: data/ui/preferences.ui:381
 msgid "Icon Zoom:"
-msgstr "Zoom Pictogramă:"
+msgstr "Zoom pictogramă:"
 
 #: data/ui/preferences.ui:395
 msgid "Gap Size:"
@@ -196,7 +196,7 @@ msgstr "Evitare fereastră activă"
 
 #: data/ui/preferences.ui:530
 msgid "Hide Dock"
-msgstr "Ascunde Dock-ul"
+msgstr "Ascunde dock-ul"
 
 #: data/ui/preferences.ui:546
 msgid "Hide Delay:"
@@ -220,11 +220,11 @@ msgstr "Afișare la insistență:"
 
 #: data/ui/preferences.ui:639
 msgid "Item Management"
-msgstr "Gestionare Elemente"
+msgstr "Gestionare elemente"
 
 #: data/ui/preferences.ui:658
 msgid "Show Unpinned:"
-msgstr "Arată Elemente Nefixate:"
+msgstr "Arată elemente nefixate:"
 
 #: data/ui/preferences.ui:685
 msgid "Restrict to Workspace:"
@@ -232,7 +232,7 @@ msgstr "Restricționează la spațiul de lucru:"
 
 #: data/ui/preferences.ui:713
 msgid "Tooltips Enabled:"
-msgstr "Sugestii Activate:"
+msgstr "Sugestii activate:"
 
 #: data/ui/preferences.ui:740
 msgid "Window Previews:"
@@ -256,15 +256,15 @@ msgstr "Lățimea maximă a previzualizării unei ferestre în pixeli"
 
 #: data/ui/preferences.ui:830
 msgid "Lock Icons:"
-msgstr "Blocare Pictograme:"
+msgstr "Blocare pictograme:"
 
 #: data/ui/preferences.ui:857
 msgid "Anchor Docklets:"
-msgstr "Ancorează Dockleturi:"
+msgstr "Ancorează dockleturi:"
 
 #: data/ui/preferences.ui:884
 msgid "Anchor Files:"
-msgstr "Ancorează Fișiere:"
+msgstr "Ancorează fișiere:"
 
 #: data/ui/preferences.ui:911
 msgid "Bring to Workspace:"
@@ -302,7 +302,7 @@ msgstr "Editare meniu"
 #: docklets/Applications/ApplicationsDockItem.vala:360
 #: docklets/Separator/SeparatorDockItem.vala:351
 msgid "Choose Custom Icon"
-msgstr "Alege Pictogramă Personalizată"
+msgstr "Alege pictogramă personalizată"
 
 #. If custom icon is set, add option to reset to default
 #: docklets/Applications/ApplicationsDockItem.vala:368
@@ -312,12 +312,12 @@ msgstr "Resetare la pictograma implicită"
 
 #: docklets/Applications/ApplicationsDockItem.vala:378
 msgid "Large Icons"
-msgstr "Pictograme Mari"
+msgstr "Pictograme mari"
 
 #: docklets/Applications/ApplicationsDockItem.vala:391
 #: docklets/Separator/SeparatorDockItem.vala:284
 msgid "Select Custom Icon"
-msgstr "Selectează Pictogramă Personalizată"
+msgstr "Selectează pictogramă personalizată"
 
 #: docklets/Applications/ApplicationsDockItem.vala:394
 #: docklets/Separator/SeparatorDockItem.vala:287
@@ -375,11 +375,11 @@ msgstr "Clipboard-ul este momentan gol."
 
 #: docklets/Clippy/ClippyDockItem.vala:93
 msgid "Track Mouse Selections"
-msgstr "Urmărește Selecțiile Mouse-ului"
+msgstr "Urmărește selecțiile mouse-ului"
 
 #: docklets/Clippy/ClippyDockItem.vala:94
 msgid "Track Images"
-msgstr "Urmărește Imagini"
+msgstr "Urmărește imagini"
 
 #: docklets/Clippy/ClippyDockItem.vala:95
 msgid "Enable Clipboard Tracking"
@@ -489,7 +489,7 @@ msgstr "%b %d"
 
 #: docklets/Clock/ClockDockItem.vala:407
 msgid "Di_gital Clock"
-msgstr "Ce_as Digital"
+msgstr "Ce_as digital"
 
 #: docklets/Clock/ClockDockItem.vala:412
 msgid "24-Hour _Clock"
@@ -497,7 +497,7 @@ msgstr "_Ceas de 24 de ore"
 
 #: docklets/Clock/ClockDockItem.vala:417
 msgid "Show _Date"
-msgstr "Afișează _Data"
+msgstr "Afișează _data"
 
 #: docklets/Clock/ClockDocklet.vala:31
 msgid "Clock"
@@ -518,7 +518,7 @@ msgstr "Procesor: %.1f%% | Memorie: %.1f%%"
 
 #: docklets/CPUMonitor/CPUMonitorDocklet.vala:29
 msgid "CPU Monitor"
-msgstr "Monitor Procesor"
+msgstr "Monitor procesor"
 
 #: docklets/CPUMonitor/CPUMonitorDocklet.vala:32
 msgid "Keep an eye on that CPU. And when it gets out of line..."
@@ -534,7 +534,7 @@ msgstr "Desktop"
 
 #: docklets/Desktop/DesktopDocklet.vala:35
 msgid "Show your Desktop."
-msgstr "Afișează Desktopul."
+msgstr "Afișează desktopul."
 
 #: docklets/Notifications/NotificationsDockItem.vala:313
 #: docklets/Notifications/NotificationsDocklet.vala:28
@@ -563,11 +563,11 @@ msgstr[2] "acum %d de ore"
 
 #: docklets/Notifications/NotificationsDockItem.vala:1136
 msgid "Enable _Expiry"
-msgstr "Activare _Expirare"
+msgstr "Activare _expirare"
 
 #: docklets/Notifications/NotificationsDockItem.vala:1144
 msgid "Show _Count"
-msgstr "Arată _Numărul"
+msgstr "Arată _numărul"
 
 #: docklets/Notifications/NotificationsDockItem.vala:1152
 msgid "Show _Transient"
@@ -729,7 +729,7 @@ msgstr "Deschide în navigat_orul de fișiere"
 
 #: lib/Items/FileDockItem.vala:302
 msgid "View Options"
-msgstr "Opțiuni Vizualizare"
+msgstr "Opțiuni vizualizare"
 
 #: lib/Items/FileDockItem.vala:306
 msgid "_OK"
@@ -773,7 +773,7 @@ msgstr "Dale"
 
 #: lib/Items/FileDockItem.vala:341
 msgid "Large Icons:"
-msgstr "Pictograme Mari:"
+msgstr "Pictograme mari:"
 
 #: lib/Items/FileDockItem.vala:348
 msgid "Show Hidden Files:"

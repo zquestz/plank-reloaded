@@ -55,15 +55,15 @@ msgstr "Doca com tema Matte"
 
 #: data/plank.appdata.xml.in:146
 msgid "Appearance Preferences"
-msgstr "Preferências de Aparência"
+msgstr "Preferências de aparência"
 
 #: data/plank.appdata.xml.in:151
 msgid "Behavior Preferences"
-msgstr "Preferências de Comportamento"
+msgstr "Preferências de comportamento"
 
 #: data/plank.appdata.xml.in:156
 msgid "Docklets Preferences"
-msgstr "Preferências de Docklets"
+msgstr "Preferências de docklets"
 
 #: data/net.launchpad.plank.desktop.in:3
 msgid "Dock"
@@ -379,15 +379,15 @@ msgstr "Rastrear seleções do rato"
 
 #: docklets/Clippy/ClippyDockItem.vala:94
 msgid "Track Images"
-msgstr "Rastrear Imagens"
+msgstr "Rastrear imagens"
 
 #: docklets/Clippy/ClippyDockItem.vala:95
 msgid "Enable Clipboard Tracking"
-msgstr "Ativar Rastreamento da Área de Transferência"
+msgstr "Ativar rastreamento da área de transferência"
 
 #: docklets/Clippy/ClippyDockItem.vala:96
 msgid "Maximum Entries"
-msgstr "Entradas Máximas"
+msgstr "Entradas máximas"
 
 #: docklets/Clippy/ClippyDockItem.vala:587
 #: docklets/Clippy/ClippyClipboardItem.vala:288
@@ -560,11 +560,11 @@ msgstr[1] "%d horas atrás"
 
 #: docklets/Notifications/NotificationsDockItem.vala:1136
 msgid "Enable _Expiry"
-msgstr "Ativar _Expiração"
+msgstr "Ativar _expiração"
 
 #: docklets/Notifications/NotificationsDockItem.vala:1144
 msgid "Show _Count"
-msgstr "Mostrar _Contagem"
+msgstr "Mostrar _contagem"
 
 #: docklets/Notifications/NotificationsDockItem.vala:1152
 msgid "Show _Transient"
@@ -572,7 +572,7 @@ msgstr "Mostrar notificações _transitórias"
 
 #: docklets/Notifications/NotificationsDockItem.vala:1168
 msgid "Clear Notifications"
-msgstr "Limpar Notificações"
+msgstr "Limpar notificações"
 
 #: docklets/Notifications/NotificationsDocklet.vala:29
 msgid "Simple notifications docklet."
@@ -580,14 +580,14 @@ msgstr "Docklet de notificações simples."
 
 #: docklets/Trash/TrashDockItem.vala:241
 msgid "No items in Trash"
-msgstr "Nenhum item no Lixo"
+msgstr "Nenhum item no lixo"
 
 #: docklets/Trash/TrashDockItem.vala:242
 #, c-format
 msgid "%u item in Trash"
 msgid_plural "%u items in Trash"
-msgstr[0] "%u item no Lixo"
-msgstr[1] "%u itens no Lixo"
+msgstr[0] "%u item no lixo"
+msgstr[1] "%u itens no lixo"
 
 #: docklets/Trash/TrashDockItem.vala:458
 msgid "Empty all items from Trash?"
@@ -607,7 +607,7 @@ msgstr "_Esvaziar o lixo"
 
 #: docklets/Trash/TrashDockItem.vala:567
 msgid "Drop to move to Trash"
-msgstr "Largar para mover para o Lixo"
+msgstr "Largar para mover para o lixo"
 
 #: docklets/Trash/TrashDockItem.vala:608
 msgid "_Open Trash"
@@ -726,7 +726,7 @@ msgstr "Largue para abrir com %s"
 
 #: lib/Items/FileDockItem.vala:274
 msgid "_View Options"
-msgstr "_Opções de Visualização"
+msgstr "_Opções de visualização"
 
 #: lib/Items/FileDockItem.vala:291 lib/Items/FileDockItem.vala:568
 msgid "_Open in File Browser"
@@ -734,7 +734,7 @@ msgstr "_Abrir no gestor de ficheiros"
 
 #: lib/Items/FileDockItem.vala:302
 msgid "View Options"
-msgstr "Opções de Visualização"
+msgstr "Opções de visualização"
 
 #: lib/Items/FileDockItem.vala:306
 msgid "_OK"
@@ -742,7 +742,7 @@ msgstr "_OK"
 
 #: lib/Items/FileDockItem.vala:320
 msgid "Sort By:"
-msgstr "Ordenar Por:"
+msgstr "Ordenar por:"
 
 #: lib/Items/FileDockItem.vala:324
 msgid "Name"
@@ -758,7 +758,7 @@ msgstr "Tamanho"
 
 #: lib/Items/FileDockItem.vala:327
 msgid "Date Created"
-msgstr "Data de Criação"
+msgstr "Data de criação"
 
 #: lib/Items/FileDockItem.vala:328
 msgid "Date Modified"
@@ -794,7 +794,7 @@ msgstr "Abrir pasta _respetiva"
 
 #: lib/Items/FileDockItem.vala:550 lib/Items/FileDockItem.vala:552
 msgid "Empty Directory"
-msgstr "Diretório Vazio"
+msgstr "Diretório vazio"
 
 #: lib/Items/PlaceholderDockItem.vala:37
 msgid "Drop applications or files here"

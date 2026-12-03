@@ -396,7 +396,7 @@ msgstr "Imej"
 
 #: docklets/Clippy/ClippyDockItem.vala:1267
 msgid "Preview Size"
-msgstr "Saiz pratonton"
+msgstr "Saiz Pratonton"
 
 #: docklets/Clippy/ClippyDockItem.vala:1268
 msgid "Small"
@@ -412,27 +412,27 @@ msgstr "Besar"
 
 #: docklets/Clippy/ClippyDockItem.vala:1271
 msgid "Hotkey Window Position"
-msgstr "Kedudukan tetingkap apabila dibuka dengan pintasan"
+msgstr "Kedudukan Tetingkap apabila Dibuka dengan Pintasan"
 
 #: docklets/Clippy/ClippyDockItem.vala:1272
 msgid "Center on Active Window"
-msgstr "Di tengah tetingkap aktif"
+msgstr "Di Tengah Tetingkap Aktif"
 
 #: docklets/Clippy/ClippyDockItem.vala:1272
 msgid "Next to Mouse Pointer"
-msgstr "Di sebelah penuding tetikus"
+msgstr "Di Sebelah Penuding Tetikus"
 
 #: docklets/Clippy/ClippyDockItem.vala:1272
 msgid "Center on Screen"
-msgstr "Di tengah skrin"
+msgstr "Di Tengah Skrin"
 
 #: docklets/Clippy/ClippyDockItem.vala:1277
 msgid "Paste Automatically"
-msgstr "Tampal secara automatik"
+msgstr "Tampal secara Automatik"
 
 #: docklets/Clippy/ClippyDockItem.vala:1284
 msgid "Save History to Disk"
-msgstr "Simpan sejarah ke cakera"
+msgstr "Simpan Sejarah ke Cakera"
 
 #: docklets/Clippy/ClippyDocklet.vala:29
 msgid "Clippy"
@@ -444,11 +444,11 @@ msgstr "Simpan entri papan keratan terkini."
 
 #: docklets/Clippy/ClippyPopup.vala:127 docklets/Clippy/ClippyPopup.vala:173
 msgid "Clipboard"
-msgstr "Papan keratan"
+msgstr "Papan Keratan"
 
 #: docklets/Clippy/ClippyPopup.vala:178
 msgid "Clear All"
-msgstr "Kosongkan semua"
+msgstr "Kosongkan Semua"
 
 #: docklets/Clippy/ClippyPopup.vala:214
 msgid "Paste: Enter or 1-9 · Remove: Delete · Close: Esc"

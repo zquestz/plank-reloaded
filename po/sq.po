@@ -63,7 +63,7 @@ msgstr "Preferencat e sjelljes"
 
 #: data/plank.appdata.xml.in:156
 msgid "Docklets Preferences"
-msgstr "Preferencat e Docklet-eve"
+msgstr "Preferencat e docklet-eve"
 
 #: data/net.launchpad.plank.desktop.in:3
 msgid "Dock"
@@ -259,7 +259,7 @@ msgstr "Blloko ikonat:"
 
 #: data/ui/preferences.ui:857
 msgid "Anchor Docklets:"
-msgstr "Ankoroje Docklet-et:"
+msgstr "Ankoroje docklet-et:"
 
 #: data/ui/preferences.ui:884
 msgid "Anchor Files:"

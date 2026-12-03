@@ -65,7 +65,7 @@ msgstr "Preferencias de comportamiento"
 
 #: data/plank.appdata.xml.in:156
 msgid "Docklets Preferences"
-msgstr "Preferencias de Docklets"
+msgstr "Preferencias de docklets"
 
 #: data/net.launchpad.plank.desktop.in:3
 msgid "Dock"
@@ -299,7 +299,7 @@ msgstr "Aplicaciones"
 
 #: docklets/Applications/ApplicationsDockItem.vala:341
 msgid "Edit Menu"
-msgstr "Editar Menú"
+msgstr "Editar menú"
 
 #: docklets/Applications/ApplicationsDockItem.vala:360
 #: docklets/Separator/SeparatorDockItem.vala:351
@@ -310,7 +310,7 @@ msgstr "Elegir icono personalizado"
 #: docklets/Applications/ApplicationsDockItem.vala:368
 #: docklets/Separator/SeparatorDockItem.vala:358
 msgid "Reset to Default Icon"
-msgstr "Restablecer al Icono Predeterminado"
+msgstr "Restablecer al icono predeterminado"
 
 #: docklets/Applications/ApplicationsDockItem.vala:378
 msgid "Large Icons"
@@ -334,7 +334,7 @@ msgstr "Seleccionar"
 #: docklets/Applications/ApplicationsDockItem.vala:413
 #: docklets/Separator/SeparatorDockItem.vala:306
 msgid "Image Files"
-msgstr "Archivos de Imagen"
+msgstr "Archivos de imagen"
 
 #: docklets/Applications/ApplicationsDockItem.vala:532
 #: docklets/Applications/ApplicationsDockItem.vala:586
@@ -377,7 +377,7 @@ msgstr "El portapapeles está vacío."
 
 #: docklets/Clippy/ClippyDockItem.vala:93
 msgid "Track Mouse Selections"
-msgstr "Rastrear Selecciones del Ratón"
+msgstr "Rastrear selecciones del ratón"
 
 #: docklets/Clippy/ClippyDockItem.vala:94
 msgid "Track Images"
@@ -389,7 +389,7 @@ msgstr "Habilitar seguimiento del portapapeles"
 
 #: docklets/Clippy/ClippyDockItem.vala:96
 msgid "Maximum Entries"
-msgstr "Entradas Máximas"
+msgstr "Entradas máximas"
 
 #: docklets/Clippy/ClippyDockItem.vala:587
 #: docklets/Clippy/ClippyClipboardItem.vala:288
@@ -490,7 +490,7 @@ msgstr "%b %d"
 
 #: docklets/Clock/ClockDockItem.vala:407
 msgid "Di_gital Clock"
-msgstr "Reloj Di_gital"
+msgstr "Reloj di_gital"
 
 #: docklets/Clock/ClockDockItem.vala:412
 msgid "24-Hour _Clock"
@@ -498,7 +498,7 @@ msgstr "Reloj _de 24 horas"
 
 #: docklets/Clock/ClockDockItem.vala:417
 msgid "Show _Date"
-msgstr "Mostrar _Fecha"
+msgstr "Mostrar _fecha"
 
 #: docklets/Clock/ClockDocklet.vala:31
 msgid "Clock"
@@ -566,7 +566,7 @@ msgstr "Habilitar _expiración"
 
 #: docklets/Notifications/NotificationsDockItem.vala:1144
 msgid "Show _Count"
-msgstr "Mostrar _Contador"
+msgstr "Mostrar _contador"
 
 #: docklets/Notifications/NotificationsDockItem.vala:1152
 msgid "Show _Transient"
@@ -605,7 +605,7 @@ msgstr "_Cancelar"
 
 #: docklets/Trash/TrashDockItem.vala:464 docklets/Trash/TrashDockItem.vala:612
 msgid "Empty _Trash"
-msgstr "Vaciar _Papelera"
+msgstr "Vaciar _papelera"
 
 #: docklets/Trash/TrashDockItem.vala:567
 msgid "Drop to move to Trash"
@@ -613,7 +613,7 @@ msgstr "Soltar para mover a la papelera"
 
 #: docklets/Trash/TrashDockItem.vala:608
 msgid "_Open Trash"
-msgstr "_Abrir Papelera"
+msgstr "_Abrir papelera"
 
 #: docklets/Trash/TrashDocklet.vala:29
 msgid "Trash"
@@ -771,7 +771,7 @@ msgstr "Tamaño"
 
 #: lib/Items/FileDockItem.vala:327
 msgid "Date Created"
-msgstr "Fecha de Creación"
+msgstr "Fecha de creación"
 
 #: lib/Items/FileDockItem.vala:328
 msgid "Date Modified"
@@ -807,7 +807,7 @@ msgstr "Abrir la _carpeta contenedora"
 
 #: lib/Items/FileDockItem.vala:550 lib/Items/FileDockItem.vala:552
 msgid "Empty Directory"
-msgstr "Directorio Vacío"
+msgstr "Directorio vacío"
 
 #: lib/Items/PlaceholderDockItem.vala:37
 msgid "Drop applications or files here"

@@ -123,7 +123,7 @@ msgstr "Talemmast"
 
 #: data/ui/preferences.ui:239
 msgid "On Primary Display:"
-msgstr "Deg Uskan Amenzu:"
+msgstr "Deg uskan amenzu:"
 
 #: data/ui/preferences.ui:265
 msgid "Offset in percent from the center of the screen-edge"
@@ -175,7 +175,7 @@ msgstr "Arwes"
 
 #: data/ui/preferences.ui:500
 msgid "Intellihide"
-msgstr "Tuffra Tamegzut"
+msgstr "Tuffra tamegzut"
 
 #: data/ui/preferences.ui:501
 msgid "Autohide"
@@ -215,11 +215,11 @@ msgstr "Aεeḍḍel s ms send n wesskan n udukkar"
 
 #: data/ui/preferences.ui:612
 msgid "Pressure Reveal:"
-msgstr "Aseḍheṛ n Tussda:"
+msgstr "Aseḍheṛ n tussda:"
 
 #: data/ui/preferences.ui:639
 msgid "Item Management"
-msgstr "Assefrek n Umagrad"
+msgstr "Assefrek n umagrad"
 
 #: data/ui/preferences.ui:658
 msgid "Show Unpinned:"
@@ -227,7 +227,7 @@ msgstr "Sken wer nseṭṭen ara:"
 
 #: data/ui/preferences.ui:685
 msgid "Restrict to Workspace:"
-msgstr "Qeyyed ar Tallunt n Leqdic:"
+msgstr "Qeyyed ar tallunt n leqdic:"
 
 #: data/ui/preferences.ui:713
 msgid "Tooltips Enabled:"
@@ -255,7 +255,7 @@ msgstr "Tehri tameqqrant n tiskanin n yisfuyla s yipiksilen"
 
 #: data/ui/preferences.ui:830
 msgid "Lock Icons:"
-msgstr "Sewḥel Tignit:"
+msgstr "Sewḥel tignit:"
 
 #: data/ui/preferences.ui:857
 msgid "Anchor Docklets:"
@@ -719,7 +719,7 @@ msgstr "_Sken tixtiranin"
 
 #: lib/Items/FileDockItem.vala:291 lib/Items/FileDockItem.vala:568
 msgid "_Open in File Browser"
-msgstr "_Ldi deg Iminig n Ufaylu"
+msgstr "_Ldi deg iminig n ufaylu"
 
 #: lib/Items/FileDockItem.vala:302
 msgid "View Options"
@@ -779,7 +779,7 @@ msgstr "_Ldi"
 
 #: lib/Items/FileDockItem.vala:415
 msgid "Open Containing _Folder"
-msgstr "Ldi Akaram _Agbur"
+msgstr "Ldi akaram _agbur"
 
 #: lib/Items/FileDockItem.vala:550 lib/Items/FileDockItem.vala:552
 msgid "Empty Directory"
@@ -795,7 +795,7 @@ msgstr "Awi-d _tallalt deg umnaḍ"
 
 #: lib/Items/PlankDockItem.vala:70
 msgid "_Translate This Application..."
-msgstr "_Suqel Asnas-agi"
+msgstr "_Suqel asnas-agi"
 
 #: lib/Items/PlankDockItem.vala:76
 msgid "_Preferences"

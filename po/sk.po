@@ -195,7 +195,7 @@ msgstr "Vyhnúť sa aktívnemu oknu"
 
 #: data/ui/preferences.ui:530
 msgid "Hide Dock"
-msgstr "Skryť Dok"
+msgstr "Skryť dok"
 
 #: data/ui/preferences.ui:546
 msgid "Hide Delay:"

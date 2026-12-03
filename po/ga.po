@@ -96,7 +96,7 @@ msgstr "Bun"
 
 #: data/ui/preferences.ui:163
 msgid "On Active Display:"
-msgstr "Ar an Taispeáint Ghníomhach:"
+msgstr "Ar an taispeáint ghníomhach:"
 
 #: data/ui/preferences.ui:190
 msgid "Polling interval in seconds for active display detection"
@@ -125,7 +125,7 @@ msgstr "Lár"
 
 #: data/ui/preferences.ui:239
 msgid "On Primary Display:"
-msgstr "Ar an bPríomhthaispeáint:"
+msgstr "Ar an bpríomhthaispeáint:"
 
 #: data/ui/preferences.ui:265
 msgid "Offset in percent from the center of the screen-edge"
@@ -133,19 +133,19 @@ msgstr "Seach-chur ó lár imeall an scáileáin mar chéatadán"
 
 #: data/ui/preferences.ui:285
 msgid "Icon Alignment:"
-msgstr "Ailíniú Deilbhín:"
+msgstr "Ailíniú deilbhín:"
 
 #: data/ui/preferences.ui:315
 msgid "Icon Size:"
-msgstr "Méid na nDeilbhíní:"
+msgstr "Méid na ndeilbhíní:"
 
 #: data/ui/preferences.ui:381
 msgid "Icon Zoom:"
-msgstr "Zúmáil na nDeilbhíní:"
+msgstr "Zúmáil na ndeilbhíní:"
 
 #: data/ui/preferences.ui:395
 msgid "Gap Size:"
-msgstr "Méid Bearna:"
+msgstr "Méid bearna:"
 
 #: data/ui/preferences.ui:436
 msgid "Screen Area:"
@@ -185,23 +185,23 @@ msgstr "Uathfholú"
 
 #: data/ui/preferences.ui:502
 msgid "Dodge maximized window"
-msgstr "Seachain Fuinneoga Uasmhéadaithe"
+msgstr "Seachain fuinneoga uasmhéadaithe"
 
 #: data/ui/preferences.ui:503
 msgid "Window Dodge"
-msgstr "Seachain Fuinneoga"
+msgstr "Seachain fuinneoga"
 
 #: data/ui/preferences.ui:504
 msgid "Dodge active window"
-msgstr "Seachain Fuinneog Ghníomhach"
+msgstr "Seachain fuinneog ghníomhach"
 
 #: data/ui/preferences.ui:530
 msgid "Hide Dock"
-msgstr "Folú an Duga"
+msgstr "Folú an duga"
 
 #: data/ui/preferences.ui:546
 msgid "Hide Delay:"
-msgstr "Moill Folaithe:"
+msgstr "Moill folaithe:"
 
 #: data/ui/preferences.ui:560
 msgid "Delay in ms before hiding the dock"
@@ -209,7 +209,7 @@ msgstr "Moill i milleasoicindí roimh fholú an duga"
 
 #: data/ui/preferences.ui:579
 msgid "Unhide Delay:"
-msgstr "Moill Nochta:"
+msgstr "Moill nochta:"
 
 #: data/ui/preferences.ui:593
 msgid "Delay in ms before showing the dock"
@@ -217,31 +217,31 @@ msgstr "Moill i milleasoicindí roimh nochtadh an duga"
 
 #: data/ui/preferences.ui:612
 msgid "Pressure Reveal:"
-msgstr "Nocht le Brú:"
+msgstr "Nocht le brú:"
 
 #: data/ui/preferences.ui:639
 msgid "Item Management"
-msgstr "Bainistiú Míreanna"
+msgstr "Bainistiú míreanna"
 
 #: data/ui/preferences.ui:658
 msgid "Show Unpinned:"
-msgstr "Taispeáin Míreanna Neamhghreamaithe:"
+msgstr "Taispeáin míreanna neamhghreamaithe:"
 
 #: data/ui/preferences.ui:685
 msgid "Restrict to Workspace:"
-msgstr "Srianta don Spás Oibre:"
+msgstr "Srianta don spás oibre:"
 
 #: data/ui/preferences.ui:713
 msgid "Tooltips Enabled:"
-msgstr "Leideanna Uirlisí Cumasaithe:"
+msgstr "Leideanna uirlisí cumasaithe:"
 
 #: data/ui/preferences.ui:740
 msgid "Window Previews:"
-msgstr "Réamhamhairc Fuinneog:"
+msgstr "Réamhamhairc fuinneog:"
 
 #: data/ui/preferences.ui:767
 msgid "Preview Delay:"
-msgstr "Moill Réamhamhairc:"
+msgstr "Moill réamhamhairc:"
 
 #: data/ui/preferences.ui:781
 msgid "Delay in ms before showing window previews"
@@ -249,7 +249,7 @@ msgstr "Moill i milleasoicindí roimh réamhamhairc fuinneog a thaispeáint"
 
 #: data/ui/preferences.ui:800
 msgid "Preview Size:"
-msgstr "Méid Réamhamhairc:"
+msgstr "Méid réamhamhairc:"
 
 #: data/ui/preferences.ui:814
 msgid "Largest width of a window preview in pixels"
@@ -257,19 +257,19 @@ msgstr "Leithead is mó réamhamhairc fuinneoige i bpicteilíní"
 
 #: data/ui/preferences.ui:830
 msgid "Lock Icons:"
-msgstr "Glasáil Deilbhíní:"
+msgstr "Glasáil deilbhíní:"
 
 #: data/ui/preferences.ui:857
 msgid "Anchor Docklets:"
-msgstr "Ancaire Dugáin:"
+msgstr "Ancaire dugáin:"
 
 #: data/ui/preferences.ui:884
 msgid "Anchor Files:"
-msgstr "Ancaire Comhaid:"
+msgstr "Ancaire comhaid:"
 
 #: data/ui/preferences.ui:911
 msgid "Bring to Workspace:"
-msgstr "Tabhair chuig Spás Oibre:"
+msgstr "Tabhair chuig spás oibre:"
 
 #: data/ui/preferences.ui:928
 msgid ""
@@ -298,27 +298,27 @@ msgstr "Feidhmchláir"
 
 #: docklets/Applications/ApplicationsDockItem.vala:341
 msgid "Edit Menu"
-msgstr "Cuir Roghchlár in Eagar"
+msgstr "Cuir roghchlár in eagar"
 
 #: docklets/Applications/ApplicationsDockItem.vala:360
 #: docklets/Separator/SeparatorDockItem.vala:351
 msgid "Choose Custom Icon"
-msgstr "Roghnaigh Deilbhín Saincheaptha"
+msgstr "Roghnaigh deilbhín saincheaptha"
 
 #. If custom icon is set, add option to reset to default
 #: docklets/Applications/ApplicationsDockItem.vala:368
 #: docklets/Separator/SeparatorDockItem.vala:358
 msgid "Reset to Default Icon"
-msgstr "Athshocraigh go Deilbhín Réamhshocraithe"
+msgstr "Athshocraigh go deilbhín réamhshocraithe"
 
 #: docklets/Applications/ApplicationsDockItem.vala:378
 msgid "Large Icons"
-msgstr "Deilbhíní Móra"
+msgstr "Deilbhíní móra"
 
 #: docklets/Applications/ApplicationsDockItem.vala:391
 #: docklets/Separator/SeparatorDockItem.vala:284
 msgid "Select Custom Icon"
-msgstr "Roghnaigh Deilbhín Saincheaptha"
+msgstr "Roghnaigh deilbhín saincheaptha"
 
 #: docklets/Applications/ApplicationsDockItem.vala:394
 #: docklets/Separator/SeparatorDockItem.vala:287
@@ -333,7 +333,7 @@ msgstr "Roghnaigh"
 #: docklets/Applications/ApplicationsDockItem.vala:413
 #: docklets/Separator/SeparatorDockItem.vala:306
 msgid "Image Files"
-msgstr "Comhaid Íomhá"
+msgstr "Comhaid íomhá"
 
 #: docklets/Applications/ApplicationsDockItem.vala:532
 #: docklets/Applications/ApplicationsDockItem.vala:586
@@ -376,19 +376,19 @@ msgstr "Tá an ghearrthaisce folamh faoi láthair."
 
 #: docklets/Clippy/ClippyDockItem.vala:93
 msgid "Track Mouse Selections"
-msgstr "Rianaigh Roghanna Luiche"
+msgstr "Rianaigh roghanna luiche"
 
 #: docklets/Clippy/ClippyDockItem.vala:94
 msgid "Track Images"
-msgstr "Rianaigh Íomhánna"
+msgstr "Rianaigh íomhánna"
 
 #: docklets/Clippy/ClippyDockItem.vala:95
 msgid "Enable Clipboard Tracking"
-msgstr "Cumasaigh Rianú Gearrthaisce"
+msgstr "Cumasaigh rianú gearrthaisce"
 
 #: docklets/Clippy/ClippyDockItem.vala:96
 msgid "Maximum Entries"
-msgstr "Iontrálacha Uasta"
+msgstr "Iontrálacha uasta"
 
 #: docklets/Clippy/ClippyDockItem.vala:587
 #: docklets/Clippy/ClippyClipboardItem.vala:288
@@ -492,15 +492,15 @@ msgstr "%b %d"
 
 #: docklets/Clock/ClockDockItem.vala:407
 msgid "Di_gital Clock"
-msgstr "Clog Di_gitiúil"
+msgstr "Clog di_gitiúil"
 
 #: docklets/Clock/ClockDockItem.vala:412
 msgid "24-Hour _Clock"
-msgstr "_Clog 24-Uair"
+msgstr "_Clog 24-uair"
 
 #: docklets/Clock/ClockDockItem.vala:417
 msgid "Show _Date"
-msgstr "Taispeáin _Dáta"
+msgstr "Taispeáin _dáta"
 
 #: docklets/Clock/ClockDocklet.vala:31
 msgid "Clock"
@@ -570,19 +570,19 @@ msgstr[4] "%d uair ó shin"
 
 #: docklets/Notifications/NotificationsDockItem.vala:1136
 msgid "Enable _Expiry"
-msgstr "Cumasaigh _Éag"
+msgstr "Cumasaigh _éag"
 
 #: docklets/Notifications/NotificationsDockItem.vala:1144
 msgid "Show _Count"
-msgstr "Taispeáin _Líon"
+msgstr "Taispeáin _líon"
 
 #: docklets/Notifications/NotificationsDockItem.vala:1152
 msgid "Show _Transient"
-msgstr "Taispeáin _Sealadach"
+msgstr "Taispeáin _sealadach"
 
 #: docklets/Notifications/NotificationsDockItem.vala:1168
 msgid "Clear Notifications"
-msgstr "Glan Fógraí"
+msgstr "Glan fógraí"
 
 #: docklets/Notifications/NotificationsDocklet.vala:29
 msgid "Simple notifications docklet."
@@ -653,7 +653,7 @@ msgstr "_Spás"
 #: docklets/Separator/SeparatorDockItem.vala:405
 #: docklets/Workspaces/WorkspacesDockItem.vala:656
 msgid "_Invert Color"
-msgstr "_Inbhéartaigh Dath"
+msgstr "_Inbhéartaigh dath"
 
 #: docklets/Separator/SeparatorDocklet.vala:28
 msgid "Separator"
@@ -671,23 +671,23 @@ msgstr "Níl ann ach deighilteoir."
 #: docklets/Workspaces/WorkspacesDockItem.vala:59
 #: docklets/Workspaces/WorkspacesDocklet.vala:47
 msgid "Workspaces"
-msgstr "Spásanna Oibre"
+msgstr "Spásanna oibre"
 
 #: docklets/Workspaces/WorkspacesDockItem.vala:225
 #: docklets/Workspaces/WorkspacesDockItem.vala:251
 #: docklets/Workspaces/WorkspacesDockItem.vala:263
 #, c-format
 msgid "Workspace %d of %d"
-msgstr "Spás Oibre %d as %d"
+msgstr "Spás oibre %d as %d"
 
 #: docklets/Workspaces/WorkspacesDockItem.vala:634
 #, c-format
 msgid "Workspace %d"
-msgstr "Spás Oibre %d"
+msgstr "Spás oibre %d"
 
 #: docklets/Workspaces/WorkspacesDockItem.vala:663
 msgid "_Live Previews"
-msgstr "Réamhamhairc _Bheo"
+msgstr "Réamhamhairc _bheo"
 
 #. *
 #. * Returns the description of this docklet.
@@ -713,11 +713,11 @@ msgstr ""
 #: lib/Items/ApplicationDockItem.vala:690 lib/Items/FileDockItem.vala:285
 #: lib/Items/FileDockItem.vala:405
 msgid "_Keep in Dock"
-msgstr "_Coinnigh sa Duga"
+msgstr "_Coinnigh sa duga"
 
 #: lib/Items/ApplicationDockItem.vala:698
 msgid "_Close All"
-msgstr "_Dún Gach Rud"
+msgstr "_Dún gach rud"
 
 #: lib/Items/ApplicationDockItem.vala:698
 msgid "_Close"
@@ -730,23 +730,23 @@ msgstr "Scaoil chun é a oscailt le %s"
 
 #: lib/Items/FileDockItem.vala:274
 msgid "_View Options"
-msgstr "_Roghanna Amhairc"
+msgstr "_Roghanna amhairc"
 
 #: lib/Items/FileDockItem.vala:291 lib/Items/FileDockItem.vala:568
 msgid "_Open in File Browser"
-msgstr "_Oscail i mBrabhsálaí Comhad"
+msgstr "_Oscail i mbrabhsálaí comhad"
 
 #: lib/Items/FileDockItem.vala:302
 msgid "View Options"
-msgstr "Roghanna Amhairc"
+msgstr "Roghanna amhairc"
 
 #: lib/Items/FileDockItem.vala:306
 msgid "_OK"
-msgstr "_Ceart go Leor"
+msgstr "_Ceart go leor"
 
 #: lib/Items/FileDockItem.vala:320
 msgid "Sort By:"
-msgstr "Sórtáil De Réir:"
+msgstr "Sórtáil de réir:"
 
 #: lib/Items/FileDockItem.vala:324
 msgid "Name"
@@ -762,11 +762,11 @@ msgstr "Méid"
 
 #: lib/Items/FileDockItem.vala:327
 msgid "Date Created"
-msgstr "Dáta Cruthaithe"
+msgstr "Dáta cruthaithe"
 
 #: lib/Items/FileDockItem.vala:328
 msgid "Date Modified"
-msgstr "Dáta Modhnaithe"
+msgstr "Dáta modhnaithe"
 
 #: lib/Items/FileDockItem.vala:332
 msgid "Style:"
@@ -782,11 +782,11 @@ msgstr "Tíl"
 
 #: lib/Items/FileDockItem.vala:341
 msgid "Large Icons:"
-msgstr "Deilbhíní Móra:"
+msgstr "Deilbhíní móra:"
 
 #: lib/Items/FileDockItem.vala:348
 msgid "Show Hidden Files:"
-msgstr "Taispeáin Comhaid Fholaithe:"
+msgstr "Taispeáin comhaid fholaithe:"
 
 #: lib/Items/FileDockItem.vala:411
 msgid "_Open"
@@ -794,11 +794,11 @@ msgstr "_Oscail"
 
 #: lib/Items/FileDockItem.vala:415
 msgid "Open Containing _Folder"
-msgstr "Oscail an _Fillteán ina bhfuil sé"
+msgstr "Oscail an _fillteán ina bhfuil sé"
 
 #: lib/Items/FileDockItem.vala:550 lib/Items/FileDockItem.vala:552
 msgid "Empty Directory"
-msgstr "Eolaire Folamh"
+msgstr "Eolaire folamh"
 
 #: lib/Items/PlaceholderDockItem.vala:37
 msgid "Drop applications or files here"
@@ -806,11 +806,11 @@ msgstr "Scaoil ríomhchláir nó comhaid anseo"
 
 #: lib/Items/PlankDockItem.vala:66
 msgid "Get _Help Online..."
-msgstr "Faigh _Cabhair Ar Líne..."
+msgstr "Faigh _cabhair ar líne..."
 
 #: lib/Items/PlankDockItem.vala:70
 msgid "_Translate This Application..."
-msgstr "Déan _Aistriúchán den Chlár seo..."
+msgstr "Déan _aistriúchán den chlár seo..."
 
 #: lib/Items/PlankDockItem.vala:76
 msgid "_Preferences"
@@ -818,7 +818,7 @@ msgstr "_Sainroghanna"
 
 #: lib/Items/PlankDockItem.vala:80
 msgid "_About"
-msgstr "_Maidir Le"
+msgstr "_Maidir le"
 
 #: lib/Items/PlankDockItem.vala:88
 msgid "_Quit"

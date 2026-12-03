@@ -572,7 +572,7 @@ msgstr "Включить _истечение срока"
 
 #: docklets/Notifications/NotificationsDockItem.vala:1144
 msgid "Show _Count"
-msgstr "Показать _Счетчик"
+msgstr "Показать _счетчик"
 
 #: docklets/Notifications/NotificationsDockItem.vala:1152
 msgid "Show _Transient"
@@ -588,16 +588,16 @@ msgstr "Доклет простых уведомлений."
 
 #: docklets/Trash/TrashDockItem.vala:241
 msgid "No items in Trash"
-msgstr "В Корзине нет объектов"
+msgstr "В корзине нет объектов"
 
 #: docklets/Trash/TrashDockItem.vala:242
 #, c-format
 msgid "%u item in Trash"
 msgid_plural "%u items in Trash"
-msgstr[0] "%u объект в Корзине"
-msgstr[1] "%u объекта в Корзине"
-msgstr[2] "%u объектов в Корзине"
-msgstr[3] "%u объектов в Корзине"
+msgstr[0] "%u объект в корзине"
+msgstr[1] "%u объекта в корзине"
+msgstr[2] "%u объектов в корзине"
+msgstr[3] "%u объектов в корзине"
 
 #: docklets/Trash/TrashDockItem.vala:458
 msgid "Empty all items from Trash?"
@@ -605,7 +605,7 @@ msgstr "Очистить корзину от всех элементов?"
 
 #: docklets/Trash/TrashDockItem.vala:462
 msgid "All items in the Trash will be permanently deleted."
-msgstr "Все элементы в Корзине будут безвозвратно удалены."
+msgstr "Все элементы в корзине будут безвозвратно удалены."
 
 #: docklets/Trash/TrashDockItem.vala:463 lib/Items/FileDockItem.vala:305
 msgid "_Cancel"
@@ -617,11 +617,11 @@ msgstr "_Очистить корзину"
 
 #: docklets/Trash/TrashDockItem.vala:567
 msgid "Drop to move to Trash"
-msgstr "Перетащите, чтобы переместить в Корзину"
+msgstr "Перетащите, чтобы переместить в корзину"
 
 #: docklets/Trash/TrashDockItem.vala:608
 msgid "_Open Trash"
-msgstr "_Открыть Корзину"
+msgstr "_Открыть корзину"
 
 #: docklets/Trash/TrashDocklet.vala:29
 msgid "Trash"
@@ -629,7 +629,7 @@ msgstr "Корзина"
 
 #: docklets/Trash/TrashDocklet.vala:31
 msgid "Have a look at your trash!"
-msgstr "Проверьте вашу Корзину!"
+msgstr "Проверьте вашу корзину!"
 
 #: docklets/Separator/SeparatorDockItem.vala:367
 msgid "_Style"

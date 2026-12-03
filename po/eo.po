@@ -55,15 +55,15 @@ msgstr "Doksistemo kun Matte etoso"
 
 #: data/plank.appdata.xml.in:146
 msgid "Appearance Preferences"
-msgstr "Aspektaj Agordoj"
+msgstr "Aspektaj agordoj"
 
 #: data/plank.appdata.xml.in:151
 msgid "Behavior Preferences"
-msgstr "Kondutaj Agordoj"
+msgstr "Kondutaj agordoj"
 
 #: data/plank.appdata.xml.in:156
 msgid "Docklets Preferences"
-msgstr "Doksistemaj Agordoj"
+msgstr "Doksistemaj agordoj"
 
 #: data/net.launchpad.plank.desktop.in:3
 msgid "Dock"
@@ -95,7 +95,7 @@ msgstr "Malsupre"
 
 #: data/ui/preferences.ui:163
 msgid "On Active Display:"
-msgstr "Sur Aktiva Ekrano:"
+msgstr "Sur aktiva ekrano:"
 
 #: data/ui/preferences.ui:190
 msgid "Polling interval in seconds for active display detection"
@@ -123,7 +123,7 @@ msgstr "Centro"
 
 #: data/ui/preferences.ui:239
 msgid "On Primary Display:"
-msgstr "Sur Ĉefa Ekrano:"
+msgstr "Sur ĉefa ekrano:"
 
 #: data/ui/preferences.ui:265
 msgid "Offset in percent from the center of the screen-edge"
@@ -131,19 +131,19 @@ msgstr "Deŝovo en elcento de la centro de la ekranrando"
 
 #: data/ui/preferences.ui:285
 msgid "Icon Alignment:"
-msgstr "Piktograma Ĝisrandigo:"
+msgstr "Piktograma ĝisrandigo:"
 
 #: data/ui/preferences.ui:315
 msgid "Icon Size:"
-msgstr "Piktograma Grando:"
+msgstr "Piktograma grando:"
 
 #: data/ui/preferences.ui:381
 msgid "Icon Zoom:"
-msgstr "Piktograma Zomo:"
+msgstr "Piktograma zomo:"
 
 #: data/ui/preferences.ui:395
 msgid "Gap Size:"
-msgstr "Interspaca Grando:"
+msgstr "Interspaca grando:"
 
 #: data/ui/preferences.ui:436
 msgid "Screen Area:"
@@ -187,7 +187,7 @@ msgstr "Eviti maksimumigitan fenestron"
 
 #: data/ui/preferences.ui:503
 msgid "Window Dodge"
-msgstr "Fenestra Evito"
+msgstr "Fenestra evito"
 
 #: data/ui/preferences.ui:504
 msgid "Dodge active window"
@@ -195,11 +195,11 @@ msgstr "Eviti aktivan fenestron"
 
 #: data/ui/preferences.ui:530
 msgid "Hide Dock"
-msgstr "Kaŝi Doksistemon"
+msgstr "Kaŝi doksistemon"
 
 #: data/ui/preferences.ui:546
 msgid "Hide Delay:"
-msgstr "Kaŝa Prokrasto:"
+msgstr "Kaŝa prokrasto:"
 
 #: data/ui/preferences.ui:560
 msgid "Delay in ms before hiding the dock"
@@ -207,7 +207,7 @@ msgstr "Prokrasto en ms antaŭ ol kaŝi la doksistemon"
 
 #: data/ui/preferences.ui:579
 msgid "Unhide Delay:"
-msgstr "Malkaŝa Prokrasto:"
+msgstr "Malkaŝa prokrasto:"
 
 #: data/ui/preferences.ui:593
 msgid "Delay in ms before showing the dock"
@@ -215,31 +215,31 @@ msgstr "Prokrasto en ms antaŭ ol montri la doksistemon"
 
 #: data/ui/preferences.ui:612
 msgid "Pressure Reveal:"
-msgstr "Prema Malkaŝo:"
+msgstr "Prema malkaŝo:"
 
 #: data/ui/preferences.ui:639
 msgid "Item Management"
-msgstr "Ero-Administrado"
+msgstr "Ero-administrado"
 
 #: data/ui/preferences.ui:658
 msgid "Show Unpinned:"
-msgstr "Montri Malfiksitajn:"
+msgstr "Montri malfiksitajn:"
 
 #: data/ui/preferences.ui:685
 msgid "Restrict to Workspace:"
-msgstr "Limigi al Laborspaco:"
+msgstr "Limigi al laborspaco:"
 
 #: data/ui/preferences.ui:713
 msgid "Tooltips Enabled:"
-msgstr "Ŝpruchelpiloj Ŝaltitaj:"
+msgstr "Ŝpruchelpiloj ŝaltitaj:"
 
 #: data/ui/preferences.ui:740
 msgid "Window Previews:"
-msgstr "Fenestraj Antaŭrigardoj:"
+msgstr "Fenestraj antaŭrigardoj:"
 
 #: data/ui/preferences.ui:767
 msgid "Preview Delay:"
-msgstr "Antaŭrigarda Prokrasto:"
+msgstr "Antaŭrigarda prokrasto:"
 
 #: data/ui/preferences.ui:781
 msgid "Delay in ms before showing window previews"
@@ -247,7 +247,7 @@ msgstr "Prokrasto en ms antaŭ ol montri la fenestrajn antaŭrigardojn"
 
 #: data/ui/preferences.ui:800
 msgid "Preview Size:"
-msgstr "Antaŭrigarda Grando:"
+msgstr "Antaŭrigarda grando:"
 
 #: data/ui/preferences.ui:814
 msgid "Largest width of a window preview in pixels"
@@ -255,15 +255,15 @@ msgstr "Plej granda larĝo de fenestra antaŭrigardo en rastrumeroj"
 
 #: data/ui/preferences.ui:830
 msgid "Lock Icons:"
-msgstr "Ŝlosi Piktogramojn:"
+msgstr "Ŝlosi piktogramojn:"
 
 #: data/ui/preferences.ui:857
 msgid "Anchor Docklets:"
-msgstr "Ankri Doksistemojn:"
+msgstr "Ankri doksistemojn:"
 
 #: data/ui/preferences.ui:884
 msgid "Anchor Files:"
-msgstr "Ankri Dosierojn:"
+msgstr "Ankri dosierojn:"
 
 #: data/ui/preferences.ui:911
 msgid "Bring to Workspace:"
@@ -296,27 +296,27 @@ msgstr "Aplikaĵoj"
 
 #: docklets/Applications/ApplicationsDockItem.vala:341
 msgid "Edit Menu"
-msgstr "Redakti Menuon"
+msgstr "Redakti menuon"
 
 #: docklets/Applications/ApplicationsDockItem.vala:360
 #: docklets/Separator/SeparatorDockItem.vala:351
 msgid "Choose Custom Icon"
-msgstr "Elekti Propran Piktogramon"
+msgstr "Elekti propran piktogramon"
 
 #. If custom icon is set, add option to reset to default
 #: docklets/Applications/ApplicationsDockItem.vala:368
 #: docklets/Separator/SeparatorDockItem.vala:358
 msgid "Reset to Default Icon"
-msgstr "Restarigi al Defaŭlta Piktogramo"
+msgstr "Restarigi al defaŭlta piktogramo"
 
 #: docklets/Applications/ApplicationsDockItem.vala:378
 msgid "Large Icons"
-msgstr "Grandaj Piktogramoj"
+msgstr "Grandaj piktogramoj"
 
 #: docklets/Applications/ApplicationsDockItem.vala:391
 #: docklets/Separator/SeparatorDockItem.vala:284
 msgid "Select Custom Icon"
-msgstr "Elekti Propran Piktogramon"
+msgstr "Elekti propran piktogramon"
 
 #: docklets/Applications/ApplicationsDockItem.vala:394
 #: docklets/Separator/SeparatorDockItem.vala:287
@@ -331,7 +331,7 @@ msgstr "Elekti"
 #: docklets/Applications/ApplicationsDockItem.vala:413
 #: docklets/Separator/SeparatorDockItem.vala:306
 msgid "Image Files"
-msgstr "Bildaj Dosieroj"
+msgstr "Bildaj dosieroj"
 
 #: docklets/Applications/ApplicationsDockItem.vala:532
 #: docklets/Applications/ApplicationsDockItem.vala:586
@@ -374,19 +374,19 @@ msgstr "Tondujo estas nun malplena."
 
 #: docklets/Clippy/ClippyDockItem.vala:93
 msgid "Track Mouse Selections"
-msgstr "Spuri Musan Elektaĵojn"
+msgstr "Spuri musan elektaĵojn"
 
 #: docklets/Clippy/ClippyDockItem.vala:94
 msgid "Track Images"
-msgstr "Spuri Bildojn"
+msgstr "Spuri bildojn"
 
 #: docklets/Clippy/ClippyDockItem.vala:95
 msgid "Enable Clipboard Tracking"
-msgstr "Ŝalti Tondujan Spuradon"
+msgstr "Ŝalti tondujan spuradon"
 
 #: docklets/Clippy/ClippyDockItem.vala:96
 msgid "Maximum Entries"
-msgstr "Maksimumaj Enskriboj"
+msgstr "Maksimumaj enskriboj"
 
 #: docklets/Clippy/ClippyDockItem.vala:587
 #: docklets/Clippy/ClippyClipboardItem.vala:288
@@ -487,15 +487,15 @@ msgstr "%b %d"
 
 #: docklets/Clock/ClockDockItem.vala:407
 msgid "Di_gital Clock"
-msgstr "Di_gita Horloĝo"
+msgstr "Di_gita horloĝo"
 
 #: docklets/Clock/ClockDockItem.vala:412
 msgid "24-Hour _Clock"
-msgstr "24-Hora _Horloĝo"
+msgstr "24-hora _horloĝo"
 
 #: docklets/Clock/ClockDockItem.vala:417
 msgid "Show _Date"
-msgstr "Montri _Daton"
+msgstr "Montri _daton"
 
 #: docklets/Clock/ClockDocklet.vala:31
 msgid "Clock"
@@ -516,7 +516,7 @@ msgstr "CPU: %.1f%% | Memoro: %.1f%%"
 
 #: docklets/CPUMonitor/CPUMonitorDocklet.vala:29
 msgid "CPU Monitor"
-msgstr "CPU Monitoro"
+msgstr "CPU monitoro"
 
 #: docklets/CPUMonitor/CPUMonitorDocklet.vala:32
 msgid "Keep an eye on that CPU. And when it gets out of line..."
@@ -524,7 +524,7 @@ msgstr "Gardu okulon sur tiu CPU. Kaj kiam ĝi misagas..."
 
 #: docklets/Desktop/DesktopDockItem.vala:45
 msgid "Show Desktop"
-msgstr "Montri Labortablon"
+msgstr "Montri labortablon"
 
 #: docklets/Desktop/DesktopDocklet.vala:33
 msgid "Desktop"
@@ -532,7 +532,7 @@ msgstr "Labortablo"
 
 #: docklets/Desktop/DesktopDocklet.vala:35
 msgid "Show your Desktop."
-msgstr "Montri vian Labortablon."
+msgstr "Montri vian labortablon."
 
 #: docklets/Notifications/NotificationsDockItem.vala:313
 #: docklets/Notifications/NotificationsDocklet.vala:28
@@ -559,19 +559,19 @@ msgstr[1] "antaŭ %d horoj"
 
 #: docklets/Notifications/NotificationsDockItem.vala:1136
 msgid "Enable _Expiry"
-msgstr "Ŝalti _Eksvalidiĝon"
+msgstr "Ŝalti _eksvalidiĝon"
 
 #: docklets/Notifications/NotificationsDockItem.vala:1144
 msgid "Show _Count"
-msgstr "Montri _Nombron"
+msgstr "Montri _nombron"
 
 #: docklets/Notifications/NotificationsDockItem.vala:1152
 msgid "Show _Transient"
-msgstr "Montri _Pasemajn"
+msgstr "Montri _pasemajn"
 
 #: docklets/Notifications/NotificationsDockItem.vala:1168
 msgid "Clear Notifications"
-msgstr "Viŝi Sciigojn"
+msgstr "Viŝi sciigojn"
 
 #: docklets/Notifications/NotificationsDocklet.vala:29
 msgid "Simple notifications docklet."
@@ -579,22 +579,22 @@ msgstr "Simpla sciiga doksistemo."
 
 #: docklets/Trash/TrashDockItem.vala:241
 msgid "No items in Trash"
-msgstr "Neniuj eroj en Rubujo"
+msgstr "Neniuj eroj en rubujo"
 
 #: docklets/Trash/TrashDockItem.vala:242
 #, c-format
 msgid "%u item in Trash"
 msgid_plural "%u items in Trash"
-msgstr[0] "%u ero en Rubujo"
-msgstr[1] "%u eroj en Rubujo"
+msgstr[0] "%u ero en rubujo"
+msgstr[1] "%u eroj en rubujo"
 
 #: docklets/Trash/TrashDockItem.vala:458
 msgid "Empty all items from Trash?"
-msgstr "Malplenigi ĉiujn erojn el Rubujo?"
+msgstr "Malplenigi ĉiujn erojn el rubujo?"
 
 #: docklets/Trash/TrashDockItem.vala:462
 msgid "All items in the Trash will be permanently deleted."
-msgstr "Ĉiuj eroj en la Rubujo estos daŭre forigitaj."
+msgstr "Ĉiuj eroj en la rubujo estos daŭre forigitaj."
 
 #: docklets/Trash/TrashDockItem.vala:463 lib/Items/FileDockItem.vala:305
 msgid "_Cancel"
@@ -602,15 +602,15 @@ msgstr "_Nuligi"
 
 #: docklets/Trash/TrashDockItem.vala:464 docklets/Trash/TrashDockItem.vala:612
 msgid "Empty _Trash"
-msgstr "Malplenigi _Rubujon"
+msgstr "Malplenigi _rubujon"
 
 #: docklets/Trash/TrashDockItem.vala:567
 msgid "Drop to move to Trash"
-msgstr "Demetu por movi al Rubujo"
+msgstr "Demetu por movi al rubujo"
 
 #: docklets/Trash/TrashDockItem.vala:608
 msgid "_Open Trash"
-msgstr "_Malfermi Rubujon"
+msgstr "_Malfermi rubujon"
 
 #: docklets/Trash/TrashDocklet.vala:29
 msgid "Trash"
@@ -639,7 +639,7 @@ msgstr "_Spaco"
 #: docklets/Separator/SeparatorDockItem.vala:405
 #: docklets/Workspaces/WorkspacesDockItem.vala:656
 msgid "_Invert Color"
-msgstr "_Inversigi Koloron"
+msgstr "_Inversigi koloron"
 
 #: docklets/Separator/SeparatorDocklet.vala:28
 msgid "Separator"
@@ -673,7 +673,7 @@ msgstr "Laborspaco %d"
 
 #: docklets/Workspaces/WorkspacesDockItem.vala:663
 msgid "_Live Previews"
-msgstr "_Vivaj Antaŭrigardoj"
+msgstr "_Vivaj antaŭrigardoj"
 
 #. *
 #. * Returns the description of this docklet.
@@ -701,11 +701,11 @@ msgstr ""
 #: lib/Items/ApplicationDockItem.vala:690 lib/Items/FileDockItem.vala:285
 #: lib/Items/FileDockItem.vala:405
 msgid "_Keep in Dock"
-msgstr "_Reteni en Doksistemo"
+msgstr "_Reteni en doksistemo"
 
 #: lib/Items/ApplicationDockItem.vala:698
 msgid "_Close All"
-msgstr "_Fermi Ĉiujn"
+msgstr "_Fermi ĉiujn"
 
 #: lib/Items/ApplicationDockItem.vala:698
 msgid "_Close"
@@ -718,15 +718,15 @@ msgstr "Demetu por malfermi per %s"
 
 #: lib/Items/FileDockItem.vala:274
 msgid "_View Options"
-msgstr "_Vidaj Agordoj"
+msgstr "_Vidaj agordoj"
 
 #: lib/Items/FileDockItem.vala:291 lib/Items/FileDockItem.vala:568
 msgid "_Open in File Browser"
-msgstr "_Malfermi en Dosiera Legilo"
+msgstr "_Malfermi en dosiera legilo"
 
 #: lib/Items/FileDockItem.vala:302
 msgid "View Options"
-msgstr "Vidaj Agordoj"
+msgstr "Vidaj agordoj"
 
 #: lib/Items/FileDockItem.vala:306
 msgid "_OK"
@@ -734,7 +734,7 @@ msgstr "_Bone"
 
 #: lib/Items/FileDockItem.vala:320
 msgid "Sort By:"
-msgstr "Ordigi Laŭ:"
+msgstr "Ordigi laŭ:"
 
 #: lib/Items/FileDockItem.vala:324
 msgid "Name"
@@ -750,11 +750,11 @@ msgstr "Grando"
 
 #: lib/Items/FileDockItem.vala:327
 msgid "Date Created"
-msgstr "Dato Kreita"
+msgstr "Dato kreita"
 
 #: lib/Items/FileDockItem.vala:328
 msgid "Date Modified"
-msgstr "Dato Modifita"
+msgstr "Dato modifita"
 
 #: lib/Items/FileDockItem.vala:332
 msgid "Style:"
@@ -770,11 +770,11 @@ msgstr "Kahelo"
 
 #: lib/Items/FileDockItem.vala:341
 msgid "Large Icons:"
-msgstr "Grandaj Piktogramoj:"
+msgstr "Grandaj piktogramoj:"
 
 #: lib/Items/FileDockItem.vala:348
 msgid "Show Hidden Files:"
-msgstr "Montri Kaŝitajn Dosierojn:"
+msgstr "Montri kaŝitajn dosierojn:"
 
 #: lib/Items/FileDockItem.vala:411
 msgid "_Open"
@@ -782,11 +782,11 @@ msgstr "_Malfermi"
 
 #: lib/Items/FileDockItem.vala:415
 msgid "Open Containing _Folder"
-msgstr "Malfermi Entenantan _Dosierujon"
+msgstr "Malfermi entenantan _dosierujon"
 
 #: lib/Items/FileDockItem.vala:550 lib/Items/FileDockItem.vala:552
 msgid "Empty Directory"
-msgstr "Malplena Dosierujo"
+msgstr "Malplena dosierujo"
 
 #: lib/Items/PlaceholderDockItem.vala:37
 msgid "Drop applications or files here"
@@ -794,11 +794,11 @@ msgstr "Demetu aplikaĵojn aŭ dosierojn ĉi tie"
 
 #: lib/Items/PlankDockItem.vala:66
 msgid "Get _Help Online..."
-msgstr "Akiri _Helpon Interrete..."
+msgstr "Akiri _helpon interrete..."
 
 #: lib/Items/PlankDockItem.vala:70
 msgid "_Translate This Application..."
-msgstr "_Traduki Ĉi Tiun Aplikaĵon..."
+msgstr "_Traduki ĉi tiun aplikaĵon..."
 
 #: lib/Items/PlankDockItem.vala:76
 msgid "_Preferences"

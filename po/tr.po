@@ -188,7 +188,7 @@ msgstr "Ekranı kaplamış pencerede gizle"
 
 #: data/ui/preferences.ui:503
 msgid "Window Dodge"
-msgstr "Herhangi bir pencerede gizle"
+msgstr "Herhangi Bir Pencerede Gizle"
 
 #: data/ui/preferences.ui:504
 msgid "Dodge active window"
@@ -533,7 +533,7 @@ msgstr "Masaüstü"
 
 #: docklets/Desktop/DesktopDocklet.vala:35
 msgid "Show your Desktop."
-msgstr "Masaüstünüzü Gösterin."
+msgstr "Masaüstünüzü gösterin."
 
 #: docklets/Notifications/NotificationsDockItem.vala:313
 #: docklets/Notifications/NotificationsDocklet.vala:28
@@ -709,7 +709,7 @@ msgstr ""
 #: lib/Items/ApplicationDockItem.vala:690 lib/Items/FileDockItem.vala:285
 #: lib/Items/FileDockItem.vala:405
 msgid "_Keep in Dock"
-msgstr "_Başlatıcıda tut"
+msgstr "_Başlatıcıda Tut"
 
 #: lib/Items/ApplicationDockItem.vala:698
 msgid "_Close All"

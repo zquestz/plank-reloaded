@@ -195,7 +195,7 @@ msgstr "Evita finestra attiva"
 
 #: data/ui/preferences.ui:530
 msgid "Hide Dock"
-msgstr "Nascondi Dock"
+msgstr "Nascondi dock"
 
 #: data/ui/preferences.ui:546
 msgid "Hide Delay:"

@@ -565,11 +565,11 @@ msgstr "_Vervaltijd inschakelen"
 
 #: docklets/Notifications/NotificationsDockItem.vala:1144
 msgid "Show _Count"
-msgstr "Toon _Aantal"
+msgstr "Toon _aantal"
 
 #: docklets/Notifications/NotificationsDockItem.vala:1152
 msgid "Show _Transient"
-msgstr "Toon _Tijdelijk"
+msgstr "Toon _tijdelijk"
 
 #: docklets/Notifications/NotificationsDockItem.vala:1168
 msgid "Clear Notifications"
@@ -795,7 +795,7 @@ msgstr "Bovenliggende _map openen"
 
 #: lib/Items/FileDockItem.vala:550 lib/Items/FileDockItem.vala:552
 msgid "Empty Directory"
-msgstr "Lege Map"
+msgstr "Lege map"
 
 #: lib/Items/PlaceholderDockItem.vala:37
 msgid "Drop applications or files here"

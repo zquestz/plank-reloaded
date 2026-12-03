@@ -55,15 +55,15 @@ msgstr "Dock na mandhari ya Matte"
 
 #: data/plank.appdata.xml.in:146
 msgid "Appearance Preferences"
-msgstr "Mapendeleo ya Mwonekano"
+msgstr "Mapendeleo ya mwonekano"
 
 #: data/plank.appdata.xml.in:151
 msgid "Behavior Preferences"
-msgstr "Mapendeleo ya Tabia"
+msgstr "Mapendeleo ya tabia"
 
 #: data/plank.appdata.xml.in:156
 msgid "Docklets Preferences"
-msgstr "Mapendeleo ya Docklets"
+msgstr "Mapendeleo ya docklets"
 
 #: data/net.launchpad.plank.desktop.in:3
 msgid "Dock"
@@ -95,7 +95,7 @@ msgstr "Chini"
 
 #: data/ui/preferences.ui:163
 msgid "On Active Display:"
-msgstr "Kwenye Onyesho Hai:"
+msgstr "Kwenye onyesho hai:"
 
 #: data/ui/preferences.ui:190
 msgid "Polling interval in seconds for active display detection"
@@ -123,7 +123,7 @@ msgstr "Katikati"
 
 #: data/ui/preferences.ui:239
 msgid "On Primary Display:"
-msgstr "Kwenye Onyesho Kuu:"
+msgstr "Kwenye onyesho kuu:"
 
 #: data/ui/preferences.ui:265
 msgid "Offset in percent from the center of the screen-edge"
@@ -131,19 +131,19 @@ msgstr "Mabadiliko kwa asilimia kutoka katikati ya ukingo wa skrini"
 
 #: data/ui/preferences.ui:285
 msgid "Icon Alignment:"
-msgstr "Upangaji wa Aikoni:"
+msgstr "Upangaji wa aikoni:"
 
 #: data/ui/preferences.ui:315
 msgid "Icon Size:"
-msgstr "Ukubwa wa Aikoni:"
+msgstr "Ukubwa wa aikoni:"
 
 #: data/ui/preferences.ui:381
 msgid "Icon Zoom:"
-msgstr "Kukuza Aikoni:"
+msgstr "Kukuza aikoni:"
 
 #: data/ui/preferences.ui:395
 msgid "Gap Size:"
-msgstr "Ukubwa wa Pengo:"
+msgstr "Ukubwa wa pengo:"
 
 #: data/ui/preferences.ui:436
 msgid "Screen Area:"
@@ -187,7 +187,7 @@ msgstr "Epuka dirisha lililokuzwa"
 
 #: data/ui/preferences.ui:503
 msgid "Window Dodge"
-msgstr "Epuka Dirisha"
+msgstr "Epuka dirisha"
 
 #: data/ui/preferences.ui:504
 msgid "Dodge active window"
@@ -195,11 +195,11 @@ msgstr "Epuka dirisha hai"
 
 #: data/ui/preferences.ui:530
 msgid "Hide Dock"
-msgstr "Ficha Dock"
+msgstr "Ficha dock"
 
 #: data/ui/preferences.ui:546
 msgid "Hide Delay:"
-msgstr "Ucheleweshaji wa Kuficha:"
+msgstr "Ucheleweshaji wa kuficha:"
 
 #: data/ui/preferences.ui:560
 msgid "Delay in ms before hiding the dock"
@@ -207,7 +207,7 @@ msgstr "Ucheleweshaji kwa ms kabla ya kuficha dock"
 
 #: data/ui/preferences.ui:579
 msgid "Unhide Delay:"
-msgstr "Ucheleweshaji wa Kuonyesha:"
+msgstr "Ucheleweshaji wa kuonyesha:"
 
 #: data/ui/preferences.ui:593
 msgid "Delay in ms before showing the dock"
@@ -215,31 +215,31 @@ msgstr "Ucheleweshaji kwa ms kabla ya kuonyesha dock"
 
 #: data/ui/preferences.ui:612
 msgid "Pressure Reveal:"
-msgstr "Onyesha kwa Shinikizo:"
+msgstr "Onyesha kwa shinikizo:"
 
 #: data/ui/preferences.ui:639
 msgid "Item Management"
-msgstr "Usimamizi wa Vitu"
+msgstr "Usimamizi wa vitu"
 
 #: data/ui/preferences.ui:658
 msgid "Show Unpinned:"
-msgstr "Onyesha Visivyobandikwa:"
+msgstr "Onyesha visivyobandikwa:"
 
 #: data/ui/preferences.ui:685
 msgid "Restrict to Workspace:"
-msgstr "Zuia kwa Eneo la Kazi:"
+msgstr "Zuia kwa eneo la kazi:"
 
 #: data/ui/preferences.ui:713
 msgid "Tooltips Enabled:"
-msgstr "Vidokezo Vimewezeshwa:"
+msgstr "Vidokezo vimewezeshwa:"
 
 #: data/ui/preferences.ui:740
 msgid "Window Previews:"
-msgstr "Maonyesho ya Madirisha:"
+msgstr "Maonyesho ya madirisha:"
 
 #: data/ui/preferences.ui:767
 msgid "Preview Delay:"
-msgstr "Ucheleweshaji wa Onyesho:"
+msgstr "Ucheleweshaji wa onyesho:"
 
 #: data/ui/preferences.ui:781
 msgid "Delay in ms before showing window previews"
@@ -247,7 +247,7 @@ msgstr "Ucheleweshaji kwa ms kabla ya kuonyesha maonyesho ya madirisha"
 
 #: data/ui/preferences.ui:800
 msgid "Preview Size:"
-msgstr "Ukubwa wa Onyesho:"
+msgstr "Ukubwa wa onyesho:"
 
 #: data/ui/preferences.ui:814
 msgid "Largest width of a window preview in pixels"
@@ -255,19 +255,19 @@ msgstr "Upana mkubwa zaidi wa onyesho la dirisha kwa pikseli"
 
 #: data/ui/preferences.ui:830
 msgid "Lock Icons:"
-msgstr "Funga Aikoni:"
+msgstr "Funga aikoni:"
 
 #: data/ui/preferences.ui:857
 msgid "Anchor Docklets:"
-msgstr "Tia Nanga Docklets:"
+msgstr "Tia nanga docklets:"
 
 #: data/ui/preferences.ui:884
 msgid "Anchor Files:"
-msgstr "Tia Nanga Faili:"
+msgstr "Tia nanga faili:"
 
 #: data/ui/preferences.ui:911
 msgid "Bring to Workspace:"
-msgstr "Leta kwenye Eneo la Kazi:"
+msgstr "Leta kwenye eneo la kazi:"
 
 #: data/ui/preferences.ui:928
 msgid ""
@@ -296,27 +296,27 @@ msgstr "Programu"
 
 #: docklets/Applications/ApplicationsDockItem.vala:341
 msgid "Edit Menu"
-msgstr "Hariri Menyu"
+msgstr "Hariri menyu"
 
 #: docklets/Applications/ApplicationsDockItem.vala:360
 #: docklets/Separator/SeparatorDockItem.vala:351
 msgid "Choose Custom Icon"
-msgstr "Chagua Aikoni Maalum"
+msgstr "Chagua aikoni maalum"
 
 #. If custom icon is set, add option to reset to default
 #: docklets/Applications/ApplicationsDockItem.vala:368
 #: docklets/Separator/SeparatorDockItem.vala:358
 msgid "Reset to Default Icon"
-msgstr "Rudisha kwa Aikoni Chaguo-msingi"
+msgstr "Rudisha kwa aikoni chaguo-msingi"
 
 #: docklets/Applications/ApplicationsDockItem.vala:378
 msgid "Large Icons"
-msgstr "Aikoni Kubwa"
+msgstr "Aikoni kubwa"
 
 #: docklets/Applications/ApplicationsDockItem.vala:391
 #: docklets/Separator/SeparatorDockItem.vala:284
 msgid "Select Custom Icon"
-msgstr "Chagua Aikoni Maalum"
+msgstr "Chagua aikoni maalum"
 
 #: docklets/Applications/ApplicationsDockItem.vala:394
 #: docklets/Separator/SeparatorDockItem.vala:287
@@ -331,7 +331,7 @@ msgstr "Chagua"
 #: docklets/Applications/ApplicationsDockItem.vala:413
 #: docklets/Separator/SeparatorDockItem.vala:306
 msgid "Image Files"
-msgstr "Faili za Picha"
+msgstr "Faili za picha"
 
 #: docklets/Applications/ApplicationsDockItem.vala:532
 #: docklets/Applications/ApplicationsDockItem.vala:586
@@ -374,19 +374,19 @@ msgstr "Ubao wa kunakili kwa sasa ni tupu."
 
 #: docklets/Clippy/ClippyDockItem.vala:93
 msgid "Track Mouse Selections"
-msgstr "Fuatilia Uchaguzi wa Kipanya"
+msgstr "Fuatilia uchaguzi wa kipanya"
 
 #: docklets/Clippy/ClippyDockItem.vala:94
 msgid "Track Images"
-msgstr "Fuatilia Picha"
+msgstr "Fuatilia picha"
 
 #: docklets/Clippy/ClippyDockItem.vala:95
 msgid "Enable Clipboard Tracking"
-msgstr "Wezesha Ufuatiliaji wa Ubao wa Kunakili"
+msgstr "Wezesha ufuatiliaji wa ubao wa kunakili"
 
 #: docklets/Clippy/ClippyDockItem.vala:96
 msgid "Maximum Entries"
-msgstr "Maingizo ya Juu Zaidi"
+msgstr "Maingizo ya juu zaidi"
 
 #: docklets/Clippy/ClippyDockItem.vala:587
 #: docklets/Clippy/ClippyClipboardItem.vala:288
@@ -395,7 +395,7 @@ msgstr "Picha"
 
 #: docklets/Clippy/ClippyDockItem.vala:1267
 msgid "Preview Size"
-msgstr "Ukubwa wa Onyesho"
+msgstr "Ukubwa wa onyesho"
 
 #: docklets/Clippy/ClippyDockItem.vala:1268
 msgid "Small"
@@ -411,27 +411,27 @@ msgstr "Kubwa"
 
 #: docklets/Clippy/ClippyDockItem.vala:1271
 msgid "Hotkey Window Position"
-msgstr "Nafasi ya Dirisha Linapofunguliwa kwa Njia ya Mkato"
+msgstr "Nafasi ya dirisha linapofunguliwa kwa njia ya mkato"
 
 #: docklets/Clippy/ClippyDockItem.vala:1272
 msgid "Center on Active Window"
-msgstr "Katikati ya Dirisha Hai"
+msgstr "Katikati ya dirisha hai"
 
 #: docklets/Clippy/ClippyDockItem.vala:1272
 msgid "Next to Mouse Pointer"
-msgstr "Karibu na Kielekezi cha Kipanya"
+msgstr "Karibu na kielekezi cha kipanya"
 
 #: docklets/Clippy/ClippyDockItem.vala:1272
 msgid "Center on Screen"
-msgstr "Katikati ya Skrini"
+msgstr "Katikati ya skrini"
 
 #: docklets/Clippy/ClippyDockItem.vala:1277
 msgid "Paste Automatically"
-msgstr "Bandika Kiotomatiki"
+msgstr "Bandika kiotomatiki"
 
 #: docklets/Clippy/ClippyDockItem.vala:1284
 msgid "Save History to Disk"
-msgstr "Hifadhi Historia kwenye Diski"
+msgstr "Hifadhi historia kwenye diski"
 
 #: docklets/Clippy/ClippyDocklet.vala:29
 msgid "Clippy"
@@ -443,11 +443,11 @@ msgstr "Hifadhi maingizo ya karibuni ya ubao wa kunakili."
 
 #: docklets/Clippy/ClippyPopup.vala:127 docklets/Clippy/ClippyPopup.vala:173
 msgid "Clipboard"
-msgstr "Ubao wa Kunakili"
+msgstr "Ubao wa kunakili"
 
 #: docklets/Clippy/ClippyPopup.vala:178
 msgid "Clear All"
-msgstr "Futa Zote"
+msgstr "Futa zote"
 
 #: docklets/Clippy/ClippyPopup.vala:214
 msgid "Paste: Enter or 1-9 · Remove: Delete · Close: Esc"
@@ -487,15 +487,15 @@ msgstr "%b %d"
 
 #: docklets/Clock/ClockDockItem.vala:407
 msgid "Di_gital Clock"
-msgstr "Saa ya Di_jitali"
+msgstr "Saa ya di_jitali"
 
 #: docklets/Clock/ClockDockItem.vala:412
 msgid "24-Hour _Clock"
-msgstr "Saa ya Masaa 24"
+msgstr "Saa ya masaa 24"
 
 #: docklets/Clock/ClockDockItem.vala:417
 msgid "Show _Date"
-msgstr "Onyesha _Tarehe"
+msgstr "Onyesha _tarehe"
 
 #: docklets/Clock/ClockDocklet.vala:31
 msgid "Clock"
@@ -524,7 +524,7 @@ msgstr "Fuatilia CPU hiyo. Na inapozidi mipaka..."
 
 #: docklets/Desktop/DesktopDockItem.vala:45
 msgid "Show Desktop"
-msgstr "Onyesha Desktop"
+msgstr "Onyesha desktop"
 
 #: docklets/Desktop/DesktopDocklet.vala:33
 msgid "Desktop"
@@ -532,7 +532,7 @@ msgstr "Desktop"
 
 #: docklets/Desktop/DesktopDocklet.vala:35
 msgid "Show your Desktop."
-msgstr "Onyesha Desktop yako."
+msgstr "Onyesha desktop yako."
 
 #: docklets/Notifications/NotificationsDockItem.vala:313
 #: docklets/Notifications/NotificationsDocklet.vala:28
@@ -559,19 +559,19 @@ msgstr[1] "masaa %d yaliyopita"
 
 #: docklets/Notifications/NotificationsDockItem.vala:1136
 msgid "Enable _Expiry"
-msgstr "Wezesha _Kumalizika"
+msgstr "Wezesha _kumalizika"
 
 #: docklets/Notifications/NotificationsDockItem.vala:1144
 msgid "Show _Count"
-msgstr "Onyesha _Hesabu"
+msgstr "Onyesha _hesabu"
 
 #: docklets/Notifications/NotificationsDockItem.vala:1152
 msgid "Show _Transient"
-msgstr "Onyesha _Za Muda"
+msgstr "Onyesha _za muda"
 
 #: docklets/Notifications/NotificationsDockItem.vala:1168
 msgid "Clear Notifications"
-msgstr "Futa Arifa"
+msgstr "Futa arifa"
 
 #: docklets/Notifications/NotificationsDocklet.vala:29
 msgid "Simple notifications docklet."
@@ -579,22 +579,22 @@ msgstr "Docklet rahisi ya arifa."
 
 #: docklets/Trash/TrashDockItem.vala:241
 msgid "No items in Trash"
-msgstr "Hakuna vitu katika Takataka"
+msgstr "Hakuna vitu katika takataka"
 
 #: docklets/Trash/TrashDockItem.vala:242
 #, c-format
 msgid "%u item in Trash"
 msgid_plural "%u items in Trash"
-msgstr[0] "kitu %u katika Takataka"
-msgstr[1] "vitu %u katika Takataka"
+msgstr[0] "kitu %u katika takataka"
+msgstr[1] "vitu %u katika takataka"
 
 #: docklets/Trash/TrashDockItem.vala:458
 msgid "Empty all items from Trash?"
-msgstr "Toa vitu vyote kutoka Takataka?"
+msgstr "Toa vitu vyote kutoka takataka?"
 
 #: docklets/Trash/TrashDockItem.vala:462
 msgid "All items in the Trash will be permanently deleted."
-msgstr "Vitu vyote katika Takataka vitafutwa kabisa."
+msgstr "Vitu vyote katika takataka vitafutwa kabisa."
 
 #: docklets/Trash/TrashDockItem.vala:463 lib/Items/FileDockItem.vala:305
 msgid "_Cancel"
@@ -602,15 +602,15 @@ msgstr "_Ghairi"
 
 #: docklets/Trash/TrashDockItem.vala:464 docklets/Trash/TrashDockItem.vala:612
 msgid "Empty _Trash"
-msgstr "Toa _Takataka"
+msgstr "Toa _takataka"
 
 #: docklets/Trash/TrashDockItem.vala:567
 msgid "Drop to move to Trash"
-msgstr "Tupa ili kuhamisha kwenye Takataka"
+msgstr "Tupa ili kuhamisha kwenye takataka"
 
 #: docklets/Trash/TrashDockItem.vala:608
 msgid "_Open Trash"
-msgstr "_Fungua Takataka"
+msgstr "_Fungua takataka"
 
 #: docklets/Trash/TrashDocklet.vala:29
 msgid "Trash"
@@ -639,7 +639,7 @@ msgstr "_Nafasi"
 #: docklets/Separator/SeparatorDockItem.vala:405
 #: docklets/Workspaces/WorkspacesDockItem.vala:656
 msgid "_Invert Color"
-msgstr "_Pindua Rangi"
+msgstr "_Pindua rangi"
 
 #: docklets/Separator/SeparatorDocklet.vala:28
 msgid "Separator"
@@ -657,23 +657,23 @@ msgstr "Ni kitenganishi tu."
 #: docklets/Workspaces/WorkspacesDockItem.vala:59
 #: docklets/Workspaces/WorkspacesDocklet.vala:47
 msgid "Workspaces"
-msgstr "Maeneo ya Kazi"
+msgstr "Maeneo ya kazi"
 
 #: docklets/Workspaces/WorkspacesDockItem.vala:225
 #: docklets/Workspaces/WorkspacesDockItem.vala:251
 #: docklets/Workspaces/WorkspacesDockItem.vala:263
 #, c-format
 msgid "Workspace %d of %d"
-msgstr "Eneo la Kazi %d kati ya %d"
+msgstr "Eneo la kazi %d kati ya %d"
 
 #: docklets/Workspaces/WorkspacesDockItem.vala:634
 #, c-format
 msgid "Workspace %d"
-msgstr "Eneo la Kazi %d"
+msgstr "Eneo la kazi %d"
 
 #: docklets/Workspaces/WorkspacesDockItem.vala:663
 msgid "_Live Previews"
-msgstr "_Maonyesho ya Moja kwa Moja"
+msgstr "_Maonyesho ya moja kwa moja"
 
 #. *
 #. * Returns the description of this docklet.
@@ -697,11 +697,11 @@ msgstr ""
 #: lib/Items/ApplicationDockItem.vala:690 lib/Items/FileDockItem.vala:285
 #: lib/Items/FileDockItem.vala:405
 msgid "_Keep in Dock"
-msgstr "_Hifadhi kwenye Dock"
+msgstr "_Hifadhi kwenye dock"
 
 #: lib/Items/ApplicationDockItem.vala:698
 msgid "_Close All"
-msgstr "_Funga Zote"
+msgstr "_Funga zote"
 
 #: lib/Items/ApplicationDockItem.vala:698
 msgid "_Close"
@@ -714,15 +714,15 @@ msgstr "Tupa ili kufungua na %s"
 
 #: lib/Items/FileDockItem.vala:274
 msgid "_View Options"
-msgstr "_Chaguo za Kuangalia"
+msgstr "_Chaguo za kuangalia"
 
 #: lib/Items/FileDockItem.vala:291 lib/Items/FileDockItem.vala:568
 msgid "_Open in File Browser"
-msgstr "_Fungua katika Kivinjari cha Faili"
+msgstr "_Fungua katika kivinjari cha faili"
 
 #: lib/Items/FileDockItem.vala:302
 msgid "View Options"
-msgstr "Chaguo za Kuangalia"
+msgstr "Chaguo za kuangalia"
 
 #: lib/Items/FileDockItem.vala:306
 msgid "_OK"
@@ -730,7 +730,7 @@ msgstr "_Sawa"
 
 #: lib/Items/FileDockItem.vala:320
 msgid "Sort By:"
-msgstr "Panga Kwa:"
+msgstr "Panga kwa:"
 
 #: lib/Items/FileDockItem.vala:324
 msgid "Name"
@@ -746,11 +746,11 @@ msgstr "Ukubwa"
 
 #: lib/Items/FileDockItem.vala:327
 msgid "Date Created"
-msgstr "Tarehe Ilipoundwa"
+msgstr "Tarehe ilipoundwa"
 
 #: lib/Items/FileDockItem.vala:328
 msgid "Date Modified"
-msgstr "Tarehe Iliporekebishwa"
+msgstr "Tarehe iliporekebishwa"
 
 #: lib/Items/FileDockItem.vala:332
 msgid "Style:"
@@ -766,11 +766,11 @@ msgstr "Vigae"
 
 #: lib/Items/FileDockItem.vala:341
 msgid "Large Icons:"
-msgstr "Aikoni Kubwa:"
+msgstr "Aikoni kubwa:"
 
 #: lib/Items/FileDockItem.vala:348
 msgid "Show Hidden Files:"
-msgstr "Onyesha Faili Zilizofichwa:"
+msgstr "Onyesha faili zilizofichwa:"
 
 #: lib/Items/FileDockItem.vala:411
 msgid "_Open"
@@ -778,11 +778,11 @@ msgstr "_Fungua"
 
 #: lib/Items/FileDockItem.vala:415
 msgid "Open Containing _Folder"
-msgstr "Fungua _Folda Iliyo na Faili"
+msgstr "Fungua _folda iliyo na faili"
 
 #: lib/Items/FileDockItem.vala:550 lib/Items/FileDockItem.vala:552
 msgid "Empty Directory"
-msgstr "Saraka Tupu"
+msgstr "Saraka tupu"
 
 #: lib/Items/PlaceholderDockItem.vala:37
 msgid "Drop applications or files here"
@@ -790,11 +790,11 @@ msgstr "Tupa programu au faili hapa"
 
 #: lib/Items/PlankDockItem.vala:66
 msgid "Get _Help Online..."
-msgstr "Pata _Msaada Mtandaoni..."
+msgstr "Pata _msaada mtandaoni..."
 
 #: lib/Items/PlankDockItem.vala:70
 msgid "_Translate This Application..."
-msgstr "_Tafsiri Programu Hii..."
+msgstr "_Tafsiri programu hii..."
 
 #: lib/Items/PlankDockItem.vala:76
 msgid "_Preferences"

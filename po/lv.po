@@ -123,7 +123,7 @@ msgstr "Centrs"
 
 #: data/ui/preferences.ui:239
 msgid "On Primary Display:"
-msgstr "Uz Galvenā Ekrāna:"
+msgstr "Uz galvenā ekrāna:"
 
 #: data/ui/preferences.ui:265
 msgid "Offset in percent from the center of the screen-edge"
@@ -708,7 +708,7 @@ msgstr "At_stāt panelī"
 
 #: lib/Items/ApplicationDockItem.vala:698
 msgid "_Close All"
-msgstr "_Aizvērt Visu"
+msgstr "_Aizvērt visu"
 
 #: lib/Items/ApplicationDockItem.vala:698
 msgid "_Close"

@@ -725,7 +725,7 @@ msgstr "_Opcije prikaza"
 
 #: lib/Items/FileDockItem.vala:291 lib/Items/FileDockItem.vala:568
 msgid "_Open in File Browser"
-msgstr "_Otvori u Pregledaču datoteka"
+msgstr "_Otvori u pregledaču datoteka"
 
 #: lib/Items/FileDockItem.vala:302
 msgid "View Options"
@@ -797,11 +797,11 @@ msgstr "Privuci aplikacije ili fajlove ovde"
 
 #: lib/Items/PlankDockItem.vala:66
 msgid "Get _Help Online..."
-msgstr "Pronađi _Pomoć na Internetu..."
+msgstr "Pronađi _pomoć na internetu..."
 
 #: lib/Items/PlankDockItem.vala:70
 msgid "_Translate This Application..."
-msgstr "_Prevedi ovu Aplikaciju..."
+msgstr "_Prevedi ovu aplikaciju..."
 
 #: lib/Items/PlankDockItem.vala:76
 msgid "_Preferences"

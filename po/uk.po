@@ -125,7 +125,7 @@ msgstr "У центрі"
 
 #: data/ui/preferences.ui:239
 msgid "On Primary Display:"
-msgstr "На Головному Екрані:"
+msgstr "На головному екрані:"
 
 #: data/ui/preferences.ui:265
 msgid "Offset in percent from the center of the screen-edge"
@@ -813,7 +813,7 @@ msgstr "Отримати _допомогу..."
 
 #: lib/Items/PlankDockItem.vala:70
 msgid "_Translate This Application..."
-msgstr "_Перекласти цю Програму..."
+msgstr "_Перекласти цю програму..."
 
 #: lib/Items/PlankDockItem.vala:76
 msgid "_Preferences"

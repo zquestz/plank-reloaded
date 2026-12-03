@@ -181,7 +181,7 @@ msgstr "Έξυπνη απόκρυψη"
 
 #: data/ui/preferences.ui:501
 msgid "Autohide"
-msgstr "Αυτόματη Απόκρυψη"
+msgstr "Αυτόματη απόκρυψη"
 
 #: data/ui/preferences.ui:502
 msgid "Dodge maximized window"
@@ -221,7 +221,7 @@ msgstr "Αποκάλυψη με πίεση:"
 
 #: data/ui/preferences.ui:639
 msgid "Item Management"
-msgstr "Διαχείριση Αντικειμένων"
+msgstr "Διαχείριση αντικειμένων"
 
 #: data/ui/preferences.ui:658
 msgid "Show Unpinned:"
@@ -229,7 +229,7 @@ msgstr "Εμφάνιση μη καρφιτσωμένων:"
 
 #: data/ui/preferences.ui:685
 msgid "Restrict to Workspace:"
-msgstr "Περιορισμός στο Χώρο Εργασίας:"
+msgstr "Περιορισμός στο χώρο εργασίας:"
 
 #: data/ui/preferences.ui:713
 msgid "Tooltips Enabled:"

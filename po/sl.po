@@ -264,7 +264,7 @@ msgstr "Zasidraj dokaplete:"
 
 #: data/ui/preferences.ui:884
 msgid "Anchor Files:"
-msgstr "Zasidraj Datoteke:"
+msgstr "Zasidraj datoteke:"
 
 #: data/ui/preferences.ui:911
 msgid "Bring to Workspace:"
@@ -498,7 +498,7 @@ msgstr "24-urna _ura"
 
 #: docklets/Clock/ClockDockItem.vala:417
 msgid "Show _Date"
-msgstr "Pokaži Datum"
+msgstr "Pokaži datum"
 
 #: docklets/Clock/ClockDocklet.vala:31
 msgid "Clock"

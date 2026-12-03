@@ -703,7 +703,7 @@ msgstr ""
 #: lib/Items/ApplicationDockItem.vala:690 lib/Items/FileDockItem.vala:285
 #: lib/Items/FileDockItem.vala:405
 msgid "_Keep in Dock"
-msgstr "_Behold i Dokken"
+msgstr "_Behold i dokken"
 
 #: lib/Items/ApplicationDockItem.vala:698
 msgid "_Close All"
@@ -724,7 +724,7 @@ msgstr "_Visningsalternativer"
 
 #: lib/Items/FileDockItem.vala:291 lib/Items/FileDockItem.vala:568
 msgid "_Open in File Browser"
-msgstr "_Åpne i Filbehandler"
+msgstr "_Åpne i filbehandler"
 
 #: lib/Items/FileDockItem.vala:302
 msgid "View Options"

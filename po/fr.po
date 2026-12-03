@@ -561,11 +561,11 @@ msgstr[1] "Il y a %d heures"
 
 #: docklets/Notifications/NotificationsDockItem.vala:1136
 msgid "Enable _Expiry"
-msgstr "Activer l'_Expiration"
+msgstr "Activer l'_expiration"
 
 #: docklets/Notifications/NotificationsDockItem.vala:1144
 msgid "Show _Count"
-msgstr "Afficher le _Nombre"
+msgstr "Afficher le _nombre"
 
 #: docklets/Notifications/NotificationsDockItem.vala:1152
 msgid "Show _Transient"
@@ -718,7 +718,7 @@ msgstr ""
 #: lib/Items/ApplicationDockItem.vala:690 lib/Items/FileDockItem.vala:285
 #: lib/Items/FileDockItem.vala:405
 msgid "_Keep in Dock"
-msgstr "Épingler au _Dock"
+msgstr "Épingler au _dock"
 
 #: lib/Items/ApplicationDockItem.vala:698
 msgid "_Close All"
@@ -739,7 +739,7 @@ msgstr "_Options d'affichage"
 
 #: lib/Items/FileDockItem.vala:291 lib/Items/FileDockItem.vala:568
 msgid "_Open in File Browser"
-msgstr "_Ouvrir dans le Gestionnaire de fichiers"
+msgstr "_Ouvrir dans le gestionnaire de fichiers"
 
 #: lib/Items/FileDockItem.vala:302
 msgid "View Options"
