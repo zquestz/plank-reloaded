@@ -142,13 +142,26 @@ namespace Docky {
       // Bounded prefix, so huge entries stay cheap
       var prefix = get_text_prefix(max_chars * 4 + max_lines);
       var lines = prefix.split("\n", max_lines + 1);
-      var builder = new StringBuilder();
       int count = int.min(lines.length, max_lines);
 
+      // Tabs as four spaces, then drop the indentation the shown lines share
+      int indent = int.MAX;
+      for (int i = 0; i < count; i++) {
+        lines[i] = lines[i].replace("\t", "    ").chomp();
+        if (lines[i] != "") {
+          int spaces = 0;
+          while (lines[i][spaces] == ' ')
+            spaces++;
+          indent = int.min(indent, spaces);
+        }
+      }
+
+      var builder = new StringBuilder();
       for (int i = 0; i < count; i++) {
         if (i > 0)
           builder.append_c('\n');
-        builder.append(lines[i].replace("\t", "    ").chomp());
+        if (lines[i] != "")
+          builder.append(lines[i].substring(indent));
       }
 
       var preview = builder.str.chomp();
@@ -187,8 +200,8 @@ namespace Docky {
     }
 
     /**
-     * At most max_bytes of the text after its leading blank space, cut on a
-     * character boundary.
+     * At most max_bytes of the text from the start of its first line that
+     * isn't blank, cut on a character boundary.
      */
     private string get_text_prefix(int max_bytes) {
       // Measured once: each length is a strlen
@@ -196,6 +209,10 @@ namespace Docky {
       int start = 0;
       while (start < length && text[start].isspace())
         start++;
+
+      // Back to the start of that line, so it keeps its indentation
+      while (start > 0 && text[start - 1] != '\n')
+        start--;
 
       int end = (length - start > max_bytes) ? char_start(start + max_bytes) : length;
       return text.substring(start, end - start);
