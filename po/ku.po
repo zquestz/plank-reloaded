@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plank-reloaded\n"
 "Report-Msgid-Bugs-To: https://github.com/zquestz/plank-reloaded/issues\n"
-"POT-Creation-Date: 2026-12-02 12:57-1000\n"
+"POT-Creation-Date: 2026-12-02 14:40-1000\n"
 "PO-Revision-Date: 2025-11-13 04:58\n"
 "Last-Translator: \n"
 "Language-Team: Kurmanji (Kurdish)\n"
@@ -371,68 +371,68 @@ msgid "Displays battery information."
 msgstr "Agahiya bataryayê nîşan dide."
 
 #. Shown whenever the list is empty, also once its last entry is removed
-#: docklets/Clippy/ClippyDockItem.vala:90 docklets/Clippy/ClippyPopup.vala:195
+#: docklets/Clippy/ClippyDockItem.vala:99 docklets/Clippy/ClippyPopup.vala:217
 msgid "Clipboard is currently empty."
 msgstr "Panoya kopîkirinê niha vala ye."
 
-#: docklets/Clippy/ClippyDockItem.vala:93
+#: docklets/Clippy/ClippyDockItem.vala:102
 msgid "Track Mouse Selections"
 msgstr "Hilbijartinên mişkê bişopîne"
 
-#: docklets/Clippy/ClippyDockItem.vala:94
+#: docklets/Clippy/ClippyDockItem.vala:103
 msgid "Track Images"
 msgstr "Wêneyan bişopîne"
 
-#: docklets/Clippy/ClippyDockItem.vala:95
+#: docklets/Clippy/ClippyDockItem.vala:104
 msgid "Enable Clipboard Tracking"
 msgstr "Şopandina panoya kopîkirinê çalak bike"
 
-#: docklets/Clippy/ClippyDockItem.vala:96
+#: docklets/Clippy/ClippyDockItem.vala:105
 msgid "Maximum Entries"
 msgstr "Têketinên herî zêde"
 
-#: docklets/Clippy/ClippyDockItem.vala:587
+#: docklets/Clippy/ClippyDockItem.vala:602
 #: docklets/Clippy/ClippyClipboardItem.vala:288
 msgid "Image"
 msgstr "Wêne"
 
-#: docklets/Clippy/ClippyDockItem.vala:1267
+#: docklets/Clippy/ClippyDockItem.vala:1319
 msgid "Preview Size"
 msgstr "Mezinahiya pêşdîtinê"
 
-#: docklets/Clippy/ClippyDockItem.vala:1268
+#: docklets/Clippy/ClippyDockItem.vala:1320
 msgid "Small"
 msgstr "Biçûk"
 
-#: docklets/Clippy/ClippyDockItem.vala:1268
+#: docklets/Clippy/ClippyDockItem.vala:1320
 msgid "Medium"
 msgstr "Navîn"
 
-#: docklets/Clippy/ClippyDockItem.vala:1268
+#: docklets/Clippy/ClippyDockItem.vala:1320
 msgid "Large"
 msgstr "Mezin"
 
-#: docklets/Clippy/ClippyDockItem.vala:1271
+#: docklets/Clippy/ClippyDockItem.vala:1323
 msgid "Hotkey Window Position"
 msgstr "Cihê paceyê dema bi kurterêya klavyeyê tê vekirin"
 
-#: docklets/Clippy/ClippyDockItem.vala:1272
+#: docklets/Clippy/ClippyDockItem.vala:1324
 msgid "Center on Active Window"
 msgstr "Li navenda paceya çalak"
 
-#: docklets/Clippy/ClippyDockItem.vala:1272
+#: docklets/Clippy/ClippyDockItem.vala:1324
 msgid "Next to Mouse Pointer"
 msgstr "Li kêleka nîşanderê mişkê"
 
-#: docklets/Clippy/ClippyDockItem.vala:1272
+#: docklets/Clippy/ClippyDockItem.vala:1324
 msgid "Center on Screen"
 msgstr "Li navenda dîmenderê"
 
-#: docklets/Clippy/ClippyDockItem.vala:1277
+#: docklets/Clippy/ClippyDockItem.vala:1329
 msgid "Paste Automatically"
 msgstr "Bixweber pêve bike"
 
-#: docklets/Clippy/ClippyDockItem.vala:1284
+#: docklets/Clippy/ClippyDockItem.vala:1336
 msgid "Save History to Disk"
 msgstr "Dîrokê li ser dîskê tomar bike"
 
@@ -444,28 +444,29 @@ msgstr "Clippy"
 msgid "Keep recent clipboard entries."
 msgstr "Têketinên dawî yên panoya kopîkirinê bihêle."
 
-#: docklets/Clippy/ClippyPopup.vala:127 docklets/Clippy/ClippyPopup.vala:173
+#: docklets/Clippy/ClippyPopup.vala:140 docklets/Clippy/ClippyPopup.vala:194
 msgid "Clipboard"
 msgstr "Panoya kopîkirinê"
 
-#: docklets/Clippy/ClippyPopup.vala:178
-msgid "Clear All"
-msgstr "Hemûyan paqij bike"
+#. Reached with Alt and its access key, as it never takes the focus
+#: docklets/Clippy/ClippyPopup.vala:200
+msgid "_Clear All"
+msgstr "Hemûyan _paqij bike"
 
-#: docklets/Clippy/ClippyPopup.vala:214
+#: docklets/Clippy/ClippyPopup.vala:236
 msgid "Paste: Enter or 1-9 · Remove: Delete · Close: Esc"
 msgstr "Pêvekirin: Enter an 1-9 · Rakirin: Delete · Girtin: Esc"
 
-#: docklets/Clippy/ClippyPopup.vala:215
+#: docklets/Clippy/ClippyPopup.vala:237
 msgid "Copy: Enter or 1-9 · Remove: Delete · Close: Esc"
 msgstr "Kopîkirin: Enter an 1-9 · Rakirin: Delete · Girtin: Esc"
 
-#: docklets/Clippy/ClippyPopup.vala:247
+#: docklets/Clippy/ClippyPopup.vala:269
 #, c-format
 msgid "Image %d×%d"
 msgstr "Wêne %d×%d"
 
-#: docklets/Clippy/ClippyPopup.vala:284
+#: docklets/Clippy/ClippyPopup.vala:306
 #, c-format
 msgid "%d line"
 msgid_plural "%d lines"

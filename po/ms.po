@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plank-reloaded\n"
 "Report-Msgid-Bugs-To: https://github.com/zquestz/plank-reloaded/issues\n"
-"POT-Creation-Date: 2026-12-02 12:57-1000\n"
+"POT-Creation-Date: 2026-12-02 14:40-1000\n"
 "PO-Revision-Date: 2025-11-13 21:26\n"
 "Last-Translator: \n"
 "Language-Team: Malay\n"
@@ -371,68 +371,68 @@ msgid "Displays battery information."
 msgstr "Paparkan maklumat bateri."
 
 #. Shown whenever the list is empty, also once its last entry is removed
-#: docklets/Clippy/ClippyDockItem.vala:90 docklets/Clippy/ClippyPopup.vala:195
+#: docklets/Clippy/ClippyDockItem.vala:99 docklets/Clippy/ClippyPopup.vala:217
 msgid "Clipboard is currently empty."
 msgstr "Papan keratan kosong pada masa ini."
 
-#: docklets/Clippy/ClippyDockItem.vala:93
+#: docklets/Clippy/ClippyDockItem.vala:102
 msgid "Track Mouse Selections"
 msgstr "Jejak Pemilihan Tetikus"
 
-#: docklets/Clippy/ClippyDockItem.vala:94
+#: docklets/Clippy/ClippyDockItem.vala:103
 msgid "Track Images"
 msgstr "Jejak Imej"
 
-#: docklets/Clippy/ClippyDockItem.vala:95
+#: docklets/Clippy/ClippyDockItem.vala:104
 msgid "Enable Clipboard Tracking"
 msgstr "Aktifkan Penjejakan Papan Keratan"
 
-#: docklets/Clippy/ClippyDockItem.vala:96
+#: docklets/Clippy/ClippyDockItem.vala:105
 msgid "Maximum Entries"
 msgstr "Entri Maksimum"
 
-#: docklets/Clippy/ClippyDockItem.vala:587
+#: docklets/Clippy/ClippyDockItem.vala:602
 #: docklets/Clippy/ClippyClipboardItem.vala:288
 msgid "Image"
 msgstr "Imej"
 
-#: docklets/Clippy/ClippyDockItem.vala:1267
+#: docklets/Clippy/ClippyDockItem.vala:1319
 msgid "Preview Size"
 msgstr "Saiz Pratonton"
 
-#: docklets/Clippy/ClippyDockItem.vala:1268
+#: docklets/Clippy/ClippyDockItem.vala:1320
 msgid "Small"
 msgstr "Kecil"
 
-#: docklets/Clippy/ClippyDockItem.vala:1268
+#: docklets/Clippy/ClippyDockItem.vala:1320
 msgid "Medium"
 msgstr "Sederhana"
 
-#: docklets/Clippy/ClippyDockItem.vala:1268
+#: docklets/Clippy/ClippyDockItem.vala:1320
 msgid "Large"
 msgstr "Besar"
 
-#: docklets/Clippy/ClippyDockItem.vala:1271
+#: docklets/Clippy/ClippyDockItem.vala:1323
 msgid "Hotkey Window Position"
 msgstr "Kedudukan Tetingkap apabila Dibuka dengan Pintasan"
 
-#: docklets/Clippy/ClippyDockItem.vala:1272
+#: docklets/Clippy/ClippyDockItem.vala:1324
 msgid "Center on Active Window"
 msgstr "Di Tengah Tetingkap Aktif"
 
-#: docklets/Clippy/ClippyDockItem.vala:1272
+#: docklets/Clippy/ClippyDockItem.vala:1324
 msgid "Next to Mouse Pointer"
 msgstr "Di Sebelah Penuding Tetikus"
 
-#: docklets/Clippy/ClippyDockItem.vala:1272
+#: docklets/Clippy/ClippyDockItem.vala:1324
 msgid "Center on Screen"
 msgstr "Di Tengah Skrin"
 
-#: docklets/Clippy/ClippyDockItem.vala:1277
+#: docklets/Clippy/ClippyDockItem.vala:1329
 msgid "Paste Automatically"
 msgstr "Tampal secara Automatik"
 
-#: docklets/Clippy/ClippyDockItem.vala:1284
+#: docklets/Clippy/ClippyDockItem.vala:1336
 msgid "Save History to Disk"
 msgstr "Simpan Sejarah ke Cakera"
 
@@ -444,28 +444,29 @@ msgstr "Clippy"
 msgid "Keep recent clipboard entries."
 msgstr "Simpan entri papan keratan terkini."
 
-#: docklets/Clippy/ClippyPopup.vala:127 docklets/Clippy/ClippyPopup.vala:173
+#: docklets/Clippy/ClippyPopup.vala:140 docklets/Clippy/ClippyPopup.vala:194
 msgid "Clipboard"
 msgstr "Papan Keratan"
 
-#: docklets/Clippy/ClippyPopup.vala:178
-msgid "Clear All"
-msgstr "Kosongkan Semua"
+#. Reached with Alt and its access key, as it never takes the focus
+#: docklets/Clippy/ClippyPopup.vala:200
+msgid "_Clear All"
+msgstr "_Kosongkan Semua"
 
-#: docklets/Clippy/ClippyPopup.vala:214
+#: docklets/Clippy/ClippyPopup.vala:236
 msgid "Paste: Enter or 1-9 · Remove: Delete · Close: Esc"
 msgstr "Tampal: Enter atau 1-9 · Buang: Delete · Tutup: Esc"
 
-#: docklets/Clippy/ClippyPopup.vala:215
+#: docklets/Clippy/ClippyPopup.vala:237
 msgid "Copy: Enter or 1-9 · Remove: Delete · Close: Esc"
 msgstr "Salin: Enter atau 1-9 · Buang: Delete · Tutup: Esc"
 
-#: docklets/Clippy/ClippyPopup.vala:247
+#: docklets/Clippy/ClippyPopup.vala:269
 #, c-format
 msgid "Image %d×%d"
 msgstr "Imej %d×%d"
 
-#: docklets/Clippy/ClippyPopup.vala:284
+#: docklets/Clippy/ClippyPopup.vala:306
 #, c-format
 msgid "%d line"
 msgid_plural "%d lines"

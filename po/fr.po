@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plank-reloaded\n"
 "Report-Msgid-Bugs-To: https://github.com/zquestz/plank-reloaded/issues\n"
-"POT-Creation-Date: 2026-12-02 12:57-1000\n"
+"POT-Creation-Date: 2026-12-02 14:40-1000\n"
 "PO-Revision-Date: 2025-10-30 22:55\n"
 "Last-Translator: \n"
 "Language-Team: French\n"
@@ -372,68 +372,68 @@ msgid "Displays battery information."
 msgstr "Affiche les informations de la batterie."
 
 #. Shown whenever the list is empty, also once its last entry is removed
-#: docklets/Clippy/ClippyDockItem.vala:90 docklets/Clippy/ClippyPopup.vala:195
+#: docklets/Clippy/ClippyDockItem.vala:99 docklets/Clippy/ClippyPopup.vala:217
 msgid "Clipboard is currently empty."
 msgstr "Le presse-papiers est vide."
 
-#: docklets/Clippy/ClippyDockItem.vala:93
+#: docklets/Clippy/ClippyDockItem.vala:102
 msgid "Track Mouse Selections"
 msgstr "Suivre les sélections de la souris"
 
-#: docklets/Clippy/ClippyDockItem.vala:94
+#: docklets/Clippy/ClippyDockItem.vala:103
 msgid "Track Images"
 msgstr "Suivre les images"
 
-#: docklets/Clippy/ClippyDockItem.vala:95
+#: docklets/Clippy/ClippyDockItem.vala:104
 msgid "Enable Clipboard Tracking"
 msgstr "Activer le suivi du presse-papiers"
 
-#: docklets/Clippy/ClippyDockItem.vala:96
+#: docklets/Clippy/ClippyDockItem.vala:105
 msgid "Maximum Entries"
 msgstr "Entrées maximum"
 
-#: docklets/Clippy/ClippyDockItem.vala:587
+#: docklets/Clippy/ClippyDockItem.vala:602
 #: docklets/Clippy/ClippyClipboardItem.vala:288
 msgid "Image"
 msgstr "Image"
 
-#: docklets/Clippy/ClippyDockItem.vala:1267
+#: docklets/Clippy/ClippyDockItem.vala:1319
 msgid "Preview Size"
 msgstr "Taille des aperçus"
 
-#: docklets/Clippy/ClippyDockItem.vala:1268
+#: docklets/Clippy/ClippyDockItem.vala:1320
 msgid "Small"
 msgstr "Petite"
 
-#: docklets/Clippy/ClippyDockItem.vala:1268
+#: docklets/Clippy/ClippyDockItem.vala:1320
 msgid "Medium"
 msgstr "Moyenne"
 
-#: docklets/Clippy/ClippyDockItem.vala:1268
+#: docklets/Clippy/ClippyDockItem.vala:1320
 msgid "Large"
 msgstr "Grande"
 
-#: docklets/Clippy/ClippyDockItem.vala:1271
+#: docklets/Clippy/ClippyDockItem.vala:1323
 msgid "Hotkey Window Position"
 msgstr "Position de la fenêtre ouverte par raccourci clavier"
 
-#: docklets/Clippy/ClippyDockItem.vala:1272
+#: docklets/Clippy/ClippyDockItem.vala:1324
 msgid "Center on Active Window"
 msgstr "Centrée sur la fenêtre active"
 
-#: docklets/Clippy/ClippyDockItem.vala:1272
+#: docklets/Clippy/ClippyDockItem.vala:1324
 msgid "Next to Mouse Pointer"
 msgstr "À côté du pointeur de la souris"
 
-#: docklets/Clippy/ClippyDockItem.vala:1272
+#: docklets/Clippy/ClippyDockItem.vala:1324
 msgid "Center on Screen"
 msgstr "Centrée sur l'écran"
 
-#: docklets/Clippy/ClippyDockItem.vala:1277
+#: docklets/Clippy/ClippyDockItem.vala:1329
 msgid "Paste Automatically"
 msgstr "Coller automatiquement"
 
-#: docklets/Clippy/ClippyDockItem.vala:1284
+#: docklets/Clippy/ClippyDockItem.vala:1336
 msgid "Save History to Disk"
 msgstr "Enregistrer l'historique sur le disque"
 
@@ -445,28 +445,29 @@ msgstr "Clippy"
 msgid "Keep recent clipboard entries."
 msgstr "Conserver les entrées récentes du presse-papiers."
 
-#: docklets/Clippy/ClippyPopup.vala:127 docklets/Clippy/ClippyPopup.vala:173
+#: docklets/Clippy/ClippyPopup.vala:140 docklets/Clippy/ClippyPopup.vala:194
 msgid "Clipboard"
 msgstr "Presse-papiers"
 
-#: docklets/Clippy/ClippyPopup.vala:178
-msgid "Clear All"
-msgstr "Tout effacer"
+#. Reached with Alt and its access key, as it never takes the focus
+#: docklets/Clippy/ClippyPopup.vala:200
+msgid "_Clear All"
+msgstr "Tout _effacer"
 
-#: docklets/Clippy/ClippyPopup.vala:214
+#: docklets/Clippy/ClippyPopup.vala:236
 msgid "Paste: Enter or 1-9 · Remove: Delete · Close: Esc"
 msgstr "Coller : Entrée ou 1-9 · Supprimer : Suppr · Fermer : Échap"
 
-#: docklets/Clippy/ClippyPopup.vala:215
+#: docklets/Clippy/ClippyPopup.vala:237
 msgid "Copy: Enter or 1-9 · Remove: Delete · Close: Esc"
 msgstr "Copier : Entrée ou 1-9 · Supprimer : Suppr · Fermer : Échap"
 
-#: docklets/Clippy/ClippyPopup.vala:247
+#: docklets/Clippy/ClippyPopup.vala:269
 #, c-format
 msgid "Image %d×%d"
 msgstr "Image %d×%d"
 
-#: docklets/Clippy/ClippyPopup.vala:284
+#: docklets/Clippy/ClippyPopup.vala:306
 #, c-format
 msgid "%d line"
 msgid_plural "%d lines"

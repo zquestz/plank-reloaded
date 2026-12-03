@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plank-reloaded\n"
 "Report-Msgid-Bugs-To: https://github.com/zquestz/plank-reloaded/issues\n"
-"POT-Creation-Date: 2026-12-02 12:57-1000\n"
+"POT-Creation-Date: 2026-12-02 14:40-1000\n"
 "PO-Revision-Date: 2025-11-13 22:20\n"
 "Last-Translator: \n"
 "Language-Team: Bengali\n"
@@ -370,68 +370,68 @@ msgid "Displays battery information."
 msgstr "ব্যাটারি তথ্য প্রদর্শন করে।"
 
 #. Shown whenever the list is empty, also once its last entry is removed
-#: docklets/Clippy/ClippyDockItem.vala:90 docklets/Clippy/ClippyPopup.vala:195
+#: docklets/Clippy/ClippyDockItem.vala:99 docklets/Clippy/ClippyPopup.vala:217
 msgid "Clipboard is currently empty."
 msgstr "ক্লিপবোর্ড বর্তমানে খালি।"
 
-#: docklets/Clippy/ClippyDockItem.vala:93
+#: docklets/Clippy/ClippyDockItem.vala:102
 msgid "Track Mouse Selections"
 msgstr "মাউস নির্বাচন ট্র্যাক করুন"
 
-#: docklets/Clippy/ClippyDockItem.vala:94
+#: docklets/Clippy/ClippyDockItem.vala:103
 msgid "Track Images"
 msgstr "ছবি ট্র্যাক করুন"
 
-#: docklets/Clippy/ClippyDockItem.vala:95
+#: docklets/Clippy/ClippyDockItem.vala:104
 msgid "Enable Clipboard Tracking"
 msgstr "ক্লিপবোর্ড ট্র্যাকিং সক্ষম করুন"
 
-#: docklets/Clippy/ClippyDockItem.vala:96
+#: docklets/Clippy/ClippyDockItem.vala:105
 msgid "Maximum Entries"
 msgstr "সর্বাধিক এন্ট্রি"
 
-#: docklets/Clippy/ClippyDockItem.vala:587
+#: docklets/Clippy/ClippyDockItem.vala:602
 #: docklets/Clippy/ClippyClipboardItem.vala:288
 msgid "Image"
 msgstr "ছবি"
 
-#: docklets/Clippy/ClippyDockItem.vala:1267
+#: docklets/Clippy/ClippyDockItem.vala:1319
 msgid "Preview Size"
 msgstr "প্রিভিউ আকার"
 
-#: docklets/Clippy/ClippyDockItem.vala:1268
+#: docklets/Clippy/ClippyDockItem.vala:1320
 msgid "Small"
 msgstr "ছোট"
 
-#: docklets/Clippy/ClippyDockItem.vala:1268
+#: docklets/Clippy/ClippyDockItem.vala:1320
 msgid "Medium"
 msgstr "মাঝারি"
 
-#: docklets/Clippy/ClippyDockItem.vala:1268
+#: docklets/Clippy/ClippyDockItem.vala:1320
 msgid "Large"
 msgstr "বড়"
 
-#: docklets/Clippy/ClippyDockItem.vala:1271
+#: docklets/Clippy/ClippyDockItem.vala:1323
 msgid "Hotkey Window Position"
 msgstr "হটকী দিয়ে খুললে উইন্ডোর অবস্থান"
 
-#: docklets/Clippy/ClippyDockItem.vala:1272
+#: docklets/Clippy/ClippyDockItem.vala:1324
 msgid "Center on Active Window"
 msgstr "সক্রিয় উইন্ডোর কেন্দ্রে"
 
-#: docklets/Clippy/ClippyDockItem.vala:1272
+#: docklets/Clippy/ClippyDockItem.vala:1324
 msgid "Next to Mouse Pointer"
 msgstr "মাউস পয়েন্টারের পাশে"
 
-#: docklets/Clippy/ClippyDockItem.vala:1272
+#: docklets/Clippy/ClippyDockItem.vala:1324
 msgid "Center on Screen"
 msgstr "স্ক্রিনের কেন্দ্রে"
 
-#: docklets/Clippy/ClippyDockItem.vala:1277
+#: docklets/Clippy/ClippyDockItem.vala:1329
 msgid "Paste Automatically"
 msgstr "স্বয়ংক্রিয়ভাবে পেস্ট করুন"
 
-#: docklets/Clippy/ClippyDockItem.vala:1284
+#: docklets/Clippy/ClippyDockItem.vala:1336
 msgid "Save History to Disk"
 msgstr "ইতিহাস ডিস্কে সংরক্ষণ করুন"
 
@@ -443,28 +443,29 @@ msgstr "ক্লিপি"
 msgid "Keep recent clipboard entries."
 msgstr "সাম্প্রতিক ক্লিপবোর্ড এন্ট্রি রাখুন।"
 
-#: docklets/Clippy/ClippyPopup.vala:127 docklets/Clippy/ClippyPopup.vala:173
+#: docklets/Clippy/ClippyPopup.vala:140 docklets/Clippy/ClippyPopup.vala:194
 msgid "Clipboard"
 msgstr "ক্লিপবোর্ড"
 
-#: docklets/Clippy/ClippyPopup.vala:178
-msgid "Clear All"
-msgstr "সব সাফ করুন"
+#. Reached with Alt and its access key, as it never takes the focus
+#: docklets/Clippy/ClippyPopup.vala:200
+msgid "_Clear All"
+msgstr "সব _সাফ করুন"
 
-#: docklets/Clippy/ClippyPopup.vala:214
+#: docklets/Clippy/ClippyPopup.vala:236
 msgid "Paste: Enter or 1-9 · Remove: Delete · Close: Esc"
 msgstr "পেস্ট করুন: Enter বা 1-9 · সরান: Delete · বন্ধ করুন: Esc"
 
-#: docklets/Clippy/ClippyPopup.vala:215
+#: docklets/Clippy/ClippyPopup.vala:237
 msgid "Copy: Enter or 1-9 · Remove: Delete · Close: Esc"
 msgstr "কপি করুন: Enter বা 1-9 · সরান: Delete · বন্ধ করুন: Esc"
 
-#: docklets/Clippy/ClippyPopup.vala:247
+#: docklets/Clippy/ClippyPopup.vala:269
 #, c-format
 msgid "Image %d×%d"
 msgstr "ছবি %d×%d"
 
-#: docklets/Clippy/ClippyPopup.vala:284
+#: docklets/Clippy/ClippyPopup.vala:306
 #, c-format
 msgid "%d line"
 msgid_plural "%d lines"

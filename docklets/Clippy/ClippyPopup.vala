@@ -196,7 +196,8 @@ namespace Docky {
       title_label.halign = Gtk.Align.START;
       header.pack_start (title_label, true, true, 0);
 
-      clear_button = new Gtk.Button.with_label (_("Clear All"));
+      // Reached with Alt and its access key, as it never takes the focus
+      clear_button = new Gtk.Button.with_mnemonic (_("_Clear All"));
       clear_button.relief = Gtk.ReliefStyle.NONE;
       clear_button.can_focus = false;
       clear_button.sensitive = items.size > 0;
