@@ -2,6 +2,19 @@
 
 **Note:** There is no stability of ABI/API until further notice!
 
+## 0.11.179 "Reloaded" (Unreleased)
+
+- Open Clippy's history in a window with text, image and color previews, from its dock icon or a keyboard shortcut (see the README), and drive it from the keyboard: Enter or 1-9 copies an entry, Delete removes it and Esc closes the window; the window's role is clipboard, for window manager rules (thanks ilia-maslakov)
+- Add Clippy options: Preview Size, Hotkey Window Position, Paste Automatically, which pastes the chosen entry into the window you were in, and Save History to Disk, which keeps the history across restarts
+- Record large copied images that arrive in chunks, such as screenshots copied in Brave, which Clippy used to drop
+- Keep a hidden dock hidden when Clippy's shortcut opens the history window
+- Translate Clippy's new strings into all 71 languages, and correct 536 translation errors found by checking every string against its English source
+- Use title case for labels in Turkish, Indonesian, Malay and Filipino and sentence case in the other languages, following each language's own conventions
+- Fix access keys in 60 languages so every key is a letter you can type, none is missing, and none clashes within a menu or dialog
+- Make the English strings consistent: Title Case hide modes, Dodge All Windows instead of Window Dodge, Tooltips instead of Tooltips Enabled, and Behavior instead of Behaviour
+- Title the custom icon file chooser Choose Custom Icon, give its buttons access keys, and end its menu item with an ellipsis
+- Require libXtst to build, which Clippy uses to paste
+
 ## 0.11.178 "Reloaded" (2026-10-17)
 
 - Fix the FreeBSD build, broken since 0.11.176: GLib now restores the default action for SIGINT and SIGTERM itself, instead of a call that needed glibc's sighandler_t (thanks VVD)

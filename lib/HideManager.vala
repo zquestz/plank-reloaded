@@ -57,6 +57,9 @@ namespace Plank {
     // the results of our update
     const uint UPDATE_TIMEOUT = 200U;
 
+    // The role of Clippy's history window, see update_window_intersect ()
+    const string CLIPPY_WINDOW_ROLE = "clipboard";
+
 #if HAVE_BARRIERS
     // As GNOME Shell's edge pressure: 250 pixels of pushing within a second
     const double PRESSURE_THRESHOLD = 250.0;
@@ -794,13 +797,16 @@ namespace Plank {
       unowned Wnck.Window? active_window = screen.get_active_window ();
       unowned Wnck.Workspace? active_workspace = screen.get_active_workspace ();
 
-      // While one of Plank's own windows that stays off the taskbar is active,
-      // such as Clippy's history window opened by its hotkey, keep the state
-      // the dock had: overlaps are judged by the active application, and
-      // Plank's own windows don't count, so a hidden dock would slide in
+      // While Clippy's history window is active, keep the overlaps of the
+      // application it was opened over, often by its hotkey with the dock
+      // hidden, as Plank's own windows don't count and the dock would slide
+      // in. Plank's other windows, such as the preferences, bring it back.
+      // The hide mode still applies, so turning hiding off shows the dock
       if (active_window != null && active_window.get_pid () == plank_pid
-          && active_window.is_skip_tasklist ())
+          && active_window.get_role () == CLIPPY_WINDOW_ROLE) {
+        update_hidden ();
         return;
+      }
 
       if (active_window != null && active_workspace != null) {
         var active_pid = active_window.get_pid ();
