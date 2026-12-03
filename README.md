@@ -25,7 +25,7 @@ Like its predecessor, Plank Reloaded aims to be the simplest dock on the planet,
   - Applications: Better reliability and fixed duplicate items issue
   - Battery: Modern UPower integration
   - Clock: Enhanced digital display with new pop-up calendar
-  - Clippy: Image support, improved text handling and menu organization
+  - Clippy: A history window with text, image and color previews, opened from the dock or a keyboard shortcut
   - Notifications: Displays system notifications on the dock
   - Separator: A simple separator so you can set up a macOS-like dock experience
   - Workspaces: A graphical workspace switcher
@@ -485,6 +485,19 @@ See [issue #124](https://github.com/zquestz/plank-reloaded/issues/124) for more 
 <summary><strong>How can application developers show counts or progress indicators on their dock icons?</strong></summary>
 
 Plank Reloaded supports the [Unity LauncherAPI specification](https://wiki.ubuntu.com/Unity/LauncherAPI), which allows applications to display notification counts, progress bars, and other indicators on their dock icons.
+
+</details>
+
+<details markdown="1">
+<summary><strong>How do I open Clippy's history with a keyboard shortcut?</strong></summary>
+
+Clippy, the clipboard docklet, opens its history window when it receives a D-Bus call, so any shortcut that can run a command can open it. In your desktop environment's keyboard settings, add a custom shortcut that runs:
+
+```bash
+gdbus call --session --dest net.launchpad.plank.Clippy --object-path /net/launchpad/plank/Clippy --method net.launchpad.plank.Clippy.ShowHistory
+```
+
+Pressing the shortcut again closes the window. To choose where it opens, right-click the Clippy icon and pick a **Hotkey Window Position**: centered on the active window, next to the mouse pointer, or centered on the screen. If Clippy is on more than one dock, the shortcut opens the one on the dock that started first, and that Clippy's **Hotkey Window Position** applies.
 
 </details>
 

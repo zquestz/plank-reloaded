@@ -1,6 +1,6 @@
 # Docklet Development Guide
 
-This guide covers everything you need to know to build a docklet for Plank Reloaded. A docklet is a shared library plugin that adds custom functionality to the dock — anything from a color picker to a music scrobbler.
+This guide covers everything you need to know to build a docklet for Plank Reloaded. A docklet is a shared library plugin that adds custom functionality to the dock, anything from a color picker to a music scrobbler.
 
 ## Start With the Examples
 
@@ -10,31 +10,31 @@ The best way to learn is by reading existing docklets. They all use the same `Pl
 
 These live in the `docklets/` directory of the Plank Reloaded source tree:
 
-- **Desktop** — The simplest possible docklet. Just a click handler that toggles show-desktop. Start here to understand the basic pattern.
-- **Separator** — A minimal docklet with custom preferences and icon drawing.
-- **Trash** — File monitoring, desktop-environment-specific behavior, and D-Bus integration.
-- **Battery** — UPower integration over async D-Bus with a sysfs fallback, updated by main-loop timers.
-- **Clock** — Custom icon rendering with Cairo, a popup calendar widget, and timer-based updates.
-- **Clippy** — Clipboard monitoring, image handling, and a scrollable menu.
-- **CPUMonitor** — Main-loop timer sampling of /proc with custom gauge rendering.
-- **Notifications** — D-Bus service integration for system notifications.
-- **Workspaces** — Wnck workspace management with graphical previews.
-- **Applications** — The most complex built-in docklet, with menu tree parsing and app launching.
+- **Desktop**: The simplest possible docklet. Just a click handler that toggles show-desktop. Start here to understand the basic pattern.
+- **Separator**: A minimal docklet with custom preferences and icon drawing.
+- **Trash**: File monitoring, desktop-environment-specific behavior, and D-Bus integration.
+- **Battery**: UPower integration over async D-Bus with a sysfs fallback, updated by main-loop timers.
+- **Clock**: Custom icon rendering with Cairo, a popup calendar widget, and timer-based updates.
+- **CPUMonitor**: Main-loop timer sampling of /proc with custom gauge rendering.
+- **Notifications**: D-Bus service integration for system notifications.
+- **Workspaces**: Wnck workspace management with graphical previews.
+- **Applications**: Menu tree parsing and app launching.
+- **Clippy**: The most complex built-in docklet, with clipboard monitoring, image handling, a popup history window, a D-Bus method for a global hotkey, and worker threads that save the history to disk.
 
 ### Third-Party Docklets
 
-These are standalone projects with their own build systems — good references for how to package and distribute a docklet:
+These are standalone projects with their own build systems, so they're good references for how to package and distribute a docklet:
 
-- **[Last.fm](https://github.com/zquestz/lastfm-docklet)** — Fetches and displays recent scrobbles with album art, async HTTP, custom menus, and preference monitoring. A good reference for network-connected docklets.
-- **[Picky](https://github.com/zquestz/picky)** — A color picker with custom icon rendering, scroll interaction, clipboard integration, palette persistence, and a popup picker window. A good reference for interactive tool docklets.
+- **[Last.fm](https://github.com/zquestz/lastfm-docklet)**: Fetches and displays recent scrobbles with album art, async HTTP, custom menus, and preference monitoring. A good reference for network-connected docklets.
+- **[Picky](https://github.com/zquestz/picky)**: A color picker with custom icon rendering, scroll interaction, clipboard integration, palette persistence, and a popup picker window. A good reference for interactive tool docklets.
 
 ## Architecture
 
 A docklet consists of three core components:
 
-1. **Docklet** — Implements `Plank.Docklet`, registers the plugin with the dock and provides metadata (name, icon, description).
-2. **DockItem** — Extends `Plank.DockletItem`, contains the actual logic — click handling, icon rendering, menus, and state.
-3. **Preferences** — Extends `Plank.DockItemPreferences`, defines user-configurable settings that are automatically persisted.
+1. **Docklet**: Implements `Plank.Docklet`, registers the plugin with the dock and provides metadata (name, icon, description).
+2. **DockItem**: Extends `Plank.DockletItem` and contains the actual logic: click handling, icon rendering, menus, and state.
+3. **Preferences**: Extends `Plank.DockItemPreferences`, defines user-configurable settings that are automatically persisted.
 
 The entry point is a module-level function `docklet_init` that registers your docklet with the `DockletManager`.
 
