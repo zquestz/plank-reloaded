@@ -66,5 +66,24 @@ namespace Docky {
       PasteOnSelect = false;
       HotkeyPosition = 0;
     }
+
+    // The menus offer 0 to 2, so a larger value edited in by hand is brought
+    // back to 2, the largest, which the code uses for it anyway
+    protected override void verify (string prop) {
+      base.verify (prop);
+
+      switch (prop) {
+      case "PreviewSize":
+        if (PreviewSize > 2) {
+          PreviewSize = 2;
+        }
+        break;
+      case "HotkeyPosition":
+        if (HotkeyPosition > 2) {
+          HotkeyPosition = 2;
+        }
+        break;
+      }
+    }
   }
 }
