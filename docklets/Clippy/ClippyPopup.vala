@@ -47,12 +47,12 @@ namespace Docky {
     private const int[] SIZE_IMAGE_HEIGHT = { 80, 150, 280 };
     private const int[] SIZE_MAX_HEIGHT = { 420, 520, 760 };
 
-    private int WIDTH;
-    private int MAX_HEIGHT;
-    private int PREVIEW_LINES;
-    private int IMAGE_MAX_WIDTH;
-    private int IMAGE_MAX_HEIGHT;
-    private int TEXT_WIDTH_CHARS;
+    private int window_width;
+    private int max_list_height;
+    private int preview_lines;
+    private int image_max_width;
+    private int image_max_height;
+    private int text_width_chars;
 
     /**
      * The window that was active when the history opened, to paste into;
@@ -104,12 +104,12 @@ namespace Docky {
       this.paste_mode = paste_mode;
 
       int size = (int) uint.min (preview_size, 2);
-      WIDTH = SIZE_WIDTH[size];
-      MAX_HEIGHT = SIZE_MAX_HEIGHT[size];
-      PREVIEW_LINES = SIZE_LINES[size];
-      IMAGE_MAX_WIDTH = WIDTH - 48;
-      IMAGE_MAX_HEIGHT = SIZE_IMAGE_HEIGHT[size];
-      TEXT_WIDTH_CHARS = SIZE_CHARS[size];
+      window_width = SIZE_WIDTH[size];
+      max_list_height = SIZE_MAX_HEIGHT[size];
+      preview_lines = SIZE_LINES[size];
+      image_max_width = window_width - 48;
+      image_max_height = SIZE_IMAGE_HEIGHT[size];
+      text_width_chars = SIZE_CHARS[size];
 
       items = new Gee.ArrayList<ClippyClipboardItem> ();
       items.add_all (clips);
@@ -121,6 +121,10 @@ namespace Docky {
       type_hint = Gdk.WindowTypeHint.DIALOG;
       set_keep_above (true);
       title = _("Clipboard");
+      // Plank's windows share one WM_CLASS, so window manager rules single
+      // this one out by its role. Users put it in their configuration, so it
+      // must not change
+      role = "clipboard";
 
       get_style_context ().add_class ("clippy-popup");
       install_css (get_screen ());
@@ -199,7 +203,7 @@ namespace Docky {
       scroller.hscrollbar_policy = Gtk.PolicyType.NEVER;
       scroller.vscrollbar_policy = Gtk.PolicyType.AUTOMATIC;
       scroller.propagate_natural_height = true;
-      scroller.max_content_height = MAX_HEIGHT;
+      scroller.max_content_height = max_list_height;
       scroller.add (list);
       outer.pack_start (scroller, true, true, 0);
 
@@ -210,7 +214,7 @@ namespace Docky {
       outer.pack_start (hint, false, false, 0);
 
       add (outer);
-      set_size_request (WIDTH, -1);
+      set_size_request (window_width, -1);
     }
 
     private Gtk.ListBoxRow create_row (ClippyClipboardItem item, int index) {
@@ -225,7 +229,10 @@ namespace Docky {
       var content = new Gtk.Box (Gtk.Orientation.VERTICAL, 4);
 
       if (item.item_type == ClippyClipboardItem.Type.IMAGE && item.image != null) {
-        var preview = new Gtk.Image.from_pixbuf (item.get_preview (IMAGE_MAX_WIDTH, IMAGE_MAX_HEIGHT));
+        // Scaled in device pixels, so the preview stays sharp on HiDPI
+        int scale = int.max (1, get_scale_factor ());
+        var pixbuf = item.get_preview (image_max_width * scale, image_max_height * scale);
+        var preview = new Gtk.Image.from_surface (Gdk.cairo_surface_create_from_pixbuf (pixbuf, scale, null));
         preview.halign = Gtk.Align.START;
         content.pack_start (preview, false, false, 0);
 
@@ -251,21 +258,21 @@ namespace Docky {
         }
 
         // A wrapped label must fill the row, or GTK shrinks it to width_chars
-        var label = new Gtk.Label (item.get_preview_text (PREVIEW_LINES, PREVIEW_LINES * TEXT_WIDTH_CHARS * 2));
+        var label = new Gtk.Label (item.get_preview_text (preview_lines, preview_lines * text_width_chars * 2));
         label.halign = Gtk.Align.FILL;
         label.xalign = 0;
         label.wrap = true;
         label.wrap_mode = Pango.WrapMode.WORD_CHAR;
-        label.lines = PREVIEW_LINES;
+        label.lines = preview_lines;
         label.ellipsize = Pango.EllipsizeMode.END;
-        label.width_chars = TEXT_WIDTH_CHARS;
-        label.max_width_chars = TEXT_WIDTH_CHARS;
+        label.width_chars = text_width_chars;
+        label.max_width_chars = text_width_chars;
         label.hexpand = true;
         line.pack_start (label, true, true, 0);
         content.pack_start (line, false, false, 0);
 
         var line_count = item.get_line_count ();
-        if (line_count > PREVIEW_LINES) {
+        if (line_count > preview_lines) {
           var meta = new Gtk.Label (_("%d lines").printf (line_count));
           meta.halign = Gtk.Align.START;
           meta.get_style_context ().add_class ("clippy-meta");
@@ -344,8 +351,12 @@ namespace Docky {
      * Shows the window at the given place within the monitor's work area and
      * gives it the keyboard. The position is set before mapping, so the window
      * manager does not place the window itself.
+     *
+     * @param dock the dock to open next to, for DOCK_ICON
+     * @param item the dock item to open next to, for DOCK_ICON
      */
-    public void popup (uint32 event_time, ClippyPlacement placement) {
+    public void popup (uint32 event_time, ClippyPlacement placement,
+                       DockController? dock = null, DockItem? item = null) {
       var display = get_display ();
       int px, py;
       display.get_default_seat ().get_pointer ().get_position (null, out px, out py);
@@ -384,31 +395,40 @@ namespace Docky {
         : display.get_monitor_at_point (px, py);
       var area = monitor.get_workarea ();
 
-      scroller.max_content_height = int.max (120, int.min (MAX_HEIGHT, area.height - CHROME_HEIGHT));
+      scroller.max_content_height = int.max (120, int.min (max_list_height, area.height - CHROME_HEIGHT));
       get_child ().show_all ();
 
       Gtk.Requisition natural;
       get_preferred_size (null, out natural);
-      int width = int.max (natural.width, WIDTH);
+      int width = int.max (natural.width, window_width);
       int height = natural.height;
 
       int x, y;
-      switch (placement) {
-      case ClippyPlacement.ACTIVE_WINDOW:
-        x = active_frame.x + (active_frame.width - width) / 2;
-        y = active_frame.y + (active_frame.height - height) / 2;
-        break;
-      case ClippyPlacement.SCREEN_CENTER:
-        x = area.x + (area.width - width) / 2;
-        y = area.y + (area.height - height) / 2;
-        break;
-      default:
-        x = px - width / 2;
-        y = py + POINTER_GAP;
-        if (y + height > area.y + area.height) {
-          y = py - height - POINTER_GAP;
+      if (placement == ClippyPlacement.DOCK_ICON && dock != null && item != null) {
+        // Beside the icon, on the side away from the screen edge, where the
+        // dock puts its menus
+        var size = Gtk.Requisition ();
+        size.width = width;
+        size.height = height;
+        dock.position_manager.get_menu_position (item, size, out x, out y);
+      } else {
+        switch (placement) {
+        case ClippyPlacement.ACTIVE_WINDOW:
+          x = active_frame.x + (active_frame.width - width) / 2;
+          y = active_frame.y + (active_frame.height - height) / 2;
+          break;
+        case ClippyPlacement.SCREEN_CENTER:
+          x = area.x + (area.width - width) / 2;
+          y = area.y + (area.height - height) / 2;
+          break;
+        default:
+          x = px - width / 2;
+          y = py + POINTER_GAP;
+          if (y + height > area.y + area.height) {
+            y = py - height - POINTER_GAP;
+          }
+          break;
         }
-        break;
       }
 
       x = x.clamp (area.x, int.max (area.x, area.x + area.width - width));

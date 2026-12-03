@@ -288,7 +288,7 @@ namespace Docky {
         }
         popup = null;
       });
-      popup.popup(event_time, placement);
+      popup.popup(event_time, placement, get_dock(), this);
     }
 
     ~ClippyDockItem() {
@@ -592,7 +592,6 @@ namespace Docky {
       schedule_save();
     }
 
-
     // Paste only into the window the history was opened over, once it is
     // active and no modifier is held; otherwise leave the entry copied
     private void paste_into(ulong xid) {
@@ -752,7 +751,6 @@ namespace Docky {
       xdisplay.flush();
       display.error_trap_pop_ignored();
     }
-
 
     private static string history_root() {
       return Paths.AppDataFolder.get_child("clippy").get_path();

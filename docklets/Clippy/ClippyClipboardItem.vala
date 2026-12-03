@@ -51,6 +51,20 @@ namespace Docky {
      */
     private string _hash;
 
+    /**
+     * Cached preview of an image, and the box it was made to fit.
+     */
+    private Gdk.Pixbuf? _preview = null;
+    private int _preview_width = 0;
+    private int _preview_height = 0;
+
+    /**
+     * Cached line count of a text, or -1 before the first count.
+     */
+    private int _line_count = -1;
+
+    private static GLib.Regex hex_color_regex =
+      /^#([0-9A-Fa-f]{3}|[0-9A-Fa-f]{4}|[0-9A-Fa-f]{6}|[0-9A-Fa-f]{8})$/;
 
     /**
      * Create a new clipboard item containing text.
@@ -85,14 +99,6 @@ namespace Docky {
     public string get_hash() {
       return _hash;
     }
-
-    private Gdk.Pixbuf? _preview = null;
-    private int _line_count = -1;
-
-    private static GLib.Regex hex_color_regex =
-      /^#([0-9A-Fa-f]{3}|[0-9A-Fa-f]{4}|[0-9A-Fa-f]{6}|[0-9A-Fa-f]{8})$/;
-    private int _preview_width = 0;
-    private int _preview_height = 0;
 
     /**
      * Get a preview of this image that fits in the given box; small images
@@ -351,6 +357,5 @@ namespace Docky {
       color.alpha = channels[3];
       return color;
     }
-
   }
 }
