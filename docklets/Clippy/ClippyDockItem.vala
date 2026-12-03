@@ -495,6 +495,13 @@ namespace Docky {
       }
     }
 
+    // A newer clipboard change restarts the debounce, so a capture whose
+    // clipboard has one pending again was overtaken: its reply may come from
+    // the new owner, whose targets weren't checked for the password hint
+    private bool capture_superseded(Gtk.Clipboard cb) {
+      return (cb == regular_clipboard ? regular_debounce_id : primary_debounce_id) > 0U;
+    }
+
     private void handle_targets_result(Gtk.Clipboard cb, Gdk.Atom[]? atoms) {
       if (removed) {
         return;
@@ -515,7 +522,7 @@ namespace Docky {
       // large entries the owner sends in chunks (INCR), such as big images
       // copied in Brave
       GLib.Idle.add(() => {
-        if (removed) {
+        if (removed || capture_superseded(cb)) {
           return false;
         }
 
@@ -537,7 +544,7 @@ namespace Docky {
     }
 
     private void handle_text_result(Gtk.Clipboard cb, string? text) {
-      if (removed) {
+      if (removed || capture_superseded(cb)) {
         return;
       }
 
@@ -548,7 +555,7 @@ namespace Docky {
     }
 
     private void handle_image_result(Gtk.Clipboard cb, Gdk.Pixbuf? pixbuf) {
-      if (removed) {
+      if (removed || capture_superseded(cb)) {
         return;
       }
 
