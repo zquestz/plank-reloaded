@@ -79,11 +79,11 @@ msgstr "Позиция:"
 
 #: data/ui/preferences.ui:143
 msgid "Left"
-msgstr "В ляво"
+msgstr "Вляво"
 
 #: data/ui/preferences.ui:144
 msgid "Right"
-msgstr "В дясно"
+msgstr "Вдясно"
 
 #: data/ui/preferences.ui:145
 msgid "Top"
@@ -203,7 +203,7 @@ msgstr "Забавяне при скриване:"
 
 #: data/ui/preferences.ui:560
 msgid "Delay in ms before hiding the dock"
-msgstr "Забавяне в мс, преди скриване на дока"
+msgstr "Забавяне в мс преди скриване на дока"
 
 #: data/ui/preferences.ui:579
 msgid "Unhide Delay:"
@@ -227,7 +227,7 @@ msgstr "Покажи незакачените:"
 
 #: data/ui/preferences.ui:685
 msgid "Restrict to Workspace:"
-msgstr "Ограничи до работния плот:"
+msgstr "Ограничи до работното пространство:"
 
 #: data/ui/preferences.ui:713
 msgid "Tooltips Enabled:"
@@ -687,7 +687,7 @@ msgstr "Графичен превключвател на работни прос
 
 #: lib/DragManager.vala:474 lib/Items/PlaceholderDockItem.vala:51
 msgid "Drop to add to dock"
-msgstr "Отпуснете за да добавите към док"
+msgstr "Отпуснете, за да добавите към док"
 
 #: lib/Factories/AbstractMain.vala:449 src/Main.vala:74
 msgid "translator-credits"
@@ -791,7 +791,7 @@ msgstr "Празна директория"
 
 #: lib/Items/PlaceholderDockItem.vala:37
 msgid "Drop applications or files here"
-msgstr "Завлечете проложения или файлове тук"
+msgstr "Завлечете приложения или файлове тук"
 
 #: lib/Items/PlankDockItem.vala:66
 msgid "Get _Help Online..."

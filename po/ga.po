@@ -34,7 +34,7 @@ msgid ""
 "MATE and Xfce. Wayland is not supported at this time."
 msgstr ""
 "Is forc é Plank Reloaded den tionscadal bunaidh Plank, ag soláthar duga "
-"shimplí do thimpeallachtaí deisce X11. Cé gur thosaigh an forbairt le fócas "
+"shimplí do thimpeallachtaí deisce X11. Cé gur thosaigh an fhorbairt le fócas "
 "ar Cinnamon, tacaímid go gníomhach anois le timpeallachtaí deisce iolracha "
 "lena n-áirítear MATE agus Xfce. Níl tacaíocht do Wayland ann faoi láthair."
 
@@ -101,7 +101,7 @@ msgstr "Ar an Taispeáint Ghníomhach:"
 #: data/ui/preferences.ui:190
 msgid "Polling interval in seconds for active display detection"
 msgstr ""
-"Eatramh pobalbhreithnithe i soicindí le haghaidh brath taispeána ghníomhaigh"
+"Eatramh pobalbhreithnithe i soicindí le haghaidh brath taispeána gníomhaí"
 
 #: data/ui/preferences.ui:207
 msgid "Alignment:"
@@ -564,8 +564,8 @@ msgid "%d hour ago"
 msgid_plural "%d hours ago"
 msgstr[0] "%d uair ó shin"
 msgstr[1] "%d uair ó shin"
-msgstr[2] "%d uair ó shin"
-msgstr[3] "%d uair ó shin"
+msgstr[2] "%d huaire ó shin"
+msgstr[3] "%d n-uaire ó shin"
 msgstr[4] "%d uair ó shin"
 
 #: docklets/Notifications/NotificationsDockItem.vala:1136
@@ -620,7 +620,7 @@ msgstr "Folmhaigh _Bruscar"
 
 #: docklets/Trash/TrashDockItem.vala:567
 msgid "Drop to move to Trash"
-msgstr "Scaoil chun bogadh go Bruscar"
+msgstr "Scaoil chun bogadh chuig an mBruscar"
 
 #: docklets/Trash/TrashDockItem.vala:608
 msgid "_Open Trash"
@@ -705,7 +705,8 @@ msgstr "Scaoil chun cur leis an duga"
 #: lib/Factories/AbstractMain.vala:449 src/Main.vala:74
 msgid "translator-credits"
 msgstr ""
-"Creidmheasanna aistritheoiríLaunchpad Contributions:\n"
+"Creidmheasanna aistritheoirí\n"
+"Launchpad Contributions:\n"
 "  Rico Tzschichholz https://launchpad.net/~ricotz\n"
 "  Seán Ó Séaghdha https://launchpad.net/~seanos"
 
@@ -793,7 +794,7 @@ msgstr "_Oscail"
 
 #: lib/Items/FileDockItem.vala:415
 msgid "Open Containing _Folder"
-msgstr "Oscail _Fillteán atá ann"
+msgstr "Oscail an _Fillteán ina bhfuil sé"
 
 #: lib/Items/FileDockItem.vala:550 lib/Items/FileDockItem.vala:552
 msgid "Empty Directory"

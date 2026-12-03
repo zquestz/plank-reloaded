@@ -45,7 +45,7 @@ msgid ""
 "with more advanced features."
 msgstr ""
 "Ako jeho predchodca, Plank Reloaded sa snaží byť najjednoduchším dokom na "
-"planéte, poskytujúc presne to, co dok potrebuje a absolútne nič viac. "
+"planéte, poskytujúc presne to, čo dok potrebuje a absolútne nič viac. "
 "Zostáva tiež knižnicou, ktorú možno rozšíriť na vytvorenie iných programov "
 "doku s pokročilejšími funkciami."
 
@@ -63,7 +63,7 @@ msgstr "Nastavenia správania"
 
 #: data/plank.appdata.xml.in:156
 msgid "Docklets Preferences"
-msgstr "Nastavenia dokletu"
+msgstr "Nastavenia dokletov"
 
 #: data/net.launchpad.plank.desktop.in:3
 msgid "Dock"
@@ -91,7 +91,7 @@ msgstr "Hore"
 
 #: data/ui/preferences.ui:146
 msgid "Bottom"
-msgstr "Dolu"
+msgstr "Dole"
 
 #: data/ui/preferences.ui:163
 msgid "On Active Display:"
@@ -107,7 +107,7 @@ msgstr "Zarovnanie:"
 
 #: data/ui/preferences.ui:220
 msgid "Fill"
-msgstr "Vyplňiť"
+msgstr "Vyplniť"
 
 #: data/ui/preferences.ui:221 data/ui/preferences.ui:299
 msgid "Start"
@@ -123,7 +123,7 @@ msgstr "Stred"
 
 #: data/ui/preferences.ui:239
 msgid "On Primary Display:"
-msgstr "Na hlavnej obrazovky:"
+msgstr "Na hlavnej obrazovke:"
 
 #: data/ui/preferences.ui:265
 msgid "Offset in percent from the center of the screen-edge"
@@ -801,7 +801,7 @@ msgstr "Pustiť aplikáciu alebo súbor sem"
 
 #: lib/Items/PlankDockItem.vala:66
 msgid "Get _Help Online..."
-msgstr "Získať_pomoc online..."
+msgstr "Získať _pomoc online..."
 
 #: lib/Items/PlankDockItem.vala:70
 msgid "_Translate This Application..."

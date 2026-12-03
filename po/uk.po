@@ -729,7 +729,7 @@ msgstr "_Закрити"
 #: lib/Items/ApplicationDockItem.vala:822
 #, c-format
 msgid "Drop to open with %s"
-msgstr "Відпустіть щоб відкрити в %s"
+msgstr "Відпустіть, щоб відкрити в %s"
 
 #: lib/Items/FileDockItem.vala:274
 msgid "_View Options"

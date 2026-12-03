@@ -47,7 +47,7 @@ msgstr ""
 "Kiel ĝia antaŭulo, Plank Reloaded celas esti la plej simpla doksistemo sur "
 "la planedo, provizante nur tion, kion doksistemo bezonas kaj absolute nenion "
 "pli. Ĝi ankaŭ restas biblioteko kiu povas esti etendita por krei aliajn "
-"doksistemajn programojn kun pli altnivelajn funkciojn."
+"doksistemajn programojn kun pli altnivelaj funkcioj."
 
 #: data/plank.appdata.xml.in:141
 msgid "Dock with Matte theme"
@@ -203,7 +203,7 @@ msgstr "Kaŝa Prokrasto:"
 
 #: data/ui/preferences.ui:560
 msgid "Delay in ms before hiding the dock"
-msgstr "Prokrasto en ms antaŭ kaŝi la doksistemon"
+msgstr "Prokrasto en ms antaŭ ol kaŝi la doksistemon"
 
 #: data/ui/preferences.ui:579
 msgid "Unhide Delay:"
@@ -211,7 +211,7 @@ msgstr "Malkaŝa Prokrasto:"
 
 #: data/ui/preferences.ui:593
 msgid "Delay in ms before showing the dock"
-msgstr "Prokrasto en ms antaŭ montri la doksistemon"
+msgstr "Prokrasto en ms antaŭ ol montri la doksistemon"
 
 #: data/ui/preferences.ui:612
 msgid "Pressure Reveal:"
@@ -243,7 +243,7 @@ msgstr "Antaŭrigarda Prokrasto:"
 
 #: data/ui/preferences.ui:781
 msgid "Delay in ms before showing window previews"
-msgstr "Prokrasto en ms antaŭ montri la fenestrajn antaŭrigardojn"
+msgstr "Prokrasto en ms antaŭ ol montri la fenestrajn antaŭrigardojn"
 
 #: data/ui/preferences.ui:800
 msgid "Preview Size:"
@@ -520,7 +520,7 @@ msgstr "CPU Monitoro"
 
 #: docklets/CPUMonitor/CPUMonitorDocklet.vala:32
 msgid "Keep an eye on that CPU. And when it gets out of line..."
-msgstr "Gardu okulon sur tiu CPU. Kaj kiam ĝi eksertas..."
+msgstr "Gardu okulon sur tiu CPU. Kaj kiam ĝi misagas..."
 
 #: docklets/Desktop/DesktopDockItem.vala:45
 msgid "Show Desktop"
@@ -567,7 +567,7 @@ msgstr "Montri _Nombron"
 
 #: docklets/Notifications/NotificationsDockItem.vala:1152
 msgid "Show _Transient"
-msgstr "Montri _Pasemantan"
+msgstr "Montri _Pasemajn"
 
 #: docklets/Notifications/NotificationsDockItem.vala:1168
 msgid "Clear Notifications"

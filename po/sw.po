@@ -34,7 +34,7 @@ msgid ""
 msgstr ""
 "Plank Reloaded ni fork ya mradi wa asili wa Plank, unaotoa dock rahisi kwa "
 "mazingira ya desktop ya X11. Ingawa maendeleo yalianza kwa kuzingatia "
-"Cinnamon, sasa tunasaidia kwa uanzishaji mazingira mbalimbali ya desktop "
+"Cinnamon, sasa tunasaidia kikamilifu mazingira mbalimbali ya desktop "
 "ikiwa ni pamoja na MATE na Xfce. Wayland haijasaidiwa kwa sasa."
 
 #: data/plank.appdata.xml.in:12
@@ -111,7 +111,7 @@ msgstr "Jaza"
 
 #: data/ui/preferences.ui:221 data/ui/preferences.ui:299
 msgid "Start"
-msgstr "Anza"
+msgstr "Mwanzo"
 
 #: data/ui/preferences.ui:222 data/ui/preferences.ui:300
 msgid "End"
@@ -746,7 +746,7 @@ msgstr "Ukubwa"
 
 #: lib/Items/FileDockItem.vala:327
 msgid "Date Created"
-msgstr "Tarehe Iliyoundwa"
+msgstr "Tarehe Ilipoundwa"
 
 #: lib/Items/FileDockItem.vala:328
 msgid "Date Modified"
@@ -778,7 +778,7 @@ msgstr "_Fungua"
 
 #: lib/Items/FileDockItem.vala:415
 msgid "Open Containing _Folder"
-msgstr "Fungua _Folda Iliyo na"
+msgstr "Fungua _Folda Iliyo na Faili"
 
 #: lib/Items/FileDockItem.vala:550 lib/Items/FileDockItem.vala:552
 msgid "Empty Directory"

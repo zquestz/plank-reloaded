@@ -49,7 +49,7 @@ msgstr ""
 
 #: data/plank.appdata.xml.in:141
 msgid "Dock with Matte theme"
-msgstr "使用霧面主題的 Dock"
+msgstr "使用 Matte 主題的 Dock"
 
 #: data/plank.appdata.xml.in:146
 msgid "Appearance Preferences"
@@ -298,7 +298,7 @@ msgstr "編輯選單"
 #: docklets/Applications/ApplicationsDockItem.vala:360
 #: docklets/Separator/SeparatorDockItem.vala:351
 msgid "Choose Custom Icon"
-msgstr "選擇自定義圖標"
+msgstr "選擇自訂圖示"
 
 #. If custom icon is set, add option to reset to default
 #: docklets/Applications/ApplicationsDockItem.vala:368
@@ -432,7 +432,7 @@ msgstr "將歷史記錄儲存至磁碟"
 
 #: docklets/Clippy/ClippyDocklet.vala:29
 msgid "Clippy"
-msgstr "剪貼"
+msgstr "Clippy"
 
 #: docklets/Clippy/ClippyDocklet.vala:31
 msgid "Keep recent clipboard entries."
@@ -569,7 +569,7 @@ msgstr "清除通知"
 
 #: docklets/Notifications/NotificationsDocklet.vala:29
 msgid "Simple notifications docklet."
-msgstr "簡易通知碼頭小工具。"
+msgstr "簡易通知小工具。"
 
 #: docklets/Trash/TrashDockItem.vala:241
 msgid "No items in Trash"
@@ -579,7 +579,7 @@ msgstr "垃圾桶中沒有東西"
 #, c-format
 msgid "%u item in Trash"
 msgid_plural "%u items in Trash"
-msgstr[0] "%u 個在垃圾桶中"
+msgstr[0] "%u 個項目在垃圾桶中"
 
 #: docklets/Trash/TrashDockItem.vala:458
 msgid "Empty all items from Trash?"
@@ -595,7 +595,7 @@ msgstr "_取消"
 
 #: docklets/Trash/TrashDockItem.vala:464 docklets/Trash/TrashDockItem.vala:612
 msgid "Empty _Trash"
-msgstr "清空 _Trash"
+msgstr "清空垃圾桶(_T)"
 
 #: docklets/Trash/TrashDockItem.vala:567
 msgid "Drop to move to Trash"
@@ -603,7 +603,7 @@ msgstr "拖曳至垃圾桶"
 
 #: docklets/Trash/TrashDockItem.vala:608
 msgid "_Open Trash"
-msgstr "_Open 垃圾桶"
+msgstr "開啟垃圾桶(_O)"
 
 #: docklets/Trash/TrashDocklet.vala:29
 msgid "Trash"
@@ -632,7 +632,7 @@ msgstr "_空格"
 #: docklets/Separator/SeparatorDockItem.vala:405
 #: docklets/Workspaces/WorkspacesDockItem.vala:656
 msgid "_Invert Color"
-msgstr "_Invert 顏色"
+msgstr "反轉顏色(_I)"
 
 #: docklets/Separator/SeparatorDocklet.vala:28
 msgid "Separator"
@@ -706,7 +706,7 @@ msgstr "關閉(_C)"
 #: lib/Items/ApplicationDockItem.vala:822
 #, c-format
 msgid "Drop to open with %s"
-msgstr "拖曳來以 %s 開啟"
+msgstr "拖曳來用 %s 開啟"
 
 #: lib/Items/FileDockItem.vala:274
 msgid "_View Options"
@@ -726,7 +726,7 @@ msgstr "_確定"
 
 #: lib/Items/FileDockItem.vala:320
 msgid "Sort By:"
-msgstr "排序方式:"
+msgstr "排序方式："
 
 #: lib/Items/FileDockItem.vala:324
 msgid "Name"
@@ -750,7 +750,7 @@ msgstr "修改日期"
 
 #: lib/Items/FileDockItem.vala:332
 msgid "Style:"
-msgstr "样式:"
+msgstr "樣式："
 
 #: lib/Items/FileDockItem.vala:336
 msgid "Simple"
@@ -758,11 +758,11 @@ msgstr "簡單"
 
 #: lib/Items/FileDockItem.vala:337
 msgid "Tile"
-msgstr "圖標"
+msgstr "並排"
 
 #: lib/Items/FileDockItem.vala:341
 msgid "Large Icons:"
-msgstr "大圖示:"
+msgstr "大圖示："
 
 #: lib/Items/FileDockItem.vala:348
 msgid "Show Hidden Files:"

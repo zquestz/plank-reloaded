@@ -718,7 +718,7 @@ msgstr "ドロップして %s で開く"
 
 #: lib/Items/FileDockItem.vala:274
 msgid "_View Options"
-msgstr "_表示オプション"
+msgstr "表示オプション(_V)"
 
 #: lib/Items/FileDockItem.vala:291 lib/Items/FileDockItem.vala:568
 msgid "_Open in File Browser"

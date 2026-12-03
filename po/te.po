@@ -53,7 +53,7 @@ msgstr "మాట్ థీమ్‌తో డాక్"
 
 #: data/plank.appdata.xml.in:146
 msgid "Appearance Preferences"
-msgstr "రూపాన్ని ఎంపికలు"
+msgstr "రూపం ఎంపికలు"
 
 #: data/plank.appdata.xml.in:151
 msgid "Behavior Preferences"
@@ -129,11 +129,11 @@ msgstr "స్క్రీన్ అంచు మధ్య నుండి శ�
 
 #: data/ui/preferences.ui:285
 msgid "Icon Alignment:"
-msgstr "ఇకాన్ ల క్రమం:"
+msgstr "ఐకాన్‌ల క్రమం:"
 
 #: data/ui/preferences.ui:315
 msgid "Icon Size:"
-msgstr "ఇకాన్ పరిమాణం:"
+msgstr "ఐకాన్ పరిమాణం:"
 
 #: data/ui/preferences.ui:381
 msgid "Icon Zoom:"
@@ -193,7 +193,7 @@ msgstr "చురుకైన విండో నుండి తప్పిం
 
 #: data/ui/preferences.ui:530
 msgid "Hide Dock"
-msgstr "డాక్ ను దాచిపెట్టు"
+msgstr "డాక్‌ను దాచిపెట్టు"
 
 #: data/ui/preferences.ui:546
 msgid "Hide Delay:"
@@ -209,11 +209,11 @@ msgstr "చూపించే ఆలస్యం:"
 
 #: data/ui/preferences.ui:593
 msgid "Delay in ms before showing the dock"
-msgstr "డాక్ ని చూపించడానికి ముందు మిల్లీసెకండ్స్ లో ఆలస్యం"
+msgstr "డాక్‌ని చూపించడానికి ముందు మిల్లీసెకండ్స్‌లో ఆలస్యం"
 
 #: data/ui/preferences.ui:612
 msgid "Pressure Reveal:"
-msgstr "వత్తిడి వల్ల డాక్ ని చూపించు:"
+msgstr "వత్తిడి వల్ల డాక్‌ని చూపించు:"
 
 #: data/ui/preferences.ui:639
 msgid "Item Management"
@@ -225,7 +225,7 @@ msgstr "పిన్ చేయని వాటిని చూపించు:"
 
 #: data/ui/preferences.ui:685
 msgid "Restrict to Workspace:"
-msgstr "వర్క్ స్పేస్ లో మాత్రమే అనుమతించు:"
+msgstr "వర్క్‌స్పేస్‌లో మాత్రమే అనుమతించు:"
 
 #: data/ui/preferences.ui:713
 msgid "Tooltips Enabled:"
@@ -249,11 +249,11 @@ msgstr "ప్రివ్యూ పరిమాణం:"
 
 #: data/ui/preferences.ui:814
 msgid "Largest width of a window preview in pixels"
-msgstr "పిక్సెల్స్ లో విండో ప్రివ్యూ గరిష్ఠ వెడల్పు"
+msgstr "పిక్సెల్స్‌లో విండో ప్రివ్యూ గరిష్ఠ వెడల్పు"
 
 #: data/ui/preferences.ui:830
 msgid "Lock Icons:"
-msgstr "ఇకాన్ లను బంధించు:"
+msgstr "ఐకాన్‌లను బంధించు:"
 
 #: data/ui/preferences.ui:857
 msgid "Anchor Docklets:"
@@ -565,7 +565,7 @@ msgstr "_లెక్కను చూపించు"
 
 #: docklets/Notifications/NotificationsDockItem.vala:1152
 msgid "Show _Transient"
-msgstr "_తాత్కాలికంగా చూపించు"
+msgstr "_తాత్కాలికమైనవాటిని చూపించు"
 
 #: docklets/Notifications/NotificationsDockItem.vala:1168
 msgid "Clear Notifications"
@@ -696,7 +696,7 @@ msgstr ""
 #: lib/Items/ApplicationDockItem.vala:690 lib/Items/FileDockItem.vala:285
 #: lib/Items/FileDockItem.vala:405
 msgid "_Keep in Dock"
-msgstr "డాక్ లోనే ఉంచు"
+msgstr "డాక్‌లోనే ఉంచు"
 
 #: lib/Items/ApplicationDockItem.vala:698
 msgid "_Close All"
@@ -717,7 +717,7 @@ msgstr "_వీక్షణ ఎంపికలు"
 
 #: lib/Items/FileDockItem.vala:291 lib/Items/FileDockItem.vala:568
 msgid "_Open in File Browser"
-msgstr "ఫైల్ బ్రౌజర్ లో తెరువు"
+msgstr "ఫైల్ బ్రౌజర్‌లో తెరువు"
 
 #: lib/Items/FileDockItem.vala:302
 msgid "View Options"
@@ -777,7 +777,7 @@ msgstr "తెరువు (_O)"
 
 #: lib/Items/FileDockItem.vala:415
 msgid "Open Containing _Folder"
-msgstr "కలిగి ఉన్న ఫోల్డర్ ను తెరువు"
+msgstr "కలిగి ఉన్న ఫోల్డర్‌ను తెరువు"
 
 #: lib/Items/FileDockItem.vala:550 lib/Items/FileDockItem.vala:552
 msgid "Empty Directory"
@@ -793,7 +793,7 @@ msgstr "అంతర్జాలంలో సహాయాన్ని పొం�
 
 #: lib/Items/PlankDockItem.vala:70
 msgid "_Translate This Application..."
-msgstr "ఈ అప్లికేషన్ ను తర్జూమా చేయి"
+msgstr "ఈ అప్లికేషన్‌ను తర్జుమా చేయి"
 
 #: lib/Items/PlankDockItem.vala:76
 msgid "_Preferences"

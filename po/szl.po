@@ -49,7 +49,7 @@ msgid ""
 msgstr ""
 "Jako jeji tyż poprzedniczka, Plank Reloaded mo za cyl być nojprostszõ dokõ "
 "na planecie, dŏwajõncõ ino to, co doka trza i absolutnie nic wiyncyj. Ôna "
-"tyż ôstŏwŏ biblioteką, kerõ idzie rozszerzyć, coby zrychtować ôstatnie "
+"tyż ôstŏwŏ bibliotekõ, kerõ idzie rozszerzyć, coby zrychtować ôstatnie "
 "programy doki ze wiyncyj zaawansowanymi funkcyjami."
 
 #: data/plank.appdata.xml.in:141
@@ -343,7 +343,7 @@ msgstr "Niyznane"
 
 #: docklets/Applications/ApplicationsDocklet.vala:29
 msgid "Simply start any of your applications."
-msgstr "Prosto sztartnij jakykolwiek ze swojich aplikacyji."
+msgstr "Prosto sztartnij jakõkolwiek ze swojich aplikacyji."
 
 #: docklets/Battery/BatteryDockItem.vala:28
 #: docklets/Battery/BatteryUPowerDockItem.vala:42
@@ -352,7 +352,7 @@ msgstr "Niyjnij bateryje"
 
 #: docklets/Battery/BatteryDockItem.vala:199
 msgid "Batteries"
-msgstr "Bateryjõ"
+msgstr "Bateryje"
 
 #: docklets/Battery/BatteryDockItem.vala:242
 msgid "No batteries found"
@@ -434,7 +434,7 @@ msgstr "Wlepiej autōmatycznie"
 
 #: docklets/Clippy/ClippyDockItem.vala:1284
 msgid "Save History to Disk"
-msgstr "Trzim historyjõ na dysku"
+msgstr "Trzim historyjã na dysku"
 
 #: docklets/Clippy/ClippyDocklet.vala:29
 msgid "Clippy"
@@ -499,7 +499,7 @@ msgstr "24-godzinny _zygŏr"
 
 #: docklets/Clock/ClockDockItem.vala:417
 msgid "Show _Date"
-msgstr "Pokoż _datõ"
+msgstr "Pokoż _datã"
 
 #: docklets/Clock/ClockDocklet.vala:31
 msgid "Clock"
@@ -646,7 +646,7 @@ msgstr "_Plac"
 #: docklets/Separator/SeparatorDockItem.vala:405
 #: docklets/Workspaces/WorkspacesDockItem.vala:656
 msgid "_Invert Color"
-msgstr "_Ôdwrōć farba"
+msgstr "_Ôdwrōć farbã"
 
 #: docklets/Separator/SeparatorDocklet.vala:28
 msgid "Separator"
@@ -664,7 +664,7 @@ msgstr "Ino separator."
 #: docklets/Workspaces/WorkspacesDockItem.vala:59
 #: docklets/Workspaces/WorkspacesDocklet.vala:47
 msgid "Workspaces"
-msgstr "Robotne placu"
+msgstr "Robotne place"
 
 #: docklets/Workspaces/WorkspacesDockItem.vala:225
 #: docklets/Workspaces/WorkspacesDockItem.vala:251
@@ -799,7 +799,7 @@ msgstr "Dostōń pōmoc ô_nline..."
 
 #: lib/Items/PlankDockItem.vala:70
 msgid "_Translate This Application..."
-msgstr "_Przetōmacz ta aplikacyjõ..."
+msgstr "_Przetōmacz ta aplikacyjã..."
 
 #: lib/Items/PlankDockItem.vala:76
 msgid "_Preferences"

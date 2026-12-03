@@ -107,15 +107,15 @@ msgstr "محاذاة:"
 
 #: data/ui/preferences.ui:220
 msgid "Fill"
-msgstr "ملأ"
+msgstr "ملء"
 
 #: data/ui/preferences.ui:221 data/ui/preferences.ui:299
 msgid "Start"
-msgstr "إبدأ"
+msgstr "بداية"
 
 #: data/ui/preferences.ui:222 data/ui/preferences.ui:300
 msgid "End"
-msgstr "إنهاء"
+msgstr "نهاية"
 
 #: data/ui/preferences.ui:223 data/ui/preferences.ui:301
 msgid "Center"
@@ -718,7 +718,7 @@ msgstr ""
 #: lib/Items/ApplicationDockItem.vala:690 lib/Items/FileDockItem.vala:285
 #: lib/Items/FileDockItem.vala:405
 msgid "_Keep in Dock"
-msgstr "_قم بابقائه على الشريط"
+msgstr "_قم بإبقائه على الشريط"
 
 #: lib/Items/ApplicationDockItem.vala:698
 msgid "_Close All"

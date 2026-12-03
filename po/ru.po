@@ -54,7 +54,7 @@ msgstr ""
 
 #: data/plank.appdata.xml.in:141
 msgid "Dock with Matte theme"
-msgstr "Док с темой Матовый"
+msgstr "Док с темой Matte"
 
 #: data/plank.appdata.xml.in:146
 msgid "Appearance Preferences"
@@ -114,7 +114,7 @@ msgstr "Растянуть"
 
 #: data/ui/preferences.ui:221 data/ui/preferences.ui:299
 msgid "Start"
-msgstr "Вначале"
+msgstr "В начале"
 
 #: data/ui/preferences.ui:222 data/ui/preferences.ui:300
 msgid "End"
@@ -130,7 +130,7 @@ msgstr "На главном экране:"
 
 #: data/ui/preferences.ui:265
 msgid "Offset in percent from the center of the screen-edge"
-msgstr "Смещение в процентах от центра экрана"
+msgstr "Смещение в процентах от центра края экрана"
 
 #: data/ui/preferences.ui:285
 msgid "Icon Alignment:"
@@ -218,7 +218,7 @@ msgstr "Задержка раскрытия панели в миллисекун
 
 #: data/ui/preferences.ui:612
 msgid "Pressure Reveal:"
-msgstr "Выявление давления:"
+msgstr "Раскрытие нажимом:"
 
 #: data/ui/preferences.ui:639
 msgid "Item Management"
@@ -438,7 +438,7 @@ msgstr "Сохранять историю на диск"
 
 #: docklets/Clippy/ClippyDocklet.vala:29
 msgid "Clippy"
-msgstr "Буфер обмена"
+msgstr "Clippy"
 
 #: docklets/Clippy/ClippyDocklet.vala:31
 msgid "Keep recent clipboard entries."
@@ -500,7 +500,7 @@ msgstr "24-часовой _формат"
 
 #: docklets/Clock/ClockDockItem.vala:417
 msgid "Show _Date"
-msgstr "Показать дату"
+msgstr "Показать _дату"
 
 #: docklets/Clock/ClockDocklet.vala:31
 msgid "Clock"
@@ -525,7 +525,7 @@ msgstr "Мониторинг ЦП"
 
 #: docklets/CPUMonitor/CPUMonitorDocklet.vala:32
 msgid "Keep an eye on that CPU. And when it gets out of line..."
-msgstr "Следите за этим Процессором. И когда он выходит из строя..."
+msgstr "Следите за этим процессором. И если он начнёт шалить..."
 
 #: docklets/Desktop/DesktopDockItem.vala:45
 msgid "Show Desktop"
@@ -562,8 +562,8 @@ msgstr[3] "%d минут назад"
 msgid "%d hour ago"
 msgid_plural "%d hours ago"
 msgstr[0] "%d час назад"
-msgstr[1] "%d час назад"
-msgstr[2] "%d час назад"
+msgstr[1] "%d часа назад"
+msgstr[2] "%d часов назад"
 msgstr[3] "%d часов назад"
 
 #: docklets/Notifications/NotificationsDockItem.vala:1136
@@ -595,9 +595,9 @@ msgstr "В Корзине нет объектов"
 msgid "%u item in Trash"
 msgid_plural "%u items in Trash"
 msgstr[0] "%u объект в Корзине"
-msgstr[1] "%u объект в Корзине"
-msgstr[2] "%u объект в Корзине"
-msgstr[3] "%u объект в Корзине"
+msgstr[1] "%u объекта в Корзине"
+msgstr[2] "%u объектов в Корзине"
+msgstr[3] "%u объектов в Корзине"
 
 #: docklets/Trash/TrashDockItem.vala:458
 msgid "Empty all items from Trash?"

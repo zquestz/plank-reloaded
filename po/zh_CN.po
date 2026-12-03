@@ -44,12 +44,12 @@ msgid ""
 "with more advanced features."
 msgstr ""
 "与其前身一样，Plank Reloaded 的目标是成为地球上最简单的 Dock，仅提供一个Dock "
-"所需的功能，不多一分不少一分。它同时也保持作为一个函式库的特性，可以被扩充来"
-"开发具有更多进阶功能的其他 Dock 程式。"
+"所需的功能，不多一分不少一分。它同时也保持作为一个函数库的特性，可以被扩充来"
+"开发具有更多高级功能的其他 Dock 程序。"
 
 #: data/plank.appdata.xml.in:141
 msgid "Dock with Matte theme"
-msgstr "停靠Matte 主题"
+msgstr "使用 Matte 主题的 Dock"
 
 #: data/plank.appdata.xml.in:146
 msgid "Appearance Preferences"
@@ -260,7 +260,7 @@ msgstr "固定小部件："
 
 #: data/ui/preferences.ui:884
 msgid "Anchor Files:"
-msgstr "固定配置："
+msgstr "固定文件："
 
 #: data/ui/preferences.ui:911
 msgid "Bring to Workspace:"
@@ -284,7 +284,7 @@ msgstr "小部件"
 
 #: docklets/Applications/ApplicationsDockItem.vala:34
 msgid "No applications available"
-msgstr "沒有可用的应用程序"
+msgstr "没有可用的应用程序"
 
 #: docklets/Applications/ApplicationsDockItem.vala:53
 #: docklets/Applications/ApplicationsDocklet.vala:28
@@ -432,11 +432,11 @@ msgstr "将历史记录保存到磁盘"
 
 #: docklets/Clippy/ClippyDocklet.vala:29
 msgid "Clippy"
-msgstr "剪贴板"
+msgstr "Clippy"
 
 #: docklets/Clippy/ClippyDocklet.vala:31
 msgid "Keep recent clipboard entries."
-msgstr "保留最近的剪贴板內容。"
+msgstr "保留最近的剪贴板内容。"
 
 #: docklets/Clippy/ClippyPopup.vala:127 docklets/Clippy/ClippyPopup.vala:173
 msgid "Clipboard"
@@ -553,11 +553,11 @@ msgstr[0] "%d 小时前"
 
 #: docklets/Notifications/NotificationsDockItem.vala:1136
 msgid "Enable _Expiry"
-msgstr "启用 _过期"
+msgstr "启用_过期"
 
 #: docklets/Notifications/NotificationsDockItem.vala:1144
 msgid "Show _Count"
-msgstr "显示 _计数"
+msgstr "显示_计数"
 
 #: docklets/Notifications/NotificationsDockItem.vala:1152
 msgid "Show _Transient"
@@ -569,7 +569,7 @@ msgstr "清除通知"
 
 #: docklets/Notifications/NotificationsDocklet.vala:29
 msgid "Simple notifications docklet."
-msgstr "简单通知对接装置。"
+msgstr "简单的通知小部件。"
 
 #: docklets/Trash/TrashDockItem.vala:241
 msgid "No items in Trash"
@@ -587,7 +587,7 @@ msgstr "清空回收站中的所有项目？"
 
 #: docklets/Trash/TrashDockItem.vala:462
 msgid "All items in the Trash will be permanently deleted."
-msgstr "回收站中的所有項目將被永久刪除！"
+msgstr "回收站中的所有项目将被永久删除！"
 
 #: docklets/Trash/TrashDockItem.vala:463 lib/Items/FileDockItem.vala:305
 msgid "_Cancel"
@@ -730,7 +730,7 @@ msgstr "_确定"
 
 #: lib/Items/FileDockItem.vala:320
 msgid "Sort By:"
-msgstr "排序方式:"
+msgstr "排序方式："
 
 #: lib/Items/FileDockItem.vala:324
 msgid "Name"
@@ -766,7 +766,7 @@ msgstr "平铺"
 
 #: lib/Items/FileDockItem.vala:341
 msgid "Large Icons:"
-msgstr "大图标:"
+msgstr "大图标："
 
 #: lib/Items/FileDockItem.vala:348
 msgid "Show Hidden Files:"
@@ -790,11 +790,11 @@ msgstr "将程序或文件拖放到此处"
 
 #: lib/Items/PlankDockItem.vala:66
 msgid "Get _Help Online..."
-msgstr "获得在线帮助...."
+msgstr "获得在线帮助..."
 
 #: lib/Items/PlankDockItem.vala:70
 msgid "_Translate This Application..."
-msgstr "帮我国际化...."
+msgstr "帮我国际化..."
 
 #: lib/Items/PlankDockItem.vala:76
 msgid "_Preferences"

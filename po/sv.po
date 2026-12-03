@@ -215,7 +215,7 @@ msgstr "Fördröjning (i millisekunder) innan dockan visas"
 
 #: data/ui/preferences.ui:612
 msgid "Pressure Reveal:"
-msgstr "Tryckavslöja:"
+msgstr "Visa vid tryck:"
 
 #: data/ui/preferences.ui:639
 msgid "Item Management"
@@ -686,7 +686,7 @@ msgstr "En grafisk arbetsyteväxlare."
 
 #: lib/DragManager.vala:474 lib/Items/PlaceholderDockItem.vala:51
 msgid "Drop to add to dock"
-msgstr "Släpp för att lägga till i docka"
+msgstr "Släpp för att lägga till i dockan"
 
 #: lib/Factories/AbstractMain.vala:449 src/Main.vala:74
 msgid "translator-credits"
@@ -754,11 +754,11 @@ msgstr "Storlek"
 
 #: lib/Items/FileDockItem.vala:327
 msgid "Date Created"
-msgstr "Skapad datum"
+msgstr "Skapat datum"
 
 #: lib/Items/FileDockItem.vala:328
 msgid "Date Modified"
-msgstr "Ändrad datum"
+msgstr "Ändrat datum"
 
 #: lib/Items/FileDockItem.vala:332
 msgid "Style:"

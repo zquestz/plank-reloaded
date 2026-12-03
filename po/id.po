@@ -602,7 +602,7 @@ msgstr "Kosongkan _Tempat Sampah"
 
 #: docklets/Trash/TrashDockItem.vala:567
 msgid "Drop to move to Trash"
-msgstr "Letakkan untuk pindahkan ke Tempat Sampah"
+msgstr "Letakkan untuk memindahkan ke Tempat Sampah"
 
 #: docklets/Trash/TrashDockItem.vala:608
 msgid "_Open Trash"
@@ -682,7 +682,7 @@ msgstr "Penukar ruang kerja grafis."
 
 #: lib/DragManager.vala:474 lib/Items/PlaceholderDockItem.vala:51
 msgid "Drop to add to dock"
-msgstr "Jatuhkan untuk menambah dok"
+msgstr "Jatuhkan untuk menambahkan ke dok"
 
 #: lib/Factories/AbstractMain.vala:449 src/Main.vala:74
 msgid "translator-credits"
@@ -780,7 +780,7 @@ msgstr "_Buka"
 
 #: lib/Items/FileDockItem.vala:415
 msgid "Open Containing _Folder"
-msgstr "Buka Isi _Folder"
+msgstr "Buka _Folder Induk"
 
 #: lib/Items/FileDockItem.vala:550 lib/Items/FileDockItem.vala:552
 msgid "Empty Directory"
@@ -788,7 +788,7 @@ msgstr "Direktori Kosong"
 
 #: lib/Items/PlaceholderDockItem.vala:37
 msgid "Drop applications or files here"
-msgstr "Taruh aplikasi atau file disini"
+msgstr "Taruh aplikasi atau file di sini"
 
 #: lib/Items/PlankDockItem.vala:66
 msgid "Get _Help Online..."

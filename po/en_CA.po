@@ -183,7 +183,7 @@ msgstr "Autohide"
 
 #: data/ui/preferences.ui:502
 msgid "Dodge maximized window"
-msgstr "Dodge maximised window"
+msgstr "Dodge maximized window"
 
 #: data/ui/preferences.ui:503
 msgid "Window Dodge"

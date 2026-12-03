@@ -46,7 +46,7 @@ msgid ""
 msgstr ""
 "Am umezwaru-ines, Plank Reloaded yettḥeyyir ad yili d adukkar afessus deg "
 "umaḍal, yettmuddu-d kan ayen i yesra udukkar ulac aktar. Yettaǧǧa daɣen d "
-"tamsalt ara izemmren ad yettusiɣzef i tmerna n yihilen-nniḍen n udukkar s "
+"tamkarḍit ara izemmren ad yettusiɣzef i tmerna n yihilen-nniḍen n udukkar s "
 "tmahilin leqqayen."
 
 #: data/plank.appdata.xml.in:141
@@ -111,7 +111,7 @@ msgstr "Ččaṛ"
 
 #: data/ui/preferences.ui:221 data/ui/preferences.ui:299
 msgid "Start"
-msgstr "Bdu"
+msgstr "Tazwara"
 
 #: data/ui/preferences.ui:222 data/ui/preferences.ui:300
 msgid "End"
@@ -195,15 +195,15 @@ msgstr "Zgel asfaylu urmid"
 
 #: data/ui/preferences.ui:530
 msgid "Hide Dock"
-msgstr "Ffer Dock"
+msgstr "Ffer adukkar"
 
 #: data/ui/preferences.ui:546
 msgid "Hide Delay:"
-msgstr "Aεeḍḍel n tufra:"
+msgstr "Aεeḍḍel n tuffra:"
 
 #: data/ui/preferences.ui:560
 msgid "Delay in ms before hiding the dock"
-msgstr "Aεeḍḍel s ms send n tuffra n Dock"
+msgstr "Aεeḍḍel s ms send n tuffra n udukkar"
 
 #: data/ui/preferences.ui:579
 msgid "Unhide Delay:"
@@ -211,7 +211,7 @@ msgstr "Aεeḍḍel n useḍheṛ:"
 
 #: data/ui/preferences.ui:593
 msgid "Delay in ms before showing the dock"
-msgstr "Aεeḍḍel s ms send n wesskan n Dock"
+msgstr "Aεeḍḍel s ms send n wesskan n udukkar"
 
 #: data/ui/preferences.ui:612
 msgid "Pressure Reveal:"
@@ -590,7 +590,7 @@ msgstr[1] "%u n yiferdisen di tqecwalt"
 
 #: docklets/Trash/TrashDockItem.vala:458
 msgid "Empty all items from Trash?"
-msgstr "Sken akk iferdisen seg tqecwalt?"
+msgstr "Silem akk iferdisen seg tqecwalt?"
 
 #: docklets/Trash/TrashDockItem.vala:462
 msgid "All items in the Trash will be permanently deleted."
@@ -602,7 +602,7 @@ msgstr "_Sefsex"
 
 #: docklets/Trash/TrashDockItem.vala:464 docklets/Trash/TrashDockItem.vala:612
 msgid "Empty _Trash"
-msgstr "Sken _taqecwalt"
+msgstr "Silem _taqecwalt"
 
 #: docklets/Trash/TrashDockItem.vala:567
 msgid "Drop to move to Trash"
@@ -686,18 +686,19 @@ msgstr "Amsenfel n tellisin n twuri s udlifen."
 
 #: lib/DragManager.vala:474 lib/Items/PlaceholderDockItem.vala:51
 msgid "Drop to add to dock"
-msgstr "Serreḥ i wakken ad tarnuḍ ar Dock"
+msgstr "Serreḥ i wakken ad tarnuḍ ar udukkar"
 
 #: lib/Factories/AbstractMain.vala:449 src/Main.vala:74
 msgid "translator-credits"
 msgstr ""
-"Imtaray n tsuqiltLaunchpad Contributions:\n"
+"Imtaray n tsuqilt\n"
+"Launchpad Contributions:\n"
 "  Amaziɣ Agrawliw https://launchpad.net/~mldamazigh15"
 
 #: lib/Items/ApplicationDockItem.vala:690 lib/Items/FileDockItem.vala:285
 #: lib/Items/FileDockItem.vala:405
 msgid "_Keep in Dock"
-msgstr "_Eǧǧ-it deg Dock"
+msgstr "_Eǧǧ-it deg udukkar"
 
 #: lib/Items/ApplicationDockItem.vala:698
 msgid "_Close All"
@@ -778,7 +779,7 @@ msgstr "_Ldi"
 
 #: lib/Items/FileDockItem.vala:415
 msgid "Open Containing _Folder"
-msgstr "Ldi Afaylu _Agbur"
+msgstr "Ldi Akaram _Agbur"
 
 #: lib/Items/FileDockItem.vala:550 lib/Items/FileDockItem.vala:552
 msgid "Empty Directory"
@@ -790,11 +791,11 @@ msgstr "Serreḥ i yesnasen neɣ ifuyla dagi"
 
 #: lib/Items/PlankDockItem.vala:66
 msgid "Get _Help Online..."
-msgstr "Awi-d_tallalt deg umnaḍ"
+msgstr "Awi-d _tallalt deg umnaḍ"
 
 #: lib/Items/PlankDockItem.vala:70
 msgid "_Translate This Application..."
-msgstr "_Suqel Asnas Agi"
+msgstr "_Suqel Asnas-agi"
 
 #: lib/Items/PlankDockItem.vala:76
 msgid "_Preferences"
@@ -810,7 +811,7 @@ msgstr "_Ffeɣ"
 
 #: lib/Widgets/PreferencesWindow.vala:117
 msgid "Preferences"
-msgstr "Iγewwaren"
+msgstr "Iɣewwaren"
 
 #~ msgid "_Clear"
 #~ msgstr "_Sfeḍ"

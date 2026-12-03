@@ -47,7 +47,7 @@ msgid ""
 msgstr ""
 "La fel ca predecesorul său, Plank Reloaded își propune să fie cel mai simplu "
 "dock din lume, oferind doar strictul necesar pentru un dock și nimic mai "
-"mult. Este și o librărie ce poate fi extinsă pentru a crea alte programe "
+"mult. Este și o bibliotecă ce poate fi extinsă pentru a crea alte programe "
 "dock cu funcții mai avansate."
 
 #: data/plank.appdata.xml.in:141
@@ -112,7 +112,7 @@ msgstr "Umplere"
 
 #: data/ui/preferences.ui:221 data/ui/preferences.ui:299
 msgid "Start"
-msgstr "Pornire"
+msgstr "Început"
 
 #: data/ui/preferences.ui:222 data/ui/preferences.ui:300
 msgid "End"
@@ -493,7 +493,7 @@ msgstr "Ce_as Digital"
 
 #: docklets/Clock/ClockDockItem.vala:412
 msgid "24-Hour _Clock"
-msgstr "_Ceas 24 ore"
+msgstr "_Ceas de 24 de ore"
 
 #: docklets/Clock/ClockDockItem.vala:417
 msgid "Show _Date"
@@ -549,8 +549,8 @@ msgstr "chiar acum"
 #, c-format
 msgid "%d minute ago"
 msgid_plural "%d minutes ago"
-msgstr[0] "%d minut în urmă"
-msgstr[1] "%d minute în urmă"
+msgstr[0] "acum %d minut"
+msgstr[1] "acum %d minute"
 msgstr[2] "acum %d de minute"
 
 #: docklets/Notifications/NotificationsDockItem.vala:1089
@@ -558,8 +558,8 @@ msgstr[2] "acum %d de minute"
 msgid "%d hour ago"
 msgid_plural "%d hours ago"
 msgstr[0] "acum %d oră"
-msgstr[1] "acum %d oră"
-msgstr[2] "%d ore în urmă"
+msgstr[1] "acum %d ore"
+msgstr[2] "acum %d de ore"
 
 #: docklets/Notifications/NotificationsDockItem.vala:1136
 msgid "Enable _Expiry"
@@ -571,7 +571,7 @@ msgstr "Arată _Numărul"
 
 #: docklets/Notifications/NotificationsDockItem.vala:1152
 msgid "Show _Transient"
-msgstr "Arată _Tranzitoriu"
+msgstr "Arată notificările _tranzitorii"
 
 #: docklets/Notifications/NotificationsDockItem.vala:1168
 msgid "Clear Notifications"
@@ -579,7 +579,7 @@ msgstr "Șterge notificările"
 
 #: docklets/Notifications/NotificationsDocklet.vala:29
 msgid "Simple notifications docklet."
-msgstr "Placă de andocare pentru notificări simple."
+msgstr "Docklet pentru notificări simple."
 
 #: docklets/Trash/TrashDockItem.vala:241
 msgid "No items in Trash"
@@ -589,9 +589,9 @@ msgstr "Niciun obiect în Coș"
 #, c-format
 msgid "%u item in Trash"
 msgid_plural "%u items in Trash"
-msgstr[0] "%u obiecte în Coș"
+msgstr[0] "%u obiect în Coș"
 msgstr[1] "%u obiecte în Coș"
-msgstr[2] "%u obiecte în Coș"
+msgstr[2] "%u de obiecte în Coș"
 
 #: docklets/Trash/TrashDockItem.vala:458
 msgid "Empty all items from Trash?"
@@ -704,7 +704,7 @@ msgstr ""
 #: lib/Items/ApplicationDockItem.vala:690 lib/Items/FileDockItem.vala:285
 #: lib/Items/FileDockItem.vala:405
 msgid "_Keep in Dock"
-msgstr "_Păstrează în panou"
+msgstr "_Păstrează în dock"
 
 #: lib/Items/ApplicationDockItem.vala:698
 msgid "_Close All"
@@ -797,7 +797,7 @@ msgstr "Dă drumul aici la aplicații sau fișiere"
 
 #: lib/Items/PlankDockItem.vala:66
 msgid "Get _Help Online..."
-msgstr "Oține aj_utor online..."
+msgstr "Obține aj_utor online..."
 
 #: lib/Items/PlankDockItem.vala:70
 msgid "_Translate This Application..."

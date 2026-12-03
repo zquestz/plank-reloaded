@@ -126,7 +126,7 @@ msgstr "ਮੁੱਖ ਡਿਸਪਲੇ 'ਤੇ:"
 
 #: data/ui/preferences.ui:265
 msgid "Offset in percent from the center of the screen-edge"
-msgstr "ਸਕਰੀਨ-ਕਿਨਾਰੇ ਦੇ ਕੇਂਦਰ ਤੋਂ ਪ੍ਰਤੀਸ਼ਤ ਵਿੱਚ ਆਫਸੈੱਟ"
+msgstr "ਸਕ੍ਰੀਨ-ਕਿਨਾਰੇ ਦੇ ਕੇਂਦਰ ਤੋਂ ਪ੍ਰਤੀਸ਼ਤ ਵਿੱਚ ਆਫਸੈੱਟ"
 
 #: data/ui/preferences.ui:285
 msgid "Icon Alignment:"
@@ -339,7 +339,7 @@ msgstr "ਅਣਜਾਣ"
 
 #: docklets/Applications/ApplicationsDocklet.vala:29
 msgid "Simply start any of your applications."
-msgstr "ਆਪਣੀਆਂ ਕਿਸੇ ਵੀ ਐਪਲੀਕੇਸ਼ਨ ਨੂੰ ਸਾਦਾ ਸ਼ੁਰੂ ਕਰੋ।"
+msgstr "ਆਪਣੀ ਕਿਸੇ ਵੀ ਐਪਲੀਕੇਸ਼ਨ ਨੂੰ ਸਾਦਾ ਸ਼ੁਰੂ ਕਰੋ।"
 
 #: docklets/Battery/BatteryDockItem.vala:28
 #: docklets/Battery/BatteryUPowerDockItem.vala:42
@@ -422,7 +422,7 @@ msgstr "ਮਾਊਸ ਪੁਆਇੰਟਰ ਦੇ ਕੋਲ"
 
 #: docklets/Clippy/ClippyDockItem.vala:1272
 msgid "Center on Screen"
-msgstr "ਸਕਰੀਨ ਦੇ ਕੇਂਦਰ ਵਿੱਚ"
+msgstr "ਸਕ੍ਰੀਨ ਦੇ ਕੇਂਦਰ ਵਿੱਚ"
 
 #: docklets/Clippy/ClippyDockItem.vala:1277
 msgid "Paste Automatically"
@@ -663,7 +663,7 @@ msgstr "ਵਰਕਸਪੇਸ"
 #: docklets/Workspaces/WorkspacesDockItem.vala:263
 #, c-format
 msgid "Workspace %d of %d"
-msgstr "%d ਦਾ %d ਵਰਕਸਪੇਸ"
+msgstr "ਵਰਕਸਪੇਸ %d / %d"
 
 #: docklets/Workspaces/WorkspacesDockItem.vala:634
 #, c-format

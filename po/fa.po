@@ -23,7 +23,7 @@ msgstr "پلنک ریلودد"
 
 #: data/plank.appdata.xml.in:7 data/net.launchpad.plank.desktop.in:4
 msgid "Still stupidly simple"
-msgstr "هنوز به سادگی خیره کننده"
+msgstr "هنوز به سادگی خیره‌کننده"
 
 #: data/plank.appdata.xml.in:9
 msgid ""
@@ -99,7 +99,7 @@ msgstr "در نمایشگر فعال:"
 
 #: data/ui/preferences.ui:190
 msgid "Polling interval in seconds for active display detection"
-msgstr "فاصله زمانی نظرسنجی به ثانیه برای تشخیص نمایشگر فعال"
+msgstr "فاصله زمانی بررسی به ثانیه برای تشخیص نمایشگر فعال"
 
 #: data/ui/preferences.ui:207
 msgid "Alignment:"

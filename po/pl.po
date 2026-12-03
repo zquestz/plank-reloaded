@@ -34,7 +34,7 @@ msgid ""
 "Cinnamon, we now actively support multiple desktop environments including "
 "MATE and Xfce. Wayland is not supported at this time."
 msgstr ""
-"Plank Reloaded jest forkiem oryginalnego projektu Plank, zapewniający prosty "
+"Plank Reloaded jest forkiem oryginalnego projektu Plank, zapewniającym prosty "
 "dok dla środowisk graficznych X11. Choć projekt na początku skoncentrowany "
 "był na Cinnamon, obecnie aktywnie wspiera wiele środowisk graficznych, w tym "
 "MATE i Xfce. Wayland nie jest obecnie obsługiwany."
@@ -438,7 +438,7 @@ msgstr "Zapisuj historię na dysku"
 
 #: docklets/Clippy/ClippyDocklet.vala:29
 msgid "Clippy"
-msgstr "Schowek"
+msgstr "Clippy"
 
 #: docklets/Clippy/ClippyDocklet.vala:31
 msgid "Keep recent clipboard entries."
@@ -576,7 +576,7 @@ msgstr "Pokaż _licznik"
 
 #: docklets/Notifications/NotificationsDockItem.vala:1152
 msgid "Show _Transient"
-msgstr "Pokaż _przejścia"
+msgstr "Pokaż _przejściowe"
 
 #: docklets/Notifications/NotificationsDockItem.vala:1168
 msgid "Clear Notifications"

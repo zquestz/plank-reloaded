@@ -372,7 +372,7 @@ msgstr "Affiche les informations de la batterie"
 #. Shown whenever the list is empty, also once its last entry is removed
 #: docklets/Clippy/ClippyDockItem.vala:90 docklets/Clippy/ClippyPopup.vala:195
 msgid "Clipboard is currently empty."
-msgstr "Le presse-papier est vide."
+msgstr "Le presse-papiers est vide."
 
 #: docklets/Clippy/ClippyDockItem.vala:93
 msgid "Track Mouse Selections"
@@ -441,11 +441,11 @@ msgstr "Clippy"
 
 #: docklets/Clippy/ClippyDocklet.vala:31
 msgid "Keep recent clipboard entries."
-msgstr "Conserver les entrées récentes du presse-papier."
+msgstr "Conserver les entrées récentes du presse-papiers."
 
 #: docklets/Clippy/ClippyPopup.vala:127 docklets/Clippy/ClippyPopup.vala:173
 msgid "Clipboard"
-msgstr "Presse-papier"
+msgstr "Presse-papiers"
 
 #: docklets/Clippy/ClippyPopup.vala:178
 msgid "Clear All"
@@ -505,7 +505,7 @@ msgstr "Horloge"
 
 #: docklets/Clock/ClockDocklet.vala:33
 msgid "What time is it?"
-msgstr "Quelle heure est-il ?"
+msgstr "Quelle heure est-il ?"
 
 #: docklets/Clock/ClockDockCalendar.vala:9
 msgid "Calendar"
@@ -549,7 +549,7 @@ msgstr "à l'instant"
 #, c-format
 msgid "%d minute ago"
 msgid_plural "%d minutes ago"
-msgstr[0] "Il y a %d minute"
+msgstr[0] "Il y a %d minute"
 msgstr[1] "Il y a %d minutes"
 
 #: docklets/Notifications/NotificationsDockItem.vala:1089
@@ -569,7 +569,7 @@ msgstr "Afficher le _Nombre"
 
 #: docklets/Notifications/NotificationsDockItem.vala:1152
 msgid "Show _Transient"
-msgstr "Afficher _Transitoire"
+msgstr "Afficher les notifications _transitoires"
 
 #: docklets/Notifications/NotificationsDockItem.vala:1168
 msgid "Clear Notifications"
@@ -592,7 +592,7 @@ msgstr[1] "%u éléments dans la corbeille"
 
 #: docklets/Trash/TrashDockItem.vala:458
 msgid "Empty all items from Trash?"
-msgstr "Supprimer les éléments de la corbeille ?"
+msgstr "Supprimer les éléments de la corbeille ?"
 
 #: docklets/Trash/TrashDockItem.vala:462
 msgid "All items in the Trash will be permanently deleted."
@@ -620,7 +620,7 @@ msgstr "Corbeille"
 
 #: docklets/Trash/TrashDocklet.vala:31
 msgid "Have a look at your trash!"
-msgstr "Gardez un œil sur votre corbeille !"
+msgstr "Gardez un œil sur votre corbeille !"
 
 #: docklets/Separator/SeparatorDockItem.vala:367
 msgid "_Style"

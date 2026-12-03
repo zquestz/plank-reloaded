@@ -260,7 +260,7 @@ msgstr "Zaključaj ikonice:"
 
 #: data/ui/preferences.ui:857
 msgid "Anchor Docklets:"
-msgstr "Usidri dokleta:"
+msgstr "Usidri doklete:"
 
 #: data/ui/preferences.ui:884
 msgid "Anchor Files:"
@@ -549,8 +549,8 @@ msgstr "upravo sada"
 #, c-format
 msgid "%d minute ago"
 msgid_plural "%d minutes ago"
-msgstr[0] "pre %d minuta"
-msgstr[1] "pre %d minuta"
+msgstr[0] "pre %d minutu"
+msgstr[1] "pre %d minute"
 msgstr[2] "pre %d minuta"
 
 #: docklets/Notifications/NotificationsDockItem.vala:1089

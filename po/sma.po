@@ -23,7 +23,7 @@ msgstr "Plank Reloaded"
 
 #: data/plank.appdata.xml.in:7 data/net.launchpad.plank.desktop.in:4
 msgid "Still stupidly simple"
-msgstr "Jienebh åenehks jeatjah"
+msgstr "Jienebh aelhkie jeatjah"
 
 #: data/plank.appdata.xml.in:9
 msgid ""
@@ -32,7 +32,7 @@ msgid ""
 "Cinnamon, we now actively support multiple desktop environments including "
 "MATE and Xfce. Wayland is not supported at this time."
 msgstr ""
-"Plank Reloaded lea aalkebiejjien Plank prosjekteste, mij faalht åenehks "
+"Plank Reloaded lea aalkebiejjien Plank prosjekteste, mij faalht aelhkies "
 "doekesystemen X11 bïejedahkebiejjide. Goh vuelielimmiem Cinnamon bïjre "
 "aalkasjamme, daelie aktijveles dorjebe plaanere bïejedahkebiejjide, dej "
 "gaskesne MATE jïh Xfce. Wayland ij daan biejjien dorjasovva."
@@ -44,7 +44,7 @@ msgid ""
 "also remains a library which can be extended to create other dock programs "
 "with more advanced features."
 msgstr ""
-"Goh dan åvtetje, Plank Reloaded vihtie årrodh eah åenemes åenehks "
+"Goh dan åvtetje, Plank Reloaded vihtie årrodh eah aelhkemes "
 "doekesystemen, maam faalht dïhte maam doekesysteme daarpesje jïh ij naan "
 "jeatjah. Dïhte aaj lij bïevnesh mij sjïehth vijriedidh buerie prograammide "
 "daam ålkolumos funksjovnigujmie."
@@ -95,11 +95,11 @@ msgstr "Vualan"
 
 #: data/ui/preferences.ui:163
 msgid "On Active Display:"
-msgstr "Aktiiveles vuajnoem bïjre:"
+msgstr "Aktiiveles monitovresne:"
 
 #: data/ui/preferences.ui:190
 msgid "Polling interval in seconds for active display detection"
-msgstr "Ålgostimmie saejkine gaskevoete aktiiveles vuajnoem vihtiemasse"
+msgstr "Ålgostimmie saejkine gaskevoete aktiiveles monitovrem vihtiemasse"
 
 #: data/ui/preferences.ui:207
 msgid "Alignment:"
@@ -123,11 +123,11 @@ msgstr "Gaskan"
 
 #: data/ui/preferences.ui:239
 msgid "On Primary Display:"
-msgstr "Vaaldah vuajnoem bïjre:"
+msgstr "Vaaldah monitovresne:"
 
 #: data/ui/preferences.ui:265
 msgid "Offset in percent from the center of the screen-edge"
-msgstr "Sisvege prosenth gaskemaam vuajnoe-raajan"
+msgstr "Sisvege prosenth gaskemaam monitovre-raajan"
 
 #: data/ui/preferences.ui:285
 msgid "Icon Alignment:"
@@ -135,7 +135,7 @@ msgstr "Guvvie lïeredimmie:"
 
 #: data/ui/preferences.ui:315
 msgid "Icon Size:"
-msgstr "Guvvie stuerhkie:"
+msgstr "Guvvie ståaroe:"
 
 #: data/ui/preferences.ui:381
 msgid "Icon Zoom:"
@@ -143,27 +143,27 @@ msgstr "Guvvie stueriedimmie:"
 
 #: data/ui/preferences.ui:395
 msgid "Gap Size:"
-msgstr "Gaskevaerie stuerhkie:"
+msgstr "Gaskevaerie ståaroe:"
 
 #: data/ui/preferences.ui:436
 msgid "Screen Area:"
-msgstr "Vuajnoen dajve:"
+msgstr "Monitovren dajve:"
 
 #: data/ui/preferences.ui:452
 msgid ""
 "Monitor uses the full display. Work Area leaves room for other panels. Auto "
 "chooses based on your desktop."
 msgstr ""
-"Vuajnoe abpe vuajnoem nuhtjie. Barkoedajve sijjiem jeatjah paneelide laahpa. "
-"Aajhtemes jïjtje veeljie."
+"Monitovre abpe monitovrem nuhtjie. Barkoedajve sijjiem jeatjah paneelide laahpa. "
+"Automatihke jïjtje veeljie."
 
 #: data/ui/preferences.ui:454
 msgid "Auto"
-msgstr "Aajhtemes"
+msgstr "Automatihke"
 
 #: data/ui/preferences.ui:455
 msgid "Monitor"
-msgstr "Vuajnoe"
+msgstr "Monitovre"
 
 #: data/ui/preferences.ui:456
 msgid "Work Area"
@@ -179,19 +179,19 @@ msgstr "Tjaalege tjïegke"
 
 #: data/ui/preferences.ui:501
 msgid "Autohide"
-msgstr "Aajhtemes tjïegke"
+msgstr "Automatihke tjïegke"
 
 #: data/ui/preferences.ui:502
 msgid "Dodge maximized window"
-msgstr "Govletjh stuerre laake"
+msgstr "Govletjh stuerre klaase"
 
 #: data/ui/preferences.ui:503
 msgid "Window Dodge"
-msgstr "Laake govletjimmie"
+msgstr "Klaase govletjimmie"
 
 #: data/ui/preferences.ui:504
 msgid "Dodge active window"
-msgstr "Govletjh aktiiveles laake"
+msgstr "Govletjh aktiiveles klaase"
 
 #: data/ui/preferences.ui:530
 msgid "Hide Dock"
@@ -235,7 +235,7 @@ msgstr "Viehkiem seagahtallaminie:"
 
 #: data/ui/preferences.ui:740
 msgid "Window Previews:"
-msgstr "Laaken vuejnedh:"
+msgstr "Klaasen vuejnedh:"
 
 #: data/ui/preferences.ui:767
 msgid "Preview Delay:"
@@ -243,15 +243,15 @@ msgstr "Vuejnedh daaletjimmie:"
 
 #: data/ui/preferences.ui:781
 msgid "Delay in ms before showing window previews"
-msgstr "Daaletjimmie ms gaskesne laaken vuejnedh vuesiemisse åvtelen"
+msgstr "Daaletjimmie ms gaskesne klaasen vuejnedh vuesiemisse åvtelen"
 
 #: data/ui/preferences.ui:800
 msgid "Preview Size:"
-msgstr "Vuejnedh stuerhkie:"
+msgstr "Vuejnedh ståaroe:"
 
 #: data/ui/preferences.ui:814
 msgid "Largest width of a window preview in pixels"
-msgstr "Laaken vuejnedh stööremes vijries (pikselh)"
+msgstr "Klaasen vuejnedh stööremes vijries (pikselh)"
 
 #: data/ui/preferences.ui:830
 msgid "Lock Icons:"
@@ -340,7 +340,7 @@ msgstr "Ammes"
 
 #: docklets/Applications/ApplicationsDocklet.vala:29
 msgid "Simply start any of your applications."
-msgstr "Åenehks aalhtedh guktie prograamme."
+msgstr "Aelhkie aalhtedh guktie prograamme."
 
 #: docklets/Battery/BatteryDockItem.vala:28
 #: docklets/Battery/BatteryUPowerDockItem.vala:42
@@ -574,11 +574,11 @@ msgstr "Vuesieh _bïevnemes"
 
 #: docklets/Notifications/NotificationsDockItem.vala:1168
 msgid "Clear Notifications"
-msgstr "Sïevedh diedtem"
+msgstr "Domhkestidh diedtem"
 
 #: docklets/Notifications/NotificationsDocklet.vala:29
 msgid "Simple notifications docklet."
-msgstr "Åenehks diedtem doekesysteme."
+msgstr "Aelhkies diedtem doekesysteme."
 
 #: docklets/Trash/TrashDockItem.vala:241
 msgid "No items in Trash"
@@ -594,11 +594,11 @@ msgstr[2] "%u bïevnesh tjielkesne"
 
 #: docklets/Trash/TrashDockItem.vala:458
 msgid "Empty all items from Trash?"
-msgstr "Sïevedh gaajh bïevnesh tjielkeste?"
+msgstr "Döömedh gaajhkh bïevnesh tjielkeste?"
 
 #: docklets/Trash/TrashDockItem.vala:462
 msgid "All items in the Trash will be permanently deleted."
-msgstr "Gaajh bïevnesh tjielkesne sïevesjidh åvtese."
+msgstr "Gaajhkh bïevnesh tjielkesne domhkestidh åvtese."
 
 #: docklets/Trash/TrashDockItem.vala:463 lib/Items/FileDockItem.vala:305
 msgid "_Cancel"
@@ -606,7 +606,7 @@ msgstr "_Gaskes"
 
 #: docklets/Trash/TrashDockItem.vala:464 docklets/Trash/TrashDockItem.vala:612
 msgid "Empty _Trash"
-msgstr "Sïevedh _tjielke"
+msgstr "Döömedh _tjielke"
 
 #: docklets/Trash/TrashDockItem.vala:567
 msgid "Drop to move to Trash"
@@ -706,11 +706,11 @@ msgstr "_Vaarjelidh doekesystemesne"
 
 #: lib/Items/ApplicationDockItem.vala:698
 msgid "_Close All"
-msgstr "_Kiebpedh gaajh"
+msgstr "_Dahpedh gaajhkem"
 
 #: lib/Items/ApplicationDockItem.vala:698
 msgid "_Close"
-msgstr "_Kiebpedh"
+msgstr "_Dahpedh"
 
 #: lib/Items/ApplicationDockItem.vala:822
 #, c-format
@@ -747,7 +747,7 @@ msgstr "Lïhke"
 
 #: lib/Items/FileDockItem.vala:326
 msgid "Size"
-msgstr "Stuerhkie"
+msgstr "Ståaroe"
 
 #: lib/Items/FileDockItem.vala:327
 msgid "Date Created"
@@ -763,7 +763,7 @@ msgstr "Sïjhth:"
 
 #: lib/Items/FileDockItem.vala:336
 msgid "Simple"
-msgstr "Åenehks"
+msgstr "Aelhkie"
 
 #: lib/Items/FileDockItem.vala:337
 msgid "Tile"

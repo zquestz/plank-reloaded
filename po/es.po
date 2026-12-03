@@ -19,7 +19,7 @@ msgstr ""
 
 #: data/plank.appdata.xml.in:6 data/net.launchpad.plank.desktop.in:2
 msgid "Plank Reloaded"
-msgstr "Plank Recargado"
+msgstr "Plank Reloaded"
 
 #: data/plank.appdata.xml.in:7 data/net.launchpad.plank.desktop.in:4
 msgid "Still stupidly simple"
@@ -32,8 +32,8 @@ msgid ""
 "Cinnamon, we now actively support multiple desktop environments including "
 "MATE and Xfce. Wayland is not supported at this time."
 msgstr ""
-"Plank Recargado es una bifurcación del proyecto original de Plank que "
-"proporciona un simple acoplamiento para entornos de escritorio X11. Mientras "
+"Plank Reloaded es una bifurcación del proyecto original de Plank que "
+"proporciona un dock simple para entornos de escritorio X11. Mientras "
 "que el desarrollo comenzó con un enfoque en Cinnamon, ahora soportamos "
 "activamente múltiples entornos de escritorio, incluyendo MATE y Xfce. "
 "Wayland no está soportado en este momento."
@@ -45,10 +45,10 @@ msgid ""
 "also remains a library which can be extended to create other dock programs "
 "with more advanced features."
 msgstr ""
-"Al igual que su predecesor, Plank Recargado pretende ser el muelle más "
-"simple del planeta, proporcionando justo lo que un muelle necesita y "
+"Al igual que su predecesor, Plank Reloaded pretende ser el dock más "
+"simple del planeta, proporcionando justo lo que un dock necesita y "
 "absolutamente nada más. También sigue siendo una biblioteca que se puede "
-"extender para crear otros programas de acoplamiento con características más "
+"extender para crear otros programas de dock con características más "
 "avanzadas."
 
 #: data/plank.appdata.xml.in:141
@@ -233,7 +233,7 @@ msgstr "Restringir al área de trabajo:"
 
 #: data/ui/preferences.ui:713
 msgid "Tooltips Enabled:"
-msgstr "Tooltips habilitados:"
+msgstr "Descripciones emergentes habilitadas:"
 
 #: data/ui/preferences.ui:740
 msgid "Window Previews:"
@@ -266,7 +266,7 @@ msgstr "Anclar agregados:"
 
 #: data/ui/preferences.ui:884
 msgid "Anchor Files:"
-msgstr "Archivos de anclaje:"
+msgstr "Anclar archivos:"
 
 #: data/ui/preferences.ui:911
 msgid "Bring to Workspace:"
@@ -314,7 +314,7 @@ msgstr "Restablecer al Icono Predeterminado"
 
 #: docklets/Applications/ApplicationsDockItem.vala:378
 msgid "Large Icons"
-msgstr "Ícones Grandes"
+msgstr "Iconos grandes"
 
 #: docklets/Applications/ApplicationsDockItem.vala:391
 #: docklets/Separator/SeparatorDockItem.vala:284
@@ -562,7 +562,7 @@ msgstr[1] "hace %d horas"
 
 #: docklets/Notifications/NotificationsDockItem.vala:1136
 msgid "Enable _Expiry"
-msgstr "Habilitar _Expiry"
+msgstr "Habilitar _expiración"
 
 #: docklets/Notifications/NotificationsDockItem.vala:1144
 msgid "Show _Count"
@@ -570,7 +570,7 @@ msgstr "Mostrar _Contador"
 
 #: docklets/Notifications/NotificationsDockItem.vala:1152
 msgid "Show _Transient"
-msgstr "Mostrar _Transitorio"
+msgstr "Mostrar notificaciones _transitorias"
 
 #: docklets/Notifications/NotificationsDockItem.vala:1168
 msgid "Clear Notifications"
@@ -751,7 +751,7 @@ msgstr "Ver opciones"
 
 #: lib/Items/FileDockItem.vala:306
 msgid "_OK"
-msgstr "_OK"
+msgstr "_Aceptar"
 
 #: lib/Items/FileDockItem.vala:320
 msgid "Sort By:"
@@ -791,7 +791,7 @@ msgstr "Mosaico"
 
 #: lib/Items/FileDockItem.vala:341
 msgid "Large Icons:"
-msgstr "Íconos Grandes:"
+msgstr "Iconos grandes:"
 
 #: lib/Items/FileDockItem.vala:348
 msgid "Show Hidden Files:"

@@ -112,11 +112,11 @@ msgstr "Preencher"
 
 #: data/ui/preferences.ui:221 data/ui/preferences.ui:299
 msgid "Start"
-msgstr "Iniciar"
+msgstr "Início"
 
 #: data/ui/preferences.ui:222 data/ui/preferences.ui:300
 msgid "End"
-msgstr "Finalizar"
+msgstr "Fim"
 
 #: data/ui/preferences.ui:223 data/ui/preferences.ui:301
 msgid "Center"
@@ -224,7 +224,7 @@ msgstr "Gerenciamento de itens"
 
 #: data/ui/preferences.ui:658
 msgid "Show Unpinned:"
-msgstr "Mostrar Destravados:"
+msgstr "Mostrar itens não fixados:"
 
 #: data/ui/preferences.ui:685
 msgid "Restrict to Workspace:"
@@ -260,11 +260,11 @@ msgstr "Travar Ícones:"
 
 #: data/ui/preferences.ui:857
 msgid "Anchor Docklets:"
-msgstr "Miniâncoras:"
+msgstr "Ancorar docklets:"
 
 #: data/ui/preferences.ui:884
 msgid "Anchor Files:"
-msgstr "Arquivos de Ancoragem:"
+msgstr "Ancorar arquivos:"
 
 #: data/ui/preferences.ui:911
 msgid "Bring to Workspace:"
@@ -284,7 +284,7 @@ msgstr "Comportamento"
 
 #: data/ui/preferences.ui:958
 msgid "Docklets"
-msgstr "Ícones da Dock"
+msgstr "Docklets"
 
 #: docklets/Applications/ApplicationsDockItem.vala:34
 msgid "No applications available"
@@ -293,7 +293,7 @@ msgstr "Nenhum aplicativo disponível"
 #: docklets/Applications/ApplicationsDockItem.vala:53
 #: docklets/Applications/ApplicationsDocklet.vala:28
 msgid "Applications"
-msgstr "Aplicações"
+msgstr "Aplicativos"
 
 #: docklets/Applications/ApplicationsDockItem.vala:341
 msgid "Edit Menu"
@@ -568,7 +568,7 @@ msgstr "Mostrar _Contagem"
 
 #: docklets/Notifications/NotificationsDockItem.vala:1152
 msgid "Show _Transient"
-msgstr "Mostrar _Transitório"
+msgstr "Mostrar notificações _transitórias"
 
 #: docklets/Notifications/NotificationsDockItem.vala:1168
 msgid "Clear Notifications"

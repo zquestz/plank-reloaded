@@ -698,7 +698,7 @@ msgstr ""
 #: lib/Items/ApplicationDockItem.vala:690 lib/Items/FileDockItem.vala:285
 #: lib/Items/FileDockItem.vala:405
 msgid "_Keep in Dock"
-msgstr "Pi_dä käynnistimessä"
+msgstr "Pi_dä telakassa"
 
 #: lib/Items/ApplicationDockItem.vala:698
 msgid "_Close All"
@@ -715,7 +715,7 @@ msgstr "Pudota avataksesi sovelluksella %s"
 
 #: lib/Items/FileDockItem.vala:274
 msgid "_View Options"
-msgstr "_Näyttöasetukset"
+msgstr "_Näkymäasetukset"
 
 #: lib/Items/FileDockItem.vala:291 lib/Items/FileDockItem.vala:568
 msgid "_Open in File Browser"
@@ -723,7 +723,7 @@ msgstr "A_vaa tiedostonhallinnassa"
 
 #: lib/Items/FileDockItem.vala:302
 msgid "View Options"
-msgstr "Näyttöasetukset"
+msgstr "Näkymäasetukset"
 
 #: lib/Items/FileDockItem.vala:306
 msgid "_OK"

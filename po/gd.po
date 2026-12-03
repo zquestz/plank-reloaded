@@ -24,7 +24,7 @@ msgstr "Plank Reloaded"
 
 #: data/plank.appdata.xml.in:7 data/net.launchpad.plank.desktop.in:4
 msgid "Still stupidly simple"
-msgstr "Fhathast simplidh gorach"
+msgstr "Fhathast sìmplidh gòrach"
 
 #: data/plank.appdata.xml.in:9
 msgid ""
@@ -57,7 +57,7 @@ msgstr "Doca le ùrlar Matte"
 
 #: data/plank.appdata.xml.in:146
 msgid "Appearance Preferences"
-msgstr "Roghainnean coltas"
+msgstr "Roghainnean coltais"
 
 #: data/plank.appdata.xml.in:151
 msgid "Behavior Preferences"
@@ -97,7 +97,7 @@ msgstr "Bonn"
 
 #: data/ui/preferences.ui:163
 msgid "On Active Display:"
-msgstr "Air an taisbeanadh gnìomhach:"
+msgstr "Air an taisbeanadh ghnìomhach:"
 
 #: data/ui/preferences.ui:190
 msgid "Polling interval in seconds for active display detection"
@@ -442,7 +442,7 @@ msgstr "Clippy"
 
 #: docklets/Clippy/ClippyDocklet.vala:31
 msgid "Keep recent clipboard entries."
-msgstr "Glèidh inntrigidhean ùr an stòir-bhùird."
+msgstr "Glèidh inntrigidhean ùra an stòir-bhùird."
 
 #: docklets/Clippy/ClippyPopup.vala:127 docklets/Clippy/ClippyPopup.vala:173
 msgid "Clipboard"
@@ -584,7 +584,7 @@ msgstr "Falamhaich brathan"
 
 #: docklets/Notifications/NotificationsDocklet.vala:29
 msgid "Simple notifications docklet."
-msgstr "Docalag shimple bhrathan."
+msgstr "Docalag shìmplidh bhrathan."
 
 #: docklets/Trash/TrashDockItem.vala:241
 msgid "No items in Trash"
@@ -668,7 +668,7 @@ msgstr "Dìreach sgaradair."
 #: docklets/Workspaces/WorkspacesDockItem.vala:59
 #: docklets/Workspaces/WorkspacesDocklet.vala:47
 msgid "Workspaces"
-msgstr "Rum-obrach"
+msgstr "Rumannan-obrach"
 
 #: docklets/Workspaces/WorkspacesDockItem.vala:225
 #: docklets/Workspaces/WorkspacesDockItem.vala:251
@@ -702,14 +702,15 @@ msgstr "Leig às airson a chur ris an doca"
 #: lib/Factories/AbstractMain.vala:449 src/Main.vala:74
 msgid "translator-credits"
 msgstr ""
-"Creideasan eadar-theangachaidhLaunchpad Contributions:\n"
+"Creideasan eadar-theangachaidh\n"
+"Launchpad Contributions:\n"
 "  GunChleoc https://launchpad.net/~gunchleoc\n"
 "  Rico Tzschichholz https://launchpad.net/~ricotz"
 
 #: lib/Items/ApplicationDockItem.vala:690 lib/Items/FileDockItem.vala:285
 #: lib/Items/FileDockItem.vala:405
 msgid "_Keep in Dock"
-msgstr "_Cum san doca"
+msgstr "_Cùm san doca"
 
 #: lib/Items/ApplicationDockItem.vala:698
 msgid "_Close All"
@@ -730,7 +731,7 @@ msgstr "Roghainnean _seallaidh"
 
 #: lib/Items/FileDockItem.vala:291 lib/Items/FileDockItem.vala:568
 msgid "_Open in File Browser"
-msgstr "F_osgail an am brabhsair nam faidhlichean"
+msgstr "F_osgail ann am brabhsair nam faidhlichean"
 
 #: lib/Items/FileDockItem.vala:302
 msgid "View Options"

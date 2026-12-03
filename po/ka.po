@@ -32,7 +32,7 @@ msgid ""
 "Cinnamon, we now actively support multiple desktop environments including "
 "MATE and Xfce. Wayland is not supported at this time."
 msgstr ""
-"Plank Reloaded არის ორიგინალური Plank პროექტის გამოშვება, რომელიც "
+"Plank Reloaded არის ორიგინალური Plank პროექტის განშტოება, რომელიც "
 "უზრუნველყოფს მარტივ დოკს X11 სამუშაო მაგიდის გარემოებისთვის. მიუხედავად "
 "იმისა, რომ განვითარება დაიწყო Cinnamon-ზე ფოკუსირებით, ჩვენ ახლა აქტიურად "
 "ვუჭერთ მხარს მრავალ სამუშაო მაგიდის გარემოს, მათ შორის MATE და Xfce. Wayland "
@@ -112,7 +112,7 @@ msgstr "შევსება"
 
 #: data/ui/preferences.ui:221 data/ui/preferences.ui:299
 msgid "Start"
-msgstr "დაწყება"
+msgstr "დასაწყისი"
 
 #: data/ui/preferences.ui:222 data/ui/preferences.ui:300
 msgid "End"
@@ -196,7 +196,7 @@ msgstr "აქტიური ფანჯრის თავიდან აც
 
 #: data/ui/preferences.ui:530
 msgid "Hide Dock"
-msgstr "Dock-ის დამალვა"
+msgstr "დოკის დამალვა"
 
 #: data/ui/preferences.ui:546
 msgid "Hide Delay:"
@@ -224,7 +224,7 @@ msgstr "ელემენტების მართვა"
 
 #: data/ui/preferences.ui:658
 msgid "Show Unpinned:"
-msgstr "მიმაგრებულის გარეშე ჩვენება:"
+msgstr "მიუმაგრებლების ჩვენება:"
 
 #: data/ui/preferences.ui:685
 msgid "Restrict to Workspace:"

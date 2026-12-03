@@ -47,11 +47,11 @@ msgstr ""
 "Tal como o seu antecessor, o Plank Reloaded pretende ser a doca mais simples "
 "do planeta, fornecendo apenas o que uma doca precisa e absolutamente nada "
 "mais. Também permanece uma biblioteca que pode ser estendida para criar "
-"outros programas de doca com funcionalidades mais avançados."
+"outros programas de doca com funcionalidades mais avançadas."
 
 #: data/plank.appdata.xml.in:141
 msgid "Dock with Matte theme"
-msgstr "Dock com tema Matte"
+msgstr "Doca com tema Matte"
 
 #: data/plank.appdata.xml.in:146
 msgid "Appearance Preferences"
@@ -99,7 +99,7 @@ msgstr "No ecrã ativo:"
 
 #: data/ui/preferences.ui:190
 msgid "Polling interval in seconds for active display detection"
-msgstr "Intervalo de sondagem em segundos para detecção de tela ativa"
+msgstr "Intervalo de sondagem em segundos para deteção do ecrã ativo"
 
 #: data/ui/preferences.ui:207
 msgid "Alignment:"
@@ -231,7 +231,7 @@ msgstr "Restringir à área de trabalho:"
 
 #: data/ui/preferences.ui:713
 msgid "Tooltips Enabled:"
-msgstr "Dicas habilitadas:"
+msgstr "Dicas ativadas:"
 
 #: data/ui/preferences.ui:740
 msgid "Window Previews:"
@@ -260,11 +260,11 @@ msgstr "Bloquear ícones:"
 
 #: data/ui/preferences.ui:857
 msgid "Anchor Docklets:"
-msgstr "Mini-aplicações de ancoragem:"
+msgstr "Ancorar mini-aplicações:"
 
 #: data/ui/preferences.ui:884
 msgid "Anchor Files:"
-msgstr "Ficheiros de ancoragem:"
+msgstr "Ancorar ficheiros:"
 
 #: data/ui/preferences.ui:911
 msgid "Bring to Workspace:"
@@ -375,7 +375,7 @@ msgstr "A área de transferência está atualmente vazia."
 
 #: docklets/Clippy/ClippyDockItem.vala:93
 msgid "Track Mouse Selections"
-msgstr "Rastrear Seleções do Mouse"
+msgstr "Rastrear seleções do rato"
 
 #: docklets/Clippy/ClippyDockItem.vala:94
 msgid "Track Images"
@@ -568,7 +568,7 @@ msgstr "Mostrar _Contagem"
 
 #: docklets/Notifications/NotificationsDockItem.vala:1152
 msgid "Show _Transient"
-msgstr "Mostrar _Transiente"
+msgstr "Mostrar notificações _transitórias"
 
 #: docklets/Notifications/NotificationsDockItem.vala:1168
 msgid "Clear Notifications"
@@ -722,7 +722,7 @@ msgstr "Fe_char"
 #: lib/Items/ApplicationDockItem.vala:822
 #, c-format
 msgid "Drop to open with %s"
-msgstr "Arraste para abrir com %s"
+msgstr "Largue para abrir com %s"
 
 #: lib/Items/FileDockItem.vala:274
 msgid "_View Options"
@@ -762,7 +762,7 @@ msgstr "Data de Criação"
 
 #: lib/Items/FileDockItem.vala:328
 msgid "Date Modified"
-msgstr "Data Modificada"
+msgstr "Data de modificação"
 
 #: lib/Items/FileDockItem.vala:332
 msgid "Style:"
@@ -774,7 +774,7 @@ msgstr "Simples"
 
 #: lib/Items/FileDockItem.vala:337
 msgid "Tile"
-msgstr "Tile"
+msgstr "Mosaico"
 
 #: lib/Items/FileDockItem.vala:341
 msgid "Large Icons:"
@@ -782,7 +782,7 @@ msgstr "Ícones grandes:"
 
 #: lib/Items/FileDockItem.vala:348
 msgid "Show Hidden Files:"
-msgstr "Mostrar Arquivos Ocultos:"
+msgstr "Mostrar ficheiros ocultos:"
 
 #: lib/Items/FileDockItem.vala:411
 msgid "_Open"

@@ -193,7 +193,7 @@ msgstr "หลบหน้าต่างที่ใช้งาน"
 
 #: data/ui/preferences.ui:530
 msgid "Hide Dock"
-msgstr "การซ่อนดอค"
+msgstr "การซ่อนด็อก"
 
 #: data/ui/preferences.ui:546
 msgid "Hide Delay:"
@@ -693,7 +693,7 @@ msgstr ""
 #: lib/Items/ApplicationDockItem.vala:690 lib/Items/FileDockItem.vala:285
 #: lib/Items/FileDockItem.vala:405
 msgid "_Keep in Dock"
-msgstr "เก็บไว้ในดอค"
+msgstr "เก็บไว้ในด็อก"
 
 #: lib/Items/ApplicationDockItem.vala:698
 msgid "_Close All"
@@ -714,7 +714,7 @@ msgstr "ตัวเลือก_การแสดงผล"
 
 #: lib/Items/FileDockItem.vala:291 lib/Items/FileDockItem.vala:568
 msgid "_Open in File Browser"
-msgstr "เปิดไฟล์บราวเซอร์"
+msgstr "เปิดไฟล์เบราว์เซอร์"
 
 #: lib/Items/FileDockItem.vala:302
 msgid "View Options"
@@ -790,7 +790,7 @@ msgstr "ขอความช่วยเหลือออนไลน์"
 
 #: lib/Items/PlankDockItem.vala:70
 msgid "_Translate This Application..."
-msgstr "แปลแอพพลิเคชั่นนี้"
+msgstr "แปลแอปพลิเคชันนี้"
 
 #: lib/Items/PlankDockItem.vala:76
 msgid "_Preferences"

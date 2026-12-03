@@ -71,11 +71,11 @@ msgstr "Dok"
 
 #: data/ui/preferences.ui:103
 msgid "Theme:"
-msgstr "Drakt:"
+msgstr "Tema:"
 
 #: data/ui/preferences.ui:116
 msgid "Position:"
-msgstr "Plassering:"
+msgstr "Placering:"
 
 #: data/ui/preferences.ui:143
 msgid "Left"
@@ -370,7 +370,7 @@ msgstr "Viser batteriinformation"
 #. Shown whenever the list is empty, also once its last entry is removed
 #: docklets/Clippy/ClippyDockItem.vala:90 docklets/Clippy/ClippyPopup.vala:195
 msgid "Clipboard is currently empty."
-msgstr "Udklipsholder er i øjeblikket tom."
+msgstr "Udklipsholderen er i øjeblikket tom."
 
 #: docklets/Clippy/ClippyDockItem.vala:93
 msgid "Track Mouse Selections"
@@ -382,11 +382,11 @@ msgstr "Spor billeder"
 
 #: docklets/Clippy/ClippyDockItem.vala:95
 msgid "Enable Clipboard Tracking"
-msgstr "Aktiver udklipsholderssporing"
+msgstr "Aktiver udklipsholdersporing"
 
 #: docklets/Clippy/ClippyDockItem.vala:96
 msgid "Maximum Entries"
-msgstr "Maksimum poster"
+msgstr "Maksimalt antal poster"
 
 #: docklets/Clippy/ClippyDockItem.vala:587
 #: docklets/Clippy/ClippyClipboardItem.vala:288
@@ -579,18 +579,18 @@ msgstr "Simpel notifikationsdoklet."
 
 #: docklets/Trash/TrashDockItem.vala:241
 msgid "No items in Trash"
-msgstr "Ingen elementer i papirkurv"
+msgstr "Ingen elementer i papirkurven"
 
 #: docklets/Trash/TrashDockItem.vala:242
 #, c-format
 msgid "%u item in Trash"
 msgid_plural "%u items in Trash"
-msgstr[0] "%u element i papirkurv"
-msgstr[1] "%u elementer i papirkurv"
+msgstr[0] "%u element i papirkurven"
+msgstr[1] "%u elementer i papirkurven"
 
 #: docklets/Trash/TrashDockItem.vala:458
 msgid "Empty all items from Trash?"
-msgstr "Tøm alle elementer fra papirkurv?"
+msgstr "Tøm alle elementer fra papirkurven?"
 
 #: docklets/Trash/TrashDockItem.vala:462
 msgid "All items in the Trash will be permanently deleted."
@@ -606,7 +606,7 @@ msgstr "Tøm _papirkurv"
 
 #: docklets/Trash/TrashDockItem.vala:567
 msgid "Drop to move to Trash"
-msgstr "Slip for at flytte til papirkurv"
+msgstr "Slip for at flytte til papirkurven"
 
 #: docklets/Trash/TrashDockItem.vala:608
 msgid "_Open Trash"
@@ -673,7 +673,7 @@ msgstr "Arbejdsområde %d"
 
 #: docklets/Workspaces/WorkspacesDockItem.vala:663
 msgid "_Live Previews"
-msgstr "_Live forhåndsvisninger"
+msgstr "_Live-forhåndsvisninger"
 
 #. *
 #. * Returns the description of this docklet.
@@ -686,7 +686,7 @@ msgstr "En grafisk arbejdsområdeskifter."
 
 #: lib/DragManager.vala:474 lib/Items/PlaceholderDockItem.vala:51
 msgid "Drop to add to dock"
-msgstr "Slepp for å leggja til ei dokk"
+msgstr "Slip for at tilføje til dokken"
 
 #: lib/Factories/AbstractMain.vala:449 src/Main.vala:74
 msgid "translator-credits"
@@ -699,20 +699,20 @@ msgstr ""
 #: lib/Items/ApplicationDockItem.vala:690 lib/Items/FileDockItem.vala:285
 #: lib/Items/FileDockItem.vala:405
 msgid "_Keep in Dock"
-msgstr "_Fest til Dock"
+msgstr "_Behold i dok"
 
 #: lib/Items/ApplicationDockItem.vala:698
 msgid "_Close All"
-msgstr "_Lukk alle"
+msgstr "_Luk alle"
 
 #: lib/Items/ApplicationDockItem.vala:698
 msgid "_Close"
-msgstr "L_ukk"
+msgstr "_Luk"
 
 #: lib/Items/ApplicationDockItem.vala:822
 #, c-format
 msgid "Drop to open with %s"
-msgstr "Slepp for å opna med %s"
+msgstr "Slip for at åbne med %s"
 
 #: lib/Items/FileDockItem.vala:274
 msgid "_View Options"
@@ -776,11 +776,11 @@ msgstr "Vis skjulte filer:"
 
 #: lib/Items/FileDockItem.vala:411
 msgid "_Open"
-msgstr "_Opna"
+msgstr "_Åbn"
 
 #: lib/Items/FileDockItem.vala:415
 msgid "Open Containing _Folder"
-msgstr "Åpne innhaldet _mappe"
+msgstr "Åbn indeholdende _mappe"
 
 #: lib/Items/FileDockItem.vala:550 lib/Items/FileDockItem.vala:552
 msgid "Empty Directory"
@@ -812,7 +812,7 @@ msgstr "_Afslut"
 
 #: lib/Widgets/PreferencesWindow.vala:117
 msgid "Preferences"
-msgstr "Innstillingar"
+msgstr "Indstillinger"
 
 #~ msgid "_Clear"
 #~ msgstr "_Ryd"

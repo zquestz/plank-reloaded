@@ -614,7 +614,7 @@ msgstr "_Open Bin"
 
 #: docklets/Trash/TrashDocklet.vala:29
 msgid "Trash"
-msgstr "Rubbish"
+msgstr "Rubbish Bin"
 
 #: docklets/Trash/TrashDocklet.vala:31
 msgid "Have a look at your trash!"
@@ -722,7 +722,7 @@ msgstr "_View Options"
 
 #: lib/Items/FileDockItem.vala:291 lib/Items/FileDockItem.vala:568
 msgid "_Open in File Browser"
-msgstr "_Open in File Explorer"
+msgstr "_Open in File Browser"
 
 #: lib/Items/FileDockItem.vala:302
 msgid "View Options"

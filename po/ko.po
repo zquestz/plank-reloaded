@@ -51,7 +51,7 @@ msgstr ""
 
 #: data/plank.appdata.xml.in:141
 msgid "Dock with Matte theme"
-msgstr "매트 테마가 적용된 도크"
+msgstr "매트 테마가 적용된 독"
 
 #: data/plank.appdata.xml.in:146
 msgid "Appearance Preferences"
@@ -63,7 +63,7 @@ msgstr "행동 환경설정"
 
 #: data/plank.appdata.xml.in:156
 msgid "Docklets Preferences"
-msgstr "독릿 환경설정"
+msgstr "도클릿 환경설정"
 
 #: data/net.launchpad.plank.desktop.in:3
 msgid "Dock"
@@ -123,7 +123,7 @@ msgstr "가운데"
 
 #: data/ui/preferences.ui:239
 msgid "On Primary Display:"
-msgstr "첫 번째 디스플레이:"
+msgstr "주 디스플레이에서:"
 
 #: data/ui/preferences.ui:265
 msgid "Offset in percent from the center of the screen-edge"
@@ -259,7 +259,7 @@ msgstr "아이콘 고정:"
 
 #: data/ui/preferences.ui:857
 msgid "Anchor Docklets:"
-msgstr "독크릿 고정:"
+msgstr "도클릿 고정:"
 
 #: data/ui/preferences.ui:884
 msgid "Anchor Files:"
@@ -283,7 +283,7 @@ msgstr "동작"
 
 #: data/ui/preferences.ui:958
 msgid "Docklets"
-msgstr "독크릿"
+msgstr "도클릿"
 
 #: docklets/Applications/ApplicationsDockItem.vala:34
 msgid "No applications available"
@@ -602,7 +602,7 @@ msgstr "휴지통 비우기 (_T)"
 
 #: docklets/Trash/TrashDockItem.vala:567
 msgid "Drop to move to Trash"
-msgstr "휴지통으로 이동하려면 드래그하세요"
+msgstr "휴지통으로 이동하려면 놓으세요"
 
 #: docklets/Trash/TrashDockItem.vala:608
 msgid "_Open Trash"
@@ -660,7 +660,7 @@ msgstr "작업 공간"
 #: docklets/Workspaces/WorkspacesDockItem.vala:263
 #, c-format
 msgid "Workspace %d of %d"
-msgstr "총 %d개 중 %d번째 작업 공간"
+msgstr "%d번째 작업 공간 (총 %d개)"
 
 #: docklets/Workspaces/WorkspacesDockItem.vala:634
 #, c-format
@@ -761,7 +761,7 @@ msgstr "스타일:"
 
 #: lib/Items/FileDockItem.vala:336
 msgid "Simple"
-msgstr "간결성"
+msgstr "단순"
 
 #: lib/Items/FileDockItem.vala:337
 msgid "Tile"
@@ -789,7 +789,7 @@ msgstr "빈 디렉토리"
 
 #: lib/Items/PlaceholderDockItem.vala:37
 msgid "Drop applications or files here"
-msgstr "여기에 어플리케이션이나 파일을 놓으세요"
+msgstr "여기에 애플리케이션이나 파일을 놓으세요"
 
 #: lib/Items/PlankDockItem.vala:66
 msgid "Get _Help Online..."

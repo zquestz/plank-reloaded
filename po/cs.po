@@ -91,7 +91,7 @@ msgstr "Nahoře"
 
 #: data/ui/preferences.ui:146
 msgid "Bottom"
-msgstr "Dolů"
+msgstr "Dole"
 
 #: data/ui/preferences.ui:163
 msgid "On Active Display:"
@@ -123,7 +123,7 @@ msgstr "Uprostřed"
 
 #: data/ui/preferences.ui:239
 msgid "On Primary Display:"
-msgstr "Na primární monitor:"
+msgstr "Na primárním monitoru:"
 
 #: data/ui/preferences.ui:265
 msgid "Offset in percent from the center of the screen-edge"
@@ -195,7 +195,7 @@ msgstr "Uhnout aktivnímu oknu"
 
 #: data/ui/preferences.ui:530
 msgid "Hide Dock"
-msgstr "Skrýt Dock"
+msgstr "Skrýt dok"
 
 #: data/ui/preferences.ui:546
 msgid "Hide Delay:"

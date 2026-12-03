@@ -88,7 +88,7 @@ msgstr "Dereita"
 
 #: data/ui/preferences.ui:145
 msgid "Top"
-msgstr "Acima"
+msgstr "Arriba"
 
 #: data/ui/preferences.ui:146
 msgid "Bottom"
@@ -132,7 +132,7 @@ msgstr "Desprazar en porcentaxe desde o centro do bordo da pantalla"
 
 #: data/ui/preferences.ui:285
 msgid "Icon Alignment:"
-msgstr "Aliñamentos das iconas:"
+msgstr "Aliñamento das iconas:"
 
 #: data/ui/preferences.ui:315
 msgid "Icon Size:"
@@ -560,7 +560,7 @@ msgstr[1] "hai %d horas"
 
 #: docklets/Notifications/NotificationsDockItem.vala:1136
 msgid "Enable _Expiry"
-msgstr "Activar _caducidade"
+msgstr "_Activar caducidade"
 
 #: docklets/Notifications/NotificationsDockItem.vala:1144
 msgid "Show _Count"
@@ -568,7 +568,7 @@ msgstr "Mostrar _conta"
 
 #: docklets/Notifications/NotificationsDockItem.vala:1152
 msgid "Show _Transient"
-msgstr "Mostrar _transitorio"
+msgstr "Mostrar notificacións _transitorias"
 
 #: docklets/Notifications/NotificationsDockItem.vala:1168
 msgid "Clear Notifications"

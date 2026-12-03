@@ -33,7 +33,7 @@ msgid ""
 "MATE and Xfce. Wayland is not supported at this time."
 msgstr ""
 "A Plank Reloaded az eredeti Plank projekt elágazása, amely egyszerű dokkot "
-"biztosít X11 asztali környezetekhez. Bár a fejlesztés a Cinnamon-ra "
+"biztosít X11 asztali környezetekhez. Bár a fejlesztés a Cinnamonra "
 "összpontosítva kezdődött, most aktívan támogatunk több asztali környezetet, "
 "beleértve a MATE-t és az Xfce-t. A Wayland jelenleg nem támogatott."
 
@@ -46,7 +46,7 @@ msgid ""
 msgstr ""
 "Elődjéhez hasonlóan a Plank Reloaded célja, hogy a bolygó legegyszerűbb "
 "dokkja legyen, csak azt nyújtva, amire egy dokknak szüksége van, és semmi "
-"mást. Továbbá egy könyvtár marad, amely bővíthető más dokk programok "
+"mást. Továbbá egy könyvtár marad, amely bővíthető más dokkprogramok "
 "létrehozásához fejlettebb funkciókkal."
 
 #: data/plank.appdata.xml.in:141
@@ -131,7 +131,7 @@ msgstr "Eltolás százalékban a képernyőszél közepétől"
 
 #: data/ui/preferences.ui:285
 msgid "Icon Alignment:"
-msgstr "Ikon elrendezés:"
+msgstr "Ikonelrendezés:"
 
 #: data/ui/preferences.ui:315
 msgid "Icon Size:"
@@ -366,7 +366,7 @@ msgstr "Akkumulátor"
 
 #: docklets/Battery/BatteryDocklet.vala:31
 msgid "Displays battery information"
-msgstr "Akkumulátor információk megjelenítése"
+msgstr "Akkumulátorinformációk megjelenítése"
 
 #. Shown whenever the list is empty, also once its last entry is removed
 #: docklets/Clippy/ClippyDockItem.vala:90 docklets/Clippy/ClippyPopup.vala:195
@@ -375,7 +375,7 @@ msgstr "A vágólap jelenleg üres."
 
 #: docklets/Clippy/ClippyDockItem.vala:93
 msgid "Track Mouse Selections"
-msgstr "Egér kijelölések követése"
+msgstr "Egérkijelölések követése"
 
 #: docklets/Clippy/ClippyDockItem.vala:94
 msgid "Track Images"
@@ -383,7 +383,7 @@ msgstr "Képek követése"
 
 #: docklets/Clippy/ClippyDockItem.vala:95
 msgid "Enable Clipboard Tracking"
-msgstr "Vágólap követés engedélyezése"
+msgstr "Vágólapkövetés engedélyezése"
 
 #: docklets/Clippy/ClippyDockItem.vala:96
 msgid "Maximum Entries"
@@ -440,7 +440,7 @@ msgstr "Clippy"
 
 #: docklets/Clippy/ClippyDocklet.vala:31
 msgid "Keep recent clipboard entries."
-msgstr "Legutóbbi vágólap bejegyzések megőrzése."
+msgstr "Legutóbbi vágólapbejegyzések megőrzése."
 
 #: docklets/Clippy/ClippyPopup.vala:127 docklets/Clippy/ClippyPopup.vala:173
 msgid "Clipboard"
@@ -517,7 +517,7 @@ msgstr "Processzor: %.1f%% | Memória: %.1f%%"
 
 #: docklets/CPUMonitor/CPUMonitorDocklet.vala:29
 msgid "CPU Monitor"
-msgstr "CPU figyelő"
+msgstr "CPU-figyelő"
 
 #: docklets/CPUMonitor/CPUMonitorDocklet.vala:32
 msgid "Keep an eye on that CPU. And when it gets out of line..."
@@ -687,7 +687,7 @@ msgstr "Grafikus munkaterület-váltó."
 
 #: lib/DragManager.vala:474 lib/Items/PlaceholderDockItem.vala:51
 msgid "Drop to add to dock"
-msgstr "Ragadja meg a dokkon való elhelyezéshez"
+msgstr "Ejtse ide a dokkon való elhelyezéshez"
 
 #: lib/Factories/AbstractMain.vala:449 src/Main.vala:74
 msgid "translator-credits"

@@ -19,7 +19,7 @@ msgstr ""
 
 #: data/plank.appdata.xml.in:6 data/net.launchpad.plank.desktop.in:2
 msgid "Plank Reloaded"
-msgstr "ፕላንክ እንደገና ተጭኗል"
+msgstr "Plank Reloaded"
 
 #: data/plank.appdata.xml.in:7 data/net.launchpad.plank.desktop.in:4
 msgid "Still stupidly simple"
@@ -32,9 +32,9 @@ msgid ""
 "Cinnamon, we now actively support multiple desktop environments including "
 "MATE and Xfce. Wayland is not supported at this time."
 msgstr ""
-"ፕላንክ እንደገና ተጭኗል ከ ዋናው ፕላንክ ፕሮጀክት የተወጣ ነው፡ ለ X11 ዴስክቶፕ አካባቢዎች ቀላል መትከያ ያቀርባል፡ "
-"ልማት በ ሲናሞን ላይ አተኩሮ የተጀመረ ቢሆንም፡ አሁን MATE እና Xfce ን ጨምሮ በርካታ ዴስክቶፕ አካባቢዎችን "
-"በንቃት እንደግፋለን፡ Wayland በዚህ ጊዜ አይደገፍም፡"
+"Plank Reloaded ከ ዋናው ፕላንክ ፕሮጀክት የተወጣ ነው። ለ X11 ዴስክቶፕ አካባቢዎች ቀላል መትከያ ያቀርባል። "
+"ልማት በ ሲናሞን ላይ አተኩሮ የተጀመረ ቢሆንም፣ አሁን MATE እና Xfce ን ጨምሮ በርካታ ዴስክቶፕ አካባቢዎችን "
+"በንቃት እንደግፋለን። Wayland በዚህ ጊዜ አይደገፍም።"
 
 #: data/plank.appdata.xml.in:12
 msgid ""
@@ -43,9 +43,9 @@ msgid ""
 "also remains a library which can be extended to create other dock programs "
 "with more advanced features."
 msgstr ""
-"እንደ ቀዳሚው፡ ፕላንክ እንደገና ተጭኗል በፕላኔቱ ላይ በጣም ቀላል መትከያ መሆን ያለመው ነው፡ መትከያው የሚያስፈልገውን "
-"ብቻ ያቀርባል እና ተጨማሪ ምንም፡ እንዲሁም ላይብረሪ ሆኖ ይቆያል እና ተጨማሪ የላቁ ባህሪያት ያላቸው ሌሎች የመትከያ "
-"ፕሮግራሞችን ለመፍጠር ሊራዘም ይችላል፡"
+"እንደ ቀዳሚው፣ Plank Reloaded በፕላኔቱ ላይ በጣም ቀላል መትከያ መሆን ያለመው ነው። መትከያው የሚያስፈልገውን "
+"ብቻ ያቀርባል እና ተጨማሪ ምንም። እንዲሁም ላይብረሪ ሆኖ ይቆያል እና ተጨማሪ የላቁ ባህሪያት ያላቸው ሌሎች የመትከያ "
+"ፕሮግራሞችን ለመፍጠር ሊራዘም ይችላል።"
 
 #: data/plank.appdata.xml.in:141
 msgid "Dock with Matte theme"
@@ -125,7 +125,7 @@ msgstr "በ ቀዳሚ መመልከቻ ላይ:"
 
 #: data/ui/preferences.ui:265
 msgid "Offset in percent from the center of the screen-edge"
-msgstr "ከ መሀከል ከ መመልከቻ_ጠርዝ በ ፐርሰንት ማካካሻ"
+msgstr "ከ መሀከል ከ መመልከቻ ጠርዝ በ ፐርሰንት ማካካሻ"
 
 #: data/ui/preferences.ui:285
 msgid "Icon Alignment:"
@@ -137,7 +137,7 @@ msgstr "የምልክት መጠን:"
 
 #: data/ui/preferences.ui:381
 msgid "Icon Zoom:"
-msgstr "ምልክት ማሳያ:"
+msgstr "ምልክት ማጉያ:"
 
 #: data/ui/preferences.ui:395
 msgid "Gap Size:"
@@ -171,7 +171,7 @@ msgstr "አቀራረብ"
 
 #: data/ui/preferences.ui:500
 msgid "Intellihide"
-msgstr "በራሱ መደበቂያ"
+msgstr "ብልህ መደበቂያ"
 
 #: data/ui/preferences.ui:501
 msgid "Autohide"
@@ -191,7 +191,7 @@ msgstr "ከ ንቁ መስኮት መራቅ"
 
 #: data/ui/preferences.ui:530
 msgid "Hide Dock"
-msgstr "ማሳራፊያ መደበቂያ"
+msgstr "ማሳረፊያ መደበቂያ"
 
 #: data/ui/preferences.ui:546
 msgid "Hide Delay:"
@@ -199,7 +199,7 @@ msgstr "መደበቂያ ማዘግያ:"
 
 #: data/ui/preferences.ui:560
 msgid "Delay in ms before hiding the dock"
-msgstr "መደበቂያ ማዘግያ በ ሚሊ ሰከንድ ማሳራፊያ ከ መደበቁ በፊት"
+msgstr "መደበቂያ ማዘግያ በ ሚሊ ሰከንድ ማሳረፊያ ከ መደበቁ በፊት"
 
 #: data/ui/preferences.ui:579
 msgid "Unhide Delay:"
@@ -223,7 +223,7 @@ msgstr "ያልተሰካውን ማሳያ:"
 
 #: data/ui/preferences.ui:685
 msgid "Restrict to Workspace:"
-msgstr "ለ የ ስራ ቦታ ብቻ መገደቢያ:"
+msgstr "ለ ስራ ቦታ ብቻ መገደቢያ:"
 
 #: data/ui/preferences.ui:713
 msgid "Tooltips Enabled:"
@@ -296,7 +296,7 @@ msgstr "ዝርዝር ማረሚያ"
 #: docklets/Applications/ApplicationsDockItem.vala:360
 #: docklets/Separator/SeparatorDockItem.vala:351
 msgid "Choose Custom Icon"
-msgstr "የ ምርጥ ምልክት መምረጫ"
+msgstr "የ ብጁ ምልክት መምረጫ"
 
 #. If custom icon is set, add option to reset to default
 #: docklets/Applications/ApplicationsDockItem.vala:368
@@ -311,7 +311,7 @@ msgstr "ትልልቅ ምልክቶች"
 #: docklets/Applications/ApplicationsDockItem.vala:391
 #: docklets/Separator/SeparatorDockItem.vala:284
 msgid "Select Custom Icon"
-msgstr "የ ምርጥ ምልክት መምረጫ"
+msgstr "የ ብጁ ምልክት መምረጫ"
 
 #: docklets/Applications/ApplicationsDockItem.vala:394
 #: docklets/Separator/SeparatorDockItem.vala:287
@@ -515,7 +515,7 @@ msgstr "የ ሲፒዩ መቆጣጠሪያ"
 
 #: docklets/CPUMonitor/CPUMonitorDocklet.vala:32
 msgid "Keep an eye on that CPU. And when it gets out of line..."
-msgstr "ሲፒዩን መቆጣጠሪያ፡ እና ከ መስመር ሲወጣ..."
+msgstr "ሲፒዩን መቆጣጠሪያ። እና ከ መስመር ሲወጣ..."
 
 #: docklets/Desktop/DesktopDockItem.vala:45
 msgid "Show Desktop"
@@ -536,7 +536,7 @@ msgstr "ማስታወቂያዎች"
 
 #: docklets/Notifications/NotificationsDockItem.vala:1083
 msgid "just now"
-msgstr "በ ጣም አሁን"
+msgstr "ልክ አሁን"
 
 #: docklets/Notifications/NotificationsDockItem.vala:1086
 #, c-format
@@ -554,7 +554,7 @@ msgstr[1] "ከ %d ሰአቶች በፊት"
 
 #: docklets/Notifications/NotificationsDockItem.vala:1136
 msgid "Enable _Expiry"
-msgstr "ማስቻያ _መጠናቀቁን"
+msgstr "_መጠናቀቁን ማስቻያ"
 
 #: docklets/Notifications/NotificationsDockItem.vala:1144
 msgid "Show _Count"
@@ -562,7 +562,7 @@ msgstr "መቁጠሪያ _ማሳያ"
 
 #: docklets/Notifications/NotificationsDockItem.vala:1152
 msgid "Show _Transient"
-msgstr "ሽግግሩን _ማሳያ"
+msgstr "ጊዜያዊውን _ማሳያ"
 
 #: docklets/Notifications/NotificationsDockItem.vala:1168
 msgid "Clear Notifications"
@@ -742,11 +742,11 @@ msgstr "መጠን"
 
 #: lib/Items/FileDockItem.vala:327
 msgid "Date Created"
-msgstr "ተፈጥሯል የ ቀን"
+msgstr "የተፈጠረበት ቀን"
 
 #: lib/Items/FileDockItem.vala:328
 msgid "Date Modified"
-msgstr "ተሻሽሏል የ ቀን"
+msgstr "የተሻሻለበት ቀን"
 
 #: lib/Items/FileDockItem.vala:332
 msgid "Style:"

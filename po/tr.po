@@ -46,13 +46,13 @@ msgid ""
 msgstr ""
 "Önceki sürümü gibi Plank Reloaded da gezegendeki en basit dock olmayı, bir "
 "dock'un ihtiyaç duyduğu şeyleri sağlamayı ve kesinlikle daha fazlasını "
-"sağlamayı hedefliyor. Ayrıca, daha gelişmiş özelliklere sahip diğer dock "
+"sağlamamayı hedefliyor. Ayrıca, daha gelişmiş özelliklere sahip diğer dock "
 "programlarını oluşturmak için genişletilebilen bir kütüphane olmaya devam "
 "ediyor."
 
 #: data/plank.appdata.xml.in:141
 msgid "Dock with Matte theme"
-msgstr "Mat temalı Rıhtım"
+msgstr "Matte temalı Dock"
 
 #: data/plank.appdata.xml.in:146
 msgid "Appearance Preferences"
@@ -64,7 +64,7 @@ msgstr "Davranış Tercihleri"
 
 #: data/plank.appdata.xml.in:156
 msgid "Docklets Preferences"
-msgstr "Docklets Tercihleri"
+msgstr "Uygulamacık Tercihleri"
 
 #: data/net.launchpad.plank.desktop.in:3
 msgid "Dock"
@@ -228,7 +228,7 @@ msgstr "Tutturulmamışları Göster:"
 
 #: data/ui/preferences.ui:685
 msgid "Restrict to Workspace:"
-msgstr "Çalışma Alanını Sınırla:"
+msgstr "Çalışma Alanıyla Sınırla:"
 
 #: data/ui/preferences.ui:713
 msgid "Tooltips Enabled:"
@@ -260,11 +260,11 @@ msgstr "Simgeleri Kilitle:"
 
 #: data/ui/preferences.ui:857
 msgid "Anchor Docklets:"
-msgstr "Dock Araçları:"
+msgstr "Uygulamacıkları Sabitle:"
 
 #: data/ui/preferences.ui:884
 msgid "Anchor Files:"
-msgstr "Sabitlenebilen Dosyalar:"
+msgstr "Dosyaları Sabitle:"
 
 #: data/ui/preferences.ui:911
 msgid "Bring to Workspace:"
@@ -576,7 +576,7 @@ msgstr "Bildirimleri Temizle"
 
 #: docklets/Notifications/NotificationsDocklet.vala:29
 msgid "Simple notifications docklet."
-msgstr "Basit bildirimler docklet'i."
+msgstr "Basit bildirim uygulamacığı."
 
 #: docklets/Trash/TrashDockItem.vala:241
 msgid "No items in Trash"
@@ -603,7 +603,7 @@ msgstr "_Vazgeç"
 
 #: docklets/Trash/TrashDockItem.vala:464 docklets/Trash/TrashDockItem.vala:612
 msgid "Empty _Trash"
-msgstr "_Çöp Kutusu Boşalt"
+msgstr "_Çöp Kutusunu Boşalt"
 
 #: docklets/Trash/TrashDockItem.vala:567
 msgid "Drop to move to Trash"

@@ -73,7 +73,7 @@ msgstr "Υποδοχή"
 
 #: data/ui/preferences.ui:103
 msgid "Theme:"
-msgstr "Εμφάνιση:"
+msgstr "Θέμα:"
 
 #: data/ui/preferences.ui:116
 msgid "Position:"
@@ -101,7 +101,7 @@ msgstr "Στην ενεργή οθόνη:"
 
 #: data/ui/preferences.ui:190
 msgid "Polling interval in seconds for active display detection"
-msgstr "Διάστημα polling σε δευτερόλεπτα για ανίχνευση ενεργής οθόνης"
+msgstr "Διάστημα ελέγχου σε δευτερόλεπτα για ανίχνευση ενεργής οθόνης"
 
 #: data/ui/preferences.ui:207
 msgid "Alignment:"
@@ -113,11 +113,11 @@ msgstr "Συμπλήρωση"
 
 #: data/ui/preferences.ui:221 data/ui/preferences.ui:299
 msgid "Start"
-msgstr "Εκκίνηση"
+msgstr "Αρχή"
 
 #: data/ui/preferences.ui:222 data/ui/preferences.ui:300
 msgid "End"
-msgstr "Λήξη"
+msgstr "Τέλος"
 
 #: data/ui/preferences.ui:223 data/ui/preferences.ui:301
 msgid "Center"
@@ -129,7 +129,7 @@ msgstr "Στην κύρια οθόνη:"
 
 #: data/ui/preferences.ui:265
 msgid "Offset in percent from the center of the screen-edge"
-msgstr "Αντιστάθμιση σε ποσοστό απο το κέντρο της άκρης της οθόνης"
+msgstr "Αντιστάθμιση σε ποσοστό από το κέντρο της άκρης της οθόνης"
 
 #: data/ui/preferences.ui:285
 msgid "Icon Alignment:"
@@ -217,7 +217,7 @@ msgstr "Καθυστέρηση σε ms πριν την εμφάνιση της �
 
 #: data/ui/preferences.ui:612
 msgid "Pressure Reveal:"
-msgstr "Αποκάλυψη Πίεσης:"
+msgstr "Αποκάλυψη με πίεση:"
 
 #: data/ui/preferences.ui:639
 msgid "Item Management"
@@ -225,7 +225,7 @@ msgstr "Διαχείριση Αντικειμένων"
 
 #: data/ui/preferences.ui:658
 msgid "Show Unpinned:"
-msgstr "Εμφάνιση μη-Καρφιτσωμένων:"
+msgstr "Εμφάνιση μη καρφιτσωμένων:"
 
 #: data/ui/preferences.ui:685
 msgid "Restrict to Workspace:"
@@ -523,7 +523,7 @@ msgstr "Παρακολούθηση CPU"
 
 #: docklets/CPUMonitor/CPUMonitorDocklet.vala:32
 msgid "Keep an eye on that CPU. And when it gets out of line..."
-msgstr "Κρατήστε ένα μάτι στον CPU. Και όταν ξεφύγει..."
+msgstr "Κρατήστε ένα μάτι στην CPU. Και όταν ξεφύγει..."
 
 #: docklets/Desktop/DesktopDockItem.vala:45
 msgid "Show Desktop"
@@ -704,7 +704,7 @@ msgstr ""
 #: lib/Items/ApplicationDockItem.vala:690 lib/Items/FileDockItem.vala:285
 #: lib/Items/FileDockItem.vala:405
 msgid "_Keep in Dock"
-msgstr "Παραμονή _στο dock"
+msgstr "Παραμονή _στην υποδοχή"
 
 #: lib/Items/ApplicationDockItem.vala:698
 msgid "_Close All"

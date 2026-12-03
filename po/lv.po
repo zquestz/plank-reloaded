@@ -215,7 +215,7 @@ msgstr "Laiks milisekundēs pirms paneļa parādīšanas"
 
 #: data/ui/preferences.ui:612
 msgid "Pressure Reveal:"
-msgstr "Spiediena atklāšana:"
+msgstr "Parādīt ar spiedienu:"
 
 #: data/ui/preferences.ui:639
 msgid "Item Management"
@@ -227,11 +227,11 @@ msgstr "Rādīt nepiespraustos:"
 
 #: data/ui/preferences.ui:685
 msgid "Restrict to Workspace:"
-msgstr "Norobežot uz darbavirsmas:"
+msgstr "Norobežot uz darbvirsmas:"
 
 #: data/ui/preferences.ui:713
 msgid "Tooltips Enabled:"
-msgstr "Rīku uzgaļi iespējoti:"
+msgstr "Rīka padomi iespējoti:"
 
 #: data/ui/preferences.ui:740
 msgid "Window Previews:"

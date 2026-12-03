@@ -54,7 +54,7 @@ msgstr "म्याट थिमको साथ डक"
 
 #: data/plank.appdata.xml.in:146
 msgid "Appearance Preferences"
-msgstr "उपस्थिति प्राथमिकताहरू"
+msgstr "देखावट प्राथमिकताहरू"
 
 #: data/plank.appdata.xml.in:151
 msgid "Behavior Preferences"
@@ -102,7 +102,7 @@ msgstr "सक्रिय प्रदर्शन पत्ता लगाउ
 
 #: data/ui/preferences.ui:207
 msgid "Alignment:"
-msgstr "पंक्तिबद्धता:"
+msgstr "पङ्क्तिबद्धता:"
 
 #: data/ui/preferences.ui:220
 msgid "Fill"
@@ -110,7 +110,7 @@ msgstr "भर्नुहोस्"
 
 #: data/ui/preferences.ui:221 data/ui/preferences.ui:299
 msgid "Start"
-msgstr "सुरुआत गर्नुहोस्"
+msgstr "सुरुआत"
 
 #: data/ui/preferences.ui:222 data/ui/preferences.ui:300
 msgid "End"
@@ -122,7 +122,7 @@ msgstr "बीच"
 
 #: data/ui/preferences.ui:239
 msgid "On Primary Display:"
-msgstr "प्राथमिक प्रदर्शन मा:"
+msgstr "प्राथमिक प्रदर्शनमा:"
 
 #: data/ui/preferences.ui:265
 msgid "Offset in percent from the center of the screen-edge"
@@ -178,7 +178,7 @@ msgstr "बुद्धिमानी लुकाउनुहोस्"
 
 #: data/ui/preferences.ui:501
 msgid "Autohide"
-msgstr "आँफै लुक्ने"
+msgstr "आफैँ लुक्ने"
 
 #: data/ui/preferences.ui:502
 msgid "Dodge maximized window"
@@ -663,7 +663,7 @@ msgstr "कार्यस्थानहरू"
 #: docklets/Workspaces/WorkspacesDockItem.vala:263
 #, c-format
 msgid "Workspace %d of %d"
-msgstr "कार्यस्थान %d को %d"
+msgstr "कार्यस्थान %d / %d"
 
 #: docklets/Workspaces/WorkspacesDockItem.vala:634
 #, c-format

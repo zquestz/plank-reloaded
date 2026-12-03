@@ -20,7 +20,7 @@ msgstr ""
 
 #: data/plank.appdata.xml.in:6 data/net.launchpad.plank.desktop.in:2
 msgid "Plank Reloaded"
-msgstr "Plank je bil Znova Zagnan"
+msgstr "Plank Reloaded"
 
 #: data/plank.appdata.xml.in:7 data/net.launchpad.plank.desktop.in:4
 msgid "Still stupidly simple"
@@ -260,7 +260,7 @@ msgstr "Zakleni ikone:"
 
 #: data/ui/preferences.ui:857
 msgid "Anchor Docklets:"
-msgstr "Zasidraj:"
+msgstr "Zasidraj dokaplete:"
 
 #: data/ui/preferences.ui:884
 msgid "Anchor Files:"
@@ -284,7 +284,7 @@ msgstr "Obnašanje"
 
 #: data/ui/preferences.ui:958
 msgid "Docklets"
-msgstr "Sidrišča"
+msgstr "Dokapleti"
 
 #: docklets/Applications/ApplicationsDockItem.vala:34
 msgid "No applications available"
@@ -375,7 +375,7 @@ msgstr "Odložišče je trenutno prazno."
 
 #: docklets/Clippy/ClippyDockItem.vala:93
 msgid "Track Mouse Selections"
-msgstr "Sledi izbire miške"
+msgstr "Sledi izbiram miške"
 
 #: docklets/Clippy/ClippyDockItem.vala:94
 msgid "Track Images"
@@ -383,7 +383,7 @@ msgstr "Sledi slikam"
 
 #: docklets/Clippy/ClippyDockItem.vala:95
 msgid "Enable Clipboard Tracking"
-msgstr "Dovoli Odložišče-Trackin'"
+msgstr "Omogoči sledenje odložišču"
 
 #: docklets/Clippy/ClippyDockItem.vala:96
 msgid "Maximum Entries"
@@ -436,7 +436,7 @@ msgstr "Shrani zgodovino na disk"
 
 #: docklets/Clippy/ClippyDocklet.vala:29
 msgid "Clippy"
-msgstr "Odložišče"
+msgstr "Clippy"
 
 #: docklets/Clippy/ClippyDocklet.vala:31
 msgid "Keep recent clipboard entries."

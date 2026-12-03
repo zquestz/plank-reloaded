@@ -71,7 +71,7 @@ msgstr "Dokk"
 
 #: data/ui/preferences.ui:103
 msgid "Theme:"
-msgstr "Utseende:"
+msgstr "Tema:"
 
 #: data/ui/preferences.ui:116
 msgid "Position:"
@@ -139,7 +139,7 @@ msgstr "Ikonstørrelse:"
 
 #: data/ui/preferences.ui:381
 msgid "Icon Zoom:"
-msgstr "Ikon zoom:"
+msgstr "Ikonzoom:"
 
 #: data/ui/preferences.ui:395
 msgid "Gap Size:"
@@ -215,7 +215,7 @@ msgstr "Forsinkelse i ms før dokken vises etter skjuling"
 
 #: data/ui/preferences.ui:612
 msgid "Pressure Reveal:"
-msgstr "Avslør trykk:"
+msgstr "Vis ved trykk:"
 
 #: data/ui/preferences.ui:639
 msgid "Item Management"
@@ -259,11 +259,11 @@ msgstr "Lås ikoner:"
 
 #: data/ui/preferences.ui:857
 msgid "Anchor Docklets:"
-msgstr "Anker dokk-moduler:"
+msgstr "Ankre dokk-moduler:"
 
 #: data/ui/preferences.ui:884
 msgid "Anchor Files:"
-msgstr "Anker filer:"
+msgstr "Ankre filer:"
 
 #: data/ui/preferences.ui:911
 msgid "Bring to Workspace:"
@@ -606,7 +606,7 @@ msgstr "Tøm _papirkurv"
 
 #: docklets/Trash/TrashDockItem.vala:567
 msgid "Drop to move to Trash"
-msgstr "Slipp for å flytte til papirkurv"
+msgstr "Slipp for å flytte til papirkurven"
 
 #: docklets/Trash/TrashDockItem.vala:608
 msgid "_Open Trash"
@@ -686,7 +686,7 @@ msgstr "En grafisk arbeidsområdebytter."
 
 #: lib/DragManager.vala:474 lib/Items/PlaceholderDockItem.vala:51
 msgid "Drop to add to dock"
-msgstr "Slipp for å legge til en dokk"
+msgstr "Slipp for å legge til i dokken"
 
 #: lib/Factories/AbstractMain.vala:449 src/Main.vala:74
 msgid "translator-credits"
@@ -800,7 +800,7 @@ msgstr "Få _hjelp på nettet..."
 
 #: lib/Items/PlankDockItem.vala:70
 msgid "_Translate This Application..."
-msgstr "_Oversett denne applikasjonen...."
+msgstr "_Oversett denne applikasjonen..."
 
 #: lib/Items/PlankDockItem.vala:76
 msgid "_Preferences"

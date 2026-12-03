@@ -71,7 +71,7 @@ msgstr "دۆک"
 
 #: data/ui/preferences.ui:103
 msgid "Theme:"
-msgstr "رووکار:"
+msgstr "ڕووکار:"
 
 #: data/ui/preferences.ui:116
 msgid "Position:"
@@ -111,7 +111,7 @@ msgstr "پڕکردنەوە"
 
 #: data/ui/preferences.ui:221 data/ui/preferences.ui:299
 msgid "Start"
-msgstr "ده‌ست پێكردن"
+msgstr "دەست پێکردن"
 
 #: data/ui/preferences.ui:222 data/ui/preferences.ui:300
 msgid "End"
@@ -119,7 +119,7 @@ msgstr "کۆتایی"
 
 #: data/ui/preferences.ui:223 data/ui/preferences.ui:301
 msgid "Center"
-msgstr "ناوه‌ڕاست"
+msgstr "ناوەڕاست"
 
 #: data/ui/preferences.ui:239
 msgid "On Primary Display:"
@@ -127,7 +127,7 @@ msgstr "لەسەر شاشەی بنەڕەتی:"
 
 #: data/ui/preferences.ui:265
 msgid "Offset in percent from the center of the screen-edge"
-msgstr "سەرجەمی بە ڕێژەی سەدییە لە ناوەڕاستی لێواری شاشەکەوە"
+msgstr "لادان بە ڕێژەی سەدی لە ناوەڕاستی لێواری شاشەکەوە"
 
 #: data/ui/preferences.ui:285
 msgid "Icon Alignment:"
@@ -183,7 +183,7 @@ msgstr "شاردنەوەی خۆکار"
 
 #: data/ui/preferences.ui:502
 msgid "Dodge maximized window"
-msgstr "شاردنەوە لە کاتی کردنەوی پەنجەرەی پڕشاشە"
+msgstr "شاردنەوە لە کاتی کردنەوەی پەنجەرەی پڕشاشە"
 
 #: data/ui/preferences.ui:503
 msgid "Window Dodge"
@@ -203,7 +203,7 @@ msgstr "دواخستنی شاردنەوە:"
 
 #: data/ui/preferences.ui:560
 msgid "Delay in ms before hiding the dock"
-msgstr "دواخستنی پێش شاردنەوی دۆکەکە بە میلی چرکە"
+msgstr "دواخستنی پێش شاردنەوەی دۆکەکە بە میلی چرکە"
 
 #: data/ui/preferences.ui:579
 msgid "Unhide Delay:"
@@ -219,7 +219,7 @@ msgstr "دەرخستنی بە پەستان:"
 
 #: data/ui/preferences.ui:639
 msgid "Item Management"
-msgstr "بەڕێوبردنی ىڕگە"
+msgstr "بەڕێوەبردنی بڕگە"
 
 #: data/ui/preferences.ui:658
 msgid "Show Unpinned:"
@@ -227,11 +227,11 @@ msgstr "پیشاندانی جێگیرنەکراوەکان:"
 
 #: data/ui/preferences.ui:685
 msgid "Restrict to Workspace:"
-msgstr "سنوردارکردنی شوێنکار:"
+msgstr "سنووردارکردنی شوێنکار:"
 
 #: data/ui/preferences.ui:713
 msgid "Tooltips Enabled:"
-msgstr "ئامرازە پێشاندراوەکان چالاکن:"
+msgstr "ڕێنماییەکانی ئامراز چالاکن:"
 
 #: data/ui/preferences.ui:740
 msgid "Window Previews:"
@@ -255,7 +255,7 @@ msgstr "زۆرترین پانی پێشبینینی پەنجەرە بە پیکس�
 
 #: data/ui/preferences.ui:830
 msgid "Lock Icons:"
-msgstr "داخستنی ئایکۆن:"
+msgstr "قفڵکردنی ئایکۆن:"
 
 #: data/ui/preferences.ui:857
 msgid "Anchor Docklets:"
@@ -345,19 +345,19 @@ msgstr "بە ئاسانی هەر بەرنامەیەکت دەست پێ بکە."
 #: docklets/Battery/BatteryDockItem.vala:28
 #: docklets/Battery/BatteryUPowerDockItem.vala:42
 msgid "No battery"
-msgstr "هیچ باتریەک نییە"
+msgstr "هیچ باترییەک نییە"
 
 #: docklets/Battery/BatteryDockItem.vala:199
 msgid "Batteries"
-msgstr "باتریەکان"
+msgstr "باترییەکان"
 
 #: docklets/Battery/BatteryDockItem.vala:242
 msgid "No batteries found"
-msgstr "هیچ باتریەک نەدۆزرایەوە"
+msgstr "هیچ باترییەک نەدۆزرایەوە"
 
 #: docklets/Battery/BatteryDockItem.vala:249
 msgid "Error finding batteries"
-msgstr "هەڵە لە دۆزینەوەی باتریەکان"
+msgstr "هەڵە لە دۆزینەوەی باترییەکان"
 
 #: docklets/Battery/BatteryDocklet.vala:29
 msgid "Battery"
@@ -435,7 +435,7 @@ msgstr "پاشەکەوتکردنی مێژوو لەسەر دیسک"
 
 #: docklets/Clippy/ClippyDocklet.vala:29
 msgid "Clippy"
-msgstr "کلیپپی"
+msgstr "کلیپی"
 
 #: docklets/Clippy/ClippyDocklet.vala:31
 msgid "Keep recent clipboard entries."
@@ -695,7 +695,7 @@ msgstr "وەرگێڕان بۆ کوردی"
 #: lib/Items/ApplicationDockItem.vala:690 lib/Items/FileDockItem.vala:285
 #: lib/Items/FileDockItem.vala:405
 msgid "_Keep in Dock"
-msgstr "ـلە دۆک بیپارێزە"
+msgstr "_لە دۆک بیپارێزە"
 
 #: lib/Items/ApplicationDockItem.vala:698
 msgid "_Close All"
@@ -716,7 +716,7 @@ msgstr "_هەڵبژاردەکانی بینین"
 
 #: lib/Items/FileDockItem.vala:291 lib/Items/FileDockItem.vala:568
 msgid "_Open in File Browser"
-msgstr "_بیکەرەوە لە پەڕگەی وێبگەڕ"
+msgstr "_بیکەرەوە لە گەڕۆکی پەڕگەکان"
 
 #: lib/Items/FileDockItem.vala:302
 msgid "View Options"
@@ -823,7 +823,7 @@ msgstr "ڕێکخستنەکان"
 #~ msgstr "پانێل"
 
 #~ msgid "start"
-#~ msgstr "ده‌ست پێكردن"
+#~ msgstr "دەست پێکردن"
 
 #~ msgid "The Plank Reloaded Developers"
 #~ msgstr "گەشەپێدەرانی پلانک ڕیلۆدەد"

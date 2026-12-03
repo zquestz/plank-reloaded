@@ -33,7 +33,7 @@ msgid ""
 "MATE and Xfce. Wayland is not supported at this time."
 msgstr ""
 "പ്ലാങ്ക് റീലോഡഡ് എന്നത് യഥാർത്ഥ പ്ലാങ്ക് പദ്ധതിയുടെ ഒരു ഫോർക്ക് ആണ്, X11 ഡെസ്ക്ടോപ്പ് "
-"പരിതസ്ഥിതികൾക്ക് ലളിതമായ ഒരു ഡോക്ക് നൽകുന്നു. വികസനം സിനമൺ ശ്രദ്ധ കേന്ദ്രീകരിച്ച് "
+"പരിതസ്ഥിതികൾക്ക് ലളിതമായ ഒരു ഡോക്ക് നൽകുന്നു. വികസനം സിനമണിൽ ശ്രദ്ധ കേന്ദ്രീകരിച്ച് "
 "ആരംഭിച്ചെങ്കിലും, MATE, Xfce എന്നിവ ഉൾപ്പെടെ ഒന്നിലധികം ഡെസ്ക്ടോപ്പ് പരിതസ്ഥിതികളെ ഞങ്ങൾ "
 "ഇപ്പോൾ സജീവമായി പിന്തുണയ്ക്കുന്നു. ഈ സമയത്ത് Wayland പിന്തുണയ്ക്കുന്നില്ല."
 
@@ -215,7 +215,7 @@ msgstr "ഡോക്ക് കാണിക്കുന്നതിന് മു�
 
 #: data/ui/preferences.ui:612
 msgid "Pressure Reveal:"
-msgstr "സമ്മർദ്ദം വെളിപ്പെടുത്തൽ:"
+msgstr "സമ്മർദ്ദത്താൽ വെളിപ്പെടുത്തൽ:"
 
 #: data/ui/preferences.ui:639
 msgid "Item Management"
@@ -274,7 +274,7 @@ msgid ""
 "When activating a window located on another workspace, move it to the "
 "current workspace instead of switching to the window's workspace."
 msgstr ""
-"മറ്റൊരു വർക്ക്‌സ്‌പെയ്‌സിലുള്ള ജാലകം സജീവമാക്കുമ്പോൾ, ജാലകത്തിന്റെ വർക്ക്‌സ്‌പെയ്‌സിലേക്ക് മാറുന്നതിന് "
+"മറ്റൊരു വർക്ക്‌സ്‌പെയ്‌സിലുള്ള വിൻഡോ സജീവമാക്കുമ്പോൾ, വിൻഡോയുടെ വർക്ക്‌സ്‌പെയ്‌സിലേക്ക് മാറുന്നതിന് "
 "പകരം അതിനെ നിലവിലെ വർക്ക്‌സ്‌പെയ്‌സിലേക്ക് നീക്കുക."
 
 #: data/ui/preferences.ui:938
@@ -567,7 +567,7 @@ msgstr "_എണ്ണം കാണിക്കുക"
 
 #: docklets/Notifications/NotificationsDockItem.vala:1152
 msgid "Show _Transient"
-msgstr "_താൽക്കാലികമായി കാണിക്കുക"
+msgstr "_താൽക്കാലികമായവ കാണിക്കുക"
 
 #: docklets/Notifications/NotificationsDockItem.vala:1168
 msgid "Clear Notifications"
@@ -700,7 +700,7 @@ msgstr ""
 #: lib/Items/ApplicationDockItem.vala:690 lib/Items/FileDockItem.vala:285
 #: lib/Items/FileDockItem.vala:405
 msgid "_Keep in Dock"
-msgstr "ഡോക്കില്‍ _സൂക്ഷിക്കുക"
+msgstr "ഡോക്കിൽ _സൂക്ഷിക്കുക"
 
 #: lib/Items/ApplicationDockItem.vala:698
 msgid "_Close All"
@@ -721,7 +721,7 @@ msgstr "_കാഴ്ച ഓപ്ഷനുകൾ"
 
 #: lib/Items/FileDockItem.vala:291 lib/Items/FileDockItem.vala:568
 msgid "_Open in File Browser"
-msgstr "ഫയല്‍ ബ്രൗസറില്‍ _തുറക്കുക"
+msgstr "ഫയൽ ബ്രൗസറിൽ _തുറക്കുക"
 
 #: lib/Items/FileDockItem.vala:302
 msgid "View Options"
@@ -781,7 +781,7 @@ msgstr "_തുറക്കുക"
 
 #: lib/Items/FileDockItem.vala:415
 msgid "Open Containing _Folder"
-msgstr "ഉള്‍പ്പെടുന്ന _അറ തുറക്കുക"
+msgstr "ഉൾപ്പെടുന്ന _അറ തുറക്കുക"
 
 #: lib/Items/FileDockItem.vala:550 lib/Items/FileDockItem.vala:552
 msgid "Empty Directory"
@@ -793,11 +793,11 @@ msgstr "ആപ്ലിക്കേഷനുകളോ ഫയലുകളോ ഇ�
 
 #: lib/Items/PlankDockItem.vala:66
 msgid "Get _Help Online..."
-msgstr "ഓണ്‍ലൈനില്‍ നിന്നും സഹായം _ലഭ്യമാക്കുക..."
+msgstr "ഓൺലൈനിൽ നിന്നും സഹായം _ലഭ്യമാക്കുക..."
 
 #: lib/Items/PlankDockItem.vala:70
 msgid "_Translate This Application..."
-msgstr "‌_ഈ പ്രയോഗം പരിഭാഷപ്പെടുത്തുക"
+msgstr "_ഈ പ്രയോഗം പരിഭാഷപ്പെടുത്തുക"
 
 #: lib/Items/PlankDockItem.vala:76
 msgid "_Preferences"

@@ -10,8 +10,7 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=4; plural=n%100==1 ? 0 : n%100==2 ? 1 : n%100==3 || "
-"n%100==4 ? 2 : 3;\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "X-Crowdin-Project: plank-reloaded\n"
 "X-Crowdin-Project-ID: 768623\n"
 "X-Crowdin-Language: he\n"
@@ -33,7 +32,7 @@ msgid ""
 "Cinnamon, we now actively support multiple desktop environments including "
 "MATE and Xfce. Wayland is not supported at this time."
 msgstr ""
-"Plank Reloaded הוא מזלג של פרויקט Plank המקורי, המספק מעגן פשוט לסביבות "
+"Plank Reloaded הוא פיצול של פרויקט Plank המקורי, המספק מעגן פשוט לסביבות "
 "שולחן עבודה של X11. בעוד שהפיתוח החל עם התמקדות ב-Cinnamon, כעת אנו תומכים "
 "באופן פעיל במספר סביבות שולחן עבודה כולל MATE ו-Xfce. Wayland אינו נתמך כעת."
 
@@ -45,7 +44,7 @@ msgid ""
 "with more advanced features."
 msgstr ""
 "כמו קודמו, Plank Reloaded שואף להיות המעגן הפשוט ביותר בעולם, המספק בדיוק מה "
-"שמעגן צריך ומוחלט שום דבר יותר. הוא גם נשאר ספרייה שניתן להרחיב ליצירת "
+"שמעגן צריך ולא שום דבר מעבר לכך. הוא גם נשאר ספרייה שניתן להרחיב ליצירת "
 "תוכניות מעגן אחרות עם תכונות מתקדמות יותר."
 
 #: data/plank.appdata.xml.in:141
@@ -98,7 +97,7 @@ msgstr "על תצוגה פעילה:"
 
 #: data/ui/preferences.ui:190
 msgid "Polling interval in seconds for active display detection"
-msgstr "מרווח סקר בשניות לזיהוי תצוגה פעילה"
+msgstr "מרווח תשאול בשניות לזיהוי תצוגה פעילה"
 
 #: data/ui/preferences.ui:207
 msgid "Alignment:"
@@ -190,7 +189,7 @@ msgstr "התחמקות מחלונות"
 
 #: data/ui/preferences.ui:504
 msgid "Dodge active window"
-msgstr "מאחורי החלון הפעיל"
+msgstr "התחמקות מהחלון הפעיל"
 
 #: data/ui/preferences.ui:530
 msgid "Hide Dock"
@@ -202,7 +201,7 @@ msgstr "השהיית ההסתרה:"
 
 #: data/ui/preferences.ui:560
 msgid "Delay in ms before hiding the dock"
-msgstr "השהייה (ב ms) בטרם הסתרת המעגן"
+msgstr "השהייה (ב-ms) בטרם הסתרת המעגן"
 
 #: data/ui/preferences.ui:579
 msgid "Unhide Delay:"
@@ -210,7 +209,7 @@ msgstr "השהיית ההופעה:"
 
 #: data/ui/preferences.ui:593
 msgid "Delay in ms before showing the dock"
-msgstr "השהייה (ב ms) בטרם הופעת המעגן"
+msgstr "השהייה (ב-ms) בטרם הופעת המעגן"
 
 #: data/ui/preferences.ui:612
 msgid "Pressure Reveal:"
@@ -226,7 +225,7 @@ msgstr "הראה יישומים לא מוצמדים:"
 
 #: data/ui/preferences.ui:685
 msgid "Restrict to Workspace:"
-msgstr "הגבלה לחלון עבודה:"
+msgstr "הגבלה למשטח העבודה:"
 
 #: data/ui/preferences.ui:713
 msgid "Tooltips Enabled:"
@@ -242,7 +241,7 @@ msgstr "השהיית התצוגה המקדימה:"
 
 #: data/ui/preferences.ui:781
 msgid "Delay in ms before showing window previews"
-msgstr "השהייה (ב ms) בטרם הצגת התצוגות המקדימות של החלונות"
+msgstr "השהייה (ב-ms) בטרם הצגת התצוגות המקדימות של החלונות"
 
 #: data/ui/preferences.ui:800
 msgid "Preview Size:"
@@ -465,10 +464,8 @@ msgstr "תמונה %d×%d"
 #, c-format
 msgid "%d line"
 msgid_plural "%d lines"
-msgstr[0] "%d שורות"
+msgstr[0] "שורה %d"
 msgstr[1] "%d שורות"
-msgstr[2] "%d שורות"
-msgstr[3] "%d שורות"
 
 #. Translators: strftime format for the 24h tooltip, e.g. "Tue, Jul 08 14:05"
 #: docklets/Clock/ClockDockItem.vala:241
@@ -550,8 +547,6 @@ msgid "%d minute ago"
 msgid_plural "%d minutes ago"
 msgstr[0] "לפני דקה %d"
 msgstr[1] "לפני %d דקות"
-msgstr[2] "לפני %d דקות"
-msgstr[3] "לפני %d דקות"
 
 #: docklets/Notifications/NotificationsDockItem.vala:1089
 #, c-format
@@ -559,8 +554,6 @@ msgid "%d hour ago"
 msgid_plural "%d hours ago"
 msgstr[0] "לפני שעה %d"
 msgstr[1] "לפני %d שעות"
-msgstr[2] "לפני %d שעות"
-msgstr[3] "לפני %d שעות"
 
 #: docklets/Notifications/NotificationsDockItem.vala:1136
 msgid "Enable _Expiry"
@@ -592,8 +585,6 @@ msgid "%u item in Trash"
 msgid_plural "%u items in Trash"
 msgstr[0] "פריט %u בסל המחזור"
 msgstr[1] "%u פריטים בסל המחזור"
-msgstr[2] "%u פריטים בסל המחזור"
-msgstr[3] "%u פריטים בסל המחזור"
 
 #: docklets/Trash/TrashDockItem.vala:458
 msgid "Empty all items from Trash?"
@@ -693,7 +684,7 @@ msgstr "מחליף משטחי עבודה גרפי."
 
 #: lib/DragManager.vala:474 lib/Items/PlaceholderDockItem.vala:51
 msgid "Drop to add to dock"
-msgstr "שחרר בכדי להוסיף לסרגל הדוק"
+msgstr "שחרר כדי להוסיף לסרגל הדוק"
 
 #: lib/Factories/AbstractMain.vala:449 src/Main.vala:74
 msgid "translator-credits"
@@ -723,7 +714,7 @@ msgstr "_סגירה"
 #: lib/Items/ApplicationDockItem.vala:822
 #, c-format
 msgid "Drop to open with %s"
-msgstr "שחרר בכדי לפתוח באמצעות %s"
+msgstr "שחרר כדי לפתוח באמצעות %s"
 
 #: lib/Items/FileDockItem.vala:274
 msgid "_View Options"

@@ -46,7 +46,7 @@ msgid ""
 msgstr ""
 "Seperti pendahulunya, Plank Reloaded bertujuan untuk menjadi dok paling "
 "mudah di dunia, menyediakan hanya apa yang diperlukan oleh dok dan tidak "
-"lebih. Ia juga kekal sebagai perpustakaan yang boleh diperluaskan untuk "
+"lebih. Ia juga kekal sebagai pustaka yang boleh diperluaskan untuk "
 "mencipta program dok lain dengan ciri-ciri yang lebih canggih."
 
 #: data/plank.appdata.xml.in:141

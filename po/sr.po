@@ -549,8 +549,8 @@ msgstr "управо сада"
 #, c-format
 msgid "%d minute ago"
 msgid_plural "%d minutes ago"
-msgstr[0] "пре %d минута"
-msgstr[1] "пре %d минута"
+msgstr[0] "пре %d минуту"
+msgstr[1] "пре %d минуте"
 msgstr[2] "пре %d минута"
 
 #: docklets/Notifications/NotificationsDockItem.vala:1089
@@ -786,7 +786,7 @@ msgstr "_Отвори"
 
 #: lib/Items/FileDockItem.vala:415
 msgid "Open Containing _Folder"
-msgstr "Отвори садржани _директоријум"
+msgstr "Отвори садржајни _директоријум"
 
 #: lib/Items/FileDockItem.vala:550 lib/Items/FileDockItem.vala:552
 msgid "Empty Directory"

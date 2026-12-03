@@ -45,7 +45,7 @@ msgid ""
 "with more advanced features."
 msgstr ""
 "अपने पूर्ववर्ती की तरह, प्लैंक रिलोडेड का लक्ष्य ग्रह पर सबसे सरल डॉक होना है, जो केवल एक "
-"डॉक की जरूरतों को पूरा करता है और बिल्कुल भी ज्यादा नहीं। यह एक पुस्तकालय भी बनी रहती "
+"डॉक की जरूरतों को पूरा करता है और बिल्कुल भी ज्यादा नहीं। यह एक पुस्तकालय भी बना रहता "
 "है जिसे अधिक उन्नत सुविधाओं के साथ अन्य डॉक प्रोग्राम बनाने के लिए विस्तारित किया जा "
 "सकता है।"
 
@@ -55,7 +55,7 @@ msgstr "मैट थीम के साथ डॉक"
 
 #: data/plank.appdata.xml.in:146
 msgid "Appearance Preferences"
-msgstr "उपस्थिति प्राथमिकताएँ"
+msgstr "दिखावट प्राथमिकताएँ"
 
 #: data/plank.appdata.xml.in:151
 msgid "Behavior Preferences"
@@ -215,7 +215,7 @@ msgstr "डॉक को दिखाने से पहले मिलीस�
 
 #: data/ui/preferences.ui:612
 msgid "Pressure Reveal:"
-msgstr "दबाव प्रकट करें:"
+msgstr "दबाव से प्रकट करें:"
 
 #: data/ui/preferences.ui:639
 msgid "Item Management"
@@ -378,7 +378,7 @@ msgstr "माउस चयन का ट्रैक रखें"
 
 #: docklets/Clippy/ClippyDockItem.vala:94
 msgid "Track Images"
-msgstr "ट्रैक इमेज"
+msgstr "छवियों का ट्रैक रखें"
 
 #: docklets/Clippy/ClippyDockItem.vala:95
 msgid "Enable Clipboard Tracking"
@@ -439,7 +439,7 @@ msgstr "क्लिप्पी"
 
 #: docklets/Clippy/ClippyDocklet.vala:31
 msgid "Keep recent clipboard entries."
-msgstr "हाल के क्लिपबोर्ड प्रविष्टियों को रखें।"
+msgstr "हाल की क्लिपबोर्ड प्रविष्टियों को रखें।"
 
 #: docklets/Clippy/ClippyPopup.vala:127 docklets/Clippy/ClippyPopup.vala:173
 msgid "Clipboard"
@@ -579,7 +579,7 @@ msgstr "सरल सूचनाएं डॉकलेट।"
 
 #: docklets/Trash/TrashDockItem.vala:241
 msgid "No items in Trash"
-msgstr "कचरा में कोई आइटम नहीं"
+msgstr "कचरे में कोई आइटम नहीं"
 
 #: docklets/Trash/TrashDockItem.vala:242
 #, c-format

@@ -287,7 +287,7 @@ msgstr "ডকলেট"
 
 #: docklets/Applications/ApplicationsDockItem.vala:34
 msgid "No applications available"
-msgstr "কোন অ্যাপ্লিকেশন উপলব্ধ নেই"
+msgstr "কোনো অ্যাপ্লিকেশন উপলব্ধ নেই"
 
 #: docklets/Applications/ApplicationsDockItem.vala:53
 #: docklets/Applications/ApplicationsDocklet.vala:28
@@ -345,7 +345,7 @@ msgstr "সহজভাবে আপনার যেকোনো অ্যাপ
 #: docklets/Battery/BatteryDockItem.vala:28
 #: docklets/Battery/BatteryUPowerDockItem.vala:42
 msgid "No battery"
-msgstr "কোন ব্যাটারি নেই"
+msgstr "কোনো ব্যাটারি নেই"
 
 #: docklets/Battery/BatteryDockItem.vala:199
 msgid "Batteries"
@@ -353,7 +353,7 @@ msgstr "ব্যাটারি"
 
 #: docklets/Battery/BatteryDockItem.vala:242
 msgid "No batteries found"
-msgstr "কোন ব্যাটারি পাওয়া যায়নি"
+msgstr "কোনো ব্যাটারি পাওয়া যায়নি"
 
 #: docklets/Battery/BatteryDockItem.vala:249
 msgid "Error finding batteries"
@@ -579,7 +579,7 @@ msgstr "সরল বিজ্ঞপ্তি ডকলেট।"
 
 #: docklets/Trash/TrashDockItem.vala:241
 msgid "No items in Trash"
-msgstr "ট্র্যাশে কোন আইটেম নেই"
+msgstr "ট্র্যাশে কোনো আইটেম নেই"
 
 #: docklets/Trash/TrashDockItem.vala:242
 #, c-format
@@ -664,7 +664,7 @@ msgstr "কর্মস্থান"
 #: docklets/Workspaces/WorkspacesDockItem.vala:263
 #, c-format
 msgid "Workspace %d of %d"
-msgstr "কর্মস্থান %d এর %d"
+msgstr "কর্মস্থান %d / %d"
 
 #: docklets/Workspaces/WorkspacesDockItem.vala:634
 #, c-format

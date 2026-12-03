@@ -44,7 +44,7 @@ msgid ""
 "also remains a library which can be extended to create other dock programs "
 "with more advanced features."
 msgstr ""
-"Som sin forgjenger, siktar Plank Reloaded på å vera den enklaste dokken på "
+"Som sin forgjengar, siktar Plank Reloaded på å vera den enklaste dokken på "
 "planeten, som gir nøyaktig det ein dokk treng og absolutt ingenting meir. "
 "Han er også eit bibliotek som kan utvidast for å laga andre dokkprogram med "
 "meir avanserte funksjonar."
@@ -127,7 +127,7 @@ msgstr "På primær skjerm:"
 
 #: data/ui/preferences.ui:265
 msgid "Offset in percent from the center of the screen-edge"
-msgstr "Forskyvning i prosent frå midten av skjermkanten"
+msgstr "Forskyving i prosent frå midten av skjermkanten"
 
 #: data/ui/preferences.ui:285
 msgid "Icon Alignment:"
@@ -139,7 +139,7 @@ msgstr "Ikonstorleik:"
 
 #: data/ui/preferences.ui:381
 msgid "Icon Zoom:"
-msgstr "Ikon Zoom:"
+msgstr "Ikonzoom:"
 
 #: data/ui/preferences.ui:395
 msgid "Gap Size:"
@@ -259,11 +259,11 @@ msgstr "Lås ikon:"
 
 #: data/ui/preferences.ui:857
 msgid "Anchor Docklets:"
-msgstr "Ankr dokk-modular:"
+msgstr "Ankra dokk-modular:"
 
 #: data/ui/preferences.ui:884
 msgid "Anchor Files:"
-msgstr "Ankr filer:"
+msgstr "Ankra filer:"
 
 #: data/ui/preferences.ui:911
 msgid "Bring to Workspace:"
@@ -350,15 +350,15 @@ msgstr "Ikkje batteri"
 
 #: docklets/Battery/BatteryDockItem.vala:199
 msgid "Batteries"
-msgstr "Batterier"
+msgstr "Batteri"
 
 #: docklets/Battery/BatteryDockItem.vala:242
 msgid "No batteries found"
-msgstr "Ingen batterier funne"
+msgstr "Ingen batteri funne"
 
 #: docklets/Battery/BatteryDockItem.vala:249
 msgid "Error finding batteries"
-msgstr "Feil ved søk etter batterier"
+msgstr "Feil ved søk etter batteri"
 
 #: docklets/Battery/BatteryDocklet.vala:29
 msgid "Battery"
@@ -440,7 +440,7 @@ msgstr "Clippy"
 
 #: docklets/Clippy/ClippyDocklet.vala:31
 msgid "Keep recent clipboard entries."
-msgstr "Behald nylige utklippsoppføringar."
+msgstr "Behald nylege utklippsoppføringar."
 
 #: docklets/Clippy/ClippyPopup.vala:127 docklets/Clippy/ClippyPopup.vala:173
 msgid "Clipboard"
@@ -607,7 +607,7 @@ msgstr "Tøm _papirkorg"
 
 #: docklets/Trash/TrashDockItem.vala:567
 msgid "Drop to move to Trash"
-msgstr "Slepp for å flytta til papirkorg"
+msgstr "Slepp for å flytta til papirkorga"
 
 #: docklets/Trash/TrashDockItem.vala:608
 msgid "_Open Trash"
@@ -687,7 +687,7 @@ msgstr "Ein grafisk arbeidsområdebyttar."
 
 #: lib/DragManager.vala:474 lib/Items/PlaceholderDockItem.vala:51
 msgid "Drop to add to dock"
-msgstr "Slepp for å leggja til ei dokk"
+msgstr "Slepp for å leggja til i dokken"
 
 #: lib/Factories/AbstractMain.vala:449 src/Main.vala:74
 msgid "translator-credits"
@@ -700,7 +700,7 @@ msgstr ""
 #: lib/Items/ApplicationDockItem.vala:690 lib/Items/FileDockItem.vala:285
 #: lib/Items/FileDockItem.vala:405
 msgid "_Keep in Dock"
-msgstr "_Fest til Dock"
+msgstr "_Fest til dokken"
 
 #: lib/Items/ApplicationDockItem.vala:698
 msgid "_Close All"
@@ -781,7 +781,7 @@ msgstr "_Opna"
 
 #: lib/Items/FileDockItem.vala:415
 msgid "Open Containing _Folder"
-msgstr "Opna innhaldet _mappe"
+msgstr "Opna overordna _mappe"
 
 #: lib/Items/FileDockItem.vala:550 lib/Items/FileDockItem.vala:552
 msgid "Empty Directory"

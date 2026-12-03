@@ -32,7 +32,7 @@ msgid ""
 "Cinnamon, we now actively support multiple desktop environments including "
 "MATE and Xfce. Wayland is not supported at this time."
 msgstr ""
-"Plank Reloaded és una ramificació del Plank project original. Ofereix un "
+"Plank Reloaded és una ramificació del projecte Plank original. Ofereix un "
 "acoblador simple per a entorns d'escriptori X11. Tot i haver començat el "
 "desenvolupament centrat en Cinnamon, ara també admetem múltiples entorns "
 "d'escriptori, inclosos MATE i Xfce. Wayland encara no s'admet."
@@ -45,8 +45,8 @@ msgid ""
 "with more advanced features."
 msgstr ""
 "Com el seu predecessor, Plank Reloaded cerca ser l'acoblador més simple del "
-"planeta i oferir només el que cal a un acoblador. I no res més. També en "
-"queda una llibreria que pot ser ampliada per crear altres programes "
+"planeta i oferir només el que cal a un acoblador. I no res més. També "
+"continua sent una biblioteca que pot ser ampliada per crear altres programes "
 "d'acoblador amb funcions més avançades."
 
 #: data/plank.appdata.xml.in:141
@@ -195,7 +195,7 @@ msgstr "Evadeix la finestra activa"
 
 #: data/ui/preferences.ui:530
 msgid "Hide Dock"
-msgstr "Oculta el dock"
+msgstr "Oculta l'acoblador"
 
 #: data/ui/preferences.ui:546
 msgid "Hide Delay:"
@@ -203,7 +203,7 @@ msgstr "Retard en l'ocultació:"
 
 #: data/ui/preferences.ui:560
 msgid "Delay in ms before hiding the dock"
-msgstr "Retard en mil·lisegons abans d'amagar el dock"
+msgstr "Retard en mil·lisegons abans d'amagar l'acoblador"
 
 #: data/ui/preferences.ui:579
 msgid "Unhide Delay:"
@@ -211,7 +211,7 @@ msgstr "Retard en mostrar:"
 
 #: data/ui/preferences.ui:593
 msgid "Delay in ms before showing the dock"
-msgstr "Retard en mil·lisegons abans de mostrar el dock"
+msgstr "Retard en mil·lisegons abans de mostrar l'acoblador"
 
 #: data/ui/preferences.ui:612
 msgid "Pressure Reveal:"
@@ -493,7 +493,7 @@ msgstr "Rellotge Di_gital"
 
 #: docklets/Clock/ClockDockItem.vala:412
 msgid "24-Hour _Clock"
-msgstr "_Rellotge de 24-hores"
+msgstr "_Rellotge de 24 hores"
 
 #: docklets/Clock/ClockDockItem.vala:417
 msgid "Show _Date"
@@ -569,7 +569,7 @@ msgstr "Mostra el _Comptador"
 
 #: docklets/Notifications/NotificationsDockItem.vala:1152
 msgid "Show _Transient"
-msgstr "Mostra el _Transitori"
+msgstr "Mostra les notificacions _transitòries"
 
 #: docklets/Notifications/NotificationsDockItem.vala:1168
 msgid "Clear Notifications"
@@ -768,7 +768,7 @@ msgstr "Simple"
 
 #: lib/Items/FileDockItem.vala:337
 msgid "Tile"
-msgstr "Tile"
+msgstr "Mosaic"
 
 #: lib/Items/FileDockItem.vala:341
 msgid "Large Icons:"

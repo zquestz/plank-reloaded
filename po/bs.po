@@ -550,8 +550,8 @@ msgstr "upravo sada"
 #, c-format
 msgid "%d minute ago"
 msgid_plural "%d minutes ago"
-msgstr[0] "prije %d minuta"
-msgstr[1] "prije %d minuta"
+msgstr[0] "prije %d minutu"
+msgstr[1] "prije %d minute"
 msgstr[2] "prije %d minuta"
 
 #: docklets/Notifications/NotificationsDockItem.vala:1089

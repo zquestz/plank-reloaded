@@ -99,7 +99,7 @@ msgstr "Pantaila aktiboan:"
 
 #: data/ui/preferences.ui:190
 msgid "Polling interval in seconds for active display detection"
-msgstr "Bigarrenetan kontsulta-tartea pantaila aktiboa hautemateko"
+msgstr "Segundotan kontsulta-tartea pantaila aktiboa hautemateko"
 
 #: data/ui/preferences.ui:207
 msgid "Alignment:"
@@ -127,7 +127,7 @@ msgstr "Pantaila nagusian:"
 
 #: data/ui/preferences.ui:265
 msgid "Offset in percent from the center of the screen-edge"
-msgstr "Oreka portzentaia pantailaren ertzeko erditik"
+msgstr "Desplazamendua ehunekotan pantailaren ertzeko erditik"
 
 #: data/ui/preferences.ui:285
 msgid "Icon Alignment:"
@@ -215,7 +215,7 @@ msgstr "Atrakea erakutsi aurreko atzerapena (ms-etan)"
 
 #: data/ui/preferences.ui:612
 msgid "Pressure Reveal:"
-msgstr "Agertu presioa:"
+msgstr "Agertu presioz:"
 
 #: data/ui/preferences.ui:639
 msgid "Item Management"
@@ -559,7 +559,7 @@ msgstr[1] "duela %d ordu"
 
 #: docklets/Notifications/NotificationsDockItem.vala:1136
 msgid "Enable _Expiry"
-msgstr "Gaitu _iraungitzea"
+msgstr "_Gaitu iraungitzea"
 
 #: docklets/Notifications/NotificationsDockItem.vala:1144
 msgid "Show _Count"
@@ -567,7 +567,7 @@ msgstr "Erakutsi _kopurua"
 
 #: docklets/Notifications/NotificationsDockItem.vala:1152
 msgid "Show _Transient"
-msgstr "Erakutsi _iragankorra"
+msgstr "Erakutsi jakinarazpen _iragankorrak"
 
 #: docklets/Notifications/NotificationsDockItem.vala:1168
 msgid "Clear Notifications"
@@ -657,19 +657,19 @@ msgstr "Bereizle bat besterik ez."
 #: docklets/Workspaces/WorkspacesDockItem.vala:59
 #: docklets/Workspaces/WorkspacesDocklet.vala:47
 msgid "Workspaces"
-msgstr "Laneko areoak"
+msgstr "Laneko areak"
 
 #: docklets/Workspaces/WorkspacesDockItem.vala:225
 #: docklets/Workspaces/WorkspacesDockItem.vala:251
 #: docklets/Workspaces/WorkspacesDockItem.vala:263
 #, c-format
 msgid "Workspace %d of %d"
-msgstr "%d laneko area %d-tik"
+msgstr "%d. laneko area %d-tik"
 
 #: docklets/Workspaces/WorkspacesDockItem.vala:634
 #, c-format
 msgid "Workspace %d"
-msgstr "%d laneko area"
+msgstr "%d. laneko area"
 
 #: docklets/Workspaces/WorkspacesDockItem.vala:663
 msgid "_Live Previews"

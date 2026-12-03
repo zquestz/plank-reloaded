@@ -587,7 +587,7 @@ msgstr "Walang laman ang Basurahan"
 msgid "%u item in Trash"
 msgid_plural "%u items in Trash"
 msgstr[0] "%u item sa Basurahan"
-msgstr[1] "%u mga item sa Basurahan"
+msgstr[1] "%u item sa Basurahan"
 
 #: docklets/Trash/TrashDockItem.vala:458
 msgid "Empty all items from Trash?"
@@ -779,11 +779,11 @@ msgstr "_Buksan"
 
 #: lib/Items/FileDockItem.vala:415
 msgid "Open Containing _Folder"
-msgstr "Buksan ang Naglalaman na _Folder"
+msgstr "Buksan ang Naglalamang _Folder"
 
 #: lib/Items/FileDockItem.vala:550 lib/Items/FileDockItem.vala:552
 msgid "Empty Directory"
-msgstr "Walang Laman na Directory"
+msgstr "Walang Lamang Directory"
 
 #: lib/Items/PlaceholderDockItem.vala:37
 msgid "Drop applications or files here"

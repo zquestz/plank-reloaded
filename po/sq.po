@@ -46,7 +46,7 @@ msgid ""
 msgstr ""
 "Si paraardhësi i saj, Plank Reloaded synon të jetë doku më i thjeshtë në "
 "planet, duke ofruar vetëm atë që një dok ka nevojë dhe absolutisht asgjë më "
-"shumë. Gjithashtu mbetet një librari që mund të zgjerohet për të krijuar "
+"shumë. Gjithashtu mbetet një bibliotekë që mund të zgjerohet për të krijuar "
 "programe të tjera doku me veçori më të avancuara."
 
 #: data/plank.appdata.xml.in:141
@@ -183,7 +183,7 @@ msgstr "Fshehje e vetvetishme"
 
 #: data/ui/preferences.ui:502
 msgid "Dodge maximized window"
-msgstr "Fshehe kur të maksimizohet dritarja"
+msgstr "Fshihe kur të maksimizohet dritarja"
 
 #: data/ui/preferences.ui:503
 msgid "Window Dodge"
@@ -195,7 +195,7 @@ msgstr "Shmang dritaren aktive"
 
 #: data/ui/preferences.ui:530
 msgid "Hide Dock"
-msgstr "Fsheh dokun"
+msgstr "Fshih dokun"
 
 #: data/ui/preferences.ui:546
 msgid "Hide Delay:"
@@ -780,7 +780,7 @@ msgstr "_Hap"
 
 #: lib/Items/FileDockItem.vala:415
 msgid "Open Containing _Folder"
-msgstr "Hape _dosjes përmbajtëse"
+msgstr "Hape _dosjen përmbajtëse"
 
 #: lib/Items/FileDockItem.vala:550 lib/Items/FileDockItem.vala:552
 msgid "Empty Directory"

@@ -54,15 +54,15 @@ msgstr "मॅट थीमसह डॉक"
 
 #: data/plank.appdata.xml.in:146
 msgid "Appearance Preferences"
-msgstr "दिसण्याच्या प्राधान्या"
+msgstr "दिसण्याची प्राधान्ये"
 
 #: data/plank.appdata.xml.in:151
 msgid "Behavior Preferences"
-msgstr "वर्तनाच्या प्राधान्या"
+msgstr "वर्तनाची प्राधान्ये"
 
 #: data/plank.appdata.xml.in:156
 msgid "Docklets Preferences"
-msgstr "डॉकलेट्स प्राधान्या"
+msgstr "डॉकलेट्स प्राधान्ये"
 
 #: data/net.launchpad.plank.desktop.in:3
 msgid "Dock"
@@ -546,15 +546,15 @@ msgstr "आत्ताच"
 #, c-format
 msgid "%d minute ago"
 msgid_plural "%d minutes ago"
-msgstr[0] "%d मिनिट पूर्वी"
-msgstr[1] "%d मिनिटे पूर्वी"
+msgstr[0] "%d मिनिटापूर्वी"
+msgstr[1] "%d मिनिटांपूर्वी"
 
 #: docklets/Notifications/NotificationsDockItem.vala:1089
 #, c-format
 msgid "%d hour ago"
 msgid_plural "%d hours ago"
-msgstr[0] "%d तास पूर्वी"
-msgstr[1] "%d तास पूर्वी"
+msgstr[0] "%d तासापूर्वी"
+msgstr[1] "%d तासांपूर्वी"
 
 #: docklets/Notifications/NotificationsDockItem.vala:1136
 msgid "Enable _Expiry"
@@ -578,7 +578,7 @@ msgstr "साधे सूचना डॉकलेट."
 
 #: docklets/Trash/TrashDockItem.vala:241
 msgid "No items in Trash"
-msgstr "कचरापेटीत कोणतीही आयटम नाहीत"
+msgstr "कचरापेटीत कोणतेही आयटम नाहीत"
 
 #: docklets/Trash/TrashDockItem.vala:242
 #, c-format
@@ -593,7 +593,7 @@ msgstr "कचरापेटीतील सर्व आयटम रिका
 
 #: docklets/Trash/TrashDockItem.vala:462
 msgid "All items in the Trash will be permanently deleted."
-msgstr "कचरापेटीतील सर्व आयटम कायमची हटवले जातील."
+msgstr "कचरापेटीतील सर्व आयटम कायमचे हटवले जातील."
 
 #: docklets/Trash/TrashDockItem.vala:463 lib/Items/FileDockItem.vala:305
 msgid "_Cancel"
@@ -663,7 +663,7 @@ msgstr "कार्यक्षेत्रे"
 #: docklets/Workspaces/WorkspacesDockItem.vala:263
 #, c-format
 msgid "Workspace %d of %d"
-msgstr "%d पैकी %d कार्यक्षेत्र"
+msgstr "कार्यक्षेत्र %d / %d"
 
 #: docklets/Workspaces/WorkspacesDockItem.vala:634
 #, c-format

@@ -223,7 +223,7 @@ msgstr "Gestione elementi"
 
 #: data/ui/preferences.ui:658
 msgid "Show Unpinned:"
-msgstr "Mostra sbloccato:"
+msgstr "Mostra sbloccati:"
 
 #: data/ui/preferences.ui:685
 msgid "Restrict to Workspace:"

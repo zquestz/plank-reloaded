@@ -64,7 +64,7 @@ msgstr "Tùy chỉnh hành vi"
 
 #: data/plank.appdata.xml.in:156
 msgid "Docklets Preferences"
-msgstr "Tùy chỉnh thanh Dock"
+msgstr "Tùy chỉnh tiện ích"
 
 #: data/net.launchpad.plank.desktop.in:3
 msgid "Dock"
@@ -110,7 +110,7 @@ msgstr "Canh lề:"
 
 #: data/ui/preferences.ui:220
 msgid "Fill"
-msgstr "Điền"
+msgstr "Lấp đầy"
 
 #: data/ui/preferences.ui:221 data/ui/preferences.ui:299
 msgid "Start"
@@ -218,7 +218,7 @@ msgstr "Thời gian trễ tính bằng ms trước khi hiện thanh Dock"
 
 #: data/ui/preferences.ui:612
 msgid "Pressure Reveal:"
-msgstr "Làm nổi bật khi nhấn:"
+msgstr "Hiện khi đẩy con trỏ:"
 
 #: data/ui/preferences.ui:639
 msgid "Item Management"
@@ -230,7 +230,7 @@ msgstr "Hiển thị các mục chưa được ghim:"
 
 #: data/ui/preferences.ui:685
 msgid "Restrict to Workspace:"
-msgstr "Giới hạn vùng làm việc:"
+msgstr "Giới hạn trong vùng làm việc:"
 
 #: data/ui/preferences.ui:713
 msgid "Tooltips Enabled:"
@@ -262,7 +262,7 @@ msgstr "Khóa biểu tượng:"
 
 #: data/ui/preferences.ui:857
 msgid "Anchor Docklets:"
-msgstr "Ghim Docklets:"
+msgstr "Ghim tiện ích:"
 
 #: data/ui/preferences.ui:884
 msgid "Anchor Files:"
@@ -282,7 +282,7 @@ msgstr ""
 
 #: data/ui/preferences.ui:938
 msgid "Behaviour"
-msgstr "Hành động"
+msgstr "Hành vi"
 
 #: data/ui/preferences.ui:958
 msgid "Docklets"
@@ -493,7 +493,7 @@ msgstr "Đồng hồ k_ỹ thuật số"
 
 #: docklets/Clock/ClockDockItem.vala:412
 msgid "24-Hour _Clock"
-msgstr "Đồng hồ_ 24-Giờ"
+msgstr "Đồng hồ _24 Giờ"
 
 #: docklets/Clock/ClockDockItem.vala:417
 msgid "Show _Date"
@@ -571,7 +571,7 @@ msgstr "Hiển thị _Tạm thời"
 
 #: docklets/Notifications/NotificationsDockItem.vala:1168
 msgid "Clear Notifications"
-msgstr "Xoá thông báo"
+msgstr "Xóa thông báo"
 
 #: docklets/Notifications/NotificationsDocklet.vala:29
 msgid "Simple notifications docklet."
@@ -605,7 +605,7 @@ msgstr "Làm sạch _Thùng rác"
 
 #: docklets/Trash/TrashDockItem.vala:567
 msgid "Drop to move to Trash"
-msgstr "Thả để di chuyển Thùng rác"
+msgstr "Thả để di chuyển vào Thùng rác"
 
 #: docklets/Trash/TrashDockItem.vala:608
 msgid "_Open Trash"
@@ -685,7 +685,7 @@ msgstr "Một trình chuyển đổi không gian làm việc."
 
 #: lib/DragManager.vala:474 lib/Items/PlaceholderDockItem.vala:51
 msgid "Drop to add to dock"
-msgstr "Kéo để thêm vào thanh dock"
+msgstr "Thả để thêm vào thanh dock"
 
 #: lib/Factories/AbstractMain.vala:449 src/Main.vala:74
 msgid "translator-credits"
@@ -769,7 +769,7 @@ msgstr "Đơn giản"
 
 #: lib/Items/FileDockItem.vala:337
 msgid "Tile"
-msgstr "Ngói"
+msgstr "Ô xếp"
 
 #: lib/Items/FileDockItem.vala:341
 msgid "Large Icons:"

@@ -52,7 +52,7 @@ msgstr ""
 
 #: data/plank.appdata.xml.in:141
 msgid "Dock with Matte theme"
-msgstr "Dock mit mattem Design"
+msgstr "Dock mit Matte-Thema"
 
 #: data/plank.appdata.xml.in:146
 msgid "Appearance Preferences"
@@ -144,7 +144,7 @@ msgstr "Symbol-Zoom:"
 
 #: data/ui/preferences.ui:395
 msgid "Gap Size:"
-msgstr "Abstand-Größe:"
+msgstr "Abstands-Größe:"
 
 #: data/ui/preferences.ui:436
 msgid "Screen Area:"
@@ -180,7 +180,7 @@ msgstr "Intelligent ausblenden"
 
 #: data/ui/preferences.ui:501
 msgid "Autohide"
-msgstr "Automatisches ausblenden"
+msgstr "Automatisch ausblenden"
 
 #: data/ui/preferences.ui:502
 msgid "Dodge maximized window"
@@ -493,7 +493,7 @@ msgstr "Di_gitale Uhr"
 
 #: docklets/Clock/ClockDockItem.vala:412
 msgid "24-Hour _Clock"
-msgstr "24-Stunden _Uhr"
+msgstr "24-Stunden-_Uhr"
 
 #: docklets/Clock/ClockDockItem.vala:417
 msgid "Show _Date"
@@ -518,7 +518,7 @@ msgstr "CPU: %.1f%% | Speicher: %.1f%%"
 
 #: docklets/CPUMonitor/CPUMonitorDocklet.vala:29
 msgid "CPU Monitor"
-msgstr "CPU Überwachung"
+msgstr "CPU-Überwachung"
 
 #: docklets/CPUMonitor/CPUMonitorDocklet.vala:32
 msgid "Keep an eye on that CPU. And when it gets out of line..."
@@ -534,7 +534,7 @@ msgstr "Desktop"
 
 #: docklets/Desktop/DesktopDocklet.vala:35
 msgid "Show your Desktop."
-msgstr "Zeige Ihren Desktop an."
+msgstr "Zeigen Sie Ihren Desktop an."
 
 #: docklets/Notifications/NotificationsDockItem.vala:313
 #: docklets/Notifications/NotificationsDocklet.vala:28
@@ -604,7 +604,7 @@ msgstr "_Abbrechen"
 
 #: docklets/Trash/TrashDockItem.vala:464 docklets/Trash/TrashDockItem.vala:612
 msgid "Empty _Trash"
-msgstr "Papierkorb leeren"
+msgstr "Papierkorb _leeren"
 
 #: docklets/Trash/TrashDockItem.vala:567
 msgid "Drop to move to Trash"

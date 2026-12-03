@@ -526,7 +526,7 @@ msgstr "Манітор CPU"
 
 #: docklets/CPUMonitor/CPUMonitorDocklet.vala:32
 msgid "Keep an eye on that CPU. And when it gets out of line..."
-msgstr "Сочыце за гэтым CPU. А калі ён выходзіць з-пад кантролю..."
+msgstr "Сачыце за гэтым CPU. А калі ён выходзіць з-пад кантролю..."
 
 #: docklets/Desktop/DesktopDockItem.vala:45
 msgid "Show Desktop"
@@ -596,7 +596,7 @@ msgstr "Няма элементаў у сметніцы"
 msgid "%u item in Trash"
 msgid_plural "%u items in Trash"
 msgstr[0] "%u элемент у сметніцы"
-msgstr[1] "%u элементы у сметніцы"
+msgstr[1] "%u элементы ў сметніцы"
 msgstr[2] "%u элементаў у сметніцы"
 msgstr[3] "%u элементаў у сметніцы"
 

@@ -215,7 +215,7 @@ msgstr "Viivitus millisekundites enne doki taaskuvamist"
 
 #: data/ui/preferences.ui:612
 msgid "Pressure Reveal:"
-msgstr "Surve avaldamine:"
+msgstr "Survega kuvamine:"
 
 #: data/ui/preferences.ui:639
 msgid "Item Management"
@@ -516,7 +516,7 @@ msgstr "CPU: %.1f%% | Mälu: %.1f%%"
 
 #: docklets/CPUMonitor/CPUMonitorDocklet.vala:29
 msgid "CPU Monitor"
-msgstr "CPU monitor"
+msgstr "CPU-monitor"
 
 #: docklets/CPUMonitor/CPUMonitorDocklet.vala:32
 msgid "Keep an eye on that CPU. And when it gets out of line..."
@@ -704,7 +704,7 @@ msgstr "Dokil _hoidmine"
 
 #: lib/Items/ApplicationDockItem.vala:698
 msgid "_Close All"
-msgstr "_Sulge"
+msgstr "_Sulge kõik"
 
 #: lib/Items/ApplicationDockItem.vala:698
 msgid "_Close"

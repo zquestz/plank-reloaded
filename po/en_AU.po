@@ -579,14 +579,14 @@ msgstr "Simple notifications docklet."
 
 #: docklets/Trash/TrashDockItem.vala:241
 msgid "No items in Trash"
-msgstr "No items in Rubbish"
+msgstr "No items in Rubbish Bin"
 
 #: docklets/Trash/TrashDockItem.vala:242
 #, c-format
 msgid "%u item in Trash"
 msgid_plural "%u items in Trash"
 msgstr[0] "%u item in Rubbish Bin"
-msgstr[1] "%u items in Rubbish"
+msgstr[1] "%u items in Rubbish Bin"
 
 #: docklets/Trash/TrashDockItem.vala:458
 msgid "Empty all items from Trash?"
@@ -606,7 +606,7 @@ msgstr "Empty _Bin"
 
 #: docklets/Trash/TrashDockItem.vala:567
 msgid "Drop to move to Trash"
-msgstr "Drop to move to Bin"
+msgstr "Drop to move to Rubbish Bin"
 
 #: docklets/Trash/TrashDockItem.vala:608
 msgid "_Open Trash"
@@ -614,7 +614,7 @@ msgstr "_Open Rubbish Bin"
 
 #: docklets/Trash/TrashDocklet.vala:29
 msgid "Trash"
-msgstr "Rubbish"
+msgstr "Rubbish Bin"
 
 #: docklets/Trash/TrashDocklet.vala:31
 msgid "Have a look at your trash!"

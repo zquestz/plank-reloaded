@@ -64,7 +64,7 @@ msgstr "Vebijarkên reftarê"
 
 #: data/plank.appdata.xml.in:156
 msgid "Docklets Preferences"
-msgstr "Vebijarkên dokletên"
+msgstr "Vebijarkên dokletan"
 
 #: data/net.launchpad.plank.desktop.in:3
 msgid "Dock"
@@ -132,7 +132,7 @@ msgstr "Guhertin bi sedî ji navenda qeraxa dîmenê"
 
 #: data/ui/preferences.ui:285
 msgid "Icon Alignment:"
-msgstr "Rêzkirina semboilan:"
+msgstr "Rêzkirina sembolan:"
 
 #: data/ui/preferences.ui:315
 msgid "Icon Size:"
@@ -140,7 +140,7 @@ msgstr "Mezinahiya sembolan:"
 
 #: data/ui/preferences.ui:381
 msgid "Icon Zoom:"
-msgstr "Mezinkirin a semboilan:"
+msgstr "Mezinkirina sembolan:"
 
 #: data/ui/preferences.ui:395
 msgid "Gap Size:"
@@ -260,7 +260,7 @@ msgstr "Sembolan kilît bike:"
 
 #: data/ui/preferences.ui:857
 msgid "Anchor Docklets:"
-msgstr "Dokletên lenger bike:"
+msgstr "Dokletan lenger bike:"
 
 #: data/ui/preferences.ui:884
 msgid "Anchor Files:"
@@ -529,16 +529,16 @@ msgstr "Sermaseyê nîşan bide"
 
 #: docklets/Desktop/DesktopDocklet.vala:33
 msgid "Desktop"
-msgstr "Sermaseyê"
+msgstr "Sermase"
 
 #: docklets/Desktop/DesktopDocklet.vala:35
 msgid "Show your Desktop."
-msgstr "Sermaseyê xwe nîşan bide."
+msgstr "Sermaseya xwe nîşan bide."
 
 #: docklets/Notifications/NotificationsDockItem.vala:313
 #: docklets/Notifications/NotificationsDocklet.vala:28
 msgid "Notifications"
-msgstr "Agahdariyan"
+msgstr "Agahdarî"
 
 #: docklets/Notifications/NotificationsDockItem.vala:1083
 msgid "just now"
@@ -761,7 +761,7 @@ msgstr "Hêsan"
 
 #: lib/Items/FileDockItem.vala:337
 msgid "Tile"
-msgstr "Kaxez"
+msgstr "Kaşî"
 
 #: lib/Items/FileDockItem.vala:341
 msgid "Large Icons:"
@@ -777,7 +777,7 @@ msgstr "_Veke"
 
 #: lib/Items/FileDockItem.vala:415
 msgid "Open Containing _Folder"
-msgstr "_Peldanka navdêr veke"
+msgstr "_Peldanka ku tê de ye veke"
 
 #: lib/Items/FileDockItem.vala:550 lib/Items/FileDockItem.vala:552
 msgid "Empty Directory"
