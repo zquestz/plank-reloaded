@@ -185,12 +185,49 @@ namespace Docky {
      * character boundary.
      */
     private string get_text_prefix(int max_bytes) {
+      // Measured once: each length is a strlen
+      int length = text.length;
       int start = 0;
-      while (start < text.length && text[start].isspace())
+      while (start < length && text[start].isspace())
         start++;
 
-      int length = int.min(text.length - start, max_bytes);
-      return text.substring(start, length).make_valid();
+      int end = (length - start > max_bytes) ? char_start(start + max_bytes) : length;
+      return text.substring(start, end - start);
+    }
+
+    /**
+     * The first line of the text, without surrounding blank space. Of a long
+     * line only max_bytes of each end are kept, which is all truncate_middle
+     * shows of it.
+     */
+    private string get_first_line(int max_bytes) {
+      int length = text.length;
+      int start = 0;
+      while (start < length && text[start].isspace())
+        start++;
+
+      int end = text.index_of_char('\n', start);
+      if (end < 0)
+        end = length;
+      while (end > start && text[end - 1].isspace())
+        end--;
+
+      if (end - start <= 2 * max_bytes)
+        return text.substring(start, end - start);
+
+      int head_end = char_start(start + max_bytes);
+      int tail_start = char_start(end - max_bytes);
+      return text.substring(start, head_end - start)
+        + text.substring(tail_start, end - tail_start);
+    }
+
+    /**
+     * Where the character at offset starts, so a cut there splits none.
+     */
+    private int char_start(int offset) {
+      while (offset > 0 && ((uchar) text[offset] & 0xC0) == 0x80)
+        offset--;
+      return offset;
     }
 
     /**
@@ -233,7 +270,7 @@ namespace Docky {
      */
     public string get_display_text(int max_length = 80) {
       if (item_type == Type.TEXT && text != null) {
-        var first = get_text_prefix(max_length * 4).split("\n", 2)[0].strip();
+        var first = get_first_line(max_length * 4);
         int lines = get_line_count();
 
         if (lines > 1) {
