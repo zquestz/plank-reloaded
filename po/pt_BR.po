@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plank-reloaded\n"
 "Report-Msgid-Bugs-To: https://github.com/zquestz/plank-reloaded/issues\n"
-"POT-Creation-Date: 2026-12-02 12:40-1000\n"
+"POT-Creation-Date: 2026-12-02 12:57-1000\n"
 "PO-Revision-Date: 2025-10-30 22:56\n"
 "Last-Translator: \n"
 "Language-Team: Portuguese, Brazilian\n"
@@ -301,8 +301,8 @@ msgstr "Editar menu"
 
 #: docklets/Applications/ApplicationsDockItem.vala:360
 #: docklets/Separator/SeparatorDockItem.vala:351
-msgid "Choose Custom Icon"
-msgstr "Escolher ícone personalizado"
+msgid "Choose Custom Icon..."
+msgstr "Escolher ícone personalizado..."
 
 #. If custom icon is set, add option to reset to default
 #: docklets/Applications/ApplicationsDockItem.vala:368
@@ -316,18 +316,20 @@ msgstr "Ícones grandes"
 
 #: docklets/Applications/ApplicationsDockItem.vala:391
 #: docklets/Separator/SeparatorDockItem.vala:284
-msgid "Select Custom Icon"
-msgstr "Selecionar ícone personalizado"
+msgid "Choose Custom Icon"
+msgstr "Escolher ícone personalizado"
 
 #: docklets/Applications/ApplicationsDockItem.vala:394
+#: docklets/Trash/TrashDockItem.vala:463
 #: docklets/Separator/SeparatorDockItem.vala:287
-msgid "Cancel"
-msgstr "Cancelar"
+#: lib/Items/FileDockItem.vala:305
+msgid "_Cancel"
+msgstr "_Cancelar"
 
 #: docklets/Applications/ApplicationsDockItem.vala:395
 #: docklets/Separator/SeparatorDockItem.vala:288
-msgid "Select"
-msgstr "Selecionar"
+msgid "_Select"
+msgstr "_Selecionar"
 
 #: docklets/Applications/ApplicationsDockItem.vala:413
 #: docklets/Separator/SeparatorDockItem.vala:306
@@ -596,10 +598,6 @@ msgstr "Esvaziar todos os itens da Lixeira?"
 #: docklets/Trash/TrashDockItem.vala:462
 msgid "All items in the Trash will be permanently deleted."
 msgstr "Todos os itens na Lixeira serão excluídos permanentemente."
-
-#: docklets/Trash/TrashDockItem.vala:463 lib/Items/FileDockItem.vala:305
-msgid "_Cancel"
-msgstr "_Cancelar"
 
 #: docklets/Trash/TrashDockItem.vala:464 docklets/Trash/TrashDockItem.vala:612
 msgid "Empty _Trash"

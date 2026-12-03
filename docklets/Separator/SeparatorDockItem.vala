@@ -281,11 +281,11 @@ namespace Docky {
 
     private void show_icon_picker () {
       var file_chooser = new Gtk.FileChooserDialog (
-                                                    _("Select Custom Icon"),
+                                                    _("Choose Custom Icon"),
                                                     null,
                                                     Gtk.FileChooserAction.OPEN,
-                                                    _("Cancel"), Gtk.ResponseType.CANCEL,
-                                                    _("Select"), Gtk.ResponseType.ACCEPT
+                                                    _("_Cancel"), Gtk.ResponseType.CANCEL,
+                                                    _("_Select"), Gtk.ResponseType.ACCEPT
       );
 
       string[] icon_paths = {
@@ -348,7 +348,7 @@ namespace Docky {
     public override Gee.ArrayList<Gtk.MenuItem> get_menu_items () {
       var items = new Gee.ArrayList<Gtk.MenuItem> ();
 
-      var custom_icon_item = new Gtk.MenuItem.with_mnemonic (_("Choose Custom Icon"));
+      var custom_icon_item = new Gtk.MenuItem.with_mnemonic (_("Choose Custom Icon..."));
       custom_icon_item.activate.connect (() => {
         show_icon_picker ();
       });

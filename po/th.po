@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plank-reloaded\n"
 "Report-Msgid-Bugs-To: https://github.com/zquestz/plank-reloaded/issues\n"
-"POT-Creation-Date: 2026-12-02 12:40-1000\n"
+"POT-Creation-Date: 2026-12-02 12:57-1000\n"
 "PO-Revision-Date: 2025-11-13 02:03\n"
 "Last-Translator: \n"
 "Language-Team: Thai\n"
@@ -298,8 +298,8 @@ msgstr "แก้ไขเมนู"
 
 #: docklets/Applications/ApplicationsDockItem.vala:360
 #: docklets/Separator/SeparatorDockItem.vala:351
-msgid "Choose Custom Icon"
-msgstr "เลือกไอคอนกำหนดเอง"
+msgid "Choose Custom Icon..."
+msgstr "เลือกไอคอนกำหนดเอง..."
 
 #. If custom icon is set, add option to reset to default
 #: docklets/Applications/ApplicationsDockItem.vala:368
@@ -313,18 +313,20 @@ msgstr "ไอคอนใหญ่"
 
 #: docklets/Applications/ApplicationsDockItem.vala:391
 #: docklets/Separator/SeparatorDockItem.vala:284
-msgid "Select Custom Icon"
+msgid "Choose Custom Icon"
 msgstr "เลือกไอคอนกำหนดเอง"
 
 #: docklets/Applications/ApplicationsDockItem.vala:394
+#: docklets/Trash/TrashDockItem.vala:463
 #: docklets/Separator/SeparatorDockItem.vala:287
-msgid "Cancel"
-msgstr "ยกเลิก"
+#: lib/Items/FileDockItem.vala:305
+msgid "_Cancel"
+msgstr "_ยกเลิก"
 
 #: docklets/Applications/ApplicationsDockItem.vala:395
 #: docklets/Separator/SeparatorDockItem.vala:288
-msgid "Select"
-msgstr "เลือก"
+msgid "_Select"
+msgstr "_เลือก"
 
 #: docklets/Applications/ApplicationsDockItem.vala:413
 #: docklets/Separator/SeparatorDockItem.vala:306
@@ -589,10 +591,6 @@ msgstr "ล้างรายการทั้งหมดจากถังข
 #: docklets/Trash/TrashDockItem.vala:462
 msgid "All items in the Trash will be permanently deleted."
 msgstr "รายการทั้งหมดในถังขยะจะถูกลบอย่างถาวร"
-
-#: docklets/Trash/TrashDockItem.vala:463 lib/Items/FileDockItem.vala:305
-msgid "_Cancel"
-msgstr "_ยกเลิก"
 
 #: docklets/Trash/TrashDockItem.vala:464 docklets/Trash/TrashDockItem.vala:612
 msgid "Empty _Trash"

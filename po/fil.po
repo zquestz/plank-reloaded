@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plank-reloaded\n"
 "Report-Msgid-Bugs-To: https://github.com/zquestz/plank-reloaded/issues\n"
-"POT-Creation-Date: 2026-12-02 12:40-1000\n"
+"POT-Creation-Date: 2026-12-02 12:57-1000\n"
 "PO-Revision-Date: 2025-11-13 22:29\n"
 "Last-Translator: \n"
 "Language-Team: Filipino\n"
@@ -301,8 +301,8 @@ msgstr "I-edit ang Menu"
 
 #: docklets/Applications/ApplicationsDockItem.vala:360
 #: docklets/Separator/SeparatorDockItem.vala:351
-msgid "Choose Custom Icon"
-msgstr "Pumili ng Custom na Icon"
+msgid "Choose Custom Icon..."
+msgstr "Pumili ng Custom na Icon..."
 
 #. If custom icon is set, add option to reset to default
 #: docklets/Applications/ApplicationsDockItem.vala:368
@@ -316,18 +316,20 @@ msgstr "Malalaking Icon"
 
 #: docklets/Applications/ApplicationsDockItem.vala:391
 #: docklets/Separator/SeparatorDockItem.vala:284
-msgid "Select Custom Icon"
+msgid "Choose Custom Icon"
 msgstr "Pumili ng Custom na Icon"
 
 #: docklets/Applications/ApplicationsDockItem.vala:394
+#: docklets/Trash/TrashDockItem.vala:463
 #: docklets/Separator/SeparatorDockItem.vala:287
-msgid "Cancel"
-msgstr "Kanselahin"
+#: lib/Items/FileDockItem.vala:305
+msgid "_Cancel"
+msgstr "_Kanselahin"
 
 #: docklets/Applications/ApplicationsDockItem.vala:395
 #: docklets/Separator/SeparatorDockItem.vala:288
-msgid "Select"
-msgstr "Piliin"
+msgid "_Select"
+msgstr "_Piliin"
 
 #: docklets/Applications/ApplicationsDockItem.vala:413
 #: docklets/Separator/SeparatorDockItem.vala:306
@@ -596,10 +598,6 @@ msgstr "Burahin lahat ng item mula sa Basurahan?"
 #: docklets/Trash/TrashDockItem.vala:462
 msgid "All items in the Trash will be permanently deleted."
 msgstr "Lahat ng item sa Basurahan ay permanenteng mabubura."
-
-#: docklets/Trash/TrashDockItem.vala:463 lib/Items/FileDockItem.vala:305
-msgid "_Cancel"
-msgstr "_Kanselahin"
 
 #: docklets/Trash/TrashDockItem.vala:464 docklets/Trash/TrashDockItem.vala:612
 msgid "Empty _Trash"

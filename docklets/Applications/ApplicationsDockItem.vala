@@ -357,7 +357,7 @@ namespace Docky {
         items.add(separator_item);
       }
 
-      var custom_icon_item = create_menu_item(_("Choose Custom Icon"), "document-properties", false);
+      var custom_icon_item = create_menu_item(_("Choose Custom Icon..."), "document-properties", false);
       custom_icon_item.activate.connect(() => {
         show_icon_picker();
       });
@@ -388,11 +388,11 @@ namespace Docky {
 
     private void show_icon_picker() {
       var file_chooser = new Gtk.FileChooserDialog(
-                                                   _("Select Custom Icon"),
+                                                   _("Choose Custom Icon"),
                                                    null,
                                                    Gtk.FileChooserAction.OPEN,
-                                                   _("Cancel"), Gtk.ResponseType.CANCEL,
-                                                   _("Select"), Gtk.ResponseType.ACCEPT
+                                                   _("_Cancel"), Gtk.ResponseType.CANCEL,
+                                                   _("_Select"), Gtk.ResponseType.ACCEPT
       );
 
       string[] icon_paths = {

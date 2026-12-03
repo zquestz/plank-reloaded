@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plank-reloaded\n"
 "Report-Msgid-Bugs-To: https://github.com/zquestz/plank-reloaded/issues\n"
-"POT-Creation-Date: 2026-12-02 12:40-1000\n"
+"POT-Creation-Date: 2026-12-02 12:57-1000\n"
 "PO-Revision-Date: 2025-11-13 21:27\n"
 "Last-Translator: \n"
 "Language-Team: Uzbek\n"
@@ -302,8 +302,8 @@ msgstr "Menyuni tahrirlash"
 
 #: docklets/Applications/ApplicationsDockItem.vala:360
 #: docklets/Separator/SeparatorDockItem.vala:351
-msgid "Choose Custom Icon"
-msgstr "Maxsus nishoncha tanlash"
+msgid "Choose Custom Icon..."
+msgstr "Maxsus nishoncha tanlash..."
 
 #. If custom icon is set, add option to reset to default
 #: docklets/Applications/ApplicationsDockItem.vala:368
@@ -317,18 +317,20 @@ msgstr "Katta nishonchalar"
 
 #: docklets/Applications/ApplicationsDockItem.vala:391
 #: docklets/Separator/SeparatorDockItem.vala:284
-msgid "Select Custom Icon"
+msgid "Choose Custom Icon"
 msgstr "Maxsus nishoncha tanlash"
 
 #: docklets/Applications/ApplicationsDockItem.vala:394
+#: docklets/Trash/TrashDockItem.vala:463
 #: docklets/Separator/SeparatorDockItem.vala:287
-msgid "Cancel"
-msgstr "Bekor qilish"
+#: lib/Items/FileDockItem.vala:305
+msgid "_Cancel"
+msgstr "_Bekor qilish"
 
 #: docklets/Applications/ApplicationsDockItem.vala:395
 #: docklets/Separator/SeparatorDockItem.vala:288
-msgid "Select"
-msgstr "Tanlash"
+msgid "_Select"
+msgstr "_Tanlash"
 
 #: docklets/Applications/ApplicationsDockItem.vala:413
 #: docklets/Separator/SeparatorDockItem.vala:306
@@ -597,10 +599,6 @@ msgstr "Chiqindilardagi barcha elementlarni tozalash?"
 #: docklets/Trash/TrashDockItem.vala:462
 msgid "All items in the Trash will be permanently deleted."
 msgstr "Chiqindilardagi barcha elementlar butunlay oʻchiriladi."
-
-#: docklets/Trash/TrashDockItem.vala:463 lib/Items/FileDockItem.vala:305
-msgid "_Cancel"
-msgstr "_Bekor qilish"
 
 #: docklets/Trash/TrashDockItem.vala:464 docklets/Trash/TrashDockItem.vala:612
 msgid "Empty _Trash"
