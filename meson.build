@@ -167,6 +167,7 @@ bamf_dep = dependency('libbamf3', version: '>= @0@'.format(bamf_version_required
 dependency('cairo', version: '>= @0@'.format(cairo_version_required))
 wnck_dep = dependency('libwnck-3.0', version: '>= 3.36')
 wnck_x11_dep = [wnck_dep, dependency('x11')]
+xtst_dep = dependency('xtst')
 
 # WnckHandle is public API since libwnck 43; older versions fall back to
 # the deprecated global entry points (see WindowControl)

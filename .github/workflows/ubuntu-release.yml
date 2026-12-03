@@ -50,6 +50,7 @@ jobs:
             libcanberra-dev \
             libxi-dev \
             libxfixes-dev \
+            libxtst-dev \
             bamfdaemon \
             build-essential \
             pkg-config

@@ -184,29 +184,35 @@ namespace Docky {
       shared_service = new ClippyService();
       shared_service.show_requested.connect(on_hotkey);
 
+      // Methods, not lambdas: Vala compares a lambda passed here against NULL,
+      // and GCC warns that the comparison is always false
       bus_owner_id = GLib.Bus.own_name(GLib.BusType.SESSION, ClippyService.BUS_NAME,
-        GLib.BusNameOwnerFlags.NONE,
-        (connection) => {
-          if (shared_service == null) {
-            return;
-          }
-          try {
-            service_registration_id = connection.register_object(ClippyService.OBJECT_PATH,
-                                                                 shared_service);
-            service_connection = connection;
-          } catch (GLib.IOError e) {
-            warning("Clippy: could not export the D-Bus service: %s", e.message);
-            // Release the name so another process can serve the hotkey
-            if (bus_owner_id > 0U) {
-              GLib.Bus.unown_name(bus_owner_id);
-              bus_owner_id = 0U;
-            }
-          }
-        },
-        null,
-        () => {
-          debug("Clippy: %s is owned elsewhere, hotkey goes to that one", ClippyService.BUS_NAME);
-        });
+                                       GLib.BusNameOwnerFlags.NONE,
+                                       (GLib.BusAcquiredCallback) handle_bus_acquired, null,
+                                       (GLib.BusNameLostCallback) handle_name_lost);
+    }
+
+    private static void handle_bus_acquired(GLib.DBusConnection connection, string name) {
+      if (shared_service == null) {
+        return;
+      }
+      try {
+        service_registration_id = connection.register_object(ClippyService.OBJECT_PATH,
+                                                             shared_service);
+        service_connection = connection;
+      } catch (GLib.IOError e) {
+        warning("Clippy: could not export the D-Bus service: %s", e.message);
+        // Release the name so another process can serve the hotkey
+        if (bus_owner_id > 0U) {
+          GLib.Bus.unown_name(bus_owner_id);
+          bus_owner_id = 0U;
+        }
+      }
+    }
+
+    // The connection is null when the bus could not be reached
+    private static void handle_name_lost(GLib.DBusConnection? connection, string name) {
+      debug("Clippy: %s is owned elsewhere, hotkey goes to that one", ClippyService.BUS_NAME);
     }
 
     private static void stop_service() {

@@ -40,6 +40,7 @@ jobs:
             libcanberra-dev \
             libxi-dev \
             libxfixes-dev \
+            libxtst-dev \
             bamfdaemon \
             build-essential \
             pkg-config \
@@ -77,7 +78,7 @@ jobs:
           prepare: |
             pkg install -y \
               git meson ninja vala pkgconf gettext-tools desktop-file-utils \
-              gtk3 libgee libwnck3 bamf gnome-menus libcanberra libXi libXfixes \
+              gtk3 libgee libwnck3 bamf gnome-menus libcanberra libXi libXfixes libXtst \
               hicolor-icon-theme xorg-vfbserver dbus
             dbus-uuidgen --ensure
           run: |

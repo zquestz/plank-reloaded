@@ -23,6 +23,7 @@ BuildRequires:  gnome-menus-devel
 BuildRequires:  libgee-devel
 BuildRequires:  libdbusmenu-gtk3-devel
 BuildRequires:  libwnck3-devel
+BuildRequires:  libXtst-devel
 BuildRequires:  libcanberra-devel
 BuildRequires:  bamf-devel
 BuildRequires:  gtk3-devel

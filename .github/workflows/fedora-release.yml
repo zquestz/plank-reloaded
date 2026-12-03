@@ -51,6 +51,7 @@ jobs:
             libcanberra-devel \
             libXi-devel \
             libXfixes-devel \
+            libXtst-devel \
             bamf \
             bamf-devel \
             bamf-daemon \
