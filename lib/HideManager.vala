@@ -794,6 +794,14 @@ namespace Plank {
       unowned Wnck.Window? active_window = screen.get_active_window ();
       unowned Wnck.Workspace? active_workspace = screen.get_active_workspace ();
 
+      // While one of Plank's own windows that stays off the taskbar is active,
+      // such as Clippy's history window opened by its hotkey, keep the state
+      // the dock had: overlaps are judged by the active application, and
+      // Plank's own windows don't count, so a hidden dock would slide in
+      if (active_window != null && active_window.get_pid () == plank_pid
+          && active_window.is_skip_tasklist ())
+        return;
+
       if (active_window != null && active_workspace != null) {
         var active_pid = active_window.get_pid ();
         foreach (var w in screen.get_windows ()) {
