@@ -752,8 +752,7 @@ namespace Docky {
 
 
     private static string history_root() {
-      return GLib.Path.build_filename(GLib.Environment.get_user_data_dir(),
-                                      "plank-reloaded", "clippy");
+      return Paths.AppDataFolder.get_child("clippy").get_path();
     }
 
     // Per-Clippy directory: a readable name plus a checksum of the .dockitem
@@ -834,10 +833,13 @@ namespace Docky {
       // Keep the files of images still being encoded
       keep.add_all(encoding);
 
+      // The directory is named after the .dockitem path, so its owner never
+      // changes: write it once
       try {
         var owner_path = GLib.Path.build_filename(dir, HISTORY_OWNER);
         unowned GLib.File? file = prefs.get_backing_file();
-        if (file != null && file.get_path() != null) {
+        if (file != null && file.get_path() != null
+            && !GLib.FileUtils.test(owner_path, GLib.FileTest.EXISTS)) {
           GLib.FileUtils.set_contents_full(owner_path, file.get_path(), -1,
                                            GLib.FileSetContentsFlags.CONSISTENT, 0600);
         }
