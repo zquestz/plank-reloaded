@@ -211,9 +211,13 @@ namespace Docky {
       outer.pack_start (scroller, true, true, 0);
 
       var hint = new Gtk.Label (paste_mode
-        ? _("Enter or click: paste  ·  1–9: quick pick  ·  Esc: close")
-        : _("Enter or click: copy  ·  1–9: quick pick  ·  Esc: close"));
+        ? _("Paste: Enter or 1-9 · Remove: Delete · Close: Esc")
+        : _("Copy: Enter or 1-9 · Remove: Delete · Close: Esc"));
       hint.get_style_context ().add_class ("clippy-meta");
+      // Wrap within the window rather than widen it, as translations run long
+      hint.wrap = true;
+      hint.max_width_chars = 1;
+      hint.justify = Gtk.Justification.CENTER;
       outer.pack_start (hint, false, false, 0);
 
       add (outer);
@@ -277,7 +281,7 @@ namespace Docky {
 
         var line_count = item.get_line_count ();
         if (line_count > preview_lines) {
-          var meta = new Gtk.Label (_("%d lines").printf (line_count));
+          var meta = new Gtk.Label (ngettext ("%d line", "%d lines", (ulong) line_count).printf (line_count));
           meta.halign = Gtk.Align.START;
           meta.get_style_context ().add_class ("clippy-meta");
           content.pack_start (meta, false, false, 0);

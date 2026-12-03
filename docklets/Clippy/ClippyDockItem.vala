@@ -1297,20 +1297,20 @@ namespace Docky {
         { _("Small"), _("Medium"), _("Large") },
         prefs.PreviewSize, (choice) => prefs.PreviewSize = choice));
 
-      items.add(create_choice_item(_("Hotkey Opens It"),
-        { _("At the Active Window"), _("At the Pointer"), _("At the Screen Centre") },
+      items.add(create_choice_item(_("Hotkey Window Position"),
+        { _("Center on Active Window"), _("Next to Mouse Pointer"), _("Center on Screen") },
         prefs.HotkeyPosition, (choice) => prefs.HotkeyPosition = choice));
 
       items.add(new Gtk.SeparatorMenuItem());
 
-      var paste_now = new Gtk.CheckMenuItem.with_label(_("Paste Right Away"));
+      var paste_now = new Gtk.CheckMenuItem.with_label(_("Paste Automatically"));
       paste_now.active = prefs.PasteOnSelect;
       paste_now.toggled.connect(() => {
         prefs.PasteOnSelect = !prefs.PasteOnSelect;
       });
       items.add(paste_now);
 
-      var persist = new Gtk.CheckMenuItem.with_label(_("Keep History After Restart"));
+      var persist = new Gtk.CheckMenuItem.with_label(_("Save History to Disk"));
       persist.active = prefs.PersistHistory;
       persist.toggled.connect(() => {
         toggle_persist_history();

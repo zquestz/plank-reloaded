@@ -39,15 +39,15 @@ namespace Docky {
     public uint PreviewSize { get; set; default = 1; }
 
     [Description (nick = "persist-history",
-                  blurb = "Keep the history in a file so it survives a restart.")]
+                  blurb = "Save the history to disk so it survives a restart.")]
     public bool PersistHistory { get; set; default = false; }
 
     [Description (nick = "paste-on-select",
-                  blurb = "Paste the chosen entry into the active window right away.")]
+                  blurb = "Paste the chosen entry automatically into the window the history was opened over.")]
     public bool PasteOnSelect { get; set; default = false; }
 
     [Description (nick = "hotkey-position",
-                  blurb = "Where the hotkey opens the history window: 0 at the active window, 1 at the pointer, 2 at the screen centre.")]
+                  blurb = "Where the hotkey opens the history window: 0 centered on the active window, 1 next to the mouse pointer, 2 centered on the screen.")]
     public uint HotkeyPosition { get; set; default = 0; }
 
     public ClippyPreferences.with_file (GLib.File file)
