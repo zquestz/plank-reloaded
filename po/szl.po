@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plank-reloaded\n"
 "Report-Msgid-Bugs-To: https://github.com/zquestz/plank-reloaded/issues\n"
-"POT-Creation-Date: 2026-12-02 14:40-1000\n"
+"POT-Creation-Date: 2026-12-04 13:33-1000\n"
 "PO-Revision-Date: 2020-02-25 01:57+0000\n"
 "Last-Translator: Grzegorz Kulik <Unknown>\n"
 "Language-Team: Silesian <szl@li.org>\n"
@@ -280,11 +280,15 @@ msgstr ""
 "Przi aktywowaniu ôkna, kere je na inkszym placu roboczym, przeniyś je na "
 "teroźny plac roboczy zamiast przełōnczać sie na plac roboczy ôkna."
 
-#: data/ui/preferences.ui:938
+#: data/ui/preferences.ui:943
+msgid "Restrict to Monitor:"
+msgstr "Ôgranicz do mōnitora:"
+
+#: data/ui/preferences.ui:966
 msgid "Behavior"
 msgstr "Zachowanie"
 
-#: data/ui/preferences.ui:958
+#: data/ui/preferences.ui:986
 msgid "Docklets"
 msgstr "Docklety"
 
@@ -324,7 +328,7 @@ msgstr "Ôbier włŏsnõ ikōnã"
 #: docklets/Applications/ApplicationsDockItem.vala:394
 #: docklets/Trash/TrashDockItem.vala:463
 #: docklets/Separator/SeparatorDockItem.vala:287
-#: lib/Items/FileDockItem.vala:305
+#: lib/Items/FileDockItem.vala:318
 msgid "_Cancel"
 msgstr "_Pociep"
 
@@ -393,48 +397,48 @@ msgstr "Zaszaltuj śledzyni szufladki"
 msgid "Maximum Entries"
 msgstr "Maksymalnŏ wielość wpisōw"
 
-#: docklets/Clippy/ClippyDockItem.vala:602
-#: docklets/Clippy/ClippyClipboardItem.vala:288
+#: docklets/Clippy/ClippyDockItem.vala:620
+#: docklets/Clippy/ClippyClipboardItem.vala:306
 msgid "Image"
 msgstr "Ôbrŏzek"
 
-#: docklets/Clippy/ClippyDockItem.vala:1319
+#: docklets/Clippy/ClippyDockItem.vala:1348
 msgid "Preview Size"
 msgstr "Srogość pedzejzdrzynio"
 
-#: docklets/Clippy/ClippyDockItem.vala:1320
+#: docklets/Clippy/ClippyDockItem.vala:1349
 msgid "Small"
 msgstr "Małe"
 
-#: docklets/Clippy/ClippyDockItem.vala:1320
+#: docklets/Clippy/ClippyDockItem.vala:1349
 msgid "Medium"
 msgstr "Strzednie"
 
-#: docklets/Clippy/ClippyDockItem.vala:1320
+#: docklets/Clippy/ClippyDockItem.vala:1349
 msgid "Large"
 msgstr "Wiylkie"
 
-#: docklets/Clippy/ClippyDockItem.vala:1323
+#: docklets/Clippy/ClippyDockItem.vala:1352
 msgid "Hotkey Window Position"
 msgstr "Pozycyjo ôkna ôtwiyranego skrōtym tastatury"
 
-#: docklets/Clippy/ClippyDockItem.vala:1324
+#: docklets/Clippy/ClippyDockItem.vala:1353
 msgid "Center on Active Window"
 msgstr "Na postrzodku aktywnego ôkna"
 
-#: docklets/Clippy/ClippyDockItem.vala:1324
+#: docklets/Clippy/ClippyDockItem.vala:1353
 msgid "Next to Mouse Pointer"
 msgstr "Przi wskaźniku myszy"
 
-#: docklets/Clippy/ClippyDockItem.vala:1324
+#: docklets/Clippy/ClippyDockItem.vala:1353
 msgid "Center on Screen"
 msgstr "Na postrzodku ekranu"
 
-#: docklets/Clippy/ClippyDockItem.vala:1329
+#: docklets/Clippy/ClippyDockItem.vala:1358
 msgid "Paste Automatically"
 msgstr "Wlepiej autōmatycznie"
 
-#: docklets/Clippy/ClippyDockItem.vala:1336
+#: docklets/Clippy/ClippyDockItem.vala:1365
 msgid "Save History to Disk"
 msgstr "Trzim historyjã na dysku"
 
@@ -698,93 +702,93 @@ msgstr "Pusć, coby przidać do doki"
 msgid "translator-credits"
 msgstr "Tōmŏczynie na ślōnski"
 
-#: lib/Items/ApplicationDockItem.vala:690 lib/Items/FileDockItem.vala:285
-#: lib/Items/FileDockItem.vala:405
+#: lib/Items/ApplicationDockItem.vala:705 lib/Items/FileDockItem.vala:298
+#: lib/Items/FileDockItem.vala:418
 msgid "_Keep in Dock"
 msgstr "Trzim we do_ku"
 
-#: lib/Items/ApplicationDockItem.vala:698
+#: lib/Items/ApplicationDockItem.vala:713
 msgid "_Close All"
 msgstr "Za_wrzij wszyjsko"
 
-#: lib/Items/ApplicationDockItem.vala:698
+#: lib/Items/ApplicationDockItem.vala:713
 msgid "_Close"
 msgstr "Za_wrzij"
 
-#: lib/Items/ApplicationDockItem.vala:822
+#: lib/Items/ApplicationDockItem.vala:840
 #, c-format
 msgid "Drop to open with %s"
 msgstr "Ściepnij, żeby ôtworzić ze %s"
 
-#: lib/Items/FileDockItem.vala:274
+#: lib/Items/FileDockItem.vala:287
 msgid "_View Options"
 msgstr "_Ôpcyje wynzdrzeniŏ"
 
-#: lib/Items/FileDockItem.vala:291 lib/Items/FileDockItem.vala:568
+#: lib/Items/FileDockItem.vala:304 lib/Items/FileDockItem.vala:581
 msgid "_Open in File Browser"
 msgstr "Ô_twōrz w przeglōndarce zbiorōw"
 
-#: lib/Items/FileDockItem.vala:302
+#: lib/Items/FileDockItem.vala:315
 msgid "View Options"
 msgstr "Ôpcyje wynzdrzeniŏ"
 
-#: lib/Items/FileDockItem.vala:306
+#: lib/Items/FileDockItem.vala:319
 msgid "_OK"
 msgstr "_OK"
 
-#: lib/Items/FileDockItem.vala:320
+#: lib/Items/FileDockItem.vala:333
 msgid "Sort By:"
 msgstr "Zortuj podle:"
 
-#: lib/Items/FileDockItem.vala:324
+#: lib/Items/FileDockItem.vala:337
 msgid "Name"
 msgstr "Miano"
 
-#: lib/Items/FileDockItem.vala:325
+#: lib/Items/FileDockItem.vala:338
 msgid "Kind"
 msgstr "Zorta"
 
-#: lib/Items/FileDockItem.vala:326
+#: lib/Items/FileDockItem.vala:339
 msgid "Size"
 msgstr "Srogość"
 
-#: lib/Items/FileDockItem.vala:327
+#: lib/Items/FileDockItem.vala:340
 msgid "Date Created"
 msgstr "Data zrychtowaniŏ"
 
-#: lib/Items/FileDockItem.vala:328
+#: lib/Items/FileDockItem.vala:341
 msgid "Date Modified"
 msgstr "Data zmiany"
 
-#: lib/Items/FileDockItem.vala:332
+#: lib/Items/FileDockItem.vala:345
 msgid "Style:"
 msgstr "Sztyl:"
 
-#: lib/Items/FileDockItem.vala:336
+#: lib/Items/FileDockItem.vala:349
 msgid "Simple"
 msgstr "Prosty"
 
-#: lib/Items/FileDockItem.vala:337
+#: lib/Items/FileDockItem.vala:350
 msgid "Tile"
 msgstr "Kafel"
 
-#: lib/Items/FileDockItem.vala:341
+#: lib/Items/FileDockItem.vala:354
 msgid "Large Icons:"
 msgstr "Wiylkie ikōny:"
 
-#: lib/Items/FileDockItem.vala:348
+#: lib/Items/FileDockItem.vala:361
 msgid "Show Hidden Files:"
 msgstr "Pokoż schowane zbiory:"
 
-#: lib/Items/FileDockItem.vala:411
+#: lib/Items/FileDockItem.vala:424
 msgid "_Open"
 msgstr "_Ôtwōrz"
 
-#: lib/Items/FileDockItem.vala:415
+#: lib/Items/FileDockItem.vala:428
 msgid "Open Containing _Folder"
 msgstr "Ôtwō_rz katalog zawiyrajōncy"
 
-#: lib/Items/FileDockItem.vala:550 lib/Items/FileDockItem.vala:552
+#: lib/Items/FileDockItem.vala:563 lib/Items/FileDockItem.vala:565
 msgid "Empty Directory"
 msgstr "Prŏzdny katalog"
 
@@ -812,7 +816,7 @@ msgstr "_Ô programie"
 msgid "_Quit"
 msgstr "_Wylyź"
 
-#: lib/Widgets/PreferencesWindow.vala:117
+#: lib/Widgets/PreferencesWindow.vala:119
 msgid "Preferences"
 msgstr "Preferyncyje"
 

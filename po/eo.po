@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plank-reloaded\n"
 "Report-Msgid-Bugs-To: https://github.com/zquestz/plank-reloaded/issues\n"
-"POT-Creation-Date: 2026-12-02 14:40-1000\n"
+"POT-Creation-Date: 2026-12-04 13:33-1000\n"
 "PO-Revision-Date: 2025-11-13 21:49\n"
 "Last-Translator: \n"
 "Language-Team: Esperanto\n"
@@ -277,11 +277,15 @@ msgstr ""
 "Je aktivigo de fenestro situanta en alia laborspaco, movu ĝin al la aktuala "
 "laborspaco anstataŭ ŝanĝi al la laborspaco de la fenestro."
 
-#: data/ui/preferences.ui:938
+#: data/ui/preferences.ui:943
+msgid "Restrict to Monitor:"
+msgstr "Limigi al ekrano:"
+
+#: data/ui/preferences.ui:966
 msgid "Behavior"
 msgstr "Konduto"
 
-#: data/ui/preferences.ui:958
+#: data/ui/preferences.ui:986
 msgid "Docklets"
 msgstr "Doksistemoj"
 
@@ -321,7 +325,7 @@ msgstr "Elekti propran piktogramon"
 #: docklets/Applications/ApplicationsDockItem.vala:394
 #: docklets/Trash/TrashDockItem.vala:463
 #: docklets/Separator/SeparatorDockItem.vala:287
-#: lib/Items/FileDockItem.vala:305
+#: lib/Items/FileDockItem.vala:318
 msgid "_Cancel"
 msgstr "_Nuligi"
 
@@ -390,48 +394,48 @@ msgstr "Ŝalti tondujan spuradon"
 msgid "Maximum Entries"
 msgstr "Maksimumaj enskriboj"
 
-#: docklets/Clippy/ClippyDockItem.vala:602
-#: docklets/Clippy/ClippyClipboardItem.vala:288
+#: docklets/Clippy/ClippyDockItem.vala:620
+#: docklets/Clippy/ClippyClipboardItem.vala:306
 msgid "Image"
 msgstr "Bildo"
 
-#: docklets/Clippy/ClippyDockItem.vala:1319
+#: docklets/Clippy/ClippyDockItem.vala:1348
 msgid "Preview Size"
 msgstr "Antaŭrigarda grando"
 
-#: docklets/Clippy/ClippyDockItem.vala:1320
+#: docklets/Clippy/ClippyDockItem.vala:1349
 msgid "Small"
 msgstr "Malgranda"
 
-#: docklets/Clippy/ClippyDockItem.vala:1320
+#: docklets/Clippy/ClippyDockItem.vala:1349
 msgid "Medium"
 msgstr "Meza"
 
-#: docklets/Clippy/ClippyDockItem.vala:1320
+#: docklets/Clippy/ClippyDockItem.vala:1349
 msgid "Large"
 msgstr "Granda"
 
-#: docklets/Clippy/ClippyDockItem.vala:1323
+#: docklets/Clippy/ClippyDockItem.vala:1352
 msgid "Hotkey Window Position"
 msgstr "Pozicio de la fenestro malfermita per klavkombino"
 
-#: docklets/Clippy/ClippyDockItem.vala:1324
+#: docklets/Clippy/ClippyDockItem.vala:1353
 msgid "Center on Active Window"
 msgstr "Centrita sur la aktiva fenestro"
 
-#: docklets/Clippy/ClippyDockItem.vala:1324
+#: docklets/Clippy/ClippyDockItem.vala:1353
 msgid "Next to Mouse Pointer"
 msgstr "Apud la musmontrilo"
 
-#: docklets/Clippy/ClippyDockItem.vala:1324
+#: docklets/Clippy/ClippyDockItem.vala:1353
 msgid "Center on Screen"
 msgstr "Centrita sur la ekrano"
 
-#: docklets/Clippy/ClippyDockItem.vala:1329
+#: docklets/Clippy/ClippyDockItem.vala:1358
 msgid "Paste Automatically"
 msgstr "Alglui aŭtomate"
 
-#: docklets/Clippy/ClippyDockItem.vala:1336
+#: docklets/Clippy/ClippyDockItem.vala:1365
 msgid "Save History to Disk"
 msgstr "Konservi historion sur disko"
 
@@ -697,93 +701,93 @@ msgstr ""
 "  Michael Moroni https://launchpad.net/~airon90\n"
 "  Rico Tzschichholz https://launchpad.net/~ricotz"
 
-#: lib/Items/ApplicationDockItem.vala:690 lib/Items/FileDockItem.vala:285
-#: lib/Items/FileDockItem.vala:405
+#: lib/Items/ApplicationDockItem.vala:705 lib/Items/FileDockItem.vala:298
+#: lib/Items/FileDockItem.vala:418
 msgid "_Keep in Dock"
 msgstr "_Reteni en doksistemo"
 
-#: lib/Items/ApplicationDockItem.vala:698
+#: lib/Items/ApplicationDockItem.vala:713
 msgid "_Close All"
 msgstr "_Fermi ĉiujn"
 
-#: lib/Items/ApplicationDockItem.vala:698
+#: lib/Items/ApplicationDockItem.vala:713
 msgid "_Close"
 msgstr "_Fermi"
 
-#: lib/Items/ApplicationDockItem.vala:822
+#: lib/Items/ApplicationDockItem.vala:840
 #, c-format
 msgid "Drop to open with %s"
 msgstr "Demetu por malfermi per %s"
 
-#: lib/Items/FileDockItem.vala:274
+#: lib/Items/FileDockItem.vala:287
 msgid "_View Options"
 msgstr "_Vidaj agordoj"
 
-#: lib/Items/FileDockItem.vala:291 lib/Items/FileDockItem.vala:568
+#: lib/Items/FileDockItem.vala:304 lib/Items/FileDockItem.vala:581
 msgid "_Open in File Browser"
 msgstr "_Malfermi en dosiera legilo"
 
-#: lib/Items/FileDockItem.vala:302
+#: lib/Items/FileDockItem.vala:315
 msgid "View Options"
 msgstr "Vidaj agordoj"
 
-#: lib/Items/FileDockItem.vala:306
+#: lib/Items/FileDockItem.vala:319
 msgid "_OK"
 msgstr "_Bone"
 
-#: lib/Items/FileDockItem.vala:320
+#: lib/Items/FileDockItem.vala:333
 msgid "Sort By:"
 msgstr "Ordigi laŭ:"
 
-#: lib/Items/FileDockItem.vala:324
+#: lib/Items/FileDockItem.vala:337
 msgid "Name"
 msgstr "Nomo"
 
-#: lib/Items/FileDockItem.vala:325
+#: lib/Items/FileDockItem.vala:338
 msgid "Kind"
 msgstr "Speco"
 
-#: lib/Items/FileDockItem.vala:326
+#: lib/Items/FileDockItem.vala:339
 msgid "Size"
 msgstr "Grando"
 
-#: lib/Items/FileDockItem.vala:327
+#: lib/Items/FileDockItem.vala:340
 msgid "Date Created"
 msgstr "Dato kreita"
 
-#: lib/Items/FileDockItem.vala:328
+#: lib/Items/FileDockItem.vala:341
 msgid "Date Modified"
 msgstr "Dato modifita"
 
-#: lib/Items/FileDockItem.vala:332
+#: lib/Items/FileDockItem.vala:345
 msgid "Style:"
 msgstr "Stilo:"
 
-#: lib/Items/FileDockItem.vala:336
+#: lib/Items/FileDockItem.vala:349
 msgid "Simple"
 msgstr "Simpla"
 
-#: lib/Items/FileDockItem.vala:337
+#: lib/Items/FileDockItem.vala:350
 msgid "Tile"
 msgstr "Kahelo"
 
-#: lib/Items/FileDockItem.vala:341
+#: lib/Items/FileDockItem.vala:354
 msgid "Large Icons:"
 msgstr "Grandaj piktogramoj:"
 
-#: lib/Items/FileDockItem.vala:348
+#: lib/Items/FileDockItem.vala:361
 msgid "Show Hidden Files:"
 msgstr "Montri kaŝitajn dosierojn:"
 
-#: lib/Items/FileDockItem.vala:411
+#: lib/Items/FileDockItem.vala:424
 msgid "_Open"
 msgstr "_Malfermi"
 
-#: lib/Items/FileDockItem.vala:415
+#: lib/Items/FileDockItem.vala:428
 msgid "Open Containing _Folder"
 msgstr "Malfermi entenantan _dosierujon"
 
-#: lib/Items/FileDockItem.vala:550 lib/Items/FileDockItem.vala:552
+#: lib/Items/FileDockItem.vala:563 lib/Items/FileDockItem.vala:565
 msgid "Empty Directory"
 msgstr "Malplena dosierujo"
 
@@ -811,7 +815,7 @@ msgstr "_Pri"
 msgid "_Quit"
 msgstr "_Eliri"
 
-#: lib/Widgets/PreferencesWindow.vala:117
+#: lib/Widgets/PreferencesWindow.vala:119
 msgid "Preferences"
 msgstr "Agordoj"
 

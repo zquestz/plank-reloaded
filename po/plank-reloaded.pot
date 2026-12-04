@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plank-reloaded 0.11.178\n"
 "Report-Msgid-Bugs-To: https://github.com/zquestz/plank-reloaded/issues\n"
-"POT-Creation-Date: 2026-12-02 14:40-1000\n"
+"POT-Creation-Date: 2026-12-04 13:33-1000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -266,11 +266,15 @@ msgid ""
 "current workspace instead of switching to the window's workspace."
 msgstr ""
 
-#: data/ui/preferences.ui:938
+#: data/ui/preferences.ui:943
+msgid "Restrict to Monitor:"
+msgstr ""
+
+#: data/ui/preferences.ui:966
 msgid "Behavior"
 msgstr ""
 
-#: data/ui/preferences.ui:958
+#: data/ui/preferences.ui:986
 msgid "Docklets"
 msgstr ""
 
@@ -310,7 +314,7 @@ msgstr ""
 #: docklets/Applications/ApplicationsDockItem.vala:394
 #: docklets/Trash/TrashDockItem.vala:463
 #: docklets/Separator/SeparatorDockItem.vala:287
-#: lib/Items/FileDockItem.vala:305
+#: lib/Items/FileDockItem.vala:318
 msgid "_Cancel"
 msgstr ""
 
@@ -379,48 +383,48 @@ msgstr ""
 msgid "Maximum Entries"
 msgstr ""
 
-#: docklets/Clippy/ClippyDockItem.vala:602
-#: docklets/Clippy/ClippyClipboardItem.vala:288
+#: docklets/Clippy/ClippyDockItem.vala:620
+#: docklets/Clippy/ClippyClipboardItem.vala:306
 msgid "Image"
 msgstr ""
 
-#: docklets/Clippy/ClippyDockItem.vala:1319
+#: docklets/Clippy/ClippyDockItem.vala:1348
 msgid "Preview Size"
 msgstr ""
 
-#: docklets/Clippy/ClippyDockItem.vala:1320
+#: docklets/Clippy/ClippyDockItem.vala:1349
 msgid "Small"
 msgstr ""
 
-#: docklets/Clippy/ClippyDockItem.vala:1320
+#: docklets/Clippy/ClippyDockItem.vala:1349
 msgid "Medium"
 msgstr ""
 
-#: docklets/Clippy/ClippyDockItem.vala:1320
+#: docklets/Clippy/ClippyDockItem.vala:1349
 msgid "Large"
 msgstr ""
 
-#: docklets/Clippy/ClippyDockItem.vala:1323
+#: docklets/Clippy/ClippyDockItem.vala:1352
 msgid "Hotkey Window Position"
 msgstr ""
 
-#: docklets/Clippy/ClippyDockItem.vala:1324
+#: docklets/Clippy/ClippyDockItem.vala:1353
 msgid "Center on Active Window"
 msgstr ""
 
-#: docklets/Clippy/ClippyDockItem.vala:1324
+#: docklets/Clippy/ClippyDockItem.vala:1353
 msgid "Next to Mouse Pointer"
 msgstr ""
 
-#: docklets/Clippy/ClippyDockItem.vala:1324
+#: docklets/Clippy/ClippyDockItem.vala:1353
 msgid "Center on Screen"
 msgstr ""
 
-#: docklets/Clippy/ClippyDockItem.vala:1329
+#: docklets/Clippy/ClippyDockItem.vala:1358
 msgid "Paste Automatically"
 msgstr ""
 
-#: docklets/Clippy/ClippyDockItem.vala:1336
+#: docklets/Clippy/ClippyDockItem.vala:1365
 msgid "Save History to Disk"
 msgstr ""
 
@@ -680,93 +684,93 @@ msgstr ""
 msgid "translator-credits"
 msgstr ""
 
-#: lib/Items/ApplicationDockItem.vala:690 lib/Items/FileDockItem.vala:285
-#: lib/Items/FileDockItem.vala:405
+#: lib/Items/ApplicationDockItem.vala:705 lib/Items/FileDockItem.vala:298
+#: lib/Items/FileDockItem.vala:418
 msgid "_Keep in Dock"
 msgstr ""
 
-#: lib/Items/ApplicationDockItem.vala:698
+#: lib/Items/ApplicationDockItem.vala:713
 msgid "_Close All"
 msgstr ""
 
-#: lib/Items/ApplicationDockItem.vala:698
+#: lib/Items/ApplicationDockItem.vala:713
 msgid "_Close"
 msgstr ""
 
-#: lib/Items/ApplicationDockItem.vala:822
+#: lib/Items/ApplicationDockItem.vala:840
 #, c-format
 msgid "Drop to open with %s"
 msgstr ""
 
-#: lib/Items/FileDockItem.vala:274
+#: lib/Items/FileDockItem.vala:287
 msgid "_View Options"
 msgstr ""
 
-#: lib/Items/FileDockItem.vala:291 lib/Items/FileDockItem.vala:568
+#: lib/Items/FileDockItem.vala:304 lib/Items/FileDockItem.vala:581
 msgid "_Open in File Browser"
 msgstr ""
 
-#: lib/Items/FileDockItem.vala:302
+#: lib/Items/FileDockItem.vala:315
 msgid "View Options"
 msgstr ""
 
-#: lib/Items/FileDockItem.vala:306
+#: lib/Items/FileDockItem.vala:319
 msgid "_OK"
 msgstr ""
 
-#: lib/Items/FileDockItem.vala:320
+#: lib/Items/FileDockItem.vala:333
 msgid "Sort By:"
 msgstr ""
 
-#: lib/Items/FileDockItem.vala:324
+#: lib/Items/FileDockItem.vala:337
 msgid "Name"
 msgstr ""
 
-#: lib/Items/FileDockItem.vala:325
+#: lib/Items/FileDockItem.vala:338
 msgid "Kind"
 msgstr ""
 
-#: lib/Items/FileDockItem.vala:326
+#: lib/Items/FileDockItem.vala:339
 msgid "Size"
 msgstr ""
 
-#: lib/Items/FileDockItem.vala:327
+#: lib/Items/FileDockItem.vala:340
 msgid "Date Created"
 msgstr ""
 
-#: lib/Items/FileDockItem.vala:328
+#: lib/Items/FileDockItem.vala:341
 msgid "Date Modified"
 msgstr ""
 
-#: lib/Items/FileDockItem.vala:332
+#: lib/Items/FileDockItem.vala:345
 msgid "Style:"
 msgstr ""
 
-#: lib/Items/FileDockItem.vala:336
+#: lib/Items/FileDockItem.vala:349
 msgid "Simple"
 msgstr ""
 
-#: lib/Items/FileDockItem.vala:337
+#: lib/Items/FileDockItem.vala:350
 msgid "Tile"
 msgstr ""
 
-#: lib/Items/FileDockItem.vala:341
+#: lib/Items/FileDockItem.vala:354
 msgid "Large Icons:"
 msgstr ""
 
-#: lib/Items/FileDockItem.vala:348
+#: lib/Items/FileDockItem.vala:361
 msgid "Show Hidden Files:"
 msgstr ""
 
-#: lib/Items/FileDockItem.vala:411
+#: lib/Items/FileDockItem.vala:424
 msgid "_Open"
 msgstr ""
 
-#: lib/Items/FileDockItem.vala:415
+#: lib/Items/FileDockItem.vala:428
 msgid "Open Containing _Folder"
 msgstr ""
 
-#: lib/Items/FileDockItem.vala:550 lib/Items/FileDockItem.vala:552
+#: lib/Items/FileDockItem.vala:563 lib/Items/FileDockItem.vala:565
 msgid "Empty Directory"
 msgstr ""
 
@@ -794,6 +798,6 @@ msgstr ""
 msgid "_Quit"
 msgstr ""
 
-#: lib/Widgets/PreferencesWindow.vala:117
+#: lib/Widgets/PreferencesWindow.vala:119
 msgid "Preferences"
 msgstr ""

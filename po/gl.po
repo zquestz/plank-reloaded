@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plank-reloaded\n"
 "Report-Msgid-Bugs-To: https://github.com/zquestz/plank-reloaded/issues\n"
-"POT-Creation-Date: 2026-12-02 14:40-1000\n"
+"POT-Creation-Date: 2026-12-04 13:33-1000\n"
 "PO-Revision-Date: 2025-11-13 21:03\n"
 "Last-Translator: \n"
 "Language-Team: Galician\n"
@@ -278,11 +278,15 @@ msgstr ""
 "Ao activar unha xanela situada noutra área de traballo, móvaa á área de "
 "traballo actual en vez de cambiar á área de traballo da xanela."
 
-#: data/ui/preferences.ui:938
+#: data/ui/preferences.ui:943
+msgid "Restrict to Monitor:"
+msgstr "Restrinxir ao monitor:"
+
+#: data/ui/preferences.ui:966
 msgid "Behavior"
 msgstr "Comportamento"
 
-#: data/ui/preferences.ui:958
+#: data/ui/preferences.ui:986
 msgid "Docklets"
 msgstr "Engadidos de doca"
 
@@ -322,7 +326,7 @@ msgstr "Escoller icona personalizada"
 #: docklets/Applications/ApplicationsDockItem.vala:394
 #: docklets/Trash/TrashDockItem.vala:463
 #: docklets/Separator/SeparatorDockItem.vala:287
-#: lib/Items/FileDockItem.vala:305
+#: lib/Items/FileDockItem.vala:318
 msgid "_Cancel"
 msgstr "_Cancelar"
 
@@ -391,48 +395,48 @@ msgstr "Activar seguimento do portapapeis"
 msgid "Maximum Entries"
 msgstr "Entradas máximas"
 
-#: docklets/Clippy/ClippyDockItem.vala:602
-#: docklets/Clippy/ClippyClipboardItem.vala:288
+#: docklets/Clippy/ClippyDockItem.vala:620
+#: docklets/Clippy/ClippyClipboardItem.vala:306
 msgid "Image"
 msgstr "Imaxe"
 
-#: docklets/Clippy/ClippyDockItem.vala:1319
+#: docklets/Clippy/ClippyDockItem.vala:1348
 msgid "Preview Size"
 msgstr "Tamaño da vista previa"
 
-#: docklets/Clippy/ClippyDockItem.vala:1320
+#: docklets/Clippy/ClippyDockItem.vala:1349
 msgid "Small"
 msgstr "Pequeno"
 
-#: docklets/Clippy/ClippyDockItem.vala:1320
+#: docklets/Clippy/ClippyDockItem.vala:1349
 msgid "Medium"
 msgstr "Mediano"
 
-#: docklets/Clippy/ClippyDockItem.vala:1320
+#: docklets/Clippy/ClippyDockItem.vala:1349
 msgid "Large"
 msgstr "Grande"
 
-#: docklets/Clippy/ClippyDockItem.vala:1323
+#: docklets/Clippy/ClippyDockItem.vala:1352
 msgid "Hotkey Window Position"
 msgstr "Posición da xanela aberta con atallo de teclado"
 
-#: docklets/Clippy/ClippyDockItem.vala:1324
+#: docklets/Clippy/ClippyDockItem.vala:1353
 msgid "Center on Active Window"
 msgstr "Centrada na xanela activa"
 
-#: docklets/Clippy/ClippyDockItem.vala:1324
+#: docklets/Clippy/ClippyDockItem.vala:1353
 msgid "Next to Mouse Pointer"
 msgstr "Xunto ao punteiro do rato"
 
-#: docklets/Clippy/ClippyDockItem.vala:1324
+#: docklets/Clippy/ClippyDockItem.vala:1353
 msgid "Center on Screen"
 msgstr "Centrada na pantalla"
 
-#: docklets/Clippy/ClippyDockItem.vala:1329
+#: docklets/Clippy/ClippyDockItem.vala:1358
 msgid "Paste Automatically"
 msgstr "Pegar automaticamente"
 
-#: docklets/Clippy/ClippyDockItem.vala:1336
+#: docklets/Clippy/ClippyDockItem.vala:1365
 msgid "Save History to Disk"
 msgstr "Gardar o historial no disco"
 
@@ -698,93 +702,93 @@ msgstr ""
 "  Xosé https://launchpad.net/~ubuntu-galizaweb\n"
 "  ghas https://launchpad.net/~agghas"
 
-#: lib/Items/ApplicationDockItem.vala:690 lib/Items/FileDockItem.vala:285
-#: lib/Items/FileDockItem.vala:405
+#: lib/Items/ApplicationDockItem.vala:705 lib/Items/FileDockItem.vala:298
+#: lib/Items/FileDockItem.vala:418
 msgid "_Keep in Dock"
 msgstr "_Manter na doca"
 
-#: lib/Items/ApplicationDockItem.vala:698
+#: lib/Items/ApplicationDockItem.vala:713
 msgid "_Close All"
 msgstr "_Pechar todo"
 
-#: lib/Items/ApplicationDockItem.vala:698
+#: lib/Items/ApplicationDockItem.vala:713
 msgid "_Close"
 msgstr "_Pechar"
 
-#: lib/Items/ApplicationDockItem.vala:822
+#: lib/Items/ApplicationDockItem.vala:840
 #, c-format
 msgid "Drop to open with %s"
 msgstr "Soltar para abrir con %s"
 
-#: lib/Items/FileDockItem.vala:274
+#: lib/Items/FileDockItem.vala:287
 msgid "_View Options"
 msgstr "_Opcións de vista"
 
-#: lib/Items/FileDockItem.vala:291 lib/Items/FileDockItem.vala:568
+#: lib/Items/FileDockItem.vala:304 lib/Items/FileDockItem.vala:581
 msgid "_Open in File Browser"
 msgstr "_Abrir no xestor de ficheiros"
 
-#: lib/Items/FileDockItem.vala:302
+#: lib/Items/FileDockItem.vala:315
 msgid "View Options"
 msgstr "Opcións de vista"
 
-#: lib/Items/FileDockItem.vala:306
+#: lib/Items/FileDockItem.vala:319
 msgid "_OK"
 msgstr "_Aceptar"
 
-#: lib/Items/FileDockItem.vala:320
+#: lib/Items/FileDockItem.vala:333
 msgid "Sort By:"
 msgstr "Ordenar por:"
 
-#: lib/Items/FileDockItem.vala:324
+#: lib/Items/FileDockItem.vala:337
 msgid "Name"
 msgstr "Nome"
 
-#: lib/Items/FileDockItem.vala:325
+#: lib/Items/FileDockItem.vala:338
 msgid "Kind"
 msgstr "Tipo"
 
-#: lib/Items/FileDockItem.vala:326
+#: lib/Items/FileDockItem.vala:339
 msgid "Size"
 msgstr "Tamaño"
 
-#: lib/Items/FileDockItem.vala:327
+#: lib/Items/FileDockItem.vala:340
 msgid "Date Created"
 msgstr "Data de creación"
 
-#: lib/Items/FileDockItem.vala:328
+#: lib/Items/FileDockItem.vala:341
 msgid "Date Modified"
 msgstr "Data de modificación"
 
-#: lib/Items/FileDockItem.vala:332
+#: lib/Items/FileDockItem.vala:345
 msgid "Style:"
 msgstr "Estilo:"
 
-#: lib/Items/FileDockItem.vala:336
+#: lib/Items/FileDockItem.vala:349
 msgid "Simple"
 msgstr "Simple"
 
-#: lib/Items/FileDockItem.vala:337
+#: lib/Items/FileDockItem.vala:350
 msgid "Tile"
 msgstr "Mosaico"
 
-#: lib/Items/FileDockItem.vala:341
+#: lib/Items/FileDockItem.vala:354
 msgid "Large Icons:"
 msgstr "Iconas grandes:"
 
-#: lib/Items/FileDockItem.vala:348
+#: lib/Items/FileDockItem.vala:361
 msgid "Show Hidden Files:"
 msgstr "Mostrar ficheiros ocultos:"
 
-#: lib/Items/FileDockItem.vala:411
+#: lib/Items/FileDockItem.vala:424
 msgid "_Open"
 msgstr "_Abrir"
 
-#: lib/Items/FileDockItem.vala:415
+#: lib/Items/FileDockItem.vala:428
 msgid "Open Containing _Folder"
 msgstr "Abrir _cartafol contedor"
 
-#: lib/Items/FileDockItem.vala:550 lib/Items/FileDockItem.vala:552
+#: lib/Items/FileDockItem.vala:563 lib/Items/FileDockItem.vala:565
 msgid "Empty Directory"
 msgstr "Directorio baleiro"
 
@@ -812,7 +816,7 @@ msgstr "_Acerca de"
 msgid "_Quit"
 msgstr "_Saír"
 
-#: lib/Widgets/PreferencesWindow.vala:117
+#: lib/Widgets/PreferencesWindow.vala:119
 msgid "Preferences"
 msgstr "Preferencias"
 

@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plank-reloaded\n"
 "Report-Msgid-Bugs-To: https://github.com/zquestz/plank-reloaded/issues\n"
-"POT-Creation-Date: 2026-12-02 14:40-1000\n"
+"POT-Creation-Date: 2026-12-04 13:33-1000\n"
 "PO-Revision-Date: 2025-11-13 22:20\n"
 "Last-Translator: \n"
 "Language-Team: Punjabi\n"
@@ -276,11 +276,15 @@ msgstr ""
 "ਕਿਸੇ ਹੋਰ ਵਰਕਸਪੇਸ ਉੱਤੇ ਮੌਜੂਦ ਵਿੰਡੋ ਨੂੰ ਸਰਗਰਮ ਕਰਨ ਵੇਲੇ, ਵਿੰਡੋ ਦੇ ਵਰਕਸਪੇਸ ਉੱਤੇ ਜਾਣ ਦੀ ਬਜਾਏ ਇਸ ਨੂੰ "
 "ਮੌਜੂਦਾ ਵਰਕਸਪੇਸ ਉੱਤੇ ਲਿਆਓ।"
 
-#: data/ui/preferences.ui:938
+#: data/ui/preferences.ui:943
+msgid "Restrict to Monitor:"
+msgstr "ਮਾਨੀਟਰ ਤੱਕ ਸੀਮਿਤ ਕਰੋ:"
+
+#: data/ui/preferences.ui:966
 msgid "Behavior"
 msgstr "ਵਿਵਹਾਰ"
 
-#: data/ui/preferences.ui:958
+#: data/ui/preferences.ui:986
 msgid "Docklets"
 msgstr "ਡੌਕਲੈੱਟਸ"
 
@@ -320,7 +324,7 @@ msgstr "ਕਸਟਮ ਆਈਕਨ ਚੁਣੋ"
 #: docklets/Applications/ApplicationsDockItem.vala:394
 #: docklets/Trash/TrashDockItem.vala:463
 #: docklets/Separator/SeparatorDockItem.vala:287
-#: lib/Items/FileDockItem.vala:305
+#: lib/Items/FileDockItem.vala:318
 msgid "_Cancel"
 msgstr "_ਰੱਦ ਕਰੋ"
 
@@ -389,48 +393,48 @@ msgstr "ਕਲਿੱਪਬੋਰਡ ਟਰੈਕਿੰਗ ਸਮਰੱਥ ਕਰ
 msgid "Maximum Entries"
 msgstr "ਵੱਧ ਤੋਂ ਵੱਧ ਐਂਟਰੀਆਂ"
 
-#: docklets/Clippy/ClippyDockItem.vala:602
-#: docklets/Clippy/ClippyClipboardItem.vala:288
+#: docklets/Clippy/ClippyDockItem.vala:620
+#: docklets/Clippy/ClippyClipboardItem.vala:306
 msgid "Image"
 msgstr "ਚਿੱਤਰ"
 
-#: docklets/Clippy/ClippyDockItem.vala:1319
+#: docklets/Clippy/ClippyDockItem.vala:1348
 msgid "Preview Size"
 msgstr "ਪੂਰਵਦਰਸ਼ਨ ਆਕਾਰ"
 
-#: docklets/Clippy/ClippyDockItem.vala:1320
+#: docklets/Clippy/ClippyDockItem.vala:1349
 msgid "Small"
 msgstr "ਛੋਟਾ"
 
-#: docklets/Clippy/ClippyDockItem.vala:1320
+#: docklets/Clippy/ClippyDockItem.vala:1349
 msgid "Medium"
 msgstr "ਦਰਮਿਆਨਾ"
 
-#: docklets/Clippy/ClippyDockItem.vala:1320
+#: docklets/Clippy/ClippyDockItem.vala:1349
 msgid "Large"
 msgstr "ਵੱਡਾ"
 
-#: docklets/Clippy/ClippyDockItem.vala:1323
+#: docklets/Clippy/ClippyDockItem.vala:1352
 msgid "Hotkey Window Position"
 msgstr "ਹੌਟਕੀ ਨਾਲ ਖੋਲ੍ਹਣ 'ਤੇ ਵਿੰਡੋ ਦੀ ਸਥਿਤੀ"
 
-#: docklets/Clippy/ClippyDockItem.vala:1324
+#: docklets/Clippy/ClippyDockItem.vala:1353
 msgid "Center on Active Window"
 msgstr "ਸਰਗਰਮ ਵਿੰਡੋ ਦੇ ਕੇਂਦਰ ਵਿੱਚ"
 
-#: docklets/Clippy/ClippyDockItem.vala:1324
+#: docklets/Clippy/ClippyDockItem.vala:1353
 msgid "Next to Mouse Pointer"
 msgstr "ਮਾਊਸ ਪੁਆਇੰਟਰ ਦੇ ਕੋਲ"
 
-#: docklets/Clippy/ClippyDockItem.vala:1324
+#: docklets/Clippy/ClippyDockItem.vala:1353
 msgid "Center on Screen"
 msgstr "ਸਕ੍ਰੀਨ ਦੇ ਕੇਂਦਰ ਵਿੱਚ"
 
-#: docklets/Clippy/ClippyDockItem.vala:1329
+#: docklets/Clippy/ClippyDockItem.vala:1358
 msgid "Paste Automatically"
 msgstr "ਆਪਣੇ-ਆਪ ਪੇਸਟ ਕਰੋ"
 
-#: docklets/Clippy/ClippyDockItem.vala:1336
+#: docklets/Clippy/ClippyDockItem.vala:1365
 msgid "Save History to Disk"
 msgstr "ਇਤਿਹਾਸ ਡਿਸਕ 'ਤੇ ਸੰਭਾਲੋ"
 
@@ -692,93 +696,93 @@ msgstr ""
 "ਅਨੁਵਾਦਕ ਸਿਹਰਾ:\n"
 "ਪਲੈਂਕ ਰੀਲੋਡਡ ਟੀਮ"
 
-#: lib/Items/ApplicationDockItem.vala:690 lib/Items/FileDockItem.vala:285
-#: lib/Items/FileDockItem.vala:405
+#: lib/Items/ApplicationDockItem.vala:705 lib/Items/FileDockItem.vala:298
+#: lib/Items/FileDockItem.vala:418
 msgid "_Keep in Dock"
 msgstr "ਡੌਕ ਵਿੱਚ _ਰੱਖੋ"
 
-#: lib/Items/ApplicationDockItem.vala:698
+#: lib/Items/ApplicationDockItem.vala:713
 msgid "_Close All"
 msgstr "_ਸਾਰੇ ਬੰਦ ਕਰੋ"
 
-#: lib/Items/ApplicationDockItem.vala:698
+#: lib/Items/ApplicationDockItem.vala:713
 msgid "_Close"
 msgstr "_ਬੰਦ ਕਰੋ"
 
-#: lib/Items/ApplicationDockItem.vala:822
+#: lib/Items/ApplicationDockItem.vala:840
 #, c-format
 msgid "Drop to open with %s"
 msgstr "%s ਨਾਲ ਖੋਲ੍ਹਣ ਲਈ ਸੁੱਟੋ"
 
-#: lib/Items/FileDockItem.vala:274
+#: lib/Items/FileDockItem.vala:287
 msgid "_View Options"
 msgstr "_ਦ੍ਰਿਸ਼ ਵਿਕਲਪ"
 
-#: lib/Items/FileDockItem.vala:291 lib/Items/FileDockItem.vala:568
+#: lib/Items/FileDockItem.vala:304 lib/Items/FileDockItem.vala:581
 msgid "_Open in File Browser"
 msgstr "ਫਾਈਲ ਬ੍ਰਾਊਜ਼ਰ ਵਿੱਚ _ਖੋਲ੍ਹੋ"
 
-#: lib/Items/FileDockItem.vala:302
+#: lib/Items/FileDockItem.vala:315
 msgid "View Options"
 msgstr "ਦ੍ਰਿਸ਼ ਵਿਕਲਪ"
 
-#: lib/Items/FileDockItem.vala:306
+#: lib/Items/FileDockItem.vala:319
 msgid "_OK"
 msgstr "_ਠੀਕ ਹੈ"
 
-#: lib/Items/FileDockItem.vala:320
+#: lib/Items/FileDockItem.vala:333
 msgid "Sort By:"
 msgstr "ਇਸ ਨਾਲ ਕ੍ਰਮਬੱਧ ਕਰੋ:"
 
-#: lib/Items/FileDockItem.vala:324
+#: lib/Items/FileDockItem.vala:337
 msgid "Name"
 msgstr "ਨਾਮ"
 
-#: lib/Items/FileDockItem.vala:325
+#: lib/Items/FileDockItem.vala:338
 msgid "Kind"
 msgstr "ਕਿਸਮ"
 
-#: lib/Items/FileDockItem.vala:326
+#: lib/Items/FileDockItem.vala:339
 msgid "Size"
 msgstr "ਆਕਾਰ"
 
-#: lib/Items/FileDockItem.vala:327
+#: lib/Items/FileDockItem.vala:340
 msgid "Date Created"
 msgstr "ਬਣਾਈ ਤਾਰੀਖ"
 
-#: lib/Items/FileDockItem.vala:328
+#: lib/Items/FileDockItem.vala:341
 msgid "Date Modified"
 msgstr "ਸੋਧੀ ਤਾਰੀਖ"
 
-#: lib/Items/FileDockItem.vala:332
+#: lib/Items/FileDockItem.vala:345
 msgid "Style:"
 msgstr "ਸ਼ੈਲੀ:"
 
-#: lib/Items/FileDockItem.vala:336
+#: lib/Items/FileDockItem.vala:349
 msgid "Simple"
 msgstr "ਸਰਲ"
 
-#: lib/Items/FileDockItem.vala:337
+#: lib/Items/FileDockItem.vala:350
 msgid "Tile"
 msgstr "ਟਾਇਲ"
 
-#: lib/Items/FileDockItem.vala:341
+#: lib/Items/FileDockItem.vala:354
 msgid "Large Icons:"
 msgstr "ਵੱਡੇ ਆਈਕਨ:"
 
-#: lib/Items/FileDockItem.vala:348
+#: lib/Items/FileDockItem.vala:361
 msgid "Show Hidden Files:"
 msgstr "ਲੁਕਵੀਆਂ ਫਾਈਲਾਂ ਦਿਖਾਓ:"
 
-#: lib/Items/FileDockItem.vala:411
+#: lib/Items/FileDockItem.vala:424
 msgid "_Open"
 msgstr "_ਖੋਲ੍ਹੋ"
 
-#: lib/Items/FileDockItem.vala:415
+#: lib/Items/FileDockItem.vala:428
 msgid "Open Containing _Folder"
 msgstr "_ਫੋਲਡਰ ਖੋਲ੍ਹੋ"
 
-#: lib/Items/FileDockItem.vala:550 lib/Items/FileDockItem.vala:552
+#: lib/Items/FileDockItem.vala:563 lib/Items/FileDockItem.vala:565
 msgid "Empty Directory"
 msgstr "ਖਾਲੀ ਡਾਇਰੈਕਟਰੀ"
 
@@ -806,7 +810,7 @@ msgstr "_ਬਾਰੇ"
 msgid "_Quit"
 msgstr "ਬੰਦ _ਕਰੋ"
 
-#: lib/Widgets/PreferencesWindow.vala:117
+#: lib/Widgets/PreferencesWindow.vala:119
 msgid "Preferences"
 msgstr "ਪਸੰਦਾਂ"
 

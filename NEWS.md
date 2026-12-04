@@ -10,6 +10,7 @@
 - Keep a hidden dock hidden when Clippy's shortcut opens the history window
 - Show folder icons chosen in KDE file managers, such as Dolphin, on the dock and in folder menus (thanks LucaMaroglio)
 - Look up icons only for the four items in a folder's Tile preview, instead of for up to 512 items each time the folder changes
+- Add a Restrict to Monitor setting, which limits a dock to the windows on its own monitor, judged by each window's center: unpinned apps show only with a window there; indicators, previews, the window list, clicking, scrolling and Close act only on those windows; and with a restricted dock on each monitor, windows minimize to the dock on their own monitor (thanks cdmdotnet)
 - Translate Clippy's new strings into all 71 languages, and correct 536 translation errors found by checking every string against its English source
 - Use title case for labels in Turkish, Indonesian, Malay and Filipino and sentence case in the other languages, following each language's own conventions
 - Fix access keys in 60 languages so every key is a letter you can type, none is missing, and none clashes within a menu or dialog
