@@ -179,20 +179,26 @@ namespace Plank {
       draw_icon_fast (surface);
 
       var icons = new Gee.HashMap<string, string> ();
+      var files = new Gee.HashMap<string, File> ();
       var keys = new Gee.ArrayList<string> ();
 
       get_files (OwnedFile).map_iterator ().foreach ((display_name, file) => {
-        string icon, text;
+        string? icon = null;
+        string text;
         var uri = file.get_uri ();
         if (uri.has_suffix (".desktop")) {
+          // A launcher's name, which sorts it, comes with its icon
           ApplicationDockItem.parse_launcher (uri, out icon, out text);
         } else {
-          icon = DrawingService.get_icon_from_file (file) ?? "";
+          // Looked up after sorting, only for the four items drawn
           text = display_name ?? "";
         }
 
         var key = "%s%s".printf (text, uri);
-        icons.set (key, icon);
+        if (icon != null)
+          icons.set (key, icon);
+        else
+          files.set (key, file);
         keys.add (key);
 
         return true;
@@ -211,7 +217,8 @@ namespace Plank {
         if (++pos > 4)
           break;
 
-        var pbuf = DrawingService.load_icon (icons.get (s), icon_width, icon_height);
+        var icon = icons.get (s) ?? DrawingService.get_icon_from_file (files.get (s)) ?? "";
+        var pbuf = DrawingService.load_icon (icon, icon_width, icon_height);
         Gdk.cairo_set_source_pixbuf (cr, pbuf,
                                      x * (icon_width + offset) + offset + (icon_width - pbuf.width) / 2,
                                      y * (icon_height + offset) + offset + (icon_height - pbuf.height) / 2);
