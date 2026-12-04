@@ -8,6 +8,8 @@
 - Add Clippy options: Preview Size, Hotkey Window Position, Paste Automatically, which pastes the chosen entry into the window you were in, and Save History to Disk, which keeps the history across restarts
 - Record large copied images that arrive in chunks, such as screenshots copied in Brave, which Clippy used to drop
 - Keep a hidden dock hidden when Clippy's shortcut opens the history window
+- Show folder icons chosen in KDE file managers, such as Dolphin, on the dock and in folder menus (thanks LucaMaroglio)
+- Look up icons only for the four items in a folder's Tile preview, instead of for up to 512 items each time the folder changes
 - Translate Clippy's new strings into all 71 languages, and correct 536 translation errors found by checking every string against its English source
 - Use title case for labels in Turkish, Indonesian, Malay and Filipino and sentence case in the other languages, following each language's own conventions
 - Fix access keys in 60 languages so every key is a letter you can type, none is missing, and none clashes within a menu or dialog
