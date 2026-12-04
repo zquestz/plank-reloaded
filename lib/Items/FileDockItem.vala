@@ -100,6 +100,12 @@ namespace Plank {
 
     [CCode (instance_pos = -1)]
     void handle_dir_changed (File f, File? other, FileMonitorEvent event) {
+      // The folder's own icon, chosen in a KDE file manager
+      if (f.get_basename () == ".directory"
+          && (event == FileMonitorEvent.CHANGES_DONE_HINT || event == FileMonitorEvent.CREATED
+              || event == FileMonitorEvent.DELETED))
+        Icon = DrawingService.get_icon_from_file (OwnedFile) ?? DEFAULT_ICONS;
+
       reset_icon_buffer ();
     }
 

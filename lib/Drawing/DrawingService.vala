@@ -57,7 +57,7 @@ namespace Plank {
      */
     public static string ? get_icon_from_file (File file) {
       try {
-        var info = file.query_info (FileAttribute.STANDARD_ICON + ","
+        var info = file.query_info (FileAttribute.STANDARD_ICON + "," + FileAttribute.STANDARD_TYPE + ","
                                     + FILE_ATTRIBUTE_CUSTOM_ICON_NAME + "," + FILE_ATTRIBUTE_CUSTOM_ICON + ","
                                     + FileAttribute.THUMBNAIL_PATH, 0);
 
@@ -74,6 +74,13 @@ namespace Plank {
           return file.get_child (custom_icon).get_path ();
         }
 
+        // look for a folder icon chosen in a KDE file manager
+        if (info.get_file_type () == FileType.DIRECTORY) {
+          var directory_icon = get_icon_from_directory_file (file);
+          if (directory_icon != null)
+            return directory_icon;
+        }
+
         // look for a thumbnail
         unowned string thumb_icon = info.get_attribute_byte_string (FileAttribute.THUMBNAIL_PATH);
         if (thumb_icon != null && thumb_icon != "")
@@ -86,6 +93,41 @@ namespace Plank {
       }
 
       return null;
+    }
+
+    /**
+     * Gets the icon chosen for a folder in a KDE file manager, which keeps
+     * it in the folder's .directory file.
+     *
+     * @param folder the folder to get the icon for
+     * @return the icon name, path or URI, or null if none was chosen or
+     * it can't be found
+     */
+    static string ? get_icon_from_directory_file (File folder) {
+      if (!folder.is_native ())
+        return null;
+
+      string icon;
+      try {
+        var key_file = new KeyFile ();
+        key_file.load_from_file (folder.get_child (".directory").get_path (), KeyFileFlags.NONE);
+        icon = key_file.get_string (KeyFileDesktop.GROUP, KeyFileDesktop.KEY_ICON).strip ();
+      } catch {
+        return null;
+      }
+
+      if (icon == "")
+        return null;
+
+      // An icon file's path may be relative to the folder
+      if (icon.contains ("/") && !Path.is_absolute (icon) && !icon.has_prefix ("file://"))
+        icon = folder.resolve_relative_path (icon).get_path ();
+
+      // An icon that can't be found leaves the folder its own
+      if (try_get_icon_file (icon) == null && load_pixbuf (icon, 16) == null)
+        return null;
+
+      return icon;
     }
 
     /**
