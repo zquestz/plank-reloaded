@@ -713,8 +713,8 @@ along with plank.  If not, see <http://www.gnu.org/licenses/>.
                 >Tooltips:</property>
               </object>
               <packing>
-                <property name="left_attach">0</property>
-                <property name="top_attach">9</property>
+                <property name="left_attach">2</property>
+                <property name="top_attach">8</property>
               </packing>
             </child>
             <child>
@@ -725,8 +725,8 @@ along with plank.  If not, see <http://www.gnu.org/licenses/>.
                 <property name="valign">center</property>
               </object>
               <packing>
-                <property name="left_attach">1</property>
-                <property name="top_attach">9</property>
+                <property name="left_attach">3</property>
+                <property name="top_attach">8</property>
               </packing>
             </child>
             <child>
@@ -740,7 +740,7 @@ along with plank.  If not, see <http://www.gnu.org/licenses/>.
                 >Window Previews:</property>
               </object>
               <packing>
-                <property name="left_attach">2</property>
+                <property name="left_attach">0</property>
                 <property name="top_attach">9</property>
               </packing>
             </child>
@@ -752,7 +752,7 @@ along with plank.  If not, see <http://www.gnu.org/licenses/>.
                 <property name="valign">center</property>
               </object>
               <packing>
-                <property name="left_attach">3</property>
+                <property name="left_attach">1</property>
                 <property name="top_attach">9</property>
               </packing>
             </child>
