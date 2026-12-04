@@ -58,6 +58,7 @@ namespace Plank {
     public static string ? get_icon_from_file (File file) {
       try {
         var info = file.query_info (FileAttribute.STANDARD_ICON + "," + FileAttribute.STANDARD_TYPE + ","
+                                    + FileAttribute.UNIX_IS_MOUNTPOINT + ","
                                     + FILE_ATTRIBUTE_CUSTOM_ICON_NAME + "," + FILE_ATTRIBUTE_CUSTOM_ICON + ","
                                     + FileAttribute.THUMBNAIL_PATH, 0);
 
@@ -75,7 +76,8 @@ namespace Plank {
         }
 
         // look for a folder icon chosen in a KDE file manager
-        if (info.get_file_type () == FileType.DIRECTORY) {
+        if (info.get_file_type () == FileType.DIRECTORY
+            && !(info.get_attribute_boolean (FileAttribute.UNIX_IS_MOUNTPOINT) && is_unmounted_automount (file))) {
           var directory_icon = get_icon_from_directory_file (file);
           if (directory_icon != null)
             return directory_icon;
@@ -133,6 +135,17 @@ namespace Plank {
         return null;
 
       return icon;
+    }
+
+    /**
+     * Whether a folder is an automount point that isn't mounted yet, with
+     * only autofs mounted there. Reading inside it would mount it, and with
+     * its server offline, block until the mount times out.
+     */
+    static bool is_unmounted_automount (File folder) {
+      // Once mounted, the share's own mount is the last one at the path
+      var mount = new UnixMountEntry (folder.get_path ());
+      return mount != null && mount.get_fs_type () == "autofs";
     }
 
     /**
