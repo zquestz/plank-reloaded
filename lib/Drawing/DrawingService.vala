@@ -107,10 +107,15 @@ namespace Plank {
       if (!folder.is_native ())
         return null;
 
+      // Only a regular file, as opening a FIFO would wait for a writer
+      var path = folder.get_child (".directory").get_path ();
+      if (!FileUtils.test (path, FileTest.IS_REGULAR))
+        return null;
+
       string icon;
       try {
         var key_file = new KeyFile ();
-        key_file.load_from_file (folder.get_child (".directory").get_path (), KeyFileFlags.NONE);
+        key_file.load_from_file (path, KeyFileFlags.NONE);
         icon = key_file.get_string (KeyFileDesktop.GROUP, KeyFileDesktop.KEY_ICON).strip ();
       } catch {
         return null;
