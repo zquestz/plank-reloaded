@@ -643,9 +643,6 @@ namespace Plank {
       // come or gone past its edge, which decides whether a gapless dock
       // polls the edge
       controller.hide_manager.screen_update_ended ();
-
-      // Which windows a dock restricted to its monitor shows may have changed
-      dock_monitor_changed ();
     }
 
     void dock_monitor_changed () {
@@ -731,6 +728,12 @@ namespace Plank {
 #endif
 
       thaw_notify ();
+
+      // The dock may be on another monitor now. A dock restricted to its
+      // monitor shows the new one's windows right away, rather than when a
+      // work-area episode stops sampling seconds later; each later change
+      // comes through here again
+      dock_monitor_changed ();
 
       // Monitor geometry needs no stability verification: invalid readings
       // never get this far, and only work-area margins can look plausible

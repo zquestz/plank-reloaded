@@ -103,8 +103,9 @@ namespace Plank {
     }
 
     /**
-     * Called once the dock's monitor is measured, at first and after every
-     * screen update, as the dock may be on another monitor now.
+     * Called once the dock's monitor is measured, at first and whenever a
+     * screen update changes the dock's area, as the dock may be on another
+     * monitor now.
      */
     internal void dock_monitor_changed () {
       if (!restrict_to_monitor)
