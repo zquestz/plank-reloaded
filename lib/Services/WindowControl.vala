@@ -666,7 +666,7 @@ namespace Plank {
       return xids;
     }
 
-    public static bool update_icon_regions (Bamf.Application app, Gdk.Rectangle rect) {
+    public static bool update_icon_regions (Bamf.Application app, Gdk.Rectangle rect, Gdk.Rectangle? monitor = null) {
       Array<uint32>? xids = get_xids (app);
 
       // An application that has just closed can already be gone from BAMF,
@@ -682,14 +682,15 @@ namespace Plank {
       error_trap_push ();
 
       // A window Wnck doesn't know yet, while it lags BAMF, misses the
-      // region, which the result reports
+      // region, which the result reports. One off the given monitor is left
+      // for a dock on its own monitor, and counts as done
       var complete = true;
       for (var i = 0; i < xids.length; i++) {
         unowned Wnck.Window window = get_wnck_window (xids.index (i));
-        if (window != null)
-          window.set_icon_geometry (rect.x, rect.y, rect.width, rect.height);
-        else
+        if (window == null)
           complete = false;
+        else if (window_in_monitor_scope (window, monitor))
+          window.set_icon_geometry (rect.x, rect.y, rect.width, rect.height);
       }
 
       error_trap_pop_ignored ();

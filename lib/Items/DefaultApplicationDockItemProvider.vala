@@ -47,6 +47,7 @@ namespace Plank {
       Prefs.notify["CurrentWorkspaceOnly"].connect (handle_setting_changed);
       Prefs.notify["PinnedOnly"].connect (handle_pinned_only_changed);
       Prefs.notify["RestrictToMonitor"].connect (handle_restrict_to_monitor_changed);
+      Prefs.notify["ActiveDisplay"].connect (handle_active_display_changed);
 
       WindowControl.get_wnck_screen ().window_opened.connect_after (handle_window_opened);
 
@@ -64,6 +65,7 @@ namespace Plank {
       Prefs.notify["CurrentWorkspaceOnly"].disconnect (handle_setting_changed);
       Prefs.notify["PinnedOnly"].disconnect (handle_pinned_only_changed);
       Prefs.notify["RestrictToMonitor"].disconnect (handle_restrict_to_monitor_changed);
+      Prefs.notify["ActiveDisplay"].disconnect (handle_active_display_changed);
 
       WindowControl.get_wnck_screen ().window_opened.disconnect (handle_window_opened);
 
@@ -103,6 +105,21 @@ namespace Plank {
     }
 
     /**
+     * The monitor whose windows the dock's items give their minimize
+     * targets to, or null for all windows. A dock restricted to its monitor
+     * leaves the windows elsewhere to the docks on theirs, unless it follows
+     * the active display, as then it is the one dock for every monitor.
+     *
+     * @return the monitor, or null
+     */
+    internal Gdk.Rectangle? get_icon_region_monitor () {
+      if (Prefs.ActiveDisplay)
+        return null;
+
+      return get_restricted_monitor ();
+    }
+
+    /**
      * Called once the dock's monitor is measured, at first and whenever a
      * screen update changes the dock's area, as the dock may be on another
      * monitor now.
@@ -113,6 +130,10 @@ namespace Plank {
 
       refresh_windows_on_monitor ();
       update_visible_elements ();
+
+      // Windows can be on the dock's monitor now without having crossed
+      // onto it
+      resend_icon_regions ();
     }
 
     public void trigger_update_visible_elements (bool update_indicator) {
@@ -301,6 +322,16 @@ namespace Plank {
         disconnect_monitor_tracking ();
 
       update_visible_elements ();
+
+      // Which windows get minimize targets changes with the setting
+      resend_icon_regions ();
+    }
+
+    // Following the active display or not changes which windows a dock
+    // restricted to its monitor gives minimize targets to
+    void handle_active_display_changed () {
+      if (restrict_to_monitor)
+        resend_icon_regions ();
     }
 
     void connect_monitor_tracking () {
@@ -365,6 +396,27 @@ namespace Plank {
 
       windows_on_monitor[xid] = on_monitor;
       update_visible_elements ();
+
+      // A window that came onto the dock's monitor needs its minimize
+      // target, which a dock staying there gave only to the windows already
+      // on it
+      if (on_monitor)
+        resend_icon_regions ();
+    }
+
+    // Gives the windows of the dock's items their minimize targets again,
+    // as which windows get them has changed. Until the dock is first shown
+    // its items have no place, and its first draw sends every target
+    void resend_icon_regions () {
+      unowned DockController? controller = get_dock ();
+      if (controller == null || !controller.window.get_realized ())
+        return;
+
+      foreach (var element in visible_elements) {
+        unowned ApplicationDockItem? appitem = (element as ApplicationDockItem);
+        if (appitem != null)
+          controller.window.update_icon_region (appitem);
+      }
     }
 
     void handle_pinned_only_changed () {

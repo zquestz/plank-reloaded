@@ -135,8 +135,9 @@ namespace Plank {
 
     uint merged_inactive_timer_id = 0U;
 
-    // The region last given to the windows of this item's applications, and
-    // whether every one of them got it
+    // The region last given to the windows of this item's applications, or
+    // to those on the dock's monitor alone, and whether every one of them
+    // got it
     Gdk.Rectangle icon_region;
     bool icon_region_set = false;
 
@@ -298,7 +299,10 @@ namespace Plank {
     /**
      * Gives the windows of this item's applications a region to minimize
      * to, unless every one of them already has it. A window that missed it,
-     * as one Wnck doesn't know yet, gets it on the next call.
+     * as one Wnck doesn't know yet, gets it on the next call. A dock
+     * restricted to its monitor that doesn't follow the active display
+     * gives it only to the windows there, so whatever changes which windows
+     * those are has to force it.
      *
      * @param region the region, in root window coordinates
      * @param force whether to give it anyway, as to a window just added
@@ -307,8 +311,11 @@ namespace Plank {
       if (!force && icon_region_set && icon_region == region)
         return;
 
+      unowned DefaultApplicationDockItemProvider? default_provider = (Container as DefaultApplicationDockItemProvider);
+      Gdk.Rectangle? monitor = (default_provider != null ? default_provider.get_icon_region_monitor () : null);
+
       icon_region = region;
-      icon_region_set = WindowControl.update_icon_regions (App, region);
+      icon_region_set = WindowControl.update_icon_regions (App, region, monitor);
     }
 
     public bool is_running () {
