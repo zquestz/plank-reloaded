@@ -129,6 +129,7 @@ namespace PlankTests {
     Test.add_func ("/Services/PreviewLayout/tight_space", preview_layout_tight_space);
     Test.add_func ("/Services/PreviewPosition/edges", preview_position_edges);
     Test.add_func ("/Services/PreviewPosition/clamped", preview_position_clamped);
+    Test.add_func ("/Services/FolderGrid/columns", folder_grid_columns);
     Test.add_func ("/Services/PreviewZone/bottom", preview_zone_bottom);
     Test.add_func ("/Services/PreviewZone/side", preview_zone_side);
     Test.add_func ("/Services/PreviewZone/dock_end", preview_zone_dock_end);
@@ -2162,6 +2163,30 @@ namespace PlankTests {
 
     compute_preview_position (out x, out y, Gtk.PositionType.LEFT, 80, -1000, 300, 600, 10, upper_monitor);
     assert (y == -1080);
+  }
+
+  void folder_grid_columns () {
+    // No launchers still take a column, for the empty folder's note
+    assert (compute_folder_grid_columns (0, 8, 10) == 1);
+
+    // A few launchers share one row
+    assert (compute_folder_grid_columns (1, 8, 10) == 1);
+    assert (compute_folder_grid_columns (3, 8, 10) == 3);
+    assert (compute_folder_grid_columns (4, 8, 10) == 4);
+
+    // More make a grid slightly wider than tall
+    assert (compute_folder_grid_columns (5, 8, 10) == 3);
+    assert (compute_folder_grid_columns (6, 8, 10) == 3);
+    assert (compute_folder_grid_columns (7, 8, 10) == 4);
+    assert (compute_folder_grid_columns (12, 8, 10) == 4);
+    assert (compute_folder_grid_columns (16, 8, 10) == 5);
+    assert (compute_folder_grid_columns (100, 8, 10) == 8);
+
+    // Never more columns than fit along the dock, but always one
+    assert (compute_folder_grid_columns (4, 8, 2) == 2);
+    assert (compute_folder_grid_columns (30, 8, 3) == 3);
+    assert (compute_folder_grid_columns (30, 8, 0) == 1);
+    assert (compute_folder_grid_columns (30, 8, -2) == 1);
   }
 
   void preview_zone_bottom () {

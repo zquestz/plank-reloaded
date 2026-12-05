@@ -780,6 +780,10 @@ msgstr "Semplice"
 
 #: lib/Items/FileDockItem.vala:350
 msgid "Tile"
+msgstr "Mosaico"
+
+#: lib/Items/FileDockItem.vala
+msgid "Grid"
 msgstr "Griglia"
 
 #: lib/Items/FileDockItem.vala:354
