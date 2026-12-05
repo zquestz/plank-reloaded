@@ -75,8 +75,8 @@ namespace Plank {
      * Bamf.Application instance before returning it.
      *
      * Originally discovered with LibreOffice:
-     * See: https://bugs.launchpad.net/bamf/+bug/1026426
-     * See: https://bugs.launchpad.net/plank/+bug/1029555
+     * See: [[https://bugs.launchpad.net/bamf/+bug/1026426]]
+     * See: [[https://bugs.launchpad.net/plank/+bug/1029555]]
      */
     public Bamf.Application? App {
       internal get {

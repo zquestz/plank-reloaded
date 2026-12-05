@@ -227,7 +227,7 @@ msgstr "Shfaq të pafiksuar:"
 
 #: data/ui/preferences.ui:685
 msgid "Restrict to Workspace:"
-msgstr "Kufizoje me hapësirën e punës:"
+msgstr "Kufizoje në hapësirën e punës:"
 
 #: data/ui/preferences.ui:713
 msgid "Tooltips:"

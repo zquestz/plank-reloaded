@@ -227,7 +227,7 @@ msgstr "Mostra sbloccati:"
 
 #: data/ui/preferences.ui:685
 msgid "Restrict to Workspace:"
-msgstr "Limita ad area di lavoro:"
+msgstr "Limita all'area di lavoro:"
 
 #: data/ui/preferences.ui:713
 msgid "Tooltips:"

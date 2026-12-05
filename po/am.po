@@ -223,7 +223,7 @@ msgstr "ያልተሰካውን ማሳያ:"
 
 #: data/ui/preferences.ui:685
 msgid "Restrict to Workspace:"
-msgstr "ለ ስራ ቦታ ብቻ መገደቢያ:"
+msgstr "ለስራ ቦታ ብቻ መገደቢያ:"
 
 #: data/ui/preferences.ui:713
 msgid "Tooltips:"
