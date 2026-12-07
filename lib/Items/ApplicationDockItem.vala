@@ -580,10 +580,9 @@ namespace Plank {
      * {@inheritDoc}
      */
     protected override AnimationType on_scrolled (Gdk.ScrollDirection direction, Gdk.ModifierType mod, uint32 event_time) {
-      unowned DefaultApplicationDockItemProvider? default_provider = (Container as DefaultApplicationDockItemProvider);
-      var monitor = Helpers.restricted_monitor (default_provider);
-
-      if (App == null || WindowControl.window_count (App, monitor) == 0)
+      // The windows the menu and the previews list, in their order
+      var windows = get_window_list ();
+      if (windows.is_empty)
         return AnimationType.NONE;
 
       if (GLib.get_monotonic_time () - LastScrolled < ITEM_SCROLL_DURATION * 1000)
@@ -591,10 +590,17 @@ namespace Plank {
 
       LastScrolled = GLib.get_monotonic_time ();
 
+      var xids = new Array<uint32> ();
+      foreach (var window in windows) {
+        // append_val takes the address of its argument
+        uint32 xid = window.get_xid ();
+        xids.append_val (xid);
+      }
+
       if (direction == Gdk.ScrollDirection.UP || direction == Gdk.ScrollDirection.LEFT) {
-        WindowControl.focus_previous (App, event_time, Helpers.current_workspace_only (default_provider), monitor);
+        WindowControl.focus_previous (xids, event_time);
       } else {
-        WindowControl.focus_next (App, event_time, Helpers.current_workspace_only (default_provider), monitor);
+        WindowControl.focus_next (xids, event_time);
       }
 
       return AnimationType.DARKEN;
@@ -647,9 +653,9 @@ namespace Plank {
      * its applications that aren't transient, are user visible and that
      * Wnck knows, and only those on the current workspace or the dock's
      * monitor when the dock is restricted to them, by the same tests as the
-     * window count.
+     * window count. Scrolling on the item cycles through the same list.
      *
-     * @return the windows, those of the item's own application first
+     * @return the windows, in the order they opened, oldest first
      */
     internal Gee.ArrayList<Bamf.Window> get_window_list () {
       var window_list = new Gee.ArrayList<Bamf.Window> ();
@@ -687,7 +693,24 @@ namespace Plank {
         window_list.add (window);
       }
 
-      return window_list;
+      if (window_list.size < 2)
+        return window_list;
+
+      // BAMF lists the newest first, and the item's own application before
+      // the merged ones; Wnck keeps the window manager's mapping order,
+      // oldest first, which every window here is in, as Wnck knows them all
+      var by_xid = new Gee.HashMap<ulong, Bamf.Window> ();
+      foreach (var window in window_list)
+        by_xid[window.get_xid ()] = window;
+
+      var ordered = new Gee.ArrayList<Bamf.Window> ();
+      foreach (unowned Wnck.Window wnck_window in WindowControl.get_wnck_screen ().get_windows ()) {
+        var window = by_xid[wnck_window.get_xid ()];
+        if (window != null)
+          ordered.add (window);
+      }
+
+      return ordered;
     }
 
     /**

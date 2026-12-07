@@ -638,34 +638,6 @@ namespace Plank {
       return window_count;
     }
 
-    public static Array<uint32> get_app_xids_on_workspace (Bamf.Application? app) {
-      Array<uint32> xids = new Array<uint32> ();
-
-      warn_if_fail (app != null);
-
-      if (app == null)
-        return xids;
-
-      unowned Wnck.Workspace? active_workspace = get_wnck_screen ().get_active_workspace ();
-      Array<uint32> app_xids = get_xids (app);
-
-      if (active_workspace == null) {
-        return app_xids;
-      }
-
-      foreach (uint32 xid in app_xids) {
-        unowned Wnck.Window? window = get_wnck_window (xid);
-
-        if (window == null)
-          continue;
-
-        if (window_is_on_workspace (window, active_workspace))
-          xids.append_val (xid);
-      }
-
-      return xids;
-    }
-
     public static bool update_icon_regions (Bamf.Application app, Gdk.Rectangle rect, Gdk.Rectangle? monitor = null) {
       Array<uint32>? xids = get_xids (app);
 
@@ -762,43 +734,36 @@ namespace Plank {
       center_and_focus_window (w, event_time);
     }
 
-    static int find_active_xid_index (Array<uint32>? xids) {
-      var i = 0;
-      for ( ; xids != null && i < xids.length; i++) {
-        unowned Wnck.Window? window = get_wnck_window (xids.index (i));
-        if (window != null && window.is_active ())
-          break;
-      }
-      return i;
-    }
+    // Where the active window is in a list, or the list's length when it
+    // isn't there. A dialog counts as the window it belongs to, since a list
+    // leaves dialogs out, and focusing a window with one open activates the
+    // dialog; the depth limit guards against a transient loop
+    static int find_active_xid_index (Array<uint32> xids) {
+      unowned Wnck.Window? active = get_wnck_screen ().get_active_window ();
 
-    // The windows scrolling on an item cycles through
-    static Array<uint32>? get_focus_cycle_xids (Bamf.Application app, bool focus_workspace, Gdk.Rectangle? monitor) {
-      Array<uint32>? xids = focus_workspace ? get_app_xids_on_workspace (app) : get_xids (app);
-
-      if (xids == null || monitor == null)
-        return xids;
-
-      var xids_on_monitor = new Array<uint32> ();
-      foreach (uint32 xid in xids) {
-        unowned Wnck.Window? window = get_wnck_window (xid);
-        if (window != null && window_is_on_monitor (window, monitor))
-          xids_on_monitor.append_val (xid);
+      for (var depth = 0; active != null && depth < 8; depth++, active = active.get_transient ()) {
+        for (var i = 0; i < xids.length; i++) {
+          if (xids.index (i) == (uint32) active.get_xid ())
+            return i;
+        }
       }
 
-      return xids_on_monitor;
+      return (int) xids.length;
     }
 
-    public static void focus_previous (Bamf.Application app, uint32 event_time, bool focus_workspace, Gdk.Rectangle? monitor = null) {
-      Array<uint32>? xids = get_focus_cycle_xids (app, focus_workspace, monitor);
-
-      warn_if_fail (xids != null);
-
-      if (xids == null || xids.length == 0)
+    /**
+     * Focuses the window before the active one in a list, wrapping around,
+     * or the last one when none of them is active.
+     *
+     * @param xids the windows, in the order an item lists them
+     * @param event_time the time of the event asking for it
+     */
+    public static void focus_previous (Array<uint32> xids, uint32 event_time) {
+      if (xids.length == 0)
         return;
 
-      var i = find_active_xid_index (xids);
-      i = i < xids.length ? i - 1 : 0;
+      // With none active, the index is the length, so this is the last
+      var i = find_active_xid_index (xids) - 1;
 
       if (i < 0)
         i = (int) xids.length - 1;
@@ -806,18 +771,21 @@ namespace Plank {
       focus_window_by_xid (xids.index (i), event_time);
     }
 
-    public static void focus_next (Bamf.Application app, uint32 event_time, bool focus_workspace, Gdk.Rectangle? monitor = null) {
-      Array<uint32>? xids = get_focus_cycle_xids (app, focus_workspace, monitor);
-
-      warn_if_fail (xids != null);
-
-      if (xids == null || xids.length == 0)
+    /**
+     * Focuses the window after the active one in a list, wrapping around,
+     * or the first one when none of them is active.
+     *
+     * @param xids the windows, in the order an item lists them
+     * @param event_time the time of the event asking for it
+     */
+    public static void focus_next (Array<uint32> xids, uint32 event_time) {
+      if (xids.length == 0)
         return;
 
-      var i = find_active_xid_index (xids);
-      i = i < xids.length ? i + 1 : 0;
+      // With none active, the index is the length, so this is the first
+      var i = find_active_xid_index (xids) + 1;
 
-      if (i == xids.length)
+      if (i >= xids.length)
         i = 0;
 
       focus_window_by_xid (xids.index (i), event_time);
