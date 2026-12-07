@@ -19,6 +19,9 @@ using Plank;
 
 namespace Docky {
   public class ClippyPreferences : DockItemPreferences {
+    // The counts the menu offers
+    public const int[] ENTRY_COUNTS = { 5, 10, 15, 20, 25, 50, 100 };
+
     [Description (nick = "max-entries", blurb = "How many recent clipboard entries to keep.")]
     public uint MaxEntries { get; set; default = 15; }
 
@@ -67,13 +70,27 @@ namespace Docky {
       HotkeyPosition = 0;
     }
 
-    // The menus offer 0 to 2, so a larger value edited in by hand is brought
-    // back to 2, the largest, which the code uses for it anyway
+    // Values edited in by hand are brought to ones the menus offer, so they
+    // show the value in use
     protected override void verify (string prop) {
       base.verify (prop);
 
       switch (prop) {
+      case "MaxEntries":
+        // Up to the next count offered, or down to the largest, so a 0
+        // can't delete the saved history
+        foreach (var count in ENTRY_COUNTS) {
+          if (MaxEntries <= (uint) count) {
+            if (MaxEntries != (uint) count) {
+              MaxEntries = count;
+            }
+            return;
+          }
+        }
+        MaxEntries = ENTRY_COUNTS[ENTRY_COUNTS.length - 1];
+        break;
       case "PreviewSize":
+        // The menu offers 0 to 2, and the code uses 2 for anything larger
         if (PreviewSize > 2) {
           PreviewSize = 2;
         }

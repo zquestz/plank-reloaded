@@ -1321,10 +1321,9 @@ namespace Docky {
       var max_entries_item = new Gtk.MenuItem.with_label(MAX_ENTRIES_LABEL);
       var max_entries_menu = new Gtk.Menu();
 
-      int[] entry_counts = { 5, 10, 15, 20, 25, 50, 100 };
       unowned GLib.SList<Gtk.RadioMenuItem> group = null;
 
-      foreach (var count in entry_counts) {
+      foreach (var count in ClippyPreferences.ENTRY_COUNTS) {
         var item = new Gtk.RadioMenuItem.with_label(group, count.to_string());
         group = item.get_group();
 
