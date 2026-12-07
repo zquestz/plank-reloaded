@@ -58,7 +58,6 @@ namespace Plank {
     public static string ? get_icon_from_file (File file) {
       try {
         var info = file.query_info (FileAttribute.STANDARD_ICON + "," + FileAttribute.STANDARD_TYPE + ","
-                                    + FileAttribute.UNIX_IS_MOUNTPOINT + ","
                                     + FILE_ATTRIBUTE_CUSTOM_ICON_NAME + "," + FILE_ATTRIBUTE_CUSTOM_ICON + ","
                                     + FileAttribute.THUMBNAIL_PATH, 0);
 
@@ -76,8 +75,7 @@ namespace Plank {
         }
 
         // look for a folder icon chosen in a KDE file manager
-        if (info.get_file_type () == FileType.DIRECTORY
-            && !(info.get_attribute_boolean (FileAttribute.UNIX_IS_MOUNTPOINT) && is_unmounted_automount (file))) {
+        if (info.get_file_type () == FileType.DIRECTORY && !is_unmounted_automount (file)) {
           var directory_icon = get_icon_from_directory_file (file);
           if (directory_icon != null)
             return directory_icon;
@@ -138,13 +136,17 @@ namespace Plank {
     }
 
     /**
-     * Whether a folder is an automount point that isn't mounted yet, with
-     * only autofs mounted there. Reading inside it would mount it, and with
+     * Whether a folder is an automounted share that isn't mounted yet, so
+     * it is on autofs. Reading inside it would mount it, and with
      * its server offline, block until the mount times out.
      */
     static bool is_unmounted_automount (File folder) {
-      // Once mounted, the share's own mount is the last one at the path
-      var mount = new UnixMountEntry (folder.get_path ());
+      // The mount the folder is on, by its real path, as the mount table lists
+      // them. A share that isn't mounted yet sits on autofs, either at its own
+      // path or as a plain folder of its parent's; once mounted, its own mount
+      // is the last one at the path
+      var path = Posix.realpath (folder.get_path ()) ?? folder.get_path ();
+      var mount = new UnixMountEntry.@for (path);
       return mount != null && mount.get_fs_type () == "autofs";
     }
 
