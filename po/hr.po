@@ -802,7 +802,7 @@ msgstr "Ispustite aplikacije ili datoteke ovdje"
 
 #: lib/Items/PlankDockItem.vala:66
 msgid "Get _Help Online..."
-msgstr "Potraži pomoć na _mreži"
+msgstr "Potraži pomoć na _mreži..."
 
 #: lib/Items/PlankDockItem.vala:70
 msgid "_Translate This Application..."

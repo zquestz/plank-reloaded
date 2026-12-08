@@ -818,7 +818,7 @@ msgstr "الحصول على ال_مساعدة عبر الشبكة..."
 
 #: lib/Items/PlankDockItem.vala:70
 msgid "_Translate This Application..."
-msgstr "ترجم هذا الت_طبيق"
+msgstr "ترجم هذا الت_طبيق..."
 
 #: lib/Items/PlankDockItem.vala:76
 msgid "_Preferences"

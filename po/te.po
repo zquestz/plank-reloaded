@@ -792,11 +792,11 @@ msgstr "అప్లికేషన్లు కానీ ఫైల్స్ క
 
 #: lib/Items/PlankDockItem.vala:66
 msgid "Get _Help Online..."
-msgstr "అంతర్జాలంలో _సహాయాన్ని పొందు"
+msgstr "అంతర్జాలంలో _సహాయాన్ని పొందు..."
 
 #: lib/Items/PlankDockItem.vala:70
 msgid "_Translate This Application..."
-msgstr "ఈ అప్లికేషన్‌ను _తర్జుమా చేయి"
+msgstr "ఈ అప్లికేషన్‌ను _తర్జుమా చేయి..."
 
 #: lib/Items/PlankDockItem.vala:76
 msgid "_Preferences"

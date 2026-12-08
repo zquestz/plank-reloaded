@@ -796,11 +796,11 @@ msgstr "Fayl yoki dasturlarni bu yerga tashlang"
 
 #: lib/Items/PlankDockItem.vala:66
 msgid "Get _Help Online..."
-msgstr "Onlayn yordam _olish"
+msgstr "Onlayn yordam _olish..."
 
 #: lib/Items/PlankDockItem.vala:70
 msgid "_Translate This Application..."
-msgstr "_Ushbu dasturni tarjima qilish"
+msgstr "_Ushbu dasturni tarjima qilish..."
 
 #: lib/Items/PlankDockItem.vala:76
 msgid "_Preferences"

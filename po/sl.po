@@ -804,11 +804,11 @@ msgstr "Spustite aplikacije ali datoteke sem"
 
 #: lib/Items/PlankDockItem.vala:66
 msgid "Get _Help Online..."
-msgstr "Poišči _pomoč na spletu"
+msgstr "Poišči _pomoč na spletu..."
 
 #: lib/Items/PlankDockItem.vala:70
 msgid "_Translate This Application..."
-msgstr "Pr_evedi to aplikacijo"
+msgstr "Pr_evedi to aplikacijo..."
 
 #: lib/Items/PlankDockItem.vala:76
 msgid "_Preferences"

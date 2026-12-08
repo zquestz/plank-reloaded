@@ -807,7 +807,7 @@ msgstr "Zde přetáhněte vaše aplikace nebo soubory"
 
 #: lib/Items/PlankDockItem.vala:66
 msgid "Get _Help Online..."
-msgstr "Po_moc online"
+msgstr "Po_moc online..."
 
 #: lib/Items/PlankDockItem.vala:70
 msgid "_Translate This Application..."

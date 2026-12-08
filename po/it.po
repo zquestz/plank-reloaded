@@ -812,7 +812,7 @@ msgstr "_Ottieni aiuto online..."
 
 #: lib/Items/PlankDockItem.vala:70
 msgid "_Translate This Application..."
-msgstr "_Traduci questa applicazione"
+msgstr "_Traduci questa applicazione..."
 
 #: lib/Items/PlankDockItem.vala:76
 msgid "_Preferences"

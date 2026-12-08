@@ -800,7 +800,7 @@ msgstr "ഓൺലൈനിൽ നിന്നും സഹായം _ലഭ്�
 
 #: lib/Items/PlankDockItem.vala:70
 msgid "_Translate This Application..."
-msgstr "_ഈ പ്രയോഗം പരിഭാഷപ്പെടുത്തുക"
+msgstr "_ഈ പ്രയോഗം പരിഭാഷപ്പെടുത്തുക..."
 
 #: lib/Items/PlankDockItem.vala:76
 msgid "_Preferences"

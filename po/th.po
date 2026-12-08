@@ -789,11 +789,11 @@ msgstr "ลากวางไฟล์ลงที่นี่"
 
 #: lib/Items/PlankDockItem.vala:66
 msgid "Get _Help Online..."
-msgstr "_ขอความช่วยเหลือออนไลน์"
+msgstr "_ขอความช่วยเหลือออนไลน์..."
 
 #: lib/Items/PlankDockItem.vala:70
 msgid "_Translate This Application..."
-msgstr "แป_ลแอปพลิเคชันนี้"
+msgstr "แป_ลแอปพลิเคชันนี้..."
 
 #: lib/Items/PlankDockItem.vala:76
 msgid "_Preferences"

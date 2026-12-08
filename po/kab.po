@@ -794,11 +794,11 @@ msgstr "Serreḥ i yesnasen neɣ ifuyla dagi"
 
 #: lib/Items/PlankDockItem.vala:66
 msgid "Get _Help Online..."
-msgstr "Awi-d _tallalt deg umnaḍ"
+msgstr "Awi-d _tallalt deg umnaḍ..."
 
 #: lib/Items/PlankDockItem.vala:70
 msgid "_Translate This Application..."
-msgstr "_Suqel asnas-agi"
+msgstr "_Suqel asnas-agi..."
 
 #: lib/Items/PlankDockItem.vala:76
 msgid "_Preferences"

@@ -814,7 +814,7 @@ msgstr "Déposer ici des applications ou des fichiers"
 
 #: lib/Items/PlankDockItem.vala:66
 msgid "Get _Help Online..."
-msgstr "Obtenir de l'_aide en ligne"
+msgstr "Obtenir de l'_aide en ligne..."
 
 #: lib/Items/PlankDockItem.vala:70
 msgid "_Translate This Application..."
