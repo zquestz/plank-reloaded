@@ -433,6 +433,7 @@ namespace Plank {
     [CCode (instance_pos = -1)]
     void handle_scoped_window_opened (Wnck.Screen screen, Wnck.Window window) {
       window.state_changed.connect_after (handle_window_state_changed);
+      update_scoped_states ();
     }
 
     // A window that needed attention can close while another of its
@@ -576,6 +577,10 @@ namespace Plank {
       if (appitem != null) {
         appitem.app_closed.connect (app_closed);
         appitem.pin_launcher.connect (pin_item);
+
+        // Its state was set before it joined the dock, from all its windows
+        if (scope_tracking)
+          appitem.update_scoped_state ();
 
         // Launchers loaded at startup were registered together in prepare ()
         if (Container != null && !(appitem is TransientDockItem)) {
