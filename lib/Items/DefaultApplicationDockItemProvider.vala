@@ -27,6 +27,10 @@ namespace Plank {
     bool current_workspace_only;
     bool restrict_to_monitor;
 
+    // Whether the dock watches the focus and the windows' attention, as it
+    // does while restricted to some windows
+    bool scope_tracking = false;
+
     // Whether each window was on the dock's monitor when last checked, so a
     // window moving or resizing updates the dock only when it crosses to or
     // from that monitor
@@ -59,6 +63,8 @@ namespace Plank {
 
       if (restrict_to_monitor)
         connect_monitor_tracking ();
+
+      update_scope_tracking ();
     }
 
     ~DefaultApplicationDockItemProvider () {
@@ -74,6 +80,9 @@ namespace Plank {
 
       if (restrict_to_monitor)
         disconnect_monitor_tracking ();
+
+      if (scope_tracking)
+        disconnect_scope_tracking ();
     }
 
     /**
@@ -130,6 +139,7 @@ namespace Plank {
 
       refresh_windows_on_monitor ();
       update_visible_elements ();
+      update_scoped_states ();
 
       // Windows can be on the dock's monitor now without having crossed
       // onto it
@@ -285,6 +295,7 @@ namespace Plank {
         return;
 
       update_visible_elements ();
+      update_scoped_states ();
     }
 
     [CCode (instance_pos = -1)]
@@ -294,6 +305,7 @@ namespace Plank {
         return;
 
       update_visible_elements ();
+      update_scoped_states ();
     }
 
     void handle_setting_changed () {
@@ -307,7 +319,9 @@ namespace Plank {
       else
         disconnect_wnck ();
 
+      update_scope_tracking ();
       update_visible_elements ();
+      update_scoped_states ();
     }
 
     void handle_restrict_to_monitor_changed () {
@@ -321,7 +335,9 @@ namespace Plank {
       else
         disconnect_monitor_tracking ();
 
+      update_scope_tracking ();
       update_visible_elements ();
+      update_scoped_states ();
 
       // Which windows get minimize targets changes with the setting
       resend_icon_regions ();
@@ -356,6 +372,82 @@ namespace Plank {
         window.geometry_changed.disconnect (handle_window_geometry_changed);
 
       windows_on_monitor.clear ();
+    }
+
+    // Restricted to some windows, the dock takes its items' focused and
+    // urgent state from those alone, but BAMF reports both only as a whole
+    // application's state changes; so the dock watches the focus, the
+    // windows' attention and the windows closing itself
+    void update_scope_tracking () {
+      var scoped = (current_workspace_only || restrict_to_monitor);
+      if (scoped == scope_tracking)
+        return;
+
+      if (scoped)
+        connect_scope_tracking ();
+      else
+        disconnect_scope_tracking ();
+    }
+
+    void connect_scope_tracking () {
+      unowned Wnck.Screen screen = WindowControl.get_wnck_screen ();
+
+      screen.active_window_changed.connect_after (handle_scoped_active_window_changed);
+      screen.window_opened.connect_after (handle_scoped_window_opened);
+      screen.window_closed.connect_after (handle_scoped_window_closed);
+
+      foreach (unowned Wnck.Window window in screen.get_windows ())
+        window.state_changed.connect_after (handle_window_state_changed);
+
+      scope_tracking = true;
+    }
+
+    void disconnect_scope_tracking () {
+      unowned Wnck.Screen screen = WindowControl.get_wnck_screen ();
+
+      screen.active_window_changed.disconnect (handle_scoped_active_window_changed);
+      screen.window_opened.disconnect (handle_scoped_window_opened);
+      screen.window_closed.disconnect (handle_scoped_window_closed);
+
+      foreach (unowned Wnck.Window window in screen.get_windows ())
+        window.state_changed.disconnect (handle_window_state_changed);
+
+      scope_tracking = false;
+    }
+
+    // Checks again whether each item is focused and urgent, from its windows
+    // the dock shows
+    void update_scoped_states () {
+      foreach (var element in internal_elements) {
+        unowned ApplicationDockItem? appitem = (element as ApplicationDockItem);
+        if (appitem != null)
+          appitem.update_scoped_state ();
+      }
+    }
+
+    [CCode (instance_pos = -1)]
+    void handle_scoped_active_window_changed (Wnck.Screen screen, Wnck.Window? previous) {
+      update_scoped_states ();
+    }
+
+    [CCode (instance_pos = -1)]
+    void handle_scoped_window_opened (Wnck.Screen screen, Wnck.Window window) {
+      window.state_changed.connect_after (handle_window_state_changed);
+    }
+
+    // A window that needed attention can close while another of its
+    // application's still does, which BAMF doesn't report
+    [CCode (instance_pos = -1)]
+    void handle_scoped_window_closed (Wnck.Screen screen, Wnck.Window window) {
+      window.state_changed.disconnect (handle_window_state_changed);
+      update_scoped_states ();
+    }
+
+    // A window asking for attention, or no longer, while another of its
+    // application's already does leaves the application's state unchanged
+    void handle_window_state_changed (Wnck.Window window, Wnck.WindowState changed_mask, Wnck.WindowState new_state) {
+      if ((changed_mask & (Wnck.WindowState.DEMANDS_ATTENTION | Wnck.WindowState.URGENT)) != 0)
+        update_scoped_states ();
     }
 
     void refresh_windows_on_monitor () {
@@ -396,6 +488,7 @@ namespace Plank {
 
       windows_on_monitor[xid] = on_monitor;
       update_visible_elements ();
+      update_scoped_states ();
 
       // A window that came onto the dock's monitor needs its minimize
       // target, which a dock staying there gave only to the windows already
