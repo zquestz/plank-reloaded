@@ -22,7 +22,9 @@ namespace Plank {
    * A dock item for files or folders on the dock.
    *
    * Folders act like stacks and display the contents of the folder in the
-   * popup menu. Files just open the associated file.
+   * popup menu. In the Grid style a click shows the folder's launchers as a
+   * grid of icons in a popup over the folder instead. Files just open the
+   * associated file.
    */
   public class FileDockItem : DockItem {
     const string DEFAULT_ICONS = "inode-directory;;folder";
@@ -107,6 +109,10 @@ namespace Plank {
         Icon = DrawingService.get_icon_from_file (OwnedFile) ?? DEFAULT_ICONS;
 
       reset_icon_buffer ();
+
+      unowned DockController? dock = get_dock ();
+      if (dock != null && dock.folder_grid_manager != null)
+        dock.folder_grid_manager.refresh (this);
     }
 
     bool has_default_icon_match () {
@@ -124,6 +130,8 @@ namespace Plank {
     void setup_buttons () {
       switch (Prefs.DirectoryStyle) {
       case DirStyle.SIMPLE :
+      case DirStyle.GRID :
+        // The Grid style's left click opens its popup in on_clicked ()
         Button = PopupButton.RIGHT;
         break;
       case DirStyle.TILE:
@@ -161,7 +169,7 @@ namespace Plank {
     }
 
     protected override void draw_icon (Surface surface) {
-      if (Prefs.DirectoryStyle == DirStyle.SIMPLE) {
+      if (Prefs.DirectoryStyle != DirStyle.TILE) {
         base.draw_icon (surface);
         return;
       }
@@ -232,7 +240,67 @@ namespace Plank {
       LastClicked = GLib.get_monotonic_time ();
     }
 
+    /**
+     * Opens the folder in the file browser, as from its menu.
+     */
+    internal void open_in_file_browser () {
+      launch ();
+    }
+
+    /**
+     * Launches one of the folder's launchers, as from its menu.
+     *
+     * @param file the launcher's .desktop file
+     */
+    internal void launch_entry (File file) {
+      System.get_default ().launch (file);
+      ClickedAnimation = AnimationType.BOUNCE;
+      LastClicked = GLib.get_monotonic_time ();
+    }
+
+    /**
+     * The folder's launchers for its grid popup: its .desktop files, by name.
+     *
+     * @return the launchers
+     */
+    internal Gee.ArrayList<FolderGridEntry> get_grid_entries () {
+      var entries = new Gee.ArrayList<FolderGridEntry> ();
+
+      get_files (OwnedFile).map_iterator ().foreach ((display_name, file) => {
+        var uri = file.get_uri ();
+        if (!uri.has_suffix (".desktop"))
+          return true;
+
+        string icon, text;
+        ApplicationDockItem.parse_launcher (uri, out icon, out text);
+        if (text == null || text == "")
+          text = display_name ?? file.get_basename ();
+
+        entries.add (new FolderGridEntry (text, icon ?? "", file));
+
+        return true;
+      });
+
+      entries.sort ((a, b) => a.text.collate (b.text));
+
+      return entries;
+    }
+
+    bool is_grid_folder () {
+      return (Prefs.DirectoryStyle == DirStyle.GRID
+              && OwnedFile.is_native ()
+              && OwnedFile.query_file_type (0) == FileType.DIRECTORY);
+    }
+
     protected override AnimationType on_clicked (PopupButton button, Gdk.ModifierType mod, uint32 event_time) {
+      if (button == PopupButton.LEFT && is_grid_folder ()) {
+        unowned DockController? dock = get_dock ();
+        if (dock != null && dock.folder_grid_manager != null) {
+          dock.folder_grid_manager.toggle (this);
+          return AnimationType.NONE;
+        }
+      }
+
       if (button == PopupButton.LEFT || button == PopupButton.MIDDLE) {
         launch ();
         return AnimationType.BOUNCE;
@@ -242,7 +310,7 @@ namespace Plank {
     }
 
     public override bool can_be_removed () {
-      return Prefs.DirectoryStyle == DirStyle.SIMPLE;
+      return Prefs.DirectoryStyle != DirStyle.TILE;
     }
 
     public class FileSortData {
@@ -348,7 +416,18 @@ namespace Plank {
       var style_combo = new Gtk.ComboBoxText ();
       style_combo.append ("simple", _("Simple"));
       style_combo.append ("tile", _("Tile"));
-      style_combo.active_id = (Prefs.DirectoryStyle == DirStyle.SIMPLE) ? "simple" : "tile";
+      style_combo.append ("grid", _("Grid"));
+      switch (Prefs.DirectoryStyle) {
+      case DirStyle.TILE:
+        style_combo.active_id = "tile";
+        break;
+      case DirStyle.GRID:
+        style_combo.active_id = "grid";
+        break;
+      default:
+        style_combo.active_id = "simple";
+        break;
+      }
       style_combo.set_hexpand (true);
 
       var large_icons_label = new Gtk.Label (_("Large Icons:"));
@@ -387,7 +466,18 @@ namespace Plank {
 
           var new_style = style_combo.active_id;
           if (new_style != null) {
-            var new_dir_style = (new_style == "simple") ? DirStyle.SIMPLE : DirStyle.TILE;
+            DirStyle new_dir_style;
+            switch (new_style) {
+            case "tile":
+              new_dir_style = DirStyle.TILE;
+              break;
+            case "grid":
+              new_dir_style = DirStyle.GRID;
+              break;
+            default:
+              new_dir_style = DirStyle.SIMPLE;
+              break;
+            }
             if (new_dir_style != Prefs.DirectoryStyle) {
               Prefs.DirectoryStyle = new_dir_style;
               setup_buttons ();
