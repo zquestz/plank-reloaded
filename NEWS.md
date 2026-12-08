@@ -4,23 +4,19 @@
 
 ## 0.11.179 "Reloaded" (Unreleased)
 
-- Open Clippy's history in a window with text, image and color previews, from its dock icon or a keyboard shortcut (see the README), and drive it from the keyboard: Enter or 1-9 copies an entry, Delete removes it and Esc closes the window; the window's role is clipboard, for window manager rules (thanks ilia-maslakov)
-- Add Clippy options: Preview Size, Hotkey Window Position, Paste Automatically, which pastes the chosen entry into the window you were in, except xterm, urxvt and rxvt, where it is left copied, and Save History to Disk, which keeps the history across restarts
-- Record large copied images that arrive in chunks, such as screenshots copied in Brave, which Clippy used to drop
-- Keep a hidden dock hidden when Clippy's shortcut opens the history window
-- Show folder icons chosen in KDE file managers, such as Dolphin, on the dock and in folder menus, in place of the Tile preview, as with a GTK custom icon (thanks LucaMaroglio)
-- Look up icons only for the four items in a folder's Tile preview, instead of for up to 512 items each time the folder changes
-- Add a Restrict to Monitor setting, which limits a dock to the windows on its own monitor, judged by each window's center: unpinned apps show only with a window there; indicators, previews, the window list, clicking, scrolling and Close act only on those windows; and with a restricted dock on each monitor, windows minimize to the dock on their own monitor (thanks cdmdotnet)
-- Show an app's windows oldest first in its previews and menu, and scroll through them in that order, with a window's dialog no longer a separate stop; scrolling up onto an app that isn't active brings up its newest window, and down its oldest
-- With Restrict to Workspace or Restrict to Monitor on, show an app's alert and focused highlight only for its windows there, and keep a click on an alert to those windows, so a window asking for attention elsewhere no longer lights up or draws you away from the workspace or monitor you're on
-- Translate Clippy's new strings and Restrict to Monitor into all 71 languages, and correct 557 translation errors found by checking every string against its English source
-- Use title case for labels in Turkish, Indonesian, Malay and Filipino and sentence case in the other languages, following each language's own conventions
-- Fix access keys in 60 languages so every key is a letter you can type, none is missing, and none clashes within a menu or dialog
-- Make the English strings consistent: Title Case hide modes, Dodge All Windows instead of Window Dodge, Tooltips instead of Tooltips Enabled, and Behavior instead of Behaviour
-- Title the custom icon file chooser Choose Custom Icon, give its buttons access keys, and end its menu item with an ellipsis
-- Require libXtst to build, which Clippy uses to paste
-- Require valac 0.48.18 or newer, up from 0.34, for the GLib binding Clippy uses
-- Fix building with -Denable-docs=true, which valadoc stopped on two bare links in a doc comment
+- Add a Clippy history window with previews, opened from its icon or a shortcut (see the README) and driven by the keyboard; its window role is clipboard (thanks ilia-maslakov)
+- Add Clippy options for preview size, window position, saving history to disk and pasting automatically
+- Fix Clippy dropping large images such as Brave screenshots, recording a password copied right after another entry, and showing a hidden dock when its shortcut is used
+- Show folder icons chosen in KDE file managers such as Dolphin (thanks LucaMaroglio)
+- Look up icons only for the four items a folder's Tile preview shows, instead of up to 512
+- Add Restrict to Monitor, which limits a dock to the windows on its monitor, and has windows minimize to the dock on their own monitor (thanks cdmdotnet)
+- List an app's windows oldest first in previews and menus, and scroll through them in that order
+- With Restrict to Workspace or Restrict to Monitor on, show an app's alert and focus only for its windows there
+- Translate the new strings into all 71 languages and correct 557 translation errors
+- Follow each language's own capitalization, and fix access keys in 60 languages
+- Make the English strings consistent, and title the custom icon chooser Choose Custom Icon
+- Require libXtst and valac 0.48.18 or newer
+- Fix building with -Denable-docs=true
 
 ## 0.11.178 "Reloaded" (2026-10-17)
 
