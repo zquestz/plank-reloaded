@@ -12,6 +12,7 @@
 - Look up icons only for the four items in a folder's Tile preview, instead of for up to 512 items each time the folder changes
 - Add a Restrict to Monitor setting, which limits a dock to the windows on its own monitor, judged by each window's center: unpinned apps show only with a window there; indicators, previews, the window list, clicking, scrolling and Close act only on those windows; and with a restricted dock on each monitor, windows minimize to the dock on their own monitor (thanks cdmdotnet)
 - Show an app's windows oldest first in its previews and menu, and scroll through them in that order, with a window's dialog no longer a separate stop; scrolling up onto an app that isn't active brings up its newest window, and down its oldest
+- With Restrict to Workspace or Restrict to Monitor on, show an app's alert and focused highlight only for its windows there, and keep a click on an alert to those windows, so a window asking for attention elsewhere no longer lights up or draws you away from the workspace or monitor you're on
 - Translate Clippy's new strings and Restrict to Monitor into all 71 languages, and correct 539 translation errors found by checking every string against its English source
 - Use title case for labels in Turkish, Indonesian, Malay and Filipino and sentence case in the other languages, following each language's own conventions
 - Fix access keys in 60 languages so every key is a letter you can type, none is missing, and none clashes within a menu or dialog
