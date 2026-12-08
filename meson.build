@@ -55,7 +55,7 @@ gnome.post_install(
 i18n = import('i18n')
 cc = meson.get_compiler('c')
 
-vala_version_required = '0.34.0'
+vala_version_required = '0.48.18'
 vala = meson.get_compiler('vala')
 if not vala.version().version_compare('>= @0@'.format(vala_version_required))
   error('Valac >= @0@ required!'.format(vala_version_required))
