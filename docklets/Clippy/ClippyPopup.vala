@@ -554,9 +554,16 @@ namespace Docky {
 
         focus_check_id = GLib.Timeout.add (FOCUS_CHECK_DELAY, () => {
           focus_check_id = 0U;
-          // A running zone watch closes the window once the pointer leaves
+          // A running zone watch closes the window once the pointer leaves;
+          // a window the window manager never focused, as one that gives
+          // the focus only where the pointer is may not, waits the same way
+          // while the pointer is on its way to it
           if (!is_active && zone_check_id == 0U) {
-            close_popup ();
+            if (pointer_in_zone (true)) {
+              watch_zone ();
+            } else {
+              close_popup ();
+            }
           }
           return false;
         });
