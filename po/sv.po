@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plank-reloaded\n"
 "Report-Msgid-Bugs-To: https://github.com/zquestz/plank-reloaded/issues\n"
-"POT-Creation-Date: 2026-12-04 13:33-1000\n"
+"POT-Creation-Date: 2026-12-07 17:45-1000\n"
 "PO-Revision-Date: 2025-11-13 03:32\n"
 "Last-Translator: \n"
 "Language-Team: Swedish\n"
@@ -49,19 +49,19 @@ msgstr ""
 "inget mer. Den förblir också ett bibliotek som kan utökas för att skapa "
 "andra dockprogram med mer avancerade funktioner."
 
-#: data/plank.appdata.xml.in:141
+#: data/plank.appdata.xml.in:142
 msgid "Dock with Matte Theme"
 msgstr "Docka med Matte-tema"
 
-#: data/plank.appdata.xml.in:146
+#: data/plank.appdata.xml.in:147
 msgid "Appearance Preferences"
 msgstr "Utseendeinställningar"
 
-#: data/plank.appdata.xml.in:151
+#: data/plank.appdata.xml.in:152
 msgid "Behavior Preferences"
 msgstr "Beteendeinställningar"
 
-#: data/plank.appdata.xml.in:156
+#: data/plank.appdata.xml.in:157
 msgid "Docklets Preferences"
 msgstr "Docklet-inställningar"
 
@@ -394,48 +394,48 @@ msgstr "Aktivera urklippsspårning"
 msgid "Maximum Entries"
 msgstr "Maximalt antal poster"
 
-#: docklets/Clippy/ClippyDockItem.vala:620
+#: docklets/Clippy/ClippyDockItem.vala:642
 #: docklets/Clippy/ClippyClipboardItem.vala:306
 msgid "Image"
 msgstr "Bild"
 
-#: docklets/Clippy/ClippyDockItem.vala:1348
+#: docklets/Clippy/ClippyDockItem.vala:1383
 msgid "Preview Size"
 msgstr "Förhandsvisningsstorlek"
 
-#: docklets/Clippy/ClippyDockItem.vala:1349
+#: docklets/Clippy/ClippyDockItem.vala:1384
 msgid "Small"
 msgstr "Liten"
 
-#: docklets/Clippy/ClippyDockItem.vala:1349
+#: docklets/Clippy/ClippyDockItem.vala:1384
 msgid "Medium"
 msgstr "Mellan"
 
-#: docklets/Clippy/ClippyDockItem.vala:1349
+#: docklets/Clippy/ClippyDockItem.vala:1384
 msgid "Large"
 msgstr "Stor"
 
-#: docklets/Clippy/ClippyDockItem.vala:1352
+#: docklets/Clippy/ClippyDockItem.vala:1387
 msgid "Hotkey Window Position"
 msgstr "Fönsterposition vid kortkommando"
 
-#: docklets/Clippy/ClippyDockItem.vala:1353
+#: docklets/Clippy/ClippyDockItem.vala:1388
 msgid "Center on Active Window"
 msgstr "Mitt på det aktiva fönstret"
 
-#: docklets/Clippy/ClippyDockItem.vala:1353
+#: docklets/Clippy/ClippyDockItem.vala:1388
 msgid "Next to Mouse Pointer"
 msgstr "Bredvid muspekaren"
 
-#: docklets/Clippy/ClippyDockItem.vala:1353
+#: docklets/Clippy/ClippyDockItem.vala:1388
 msgid "Center on Screen"
 msgstr "Mitt på skärmen"
 
-#: docklets/Clippy/ClippyDockItem.vala:1358
+#: docklets/Clippy/ClippyDockItem.vala:1393
 msgid "Paste Automatically"
 msgstr "Klistra in automatiskt"
 
-#: docklets/Clippy/ClippyDockItem.vala:1365
+#: docklets/Clippy/ClippyDockItem.vala:1400
 msgid "Save History to Disk"
 msgstr "Spara historik på disk"
 
@@ -705,20 +705,20 @@ msgstr ""
 "  Mikael Nyberg https://launchpad.net/~miknyb\n"
 "  Rico Tzschichholz https://launchpad.net/~ricotz"
 
-#: lib/Items/ApplicationDockItem.vala:705 lib/Items/FileDockItem.vala:298
+#: lib/Items/ApplicationDockItem.vala:804 lib/Items/FileDockItem.vala:298
 #: lib/Items/FileDockItem.vala:418
 msgid "_Keep in Dock"
 msgstr "_Behåll i docka"
 
-#: lib/Items/ApplicationDockItem.vala:713
+#: lib/Items/ApplicationDockItem.vala:812
 msgid "_Close All"
 msgstr "_Stäng alla"
 
-#: lib/Items/ApplicationDockItem.vala:713
+#: lib/Items/ApplicationDockItem.vala:812
 msgid "_Close"
 msgstr "S_täng"
 
-#: lib/Items/ApplicationDockItem.vala:840
+#: lib/Items/ApplicationDockItem.vala:939
 #, c-format
 msgid "Drop to open with %s"
 msgstr "Släpp för att öppna med %s"

@@ -2,7 +2,7 @@
 
 **Note:** There is no stability of ABI/API until further notice!
 
-## 0.11.179 "Reloaded" (Unreleased)
+## 0.11.179 "Reloaded" (2026-12-07)
 
 - Add a Clippy history window with previews, opened from its icon or a shortcut (see the README) and driven by the keyboard; its window role is clipboard (thanks ilia-maslakov)
 - Add Clippy options for preview size, window position, saving history to disk and pasting automatically

@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plank-reloaded\n"
 "Report-Msgid-Bugs-To: https://github.com/zquestz/plank-reloaded/issues\n"
-"POT-Creation-Date: 2026-12-04 13:33-1000\n"
+"POT-Creation-Date: 2026-12-07 17:45-1000\n"
 "PO-Revision-Date: 2025-11-13 04:45\n"
 "Last-Translator: \n"
 "Language-Team: Albanian\n"
@@ -49,19 +49,19 @@ msgstr ""
 "shumë. Gjithashtu mbetet një bibliotekë që mund të zgjerohet për të krijuar "
 "programe të tjera doku me veçori më të avancuara."
 
-#: data/plank.appdata.xml.in:141
+#: data/plank.appdata.xml.in:142
 msgid "Dock with Matte Theme"
 msgstr "Dok me temën Matte"
 
-#: data/plank.appdata.xml.in:146
+#: data/plank.appdata.xml.in:147
 msgid "Appearance Preferences"
 msgstr "Preferencat e pamjes"
 
-#: data/plank.appdata.xml.in:151
+#: data/plank.appdata.xml.in:152
 msgid "Behavior Preferences"
 msgstr "Preferencat e sjelljes"
 
-#: data/plank.appdata.xml.in:156
+#: data/plank.appdata.xml.in:157
 msgid "Docklets Preferences"
 msgstr "Preferencat e docklet-eve"
 
@@ -395,48 +395,48 @@ msgstr "Aktivizo gjurmimin e clipboard-it"
 msgid "Maximum Entries"
 msgstr "Hyrje maksimale"
 
-#: docklets/Clippy/ClippyDockItem.vala:620
+#: docklets/Clippy/ClippyDockItem.vala:642
 #: docklets/Clippy/ClippyClipboardItem.vala:306
 msgid "Image"
 msgstr "Imazh"
 
-#: docklets/Clippy/ClippyDockItem.vala:1348
+#: docklets/Clippy/ClippyDockItem.vala:1383
 msgid "Preview Size"
 msgstr "Madhësia e parapamjes"
 
-#: docklets/Clippy/ClippyDockItem.vala:1349
+#: docklets/Clippy/ClippyDockItem.vala:1384
 msgid "Small"
 msgstr "E vogël"
 
-#: docklets/Clippy/ClippyDockItem.vala:1349
+#: docklets/Clippy/ClippyDockItem.vala:1384
 msgid "Medium"
 msgstr "E mesme"
 
-#: docklets/Clippy/ClippyDockItem.vala:1349
+#: docklets/Clippy/ClippyDockItem.vala:1384
 msgid "Large"
 msgstr "E madhe"
 
-#: docklets/Clippy/ClippyDockItem.vala:1352
+#: docklets/Clippy/ClippyDockItem.vala:1387
 msgid "Hotkey Window Position"
 msgstr "Vendndodhja e dritares së hapur me shkurtore tastiere"
 
-#: docklets/Clippy/ClippyDockItem.vala:1353
+#: docklets/Clippy/ClippyDockItem.vala:1388
 msgid "Center on Active Window"
 msgstr "Në qendër të dritares aktive"
 
-#: docklets/Clippy/ClippyDockItem.vala:1353
+#: docklets/Clippy/ClippyDockItem.vala:1388
 msgid "Next to Mouse Pointer"
 msgstr "Pranë treguesit të miut"
 
-#: docklets/Clippy/ClippyDockItem.vala:1353
+#: docklets/Clippy/ClippyDockItem.vala:1388
 msgid "Center on Screen"
 msgstr "Në qendër të ekranit"
 
-#: docklets/Clippy/ClippyDockItem.vala:1358
+#: docklets/Clippy/ClippyDockItem.vala:1393
 msgid "Paste Automatically"
 msgstr "Ngjit automatikisht"
 
-#: docklets/Clippy/ClippyDockItem.vala:1365
+#: docklets/Clippy/ClippyDockItem.vala:1400
 msgid "Save History to Disk"
 msgstr "Ruaj historikun në disk"
 
@@ -699,20 +699,20 @@ msgstr ""
 "  Indrit Bashkimi https://launchpad.net/~indritbsh\n"
 "  Rico Tzschichholz https://launchpad.net/~ricotz"
 
-#: lib/Items/ApplicationDockItem.vala:705 lib/Items/FileDockItem.vala:298
+#: lib/Items/ApplicationDockItem.vala:804 lib/Items/FileDockItem.vala:298
 #: lib/Items/FileDockItem.vala:418
 msgid "_Keep in Dock"
 msgstr "M_baje në dok"
 
-#: lib/Items/ApplicationDockItem.vala:713
+#: lib/Items/ApplicationDockItem.vala:812
 msgid "_Close All"
 msgstr "_Mbylli të gjithë"
 
-#: lib/Items/ApplicationDockItem.vala:713
+#: lib/Items/ApplicationDockItem.vala:812
 msgid "_Close"
 msgstr "_Mbyll"
 
-#: lib/Items/ApplicationDockItem.vala:840
+#: lib/Items/ApplicationDockItem.vala:939
 #, c-format
 msgid "Drop to open with %s"
 msgstr "Hidhe për të hapur me %s"

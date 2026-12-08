@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plank-reloaded\n"
 "Report-Msgid-Bugs-To: https://github.com/zquestz/plank-reloaded/issues\n"
-"POT-Creation-Date: 2026-12-04 13:33-1000\n"
+"POT-Creation-Date: 2026-12-07 17:45-1000\n"
 "PO-Revision-Date: 2025-11-13 21:49\n"
 "Last-Translator: \n"
 "Language-Team: Georgian\n"
@@ -50,19 +50,19 @@ msgstr ""
 "აბსოლუტურად არაფერი მეტი. ის ასევე რჩება ბიბლიოთეკად, რომელიც შეიძლება "
 "გაფართოვდეს უფრო მოწინავე ფუნქციებით სხვა დოკ პროგრამების შესაქმნელად."
 
-#: data/plank.appdata.xml.in:141
+#: data/plank.appdata.xml.in:142
 msgid "Dock with Matte Theme"
 msgstr "დოკი Matte თემით"
 
-#: data/plank.appdata.xml.in:146
+#: data/plank.appdata.xml.in:147
 msgid "Appearance Preferences"
 msgstr "გარეგნობის პარამეტრები"
 
-#: data/plank.appdata.xml.in:151
+#: data/plank.appdata.xml.in:152
 msgid "Behavior Preferences"
 msgstr "ქცევის პარამეტრები"
 
-#: data/plank.appdata.xml.in:156
+#: data/plank.appdata.xml.in:157
 msgid "Docklets Preferences"
 msgstr "დოკლეტების პარამეტრები"
 
@@ -395,48 +395,48 @@ msgstr "ბუფერის თვალყურის დევნები�
 msgid "Maximum Entries"
 msgstr "მაქსიმალური ჩანაწერები"
 
-#: docklets/Clippy/ClippyDockItem.vala:620
+#: docklets/Clippy/ClippyDockItem.vala:642
 #: docklets/Clippy/ClippyClipboardItem.vala:306
 msgid "Image"
 msgstr "სურათი"
 
-#: docklets/Clippy/ClippyDockItem.vala:1348
+#: docklets/Clippy/ClippyDockItem.vala:1383
 msgid "Preview Size"
 msgstr "გადახედვის ზომა"
 
-#: docklets/Clippy/ClippyDockItem.vala:1349
+#: docklets/Clippy/ClippyDockItem.vala:1384
 msgid "Small"
 msgstr "პატარა"
 
-#: docklets/Clippy/ClippyDockItem.vala:1349
+#: docklets/Clippy/ClippyDockItem.vala:1384
 msgid "Medium"
 msgstr "საშუალო"
 
-#: docklets/Clippy/ClippyDockItem.vala:1349
+#: docklets/Clippy/ClippyDockItem.vala:1384
 msgid "Large"
 msgstr "დიდი"
 
-#: docklets/Clippy/ClippyDockItem.vala:1352
+#: docklets/Clippy/ClippyDockItem.vala:1387
 msgid "Hotkey Window Position"
 msgstr "ფანჯრის მდებარეობა მალსახმობით გახსნისას"
 
-#: docklets/Clippy/ClippyDockItem.vala:1353
+#: docklets/Clippy/ClippyDockItem.vala:1388
 msgid "Center on Active Window"
 msgstr "აქტიური ფანჯრის ცენტრში"
 
-#: docklets/Clippy/ClippyDockItem.vala:1353
+#: docklets/Clippy/ClippyDockItem.vala:1388
 msgid "Next to Mouse Pointer"
 msgstr "თაგუნას მაჩვენებლის გვერდით"
 
-#: docklets/Clippy/ClippyDockItem.vala:1353
+#: docklets/Clippy/ClippyDockItem.vala:1388
 msgid "Center on Screen"
 msgstr "ეკრანის ცენტრში"
 
-#: docklets/Clippy/ClippyDockItem.vala:1358
+#: docklets/Clippy/ClippyDockItem.vala:1393
 msgid "Paste Automatically"
 msgstr "ავტომატური ჩასმა"
 
-#: docklets/Clippy/ClippyDockItem.vala:1365
+#: docklets/Clippy/ClippyDockItem.vala:1400
 msgid "Save History to Disk"
 msgstr "ისტორიის დისკზე შენახვა"
 
@@ -699,20 +699,20 @@ msgstr ""
 "  Rico Tzschichholz https://launchpad.net/~ricotz\n"
 "  guja https://launchpad.net/~guja1995"
 
-#: lib/Items/ApplicationDockItem.vala:705 lib/Items/FileDockItem.vala:298
+#: lib/Items/ApplicationDockItem.vala:804 lib/Items/FileDockItem.vala:298
 #: lib/Items/FileDockItem.vala:418
 msgid "_Keep in Dock"
 msgstr "დოკში _შენახვა"
 
-#: lib/Items/ApplicationDockItem.vala:713
+#: lib/Items/ApplicationDockItem.vala:812
 msgid "_Close All"
 msgstr "_ყველას დახურვა"
 
-#: lib/Items/ApplicationDockItem.vala:713
+#: lib/Items/ApplicationDockItem.vala:812
 msgid "_Close"
 msgstr "_დახურვა"
 
-#: lib/Items/ApplicationDockItem.vala:840
+#: lib/Items/ApplicationDockItem.vala:939
 #, c-format
 msgid "Drop to open with %s"
 msgstr "გადაიტანეთ %s-ით გასახსნელად"

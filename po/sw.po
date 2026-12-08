@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plank-reloaded\n"
 "Report-Msgid-Bugs-To: https://github.com/zquestz/plank-reloaded/issues\n"
-"POT-Creation-Date: 2026-12-04 13:33-1000\n"
+"POT-Creation-Date: 2026-12-07 17:45-1000\n"
 "PO-Revision-Date: 2025-11-13 22:20\n"
 "Last-Translator: \n"
 "Language-Team: Swahili\n"
@@ -49,19 +49,19 @@ msgstr ""
 "inabaki kuwa maktaba ambayo inaweza kupanuliwa ili kuunda programu nyingine "
 "za dock zenye vipengele vya hali ya juu zaidi."
 
-#: data/plank.appdata.xml.in:141
+#: data/plank.appdata.xml.in:142
 msgid "Dock with Matte Theme"
 msgstr "Dock na mandhari ya Matte"
 
-#: data/plank.appdata.xml.in:146
+#: data/plank.appdata.xml.in:147
 msgid "Appearance Preferences"
 msgstr "Mapendeleo ya mwonekano"
 
-#: data/plank.appdata.xml.in:151
+#: data/plank.appdata.xml.in:152
 msgid "Behavior Preferences"
 msgstr "Mapendeleo ya tabia"
 
-#: data/plank.appdata.xml.in:156
+#: data/plank.appdata.xml.in:157
 msgid "Docklets Preferences"
 msgstr "Mapendeleo ya docklets"
 
@@ -394,48 +394,48 @@ msgstr "Wezesha ufuatiliaji wa ubao wa kunakili"
 msgid "Maximum Entries"
 msgstr "Maingizo ya juu zaidi"
 
-#: docklets/Clippy/ClippyDockItem.vala:620
+#: docklets/Clippy/ClippyDockItem.vala:642
 #: docklets/Clippy/ClippyClipboardItem.vala:306
 msgid "Image"
 msgstr "Picha"
 
-#: docklets/Clippy/ClippyDockItem.vala:1348
+#: docklets/Clippy/ClippyDockItem.vala:1383
 msgid "Preview Size"
 msgstr "Ukubwa wa onyesho"
 
-#: docklets/Clippy/ClippyDockItem.vala:1349
+#: docklets/Clippy/ClippyDockItem.vala:1384
 msgid "Small"
 msgstr "Ndogo"
 
-#: docklets/Clippy/ClippyDockItem.vala:1349
+#: docklets/Clippy/ClippyDockItem.vala:1384
 msgid "Medium"
 msgstr "Wastani"
 
-#: docklets/Clippy/ClippyDockItem.vala:1349
+#: docklets/Clippy/ClippyDockItem.vala:1384
 msgid "Large"
 msgstr "Kubwa"
 
-#: docklets/Clippy/ClippyDockItem.vala:1352
+#: docklets/Clippy/ClippyDockItem.vala:1387
 msgid "Hotkey Window Position"
 msgstr "Nafasi ya dirisha linapofunguliwa kwa njia ya mkato"
 
-#: docklets/Clippy/ClippyDockItem.vala:1353
+#: docklets/Clippy/ClippyDockItem.vala:1388
 msgid "Center on Active Window"
 msgstr "Katikati ya dirisha hai"
 
-#: docklets/Clippy/ClippyDockItem.vala:1353
+#: docklets/Clippy/ClippyDockItem.vala:1388
 msgid "Next to Mouse Pointer"
 msgstr "Karibu na kielekezi cha kipanya"
 
-#: docklets/Clippy/ClippyDockItem.vala:1353
+#: docklets/Clippy/ClippyDockItem.vala:1388
 msgid "Center on Screen"
 msgstr "Katikati ya skrini"
 
-#: docklets/Clippy/ClippyDockItem.vala:1358
+#: docklets/Clippy/ClippyDockItem.vala:1393
 msgid "Paste Automatically"
 msgstr "Bandika kiotomatiki"
 
-#: docklets/Clippy/ClippyDockItem.vala:1365
+#: docklets/Clippy/ClippyDockItem.vala:1400
 msgid "Save History to Disk"
 msgstr "Hifadhi historia kwenye diski"
 
@@ -697,20 +697,20 @@ msgstr ""
 "Sifa za watafsiri:\n"
 "Timu ya Plank Reloaded"
 
-#: lib/Items/ApplicationDockItem.vala:705 lib/Items/FileDockItem.vala:298
+#: lib/Items/ApplicationDockItem.vala:804 lib/Items/FileDockItem.vala:298
 #: lib/Items/FileDockItem.vala:418
 msgid "_Keep in Dock"
 msgstr "_Hifadhi kwenye dock"
 
-#: lib/Items/ApplicationDockItem.vala:713
+#: lib/Items/ApplicationDockItem.vala:812
 msgid "_Close All"
 msgstr "_Funga zote"
 
-#: lib/Items/ApplicationDockItem.vala:713
+#: lib/Items/ApplicationDockItem.vala:812
 msgid "_Close"
 msgstr "_Funga"
 
-#: lib/Items/ApplicationDockItem.vala:840
+#: lib/Items/ApplicationDockItem.vala:939
 #, c-format
 msgid "Drop to open with %s"
 msgstr "Tupa ili kufungua na %s"

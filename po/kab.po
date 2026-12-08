@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plank-reloaded\n"
 "Report-Msgid-Bugs-To: https://github.com/zquestz/plank-reloaded/issues\n"
-"POT-Creation-Date: 2026-12-04 13:33-1000\n"
+"POT-Creation-Date: 2026-12-07 17:45-1000\n"
 "PO-Revision-Date: 2025-11-13 21:06\n"
 "Last-Translator: \n"
 "Language-Team: Kabyle\n"
@@ -49,19 +49,19 @@ msgstr ""
 "tamkarḍit ara izemmren ad yettusiɣzef i tmerna n yihilen-nniḍen n udukkar s "
 "tmahilin leqqayen."
 
-#: data/plank.appdata.xml.in:141
+#: data/plank.appdata.xml.in:142
 msgid "Dock with Matte Theme"
 msgstr "Adukkar s usentel Matte"
 
-#: data/plank.appdata.xml.in:146
+#: data/plank.appdata.xml.in:147
 msgid "Appearance Preferences"
 msgstr "Ismenyifen n tirmas"
 
-#: data/plank.appdata.xml.in:151
+#: data/plank.appdata.xml.in:152
 msgid "Behavior Preferences"
 msgstr "Ismenyifen n tikli"
 
-#: data/plank.appdata.xml.in:156
+#: data/plank.appdata.xml.in:157
 msgid "Docklets Preferences"
 msgstr "Ismenyifen n yidukkar imeẓyanen"
 
@@ -394,48 +394,48 @@ msgstr "Rmed aḍfar n ufus n unuɣal"
 msgid "Maximum Entries"
 msgstr "Inekcumen ugar"
 
-#: docklets/Clippy/ClippyDockItem.vala:620
+#: docklets/Clippy/ClippyDockItem.vala:642
 #: docklets/Clippy/ClippyClipboardItem.vala:306
 msgid "Image"
 msgstr "Tugna"
 
-#: docklets/Clippy/ClippyDockItem.vala:1348
+#: docklets/Clippy/ClippyDockItem.vala:1383
 msgid "Preview Size"
 msgstr "Tiddi n tiskanin"
 
-#: docklets/Clippy/ClippyDockItem.vala:1349
+#: docklets/Clippy/ClippyDockItem.vala:1384
 msgid "Small"
 msgstr "Meẓẓi"
 
-#: docklets/Clippy/ClippyDockItem.vala:1349
+#: docklets/Clippy/ClippyDockItem.vala:1384
 msgid "Medium"
 msgstr "Alemmas"
 
-#: docklets/Clippy/ClippyDockItem.vala:1349
+#: docklets/Clippy/ClippyDockItem.vala:1384
 msgid "Large"
 msgstr "Meqqer"
 
-#: docklets/Clippy/ClippyDockItem.vala:1352
+#: docklets/Clippy/ClippyDockItem.vala:1387
 msgid "Hotkey Window Position"
 msgstr "Ideg n usfaylu mi ara yeldi s unegzum n unasiw"
 
-#: docklets/Clippy/ClippyDockItem.vala:1353
+#: docklets/Clippy/ClippyDockItem.vala:1388
 msgid "Center on Active Window"
 msgstr "Deg tlemmast n usfaylu urmid"
 
-#: docklets/Clippy/ClippyDockItem.vala:1353
+#: docklets/Clippy/ClippyDockItem.vala:1388
 msgid "Next to Mouse Pointer"
 msgstr "Ɣer tama n tɣerdayt"
 
-#: docklets/Clippy/ClippyDockItem.vala:1353
+#: docklets/Clippy/ClippyDockItem.vala:1388
 msgid "Center on Screen"
 msgstr "Deg tlemmast n ugdil"
 
-#: docklets/Clippy/ClippyDockItem.vala:1358
+#: docklets/Clippy/ClippyDockItem.vala:1393
 msgid "Paste Automatically"
 msgstr "Senteḍ s wudem awurman"
 
-#: docklets/Clippy/ClippyDockItem.vala:1365
+#: docklets/Clippy/ClippyDockItem.vala:1400
 msgid "Save History to Disk"
 msgstr "Sekles amazray ɣef uḍebsi"
 
@@ -698,20 +698,20 @@ msgstr ""
 "Launchpad Contributions:\n"
 "  Amaziɣ Agrawliw https://launchpad.net/~mldamazigh15"
 
-#: lib/Items/ApplicationDockItem.vala:705 lib/Items/FileDockItem.vala:298
+#: lib/Items/ApplicationDockItem.vala:804 lib/Items/FileDockItem.vala:298
 #: lib/Items/FileDockItem.vala:418
 msgid "_Keep in Dock"
 msgstr "_Eǧǧ-it deg udukkar"
 
-#: lib/Items/ApplicationDockItem.vala:713
+#: lib/Items/ApplicationDockItem.vala:812
 msgid "_Close All"
 msgstr "_Mdel akk ayen yellan"
 
-#: lib/Items/ApplicationDockItem.vala:713
+#: lib/Items/ApplicationDockItem.vala:812
 msgid "_Close"
 msgstr "_Mdel"
 
-#: lib/Items/ApplicationDockItem.vala:840
+#: lib/Items/ApplicationDockItem.vala:939
 #, c-format
 msgid "Drop to open with %s"
 msgstr "Serreḥ i wakken ad teldiḍ akkʷed %s"

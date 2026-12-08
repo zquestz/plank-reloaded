@@ -117,6 +117,21 @@ if [ $1 -eq 0 ] ; then
 fi
 
 %changelog
+* Mon Dec 07 2026 Josh Ellithorpe <quest@mac.com> - 0.11.179-1
+- Add a Clippy history window with previews, opened from its icon or a shortcut (see the README) and driven by the keyboard; its window role is clipboard (thanks ilia-maslakov)
+- Add Clippy options for preview size, window position, saving history to disk and pasting automatically
+- Fix Clippy dropping large images such as Brave screenshots, recording a password copied right after another entry, and showing a hidden dock when its shortcut is used
+- Show folder icons chosen in KDE file managers such as Dolphin (thanks LucaMaroglio)
+- Look up icons only for the four items a folder's Tile preview shows, instead of up to 512
+- Add Restrict to Monitor, which limits a dock to the windows on its monitor, and has windows minimize to the dock on their own monitor (thanks cdmdotnet)
+- List an app's windows oldest first in previews and menus, and scroll through them in that order
+- With Restrict to Workspace or Restrict to Monitor on, show an app's alert and focus only for its windows there
+- Translate the new strings into all 71 languages and correct 557 translation errors
+- Follow each language's own capitalization, and fix access keys in 60 languages
+- Make the English strings consistent, and title the custom icon chooser Choose Custom Icon
+- Require libXtst and valac 0.48.18 or newer
+- Fix building with -Denable-docs=true
+
 * Sat Oct 17 2026 Josh Ellithorpe <quest@mac.com> - 0.11.178-1
 - Fix the FreeBSD build, broken since 0.11.176: GLib now restores the default action for SIGINT and SIGTERM itself, instead of a call that needed glibc's sighandler_t (thanks VVD)
 - Run an AppImage opened from the dock, whether pinned or in a folder stack, instead of failing to find an app for it, and make it executable first if it belongs to the user

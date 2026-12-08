@@ -272,7 +272,6 @@ namespace Plank {
      * @param indicator_state the state of indicator
      * @param item_state the state of item
      * @param icon_size the size of icons
-     * @param color the color of the indicator
      * @param position the position of the dock
      * @param model existing surface to use as basis of new surface
      * @return a new surface with the indicator drawn on it

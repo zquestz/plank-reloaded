@@ -35,6 +35,7 @@
   <launchable type="desktop-id">net.launchpad.plank.desktop</launchable>
   <content_rating type="oars-1.0" />
   <releases>
+    <release version="0.11.179" timestamp="1796701511" />
     <release version="0.11.178" timestamp="1792274016" />
     <release version="0.11.177" timestamp="1792099422" />
     <release version="0.11.176" timestamp="1791605090" />
