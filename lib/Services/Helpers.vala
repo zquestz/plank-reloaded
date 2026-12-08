@@ -392,5 +392,16 @@ namespace Plank {
 
       return window_count;
     }
+
+    /**
+     * Whether a dock shows only some windows, those on the current
+     * workspace or on its monitor.
+     *
+     * @param provider the dock's provider
+     * @return whether the dock's windows are restricted
+     */
+    internal static bool is_scoped (DefaultApplicationDockItemProvider? provider) {
+      return (current_workspace_only (provider) || restricted_monitor (provider) != null);
+    }
   }
 }

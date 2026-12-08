@@ -830,7 +830,8 @@ namespace Plank {
           window.unmaximize ();
     }
 
-    public static GLib.List<unowned Wnck.Window> get_ordered_window_stack (Bamf.Application app, Gdk.Rectangle? monitor = null) {
+    public static GLib.List<unowned Wnck.Window> get_ordered_window_stack (Bamf.Application app, Gdk.Rectangle? monitor = null,
+                                                                           Wnck.Workspace? workspace = null) {
       var windows = new GLib.List<unowned Wnck.Window> ();
 
       Array<uint32>? xids = get_xids (app);
@@ -844,7 +845,8 @@ namespace Plank {
 
       foreach (unowned Wnck.Window window in stack)
         for (var j = 0; j < xids.length; j++)
-          if (xids.index (j) == window.get_xid () && window_in_monitor_scope (window, monitor))
+          if (xids.index (j) == window.get_xid () && window_in_monitor_scope (window, monitor)
+              && (workspace == null || window_is_on_workspace (window, workspace)))
             windows.append (window);
 
       return windows;

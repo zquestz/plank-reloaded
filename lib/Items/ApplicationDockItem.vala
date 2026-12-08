@@ -135,6 +135,11 @@ namespace Plank {
 
     uint merged_inactive_timer_id = 0U;
 
+    // Whether the application asked for attention through the Unity
+    // launcher API, which a dock restricted to some windows shows only
+    // while the item has windows there
+    bool unity_urgent = false;
+
     // The region last given to the windows of this item's applications, or
     // to those on the dock's monitor alone, and whether every one of them
     // got it
@@ -374,11 +379,67 @@ namespace Plank {
       update_indicator (UpdateIndicatorEvent.WINDOW_REMOVED);
     }
 
+    // The item's state from its windows in the dock's scope, when the dock
+    // is restricted to some windows: active while the active window is one
+    // of them, urgent while one of them needs attention
+    void get_scoped_state (DefaultApplicationDockItemProvider? provider,
+                           out bool is_active, out bool is_urgent, out bool has_windows) {
+      is_active = false;
+      is_urgent = false;
+      has_windows = false;
+
+      if (App == null)
+        return;
+
+      unowned Wnck.Screen screen = WindowControl.get_wnck_screen ();
+      var monitor = Helpers.restricted_monitor (provider);
+      unowned Wnck.Workspace? workspace = null;
+      if (Helpers.current_workspace_only (provider)) {
+        // Like the window count, which counts nothing without an active workspace
+        workspace = screen.get_active_workspace ();
+        if (workspace == null)
+          return;
+      }
+
+      unowned Wnck.Window? active_window = screen.get_active_window ();
+      var apps = new Gee.ArrayList<Bamf.Application> ();
+      apps.add (App);
+      apps.add_all (merged_apps);
+
+      foreach (var app in apps) {
+        foreach (unowned Wnck.Window window in WindowControl.get_ordered_window_stack (app, monitor, workspace)) {
+          if (window == active_window)
+            is_active = true;
+          if (window.needs_attention ())
+            is_urgent = true;
+          if (!window.is_skip_tasklist ())
+            has_windows = true;
+        }
+      }
+    }
+
+    /**
+     * Checks again whether the item is active and urgent, as the windows a
+     * dock restricted to some of them shows, or their states, changed.
+     */
+    internal void update_scoped_state () {
+      handle_active_changed (false);
+      handle_urgent_changed (unity_urgent);
+    }
+
     void handle_active_changed (bool is_active) {
-      // The item is active while any of its applications is
-      is_active = is_active || (App != null && App.is_active ());
-      foreach (var merged in merged_apps)
-        is_active = is_active || merged.is_active ();
+      unowned DefaultApplicationDockItemProvider? default_provider = (Container as DefaultApplicationDockItemProvider);
+
+      if (Helpers.is_scoped (default_provider)) {
+        // Only the windows the dock shows count
+        bool is_urgent, has_windows;
+        get_scoped_state (default_provider, out is_active, out is_urgent, out has_windows);
+      } else {
+        // The item is active while any of its applications is
+        is_active = is_active || (App != null && App.is_active ());
+        foreach (var merged in merged_apps)
+          is_active = is_active || merged.is_active ();
+      }
 
       var was_active = (State & ItemState.ACTIVE) == ItemState.ACTIVE;
 
@@ -420,14 +481,25 @@ namespace Plank {
     }
 
     public void set_urgent (bool is_urgent) {
+      unity_urgent = is_urgent;
       handle_urgent_changed (is_urgent);
     }
 
     void handle_urgent_changed (bool is_urgent) {
-      // The item is urgent while any of its applications is
-      is_urgent = is_urgent || (App != null && App.is_urgent ());
-      foreach (var merged in merged_apps)
-        is_urgent = is_urgent || merged.is_urgent ();
+      unowned DefaultApplicationDockItemProvider? default_provider = (Container as DefaultApplicationDockItemProvider);
+
+      if (Helpers.is_scoped (default_provider)) {
+        // Only the windows the dock shows count, and a request through the
+        // Unity launcher API, which names no window, while it shows any
+        bool is_active, has_windows;
+        get_scoped_state (default_provider, out is_active, out is_urgent, out has_windows);
+        is_urgent = is_urgent || (unity_urgent && has_windows);
+      } else {
+        // The item is urgent while any of its applications is
+        is_urgent = is_urgent || (App != null && App.is_urgent ());
+        foreach (var merged in merged_apps)
+          is_urgent = is_urgent || merged.is_urgent ();
+      }
 
       var was_urgent = (State & ItemState.URGENT) == ItemState.URGENT;
 
