@@ -124,8 +124,11 @@ namespace Plank {
       if (icon == "")
         return null;
 
-      // An icon file's path may be relative to the folder
-      if (icon.contains ("/") && !Path.is_absolute (icon) && !icon.has_prefix ("file://"))
+      // An icon file's path may start at the home folder, or be relative to
+      // the folder
+      if (icon.has_prefix ("~/"))
+        icon = Path.build_filename (Environment.get_home_dir (), icon.substring (2));
+      else if (icon.contains ("/") && !Path.is_absolute (icon) && !icon.has_prefix ("file://"))
         icon = folder.resolve_relative_path (icon).get_path ();
 
       // An icon that can't be found leaves the folder its own
@@ -235,7 +238,7 @@ namespace Plank {
       else if (name_down.has_prefix ("file://"))
         file = File.new_for_uri (name);
       else if (name.has_prefix ("~/"))
-        file = File.new_for_path (name.replace ("~", Environment.get_home_dir ()));
+        file = File.new_for_path (Path.build_filename (Environment.get_home_dir (), name.substring (2)));
       else if (name.has_prefix ("/"))
         file = File.new_for_path (name);
 
