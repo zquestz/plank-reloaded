@@ -144,12 +144,35 @@ namespace Plank {
      * its server offline, block until the mount times out.
      */
     static bool is_unmounted_automount (File folder) {
-      // The mount the folder is on, by its real path, as the mount table lists
-      // them. A share that isn't mounted yet sits on autofs, either at its own
-      // path or as a plain folder of its parent's; once mounted, its own mount
-      // is the last one at the path
-      var path = Posix.realpath (folder.get_path ()) ?? folder.get_path ();
-      var mount = new UnixMountEntry.@for (path);
+      // A folder with no local path has no mount here
+      string? path = folder.get_path ();
+      if (path == null)
+        return false;
+
+      // By its real path, as the mount table lists them. A share that isn't
+      // mounted yet sits on autofs, either at its own path or as a plain folder
+      // of its parent's. The mount table is read only for mount points, as
+      // reading it for each of a menu's folders is slow
+      var real = File.new_for_path (Posix.realpath (path) ?? path);
+      if (is_mount_point (real))
+        return is_autofs_at (real);
+
+      var parent = real.get_parent ();
+      return parent != null && is_mount_point (parent) && is_autofs_at (parent);
+    }
+
+    static bool is_mount_point (File folder) {
+      try {
+        return folder.query_info (FileAttribute.UNIX_IS_MOUNTPOINT, 0)
+          .get_attribute_boolean (FileAttribute.UNIX_IS_MOUNTPOINT);
+      } catch {
+        return false;
+      }
+    }
+
+    // Once a share is mounted, its own mount is the last one at the path
+    static bool is_autofs_at (File mount_point) {
+      var mount = new UnixMountEntry (mount_point.get_path ());
       return mount != null && mount.get_fs_type () == "autofs";
     }
 

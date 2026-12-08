@@ -19,7 +19,7 @@
 - Make the English strings consistent: Title Case hide modes, Dodge All Windows instead of Window Dodge, Tooltips instead of Tooltips Enabled, and Behavior instead of Behaviour
 - Title the custom icon file chooser Choose Custom Icon, give its buttons access keys, and end its menu item with an ellipsis
 - Require libXtst to build, which Clippy uses to paste
-- Require valac 0.48.18 or newer, up from 0.34, for the GLib bindings Clippy and folder icons use
+- Require valac 0.48.18 or newer, up from 0.34, for the GLib binding Clippy uses
 - Fix building with -Denable-docs=true, which valadoc stopped on two bare links in a doc comment
 
 ## 0.11.178 "Reloaded" (2026-10-17)
