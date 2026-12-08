@@ -173,6 +173,9 @@ namespace Docky {
     private static uint service_registration_id = 0U;
     private static GLib.DBusConnection? service_connection = null;
 
+    // Plank is quitting, so no later save will list a new entry
+    private static bool quitting = false;
+
     public ClippyDockItem.with_dockitem_file(GLib.File file)
     {
       GLib.Object(Prefs: new ClippyPreferences.with_file(file));
@@ -206,6 +209,11 @@ namespace Docky {
     private static void start_service() {
       shared_service = new ClippyService();
       shared_service.show_requested.connect(on_hotkey);
+
+      unowned GLib.Application? app = GLib.Application.get_default();
+      if (app != null) {
+        app.shutdown.connect(handle_shutdown);
+      }
 
       // Methods, not lambdas: Vala compares a lambda passed here against NULL,
       // and GCC warns that the comparison is always false
@@ -253,6 +261,20 @@ namespace Docky {
       if (shared_service != null) {
         shared_service.show_requested.disconnect(on_hotkey);
         shared_service = null;
+      }
+
+      unowned GLib.Application? app = GLib.Application.get_default();
+      if (app != null) {
+        app.shutdown.disconnect(handle_shutdown);
+      }
+    }
+
+    // Plank is quitting: save each history now, as its timers and workers
+    // won't get the chance
+    private static void handle_shutdown() {
+      quitting = true;
+      foreach (unowned ClippyDockItem item in instances) {
+        item.flush_history();
       }
     }
 
@@ -904,10 +926,19 @@ namespace Docky {
       foreach (var clip in clips) {
         var name = entry_file_name(clip);
 
-        // A new entry is listed by the save that follows its write
-        if (!GLib.FileUtils.test(GLib.Path.build_filename(dir, name), GLib.FileTest.EXISTS)) {
-          write_entry_later(clip, dir, name);
-          continue;
+        // A new entry is listed by the save that follows its write. While
+        // quitting there is none, so it is written now, even if a worker is
+        // still writing the same bytes; each write replaces the file whole
+        var path = GLib.Path.build_filename(dir, name);
+        if (!GLib.FileUtils.test(path, GLib.FileTest.EXISTS)) {
+          if (!quitting) {
+            write_entry_later(clip, dir, name);
+            continue;
+          }
+
+          if (!write_entry_file(clip, path)) {
+            continue;
+          }
         }
 
         index.append("%c %s\n".printf(
@@ -949,7 +980,7 @@ namespace Docky {
           GLib.FileUtils.unlink(path);
           GLib.DirUtils.remove(dir);
         } else if (job.written) {
-          schedule_save();
+          save_history();
         }
         return false;
       };
@@ -962,25 +993,30 @@ namespace Docky {
                                     owned GLib.SourceFunc done) {
       var finish = new ClippyWorkerDone((owned) done);
       new GLib.Thread<bool> ("clippy-write", () => {
-        try {
-          if (clip.item_type == ClippyClipboardItem.Type.IMAGE && clip.image != null) {
-            uint8[] png;
-            clip.image.save_to_bufferv(out png, "png", null, null);
-            GLib.FileUtils.set_contents_full(path, (string) png, png.length,
-                                             GLib.FileSetContentsFlags.CONSISTENT, 0600);
-            job.written = true;
-          } else if (clip.item_type == ClippyClipboardItem.Type.TEXT && clip.text != null) {
-            GLib.FileUtils.set_contents_full(path, clip.text, clip.text.length,
-                                             GLib.FileSetContentsFlags.CONSISTENT, 0600);
-            job.written = true;
-          }
-        } catch (Error e) {
-          warning("Clippy: cannot save an entry: %s", e.message);
-        }
-
+        job.written = write_entry_file(clip, path);
         finish.schedule();
         return job.written;
       });
+    }
+
+    private static bool write_entry_file(ClippyClipboardItem clip, string path) {
+      try {
+        if (clip.item_type == ClippyClipboardItem.Type.IMAGE && clip.image != null) {
+          uint8[] png;
+          clip.image.save_to_bufferv(out png, "png", null, null);
+          GLib.FileUtils.set_contents_full(path, (string) png, png.length,
+                                           GLib.FileSetContentsFlags.CONSISTENT, 0600);
+          return true;
+        } else if (clip.item_type == ClippyClipboardItem.Type.TEXT && clip.text != null) {
+          GLib.FileUtils.set_contents_full(path, clip.text, clip.text.length,
+                                           GLib.FileSetContentsFlags.CONSISTENT, 0600);
+          return true;
+        }
+      } catch (Error e) {
+        warning("Clippy: cannot save an entry: %s", e.message);
+      }
+
+      return false;
     }
 
     // Removes histories whose .dockitem no longer exists
