@@ -640,8 +640,12 @@ namespace Plank {
       }
 
       if (button == PopupButton.LEFT && App != null && Helpers.window_count (App, default_provider) > 0) {
+        unowned Wnck.Workspace? workspace = null;
+        if (Helpers.current_workspace_only (default_provider))
+          workspace = WindowControl.get_wnck_screen ().get_active_workspace ();
+
         WindowControl.smart_focus (App, event_time, Helpers.bring_to_current_workspace (default_provider),
-                                   Helpers.restricted_monitor (default_provider));
+                                   Helpers.restricted_monitor (default_provider), workspace);
         return AnimationType.DARKEN;
       }
 

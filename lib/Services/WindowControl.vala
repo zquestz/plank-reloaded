@@ -853,7 +853,7 @@ namespace Plank {
     }
 
     public static void smart_focus (Bamf.Application app, uint32 event_time, bool bring_to_current = false,
-                                    Gdk.Rectangle? monitor = null) {
+                                    Gdk.Rectangle? monitor = null, Wnck.Workspace? workspace = null) {
       // Restricted to a monitor, the windows elsewhere are left alone, as
       // if the application had only those on the monitor
       var windows = get_ordered_window_stack (app, monitor);
@@ -861,17 +861,19 @@ namespace Plank {
       var not_in_viewport = true;
       var urgent = false;
 
+      // Restricted to the current workspace, a window elsewhere that needs
+      // attention doesn't draw the click away, as the dock doesn't show it
       foreach (unowned Wnck.Window window in windows) {
         if (!window.is_skip_tasklist () && window_is_on_active_viewport (window))
           not_in_viewport = false;
-        if (window.needs_attention ())
+        if (window.needs_attention () && (workspace == null || window_is_on_workspace (window, workspace)))
           urgent = true;
       }
 
       // Focus off-viewport window if it needs attention
       if (not_in_viewport || urgent) {
         foreach (unowned Wnck.Window window in windows) {
-          if (urgent && !window.needs_attention ())
+          if (urgent && !(window.needs_attention () && (workspace == null || window_is_on_workspace (window, workspace))))
             continue;
 
           if (!window.is_skip_tasklist ()) {
