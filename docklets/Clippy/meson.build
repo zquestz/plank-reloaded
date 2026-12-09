@@ -4,6 +4,8 @@ docklet_clippy_sources = [
   'ClippyPreferences.vala',
   'ClippyClipboardItem.vala',
   'ClippyPopup.vala',
+  'ClippyScreenshotEditor.vala',
+  'ClippyScreenshotSelector.vala',
 ]
 
 shared_module(
