@@ -327,45 +327,21 @@ namespace Docky {
       var mods = event.state & Gtk.accelerator_get_default_mod_mask ();
       bool ctrl = mods == Gdk.ModifierType.CONTROL_MASK;
 
-      if (ctrl && is_key (event, Gdk.Key.z)) {
+      if (ctrl && ClippyPopup.is_key (event, Gdk.Key.z)) {
         undo ();
         return true;
       }
-      if (ctrl && is_key (event, Gdk.Key.c)) {
+      if (ctrl && ClippyPopup.is_key (event, Gdk.Key.c)) {
         copy_and_close ();
         return true;
       }
-      if (ctrl && is_key (event, Gdk.Key.s)) {
+      if (ctrl && ClippyPopup.is_key (event, Gdk.Key.s)) {
         save ();
         return true;
       }
       if (mods == 0 && event.keyval == Gdk.Key.Escape) {
         destroy ();
         return true;
-      }
-      return false;
-    }
-
-    /**
-     * Matches Latin shortcuts by keyval, with a keycode fallback for
-     * non-Latin layouts.
-     */
-    private bool is_key (Gdk.EventKey event, uint keyval) {
-      uint typed = Gdk.keyval_to_lower (event.keyval);
-      if (typed == keyval) {
-        return true;
-      }
-      if (typed >= Gdk.Key.a && typed <= Gdk.Key.z) {
-        return false;
-      }
-
-      Gdk.KeymapKey[] keys;
-      if (Gdk.Keymap.get_for_display (get_display ()).get_entries_for_keyval (keyval, out keys)) {
-        foreach (var key in keys) {
-          if (key.keycode == event.hardware_keycode) {
-            return true;
-          }
-        }
       }
       return false;
     }

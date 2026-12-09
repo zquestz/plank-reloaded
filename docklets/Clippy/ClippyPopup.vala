@@ -80,6 +80,7 @@ namespace Docky {
     public signal void item_chosen (ClippyClipboardItem item);
     public signal void clear_requested ();
     public signal void screenshot_requested ();
+    public signal void edit_requested (ClippyClipboardItem item);
     public signal void remove_requested (ClippyClipboardItem item);
 
     private Gtk.ListBox list;
@@ -329,6 +330,17 @@ namespace Docky {
 
       box.pack_start (content, true, true, 0);
 
+      if (item.item_type == ClippyClipboardItem.Type.IMAGE && item.image != null && !drawing_busy) {
+        var edit_button = new Gtk.Button.from_icon_name ("document-edit-symbolic",
+                                                         Gtk.IconSize.BUTTON);
+        edit_button.relief = Gtk.ReliefStyle.NONE;
+        edit_button.can_focus = false;
+        edit_button.valign = Gtk.Align.START;
+        edit_button.tooltip_text = _("Draw on the Image (E)");
+        edit_button.clicked.connect (() => edit (item));
+        box.pack_end (edit_button, false, false, 0);
+      }
+
       var row = new Gtk.ListBoxRow ();
       row.add (box);
       return row;
@@ -341,6 +353,47 @@ namespace Docky {
 
       item_chosen (items[index]);
       close_popup ();
+    }
+
+    private void edit (ClippyClipboardItem item) {
+      edit_requested (item);
+      close_popup ();
+    }
+
+    private void edit_selected () {
+      var row = list.get_selected_row ();
+      if (row == null) {
+        return;
+      }
+
+      var item = items[row.get_index ()];
+      if (item.item_type == ClippyClipboardItem.Type.IMAGE && item.image != null && !drawing_busy) {
+        edit (item);
+      }
+    }
+
+    /**
+     * Matches Latin shortcuts by keyval, with a keycode fallback for
+     * non-Latin layouts.
+     */
+    public static bool is_key (Gdk.EventKey event, uint keyval) {
+      uint typed = Gdk.keyval_to_lower (event.keyval);
+      if (typed == keyval) {
+        return true;
+      }
+      if (typed >= Gdk.Key.a && typed <= Gdk.Key.z) {
+        return false;
+      }
+
+      Gdk.KeymapKey[] keys;
+      if (Gdk.Keymap.get_for_display (event.window.get_display ()).get_entries_for_keyval (keyval, out keys)) {
+        foreach (var key in keys) {
+          if (key.keycode == event.hardware_keycode) {
+            return true;
+          }
+        }
+      }
+      return false;
     }
 
     // Removes the selected entry and keeps the window open, with the next
@@ -415,6 +468,11 @@ namespace Docky {
       if (digit > 0) {
         pending_key = event.hardware_keycode;
         pending_index = (int) digit - 1;
+        return true;
+      }
+
+      if ((event.state & Gdk.ModifierType.SHIFT_MASK) == 0 && is_key (event, Gdk.Key.e)) {
+        edit_selected ();
         return true;
       }
 

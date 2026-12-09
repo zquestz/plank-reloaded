@@ -336,6 +336,28 @@ namespace Docky {
       }
     }
 
+    /**
+     * Opens a history image on the monitor under the pointer.
+     */
+    public static void edit_image(Gdk.Pixbuf? image) {
+      if (image == null || screenshot_busy) {
+        return;
+      }
+      screenshot_busy = true;
+
+      var display = Gdk.Display.get_default();
+      int x, y;
+      display.get_default_seat().get_pointer().get_position(null, out x, out y);
+      int scale = display.get_monitor_at_point(x, y).get_scale_factor();
+
+      var editor = new ClippyScreenshotEditor(image, scale);
+      editor.copied.connect(add_edited);
+      editor.destroy.connect(() => {
+        screenshot_busy = false;
+      });
+      editor.present_at({ x, y, 1, 1 });
+    }
+
     // Keep explicit copies in history even when clipboard tracking is off.
     private static void add_edited(Gdk.Pixbuf image) {
       foreach (unowned ClippyDockItem item in instances) {
@@ -398,6 +420,7 @@ namespace Docky {
       popup = new ClippyPopup(newest_first, prefs.PreviewSize, prefs.PasteOnSelect,
                               screenshot_busy);
       popup.screenshot_requested.connect(() => schedule_screenshot(SCREENSHOT_DELAY));
+      popup.edit_requested.connect((clip) => edit_image(clip.image));
       popup.item_chosen.connect((clip) => {
         var target = popup.target_xid;
         copy_item(clip);
