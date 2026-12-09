@@ -25,7 +25,7 @@ Like its predecessor, Plank Reloaded aims to be the simplest dock on the planet,
   - Applications: Better reliability and fixed duplicate items issue
   - Battery: Modern UPower integration
   - Clock: Enhanced digital display with new pop-up calendar
-  - Clippy: A history window with text, image and color previews, opened from the dock or a keyboard shortcut
+  - Clippy: A history window with text, image and color previews, opened from the dock or a keyboard shortcut, and screenshots of an area to draw on with a pencil
   - Notifications: Displays system notifications on the dock
   - Separator: A simple separator so you can set up a macOS-like dock experience
   - Workspaces: A graphical workspace switcher
@@ -498,6 +498,21 @@ gdbus call --session --dest net.launchpad.plank.Clippy --object-path /net/launch
 ```
 
 Pressing the shortcut again closes the window. To choose where it opens, right-click the Clippy icon and pick a **Hotkey Window Position**: centered on the active window, next to the mouse pointer, or centered on the screen. If Clippy is on more than one dock, the shortcut opens the one on the dock that started first, and that Clippy's **Hotkey Window Position** applies.
+
+</details>
+
+<details markdown="1">
+<summary><strong>How do I take a screenshot with Clippy?</strong></summary>
+
+Click the scissors in Clippy's history window, or right-click the Clippy icon and pick **Take Screenshot**. The screen freezes and dims: drag out an area, click to take the whole monitor, or press Enter for all monitors. Escape or the right mouse button cancels.
+
+The area opens in a window where you can draw on it with a pencil in six colors and three widths, and undo with Ctrl+Z. **Copy** (Ctrl+C) puts the result on the clipboard and in Clippy's history, even when clipboard tracking is off, and the save button (Ctrl+S) saves it as a PNG.
+
+For a keyboard shortcut, add a custom shortcut that runs:
+
+```bash
+gdbus call --session --dest net.launchpad.plank.Clippy --object-path /net/launchpad/plank/Clippy --method net.launchpad.plank.Clippy.TakeScreenshot
+```
 
 </details>
 

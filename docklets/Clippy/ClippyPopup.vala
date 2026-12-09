@@ -79,12 +79,14 @@ namespace Docky {
 
     public signal void item_chosen (ClippyClipboardItem item);
     public signal void clear_requested ();
+    public signal void screenshot_requested ();
     public signal void remove_requested (ClippyClipboardItem item);
 
     private Gtk.ListBox list;
     private Gtk.ScrolledWindow scroller;
     private Gtk.Button clear_button;
     private bool paste_mode;
+    private bool drawing_busy;
     private uint focus_check_id = 0U;
     private Gee.ArrayList<ClippyClipboardItem> items;
     // The rows' quick pick numbers, renumbered when a row is removed
@@ -115,10 +117,13 @@ namespace Docky {
      * @param clips the history, newest first
      * @param preview_size 0 small, 1 medium, 2 large
      * @param paste_mode whether choosing an entry also pastes it
+     * @param drawing_busy whether a screenshot or drawing is under way
      */
-    public ClippyPopup (Gee.List<ClippyClipboardItem> clips, uint preview_size, bool paste_mode) {
+    public ClippyPopup (Gee.List<ClippyClipboardItem> clips, uint preview_size, bool paste_mode,
+                        bool drawing_busy) {
       GLib.Object (type: Gtk.WindowType.TOPLEVEL);
       this.paste_mode = paste_mode;
+      this.drawing_busy = drawing_busy;
 
       int size = (int) uint.min (preview_size, 2);
       window_width = SIZE_WIDTH[size];
@@ -206,6 +211,18 @@ namespace Docky {
         close_popup ();
       });
       header.pack_end (clear_button, false, false, 0);
+
+      var screenshot_button = new Gtk.Button.from_icon_name ("edit-cut-symbolic",
+                                                             Gtk.IconSize.BUTTON);
+      screenshot_button.relief = Gtk.ReliefStyle.NONE;
+      screenshot_button.can_focus = false;
+      screenshot_button.sensitive = !drawing_busy;
+      screenshot_button.tooltip_text = _("Select an Area of the Screen");
+      screenshot_button.clicked.connect (() => {
+        screenshot_requested ();
+        close_popup ();
+      });
+      header.pack_end (screenshot_button, false, false, 0);
       outer.pack_start (header, false, false, 0);
 
       list = new Gtk.ListBox ();

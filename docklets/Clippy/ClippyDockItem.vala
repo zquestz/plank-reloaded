@@ -51,6 +51,8 @@ namespace Docky {
    * gdbus call --session --dest net.launchpad.plank.Clippy
    *   --object-path /net/launchpad/plank/Clippy
    *   --method net.launchpad.plank.Clippy.ShowHistory
+   *
+   * Use net.launchpad.plank.Clippy.TakeScreenshot for area capture.
    */
   [DBus (name = "net.launchpad.plank.Clippy")]
   public class ClippyService : GLib.Object {
@@ -60,8 +62,15 @@ namespace Docky {
     [DBus (visible = false)]
     public signal void show_requested ();
 
+    [DBus (visible = false)]
+    public signal void screenshot_requested ();
+
     public void show_history () throws GLib.DBusError, GLib.IOError {
       show_requested ();
+    }
+
+    public void take_screenshot () throws GLib.DBusError, GLib.IOError {
+      screenshot_requested ();
     }
   }
 
@@ -176,6 +185,12 @@ namespace Docky {
     // Plank is quitting, so no later save will list a new entry
     private static bool quitting = false;
 
+    // Give the history window or menu time to close before capture.
+    private const uint SCREENSHOT_DELAY = 250;
+    private const uint DELAYED_SCREENSHOT_SECONDS = 5;
+    private static bool screenshot_busy = false;
+    private uint screenshot_timer_id = 0U;
+
     public ClippyDockItem.with_dockitem_file(GLib.File file)
     {
       GLib.Object(Prefs: new ClippyPreferences.with_file(file));
@@ -209,6 +224,7 @@ namespace Docky {
     private static void start_service() {
       shared_service = new ClippyService();
       shared_service.show_requested.connect(on_hotkey);
+      shared_service.screenshot_requested.connect(on_screenshot_hotkey);
 
       unowned GLib.Application? app = GLib.Application.get_default();
       if (app != null) {
@@ -260,6 +276,7 @@ namespace Docky {
 
       if (shared_service != null) {
         shared_service.show_requested.disconnect(on_hotkey);
+        shared_service.screenshot_requested.disconnect(on_screenshot_hotkey);
         shared_service = null;
       }
 
@@ -287,6 +304,74 @@ namespace Docky {
       }
     }
 
+    private static void on_screenshot_hotkey() {
+      foreach (unowned ClippyDockItem item in instances) {
+        if (!item.removed) {
+          item.schedule_screenshot(SCREENSHOT_DELAY);
+          return;
+        }
+      }
+    }
+
+    /**
+     * Schedules area capture unless a capture or editor is already active.
+     */
+    public void schedule_screenshot(uint delay_ms) {
+      if (screenshot_busy || removed) {
+        return;
+      }
+      screenshot_busy = true;
+      screenshot_timer_id = GLib.Timeout.add(delay_ms, () => {
+        screenshot_timer_id = 0U;
+        capture_screen();
+        return GLib.Source.REMOVE;
+      });
+    }
+
+    private void cancel_screenshot_timer() {
+      if (screenshot_timer_id > 0U) {
+        GLib.Source.remove(screenshot_timer_id);
+        screenshot_timer_id = 0U;
+        screenshot_busy = false;
+      }
+    }
+
+    // Keep explicit copies in history even when clipboard tracking is off.
+    private static void add_edited(Gdk.Pixbuf image) {
+      foreach (unowned ClippyDockItem item in instances) {
+        if (!item.removed) {
+          item.process_clipboard_item(new ClippyClipboardItem.with_image(image));
+          return;
+        }
+      }
+    }
+
+    private static void capture_screen() {
+      unowned Gdk.Window root = Gdk.Screen.get_default().get_root_window();
+      int scale = root.get_scale_factor();
+
+      var shot = Gdk.pixbuf_get_from_window(root, 0, 0, root.get_width(), root.get_height());
+      if (shot == null) {
+        warning("Clippy: could not capture the screen");
+        screenshot_busy = false;
+        return;
+      }
+
+      var selector = new ClippyScreenshotSelector(shot, scale);
+      selector.selected.connect((image, area) => {
+        var editor = new ClippyScreenshotEditor(image, scale);
+        editor.copied.connect(add_edited);
+        editor.destroy.connect(() => {
+          screenshot_busy = false;
+        });
+        editor.present_at(area);
+      });
+      selector.cancelled.connect(() => {
+        screenshot_busy = false;
+      });
+      selector.start();
+    }
+
     /**
      * Opens the history window, or closes it if it is open.
      */
@@ -310,7 +395,9 @@ namespace Docky {
         newest_first.add(clips.get(i));
       }
 
-      popup = new ClippyPopup(newest_first, prefs.PreviewSize, prefs.PasteOnSelect);
+      popup = new ClippyPopup(newest_first, prefs.PreviewSize, prefs.PasteOnSelect,
+                              screenshot_busy);
+      popup.screenshot_requested.connect(() => schedule_screenshot(SCREENSHOT_DELAY));
       popup.item_chosen.connect((clip) => {
         var target = popup.target_xid;
         copy_item(clip);
@@ -383,6 +470,7 @@ namespace Docky {
       }
 
       removed = true;
+      cancel_screenshot_timer();
       disconnect_clipboards();
       remove_debounce_timers();
       if (attached) {
@@ -1328,6 +1416,20 @@ namespace Docky {
 
     public override Gee.ArrayList<Gtk.MenuItem> get_menu_items() {
       var items = new Gee.ArrayList<Gtk.MenuItem> ();
+
+      var screenshot_now = new Gtk.MenuItem.with_label(_("Take Screenshot"));
+      screenshot_now.sensitive = !screenshot_busy;
+      screenshot_now.activate.connect(() => schedule_screenshot(SCREENSHOT_DELAY));
+      items.add(screenshot_now);
+
+      var screenshot_later = new Gtk.MenuItem.with_label(
+        ngettext("Take Screenshot in %u Second", "Take Screenshot in %u Seconds",
+                 DELAYED_SCREENSHOT_SECONDS).printf(DELAYED_SCREENSHOT_SECONDS));
+      screenshot_later.sensitive = !screenshot_busy;
+      screenshot_later.activate.connect(() => schedule_screenshot(DELAYED_SCREENSHOT_SECONDS * 1000));
+      items.add(screenshot_later);
+
+      items.add(new Gtk.SeparatorMenuItem());
 
       var track_clipboard = new Gtk.CheckMenuItem.with_label(TRACK_CLIPBOARD_LABEL);
       track_clipboard.active = !prefs.DisableTracking;
