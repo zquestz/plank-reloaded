@@ -508,6 +508,8 @@ Click the scissors in Clippy's history window, or right-click the Clippy icon an
 
 The area opens in a window where you can draw on it with a pencil in six colors and three widths, and undo with Ctrl+Z. **Copy** (Ctrl+C) puts the result on the clipboard and in Clippy's history, even when clipboard tracking is off, and the save button (Ctrl+S) saves it as a PNG.
 
+To draw on an image already in the history, click the pencil next to it or select it and press E. Copying adds the result as a new entry and keeps the original.
+
 For a keyboard shortcut, add a custom shortcut that runs:
 
 ```bash

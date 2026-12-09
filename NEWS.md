@@ -5,6 +5,7 @@
 ## 0.11.180 "Reloaded" (Unreleased)
 
 - Add screenshots to Clippy: pick an area of the screen from its history window, its icon's menu or a shortcut (see the README), draw on it with a pencil, then copy it into the history or save it as a PNG (thanks ilia-maslakov)
+- Draw on an image in Clippy's history with the pencil next to it or E
 
 ## 0.11.179 "Reloaded" (2026-12-07)
 
