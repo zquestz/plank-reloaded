@@ -87,7 +87,6 @@ namespace Docky {
     private Gtk.ScrolledWindow scroller;
     private Gtk.Button clear_button;
     private bool paste_mode;
-    private bool drawing_busy;
     private uint focus_check_id = 0U;
     private Gee.ArrayList<ClippyClipboardItem> items;
     // The rows' quick pick numbers, renumbered when a row is removed
@@ -118,13 +117,10 @@ namespace Docky {
      * @param clips the history, newest first
      * @param preview_size 0 small, 1 medium, 2 large
      * @param paste_mode whether choosing an entry also pastes it
-     * @param drawing_busy whether a screenshot or drawing is under way
      */
-    public ClippyPopup (Gee.List<ClippyClipboardItem> clips, uint preview_size, bool paste_mode,
-                        bool drawing_busy) {
+    public ClippyPopup (Gee.List<ClippyClipboardItem> clips, uint preview_size, bool paste_mode) {
       GLib.Object (type: Gtk.WindowType.TOPLEVEL);
       this.paste_mode = paste_mode;
-      this.drawing_busy = drawing_busy;
 
       int size = (int) uint.min (preview_size, 2);
       window_width = SIZE_WIDTH[size];
@@ -217,7 +213,6 @@ namespace Docky {
                                                              Gtk.IconSize.BUTTON);
       screenshot_button.relief = Gtk.ReliefStyle.NONE;
       screenshot_button.can_focus = false;
-      screenshot_button.sensitive = !drawing_busy;
       screenshot_button.tooltip_text = _("Select an Area of the Screen");
       screenshot_button.clicked.connect (() => {
         screenshot_requested ();
@@ -330,7 +325,7 @@ namespace Docky {
 
       box.pack_start (content, true, true, 0);
 
-      if (item.item_type == ClippyClipboardItem.Type.IMAGE && item.image != null && !drawing_busy) {
+      if (item.item_type == ClippyClipboardItem.Type.IMAGE && item.image != null) {
         var edit_button = new Gtk.Button.from_icon_name ("document-edit-symbolic",
                                                          Gtk.IconSize.BUTTON);
         edit_button.relief = Gtk.ReliefStyle.NONE;
@@ -367,7 +362,7 @@ namespace Docky {
       }
 
       var item = items[row.get_index ()];
-      if (item.item_type == ClippyClipboardItem.Type.IMAGE && item.image != null && !drawing_busy) {
+      if (item.item_type == ClippyClipboardItem.Type.IMAGE && item.image != null) {
         edit (item);
       }
     }
