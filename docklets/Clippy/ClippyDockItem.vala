@@ -325,7 +325,7 @@ namespace Docky {
       screenshot_busy = true;
       screenshot_timer_id = GLib.Timeout.add(delay_ms, () => {
         screenshot_timer_id = 0U;
-        capture_screen();
+        capture_screen(null);
         return GLib.Source.REMOVE;
       });
     }
@@ -345,7 +345,6 @@ namespace Docky {
       if (image == null || raise_open_editor() || screenshot_busy) {
         return;
       }
-      screenshot_busy = true;
 
       var display = Gdk.Display.get_default();
       int x, y;
@@ -356,14 +355,40 @@ namespace Docky {
     }
 
     private static void show_editor(Gdk.Pixbuf image, int scale, Gdk.Rectangle area) {
+      screenshot_busy = true;
       var editor = new ClippyScreenshotEditor(image, scale);
       editor.copied.connect(add_edited);
+      editor.retake_requested.connect(() => retake_screenshot(editor));
       editor.destroy.connect(() => {
         open_editor = null;
         screenshot_busy = false;
       });
       open_editor = editor;
       editor.present_at(area);
+    }
+
+    // The editor is only hidden, so cancelling brings it back with its drawing.
+    private static void retake_screenshot(ClippyScreenshotEditor editor) {
+      int x, y;
+      editor.get_position(out x, out y);
+      editor.hide();
+      // Placed here again if it is shown after a cancel
+      editor.move(x, y);
+      open_editor = null;
+
+      GLib.Timeout.add(SCREENSHOT_DELAY, () => {
+        capture_screen(editor);
+        return GLib.Source.REMOVE;
+      });
+    }
+
+    private static void end_capture(ClippyScreenshotEditor? replaced) {
+      if (replaced == null) {
+        screenshot_busy = false;
+        return;
+      }
+      open_editor = replaced;
+      replaced.present();
     }
 
     // Bring back an editor left open, often under other windows, instead of
@@ -386,22 +411,29 @@ namespace Docky {
       }
     }
 
-    private static void capture_screen() {
+    /**
+     * @param replaced the hidden editor a new screenshot takes the place of,
+     *                 shown again if none is taken
+     */
+    private static void capture_screen(ClippyScreenshotEditor? replaced) {
       unowned Gdk.Window root = Gdk.Screen.get_default().get_root_window();
       int scale = root.get_scale_factor();
 
       var shot = Gdk.pixbuf_get_from_window(root, 0, 0, root.get_width(), root.get_height());
       if (shot == null) {
         warning("Clippy: could not capture the screen");
-        screenshot_busy = false;
+        end_capture(replaced);
         return;
       }
 
       var selector = new ClippyScreenshotSelector(shot, scale);
-      selector.selected.connect((image, area) => show_editor(image, scale, area));
-      selector.cancelled.connect(() => {
-        screenshot_busy = false;
+      selector.selected.connect((image, area) => {
+        if (replaced != null) {
+          replaced.destroy();
+        }
+        show_editor(image, scale, area);
       });
+      selector.cancelled.connect(() => end_capture(replaced));
       selector.start();
     }
 

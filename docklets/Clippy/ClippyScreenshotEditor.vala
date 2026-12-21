@@ -64,6 +64,7 @@ namespace Docky {
     private const int PADDING = 24;
 
     public signal void copied (Gdk.Pixbuf image);
+    public signal void retake_requested ();
 
     private Gdk.Pixbuf image;
     private int scale;
@@ -155,6 +156,11 @@ namespace Docky {
       copy_button.get_style_context ().add_class (Gtk.STYLE_CLASS_SUGGESTED_ACTION);
       copy_button.clicked.connect (copy_and_close);
       header.pack_end (copy_button);
+
+      var retake_button = new Gtk.Button.from_icon_name ("edit-cut-symbolic", Gtk.IconSize.BUTTON);
+      retake_button.tooltip_text = _("Take Another Screenshot");
+      retake_button.clicked.connect (() => retake_requested ());
+      header.pack_end (retake_button);
 
       var save_button = new Gtk.Button.from_icon_name ("document-save-symbolic", Gtk.IconSize.BUTTON);
       save_button.tooltip_text = _("Save as PNG (Ctrl+S)");
