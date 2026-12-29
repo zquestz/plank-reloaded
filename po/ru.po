@@ -260,6 +260,18 @@ msgstr "Наибольшая ширина предпросмотра окна в
 msgid "Lock Icons:"
 msgstr "Заблокировать элементы:"
 
+#: data/ui/preferences.ui
+msgid "Hold to Move Icons:"
+msgstr "Двигать после удержания:"
+
+#: data/ui/preferences.ui
+msgid ""
+"Hold an icon until the icons jiggle, then drag it, so a quick pull doesn't "
+"move or remove it"
+msgstr ""
+"Удерживайте значок, пока значки не задрожат, и тогда перетаскивайте: "
+"случайный рывок его не сдвинет и не удалит"
+
 #: data/ui/preferences.ui:857
 msgid "Anchor Docklets:"
 msgstr "Якорь доклетов:"

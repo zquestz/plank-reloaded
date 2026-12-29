@@ -96,6 +96,9 @@ namespace Plank {
     [Description (nick = "lock-items", blurb = "Whether to prevent drag'n'drop actions and lock items on the dock.")]
     public bool LockItems { get; set; }
 
+    [Description (nick = "hold-to-move", blurb = "Whether items can be dragged only after holding the mouse button on one for a moment.")]
+    public bool HoldToMove { get; set; }
+
     [Description (nick = "anchor-docklets", blurb = "Whether to anchor docklets to the edge of the dock.")]
     public bool AnchorDocklets { get; set; }
 

@@ -30,6 +30,15 @@ namespace Plank {
 
     public bool DragNeedsCheck { get; private set; default = true; }
 
+    /**
+     * Whether an item was held long enough to be dragged. The items jiggle
+     * to show it, until the button is released or the drag ends.
+     */
+    internal bool MoveReady { get; private set; default = false; }
+
+    // The held item, which the drag takes even once the pointer left it
+    DockItem? held_item = null;
+
     bool external_drag_active = false;
     public bool ExternalDragActive {
       get { return external_drag_active; }
@@ -110,11 +119,11 @@ namespace Plank {
       window.drag_leave.connect (drag_leave);
       window.drag_failed.connect (drag_failed);
 
-      prefs.notify["LockItems"].connect (lock_items_changed);
+      prefs.notify["LockItems"].connect (drag_from_changed);
+      prefs.notify["HoldToMove"].connect (drag_from_changed);
 
       enable_drag_to (window);
-      if (!prefs.LockItems)
-        enable_drag_from (window);
+      drag_from_changed ();
     }
 
     ~DragManager () {
@@ -139,19 +148,67 @@ namespace Plank {
       window.drag_leave.disconnect (drag_leave);
       window.drag_failed.disconnect (drag_failed);
 
-      controller.prefs.notify["LockItems"].disconnect (lock_items_changed);
+      controller.prefs.notify["LockItems"].disconnect (drag_from_changed);
+      controller.prefs.notify["HoldToMove"].disconnect (drag_from_changed);
 
       disable_drag_to (window);
       disable_drag_from (window);
     }
 
-    void lock_items_changed () {
+    // With hold to move the dock starts the drag itself, see begin_move ()
+    void drag_from_changed () {
       unowned DockWindow window = controller.window;
 
-      if (controller.prefs.LockItems)
+      if (controller.prefs.LockItems || controller.prefs.HoldToMove)
         disable_drag_from (window);
       else
         enable_drag_from (window);
+    }
+
+    /**
+     * Whether holding an item gets it ready to be dragged.
+     *
+     * @param item the item the button was pressed on
+     */
+    internal bool can_hold (DockItem? item) {
+      return (item != null && controller.prefs.HoldToMove && !controller.prefs.LockItems && !RepositionMode);
+    }
+
+    /**
+     * Gets a held item ready to be dragged.
+     *
+     * @param item the held item
+     */
+    internal void ready_move (DockItem item) {
+      held_item = item;
+      MoveReady = true;
+      controller.renderer.animated_draw ();
+    }
+
+    /**
+     * Starts dragging the held item.
+     *
+     * @param event the motion that starts the drag
+     * @param x the x coordinate the button was pressed at
+     * @param y the y coordinate the button was pressed at
+     */
+    internal void begin_move (Gdk.Event event, int x, int y) {
+      var targets = new Gtk.TargetList ({ drag_from_target });
+      if (Gtk.drag_begin_with_coordinates (controller.window, targets, Gdk.DragAction.PRIVATE,
+                                           (int) Gdk.BUTTON_PRIMARY, event, x, y) == null)
+        cancel_move ();
+    }
+
+    /**
+     * Lets go of a held item that was not dragged.
+     */
+    internal void cancel_move () {
+      if (!MoveReady)
+        return;
+
+      held_item = null;
+      MoveReady = false;
+      controller.renderer.animated_draw ();
     }
 
     [CCode (instance_pos = -1)]
@@ -227,7 +284,8 @@ namespace Plank {
         proxy_window = null;
       }
 
-      DragItem = window.HoveredItem;
+      DragItem = held_item ?? window.HoveredItem;
+      held_item = null;
 
       if (RepositionMode)
         DragItem = null;
@@ -357,6 +415,8 @@ namespace Plank {
 
       InternalDragActive = false;
       DragItem = null;
+      held_item = null;
+      MoveReady = false;
 
       controller.window.notify["HoveredItem"].disconnect (hovered_item_changed);
 
@@ -575,10 +635,11 @@ namespace Plank {
       Gtk.drag_dest_unset (window);
     }
 
+    // we dont really want to offer the drag to anything, merely pretend to, so we set a mimetype nothing takes
+    const Gtk.TargetEntry drag_from_target = { "text/plank-uri-list", Gtk.TargetFlags.SAME_APP, 0 };
+
     void enable_drag_from (DockWindow window) {
-      // we dont really want to offer the drag to anything, merely pretend to, so we set a mimetype nothing takes
-      Gtk.TargetEntry te = { "text/plank-uri-list", Gtk.TargetFlags.SAME_APP, 0 };
-      Gtk.drag_source_set (window, Gdk.ModifierType.BUTTON1_MASK, { te }, Gdk.DragAction.PRIVATE);
+      Gtk.drag_source_set (window, Gdk.ModifierType.BUTTON1_MASK, { drag_from_target }, Gdk.DragAction.PRIVATE);
     }
 
     void disable_drag_from (DockWindow window) {
