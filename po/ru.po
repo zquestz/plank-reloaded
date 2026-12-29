@@ -318,7 +318,7 @@ msgstr "Вернуть значок по умолчанию"
 
 #: docklets/Launchpad/LaunchpadDocklet.vala
 msgid "Launchpad"
-msgstr "Launchpad"
+msgstr "Панель запуска"
 
 #: docklets/Launchpad/LaunchpadDocklet.vala
 msgid "Find and start applications on the whole screen."
