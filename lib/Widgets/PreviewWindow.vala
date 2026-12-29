@@ -55,8 +55,8 @@ namespace Plank {
   class PreviewTile : Gtk.EventBox {
     // The space around the tile's content, and between the title's row and
     // the image
-    internal const int MARGIN = 4;
-    internal const int TITLE_SPACING = 4;
+    const int MARGIN = 4;
+    const int TITLE_SPACING = 4;
     // The space between the title and the close icon
     const int CLOSE_SPACING = 4;
 
@@ -118,13 +118,13 @@ namespace Plank {
     }
 
     /**
-     * Creates a title as tiles show it, which the popup also measures.
+     * Creates a title as tiles show it.
      *
      * @param text the title's text
      * @param active whether it is the active window's title
      * @return the title
      */
-    public static Gtk.Label create_title (string? text, bool active) {
+    static Gtk.Label create_title (string? text, bool active) {
       var title = new Gtk.Label (text);
       title.xalign = 0.0f;
       title.ellipsize = Pango.EllipsizeMode.MIDDLE;
@@ -144,17 +144,16 @@ namespace Plank {
      * @param active whether it is the active window's title
      * @return the attributes, if any
      */
-    public static Pango.AttrList? title_attributes (bool active) {
+    static Pango.AttrList? title_attributes (bool active) {
       return (active ? Helpers.bold_attributes () : null);
     }
 
     /**
-     * Creates the close icon of the window list's menu, which the popup
-     * also measures.
+     * Creates the close icon of the window list's menu.
      *
      * @return the close icon
      */
-    public static Gtk.Image create_close_icon () {
+    static Gtk.Image create_close_icon () {
       return new Gtk.Image.from_icon_name ("window-close-symbolic", Gtk.IconSize.MENU);
     }
 
@@ -235,6 +234,9 @@ namespace Plank {
     const int GAP = 10;
     const int PADDING = 6;
     const int TILE_SPACING = 6;
+    // The thumbnail tiles are measured with, wide enough for the title's row
+    // never to decide a tile's width
+    const int PROBE_SIZE = 256;
 
     /**
      * The largest an icon is shown, in a tile without a thumbnail.
@@ -276,6 +278,9 @@ namespace Plank {
     // The size of the tiles' thumbnails, which newer thumbnails fit into
     int frame_width;
     int frame_height;
+    // What the theme puts around an image
+    int image_padding_width;
+    int image_padding_height;
 
     public PreviewWindow () {
       GLib.Object (type: Gtk.WindowType.POPUP, type_hint: Gdk.WindowTypeHint.TOOLTIP);
@@ -327,38 +332,44 @@ namespace Plank {
       Gtk.Requisition empty;
       get_preferred_size (null, out empty);
 
-      // The title row's height: the tallest title or the close icon beside
-      // it, measured on a title label and an icon inside the popup so the
-      // theme's styling and fallback fonts count. All the windows' titles
+      // What a tile adds around its thumbnail, measured on tiles inside the
+      // popup, as themes put padding on any of a tooltip's widgets and the
+      // title's font can fall back to a taller one. All the windows' titles
       // are measured, since which of them are shown depends on the result
-      var probe = PreviewTile.create_title (null, false);
-      var probe_icon = PreviewTile.create_close_icon ();
-      line.add (probe);
-      line.add (probe_icon);
-      // GTK measures hidden widgets as empty
-      probe.show ();
-      probe_icon.show ();
-
-      int title_height;
-      probe_icon.get_preferred_height (null, out title_height);
-
+      int extra_width = 0, extra_height = 0;
+      // The title's row alone, which a tile is never narrower than
+      int row_width = 0;
+      var probe_surface = new Cairo.ImageSurface (Cairo.Format.A1, PROBE_SIZE, PROBE_SIZE);
       foreach (var entry in entries) {
-        probe.set_text (entry.title);
-        probe.set_attributes (PreviewTile.title_attributes (entry.active));
+        // A picture, as a size request would take in the image's own padding
+        var blank = new Gtk.Image.from_surface (probe_surface);
 
-        int label_height;
-        probe.get_preferred_height (null, out label_height);
-        title_height = int.max (title_height, label_height);
+        var probe = new PreviewTile (entry, blank);
+        line.add (probe);
+        // GTK measures hidden widgets as empty
+        probe.show_all ();
+
+        Gtk.Requisition tile_size;
+        probe.get_preferred_size (null, out tile_size);
+        extra_width = int.max (extra_width, tile_size.width - PROBE_SIZE);
+        extra_height = int.max (extra_height, tile_size.height - PROBE_SIZE);
+
+        Gtk.Requisition image_size;
+        blank.get_preferred_size (null, out image_size);
+        image_padding_width = image_size.width - PROBE_SIZE;
+        image_padding_height = image_size.height - PROBE_SIZE;
+
+        blank.clear ();
+        probe.get_preferred_size (null, out tile_size);
+        row_width = int.max (row_width, tile_size.width);
+
+        probe.destroy ();
       }
-
-      probe.destroy ();
-      probe_icon.destroy ();
 
       int thumbnail_width, shown;
       compute_preview_layout (out thumbnail_width, out shown, position, monitor, entries.size, size,
-                              DockPreferences.MIN_PREVIEW_SIZE, width - empty.width, height - empty.height,
-                              2 * PreviewTile.MARGIN, 2 * PreviewTile.MARGIN + PreviewTile.TITLE_SPACING + title_height,
-                              TILE_SPACING);
+                              int.max (DockPreferences.MIN_PREVIEW_SIZE, row_width - extra_width), width - empty.width, height - empty.height,
+                              extra_width, extra_height, TILE_SPACING);
 
       var thumbnail_height = preview_thumbnail_height (thumbnail_width, monitor);
       frame_width = thumbnail_width;
@@ -368,7 +379,7 @@ namespace Plank {
         line.add (create_tile (entries[i], thumbnail_width, thumbnail_height));
 
       if (shown < entries.size)
-        line.add (create_count (entries.size - shown, thumbnail_width, thumbnail_height, title_height));
+        line.add (create_count (entries.size - shown, thumbnail_width + extra_width, thumbnail_height + extra_height));
 
       line.show_all ();
 
@@ -430,7 +441,9 @@ namespace Plank {
 
     Gtk.Image create_image (PreviewEntry entry, int thumbnail_width, int thumbnail_height) {
       var image = new Gtk.Image ();
-      image.set_size_request (thumbnail_width, thumbnail_height);
+      // Takes in the padding the theme puts on it, so every tile is the same
+      // size whether its thumbnail fills the frame or not
+      image.set_size_request (thumbnail_width + image_padding_width, thumbnail_height + image_padding_height);
 
       // A thumbnail may take the whole frame, an icon only its icon size
       if (entry.thumbnail != null) {
@@ -454,15 +467,14 @@ namespace Plank {
       return Gdk.cairo_surface_create_from_pixbuf (fitted, scale, null);
     }
 
-    Gtk.Widget create_count (int count, int thumbnail_width, int thumbnail_height, int title_height) {
+    Gtk.Widget create_count (int count, int tile_width, int tile_height) {
       // Exactly a tile's size, since the count's one line always fits the
       // whole tile, with the count centered and nothing to hover or click
       var label = new Gtk.Label ("+%d".printf (count));
       // Never wider than a tile, even in a very large font
       label.ellipsize = Pango.EllipsizeMode.END;
       label.max_width_chars = 1;
-      label.set_size_request (thumbnail_width, thumbnail_height + PreviewTile.TITLE_SPACING + title_height);
-      label.margin = PreviewTile.MARGIN;
+      label.set_size_request (tile_width, tile_height);
 
       return label;
     }
