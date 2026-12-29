@@ -316,6 +316,86 @@ msgstr "Выбрать пользовательский значок..."
 msgid "Reset to Default Icon"
 msgstr "Вернуть значок по умолчанию"
 
+#: docklets/Launchpad/LaunchpadDocklet.vala
+msgid "Launchpad"
+msgstr "Launchpad"
+
+#: docklets/Launchpad/LaunchpadDocklet.vala
+msgid "Find and start applications on the whole screen."
+msgstr "Поиск и запуск приложений на весь экран."
+
+#: docklets/Launchpad/LaunchpadWindow.vala
+msgid "Favorites"
+msgstr "Избранное"
+
+#: docklets/Launchpad/LaunchpadWindow.vala
+msgid "Right click an application to add it here"
+msgstr "Щёлкните программу правой кнопкой, чтобы добавить её сюда"
+
+#: docklets/Launchpad/LaunchpadWindow.vala
+msgid "Add to Favorites"
+msgstr "Добавить в избранное"
+
+#: docklets/Launchpad/LaunchpadWindow.vala
+msgid "Remove from Favorites"
+msgstr "Убрать из избранного"
+
+#: docklets/Launchpad/LaunchpadWindow.vala
+msgid "Games"
+msgstr "Игры"
+
+#: docklets/Launchpad/LaunchpadWindow.vala
+msgid "Development"
+msgstr "Разработка"
+
+#: docklets/Launchpad/LaunchpadWindow.vala
+msgid "Graphics"
+msgstr "Графика"
+
+#: docklets/Launchpad/LaunchpadWindow.vala
+msgid "Sound & Video"
+msgstr "Звук и видео"
+
+#: docklets/Launchpad/LaunchpadWindow.vala
+msgid "Office"
+msgstr "Офис"
+
+#: docklets/Launchpad/LaunchpadWindow.vala
+msgid "Education & Science"
+msgstr "Учёба и наука"
+
+#: docklets/Launchpad/LaunchpadWindow.vala
+msgid "Internet"
+msgstr "Интернет"
+
+#: docklets/Launchpad/LaunchpadWindow.vala
+msgid "Settings"
+msgstr "Настройки"
+
+#: docklets/Launchpad/LaunchpadWindow.vala
+msgid "System"
+msgstr "Система"
+
+#: docklets/Launchpad/LaunchpadWindow.vala
+msgid "Utilities"
+msgstr "Утилиты"
+
+#: docklets/Launchpad/LaunchpadWindow.vala
+msgid "Other"
+msgstr "Прочее"
+
+#: docklets/Launchpad/LaunchpadWindow.vala
+msgid "Transparency"
+msgstr "Прозрачность"
+
+#: docklets/Launchpad/LaunchpadWindow.vala
+msgid "Group by Category"
+msgstr "По категориям"
+
+#: docklets/Launchpad/LaunchpadWindow.vala
+msgid "No applications found"
+msgstr "Ничего не найдено"
+
 #: docklets/Applications/ApplicationsDockItem.vala:378
 msgid "Large Icons"
 msgstr "Большие значки"

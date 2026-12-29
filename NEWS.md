@@ -5,6 +5,7 @@
 ## 0.11.180 "Reloaded" (Unreleased)
 
 - Keep window previews on the screen with themes that pad tooltips, such as Adwaita and Yaru, and size every tile alike (thanks ilia-maslakov)
+- Add a Launchpad docklet: a full-screen grid of applications with search over the blurred desktop, in groups by category with favorites of your own, or all together, and the applications used last, opened from the dock or a shortcut (thanks ChrisAmx and ilia-maslakov)
 
 ## 0.11.179 "Reloaded" (2026-12-07)
 
