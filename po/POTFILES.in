@@ -21,6 +21,11 @@ docklets/CPUMonitor/CPUMonitorDockItem.vala
 docklets/CPUMonitor/CPUMonitorDocklet.vala
 docklets/Desktop/DesktopDockItem.vala
 docklets/Desktop/DesktopDocklet.vala
+docklets/Launchpad/LaunchpadDockItem.vala
+docklets/Launchpad/LaunchpadDocklet.vala
+docklets/Launchpad/LaunchpadPreferences.vala
+docklets/Launchpad/LaunchpadService.vala
+docklets/Launchpad/LaunchpadWindow.vala
 docklets/Notifications/NotificationsDockItem.vala
 docklets/Notifications/NotificationsDocklet.vala
 docklets/Notifications/NotificationsPreferences.vala

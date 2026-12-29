@@ -2,7 +2,6 @@ docklet_applications_sources = [
   'ApplicationsPreferences.vala',
   'ApplicationsDockItem.vala',
   'ApplicationsDocklet.vala',
-  'LaunchpadWindow.vala',
 ]
 
 shared_module(
