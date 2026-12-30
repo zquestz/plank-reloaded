@@ -977,8 +977,9 @@ namespace Docky {
     bool check_focus () {
       focus_timer_id = 0U;
 
-      var active = get_screen ().get_active_window ();
-      if (visible && active != null && active != get_window ())
+      var window = (get_window () as Gdk.X11.Window);
+      unowned Wnck.Window? active = Plank.get_wnck_screen ().get_active_window ();
+      if (visible && window != null && active != null && active.get_xid () != window.get_xid ())
         hide ();
 
       return GLib.Source.REMOVE;
