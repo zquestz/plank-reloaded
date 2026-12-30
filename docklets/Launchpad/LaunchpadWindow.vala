@@ -178,6 +178,17 @@ namespace Docky {
       Bamf.Matcher.get_default ().active_application_changed.connect (active_changed);
     }
 
+    /**
+     * Stops recording, and saves what waits to be saved.
+     */
+    public void stop () {
+      Bamf.Matcher.get_default ().active_application_changed.disconnect (active_changed);
+      if (save_timer_id > 0U) {
+        GLib.Source.remove (save_timer_id);
+        save ();
+      }
+    }
+
     // Either is null while no application is active
     void active_changed (Bamf.Application? old_app, Bamf.Application? new_app) {
       unowned string? desktop_file = (new_app != null ? new_app.get_desktop_file () : null);
@@ -682,7 +693,25 @@ namespace Docky {
       });
 
       monitor = GLib.AppInfoMonitor.get ();
-      monitor.changed.connect (() => stale = true);
+      monitor.changed.connect (applications_changed);
+    }
+
+    void applications_changed () {
+      stale = true;
+    }
+
+    /**
+     * Stops what goes on while the launchpad is closed, before it is
+     * destroyed: watching the installed applications and recording the ones
+     * used last.
+     */
+    public void shut_down () {
+      monitor.changed.disconnect (applications_changed);
+      recents.stop ();
+      if (focus_timer_id > 0U) {
+        GLib.Source.remove (focus_timer_id);
+        focus_timer_id = 0U;
+      }
     }
 
     // At once, without the fading that would outlast the window
