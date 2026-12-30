@@ -341,7 +341,8 @@ namespace Plank {
       int row_width = 0;
       var probe_surface = new Cairo.ImageSurface (Cairo.Format.A1, PROBE_SIZE, PROBE_SIZE);
       foreach (var entry in entries) {
-        // A picture, as a size request would take in the image's own padding
+        // A real picture, since a size request alone would already include
+        // the image's padding
         var blank = new Gtk.Image.from_surface (probe_surface);
 
         var probe = new PreviewTile (entry, blank);
@@ -366,9 +367,12 @@ namespace Plank {
         probe.destroy ();
       }
 
+      // Never narrower than the widest title row
+      var min_size = int.max (DockPreferences.MIN_PREVIEW_SIZE, row_width - extra_width);
+
       int thumbnail_width, shown;
       compute_preview_layout (out thumbnail_width, out shown, position, monitor, entries.size, size,
-                              int.max (DockPreferences.MIN_PREVIEW_SIZE, row_width - extra_width), width - empty.width, height - empty.height,
+                              min_size, width - empty.width, height - empty.height,
                               extra_width, extra_height, TILE_SPACING);
 
       var thumbnail_height = preview_thumbnail_height (thumbnail_width, monitor);

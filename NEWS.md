@@ -2,6 +2,10 @@
 
 **Note:** There is no stability of ABI/API until further notice!
 
+## 0.11.180 "Reloaded" (Unreleased)
+
+- Keep window previews on the screen with themes that pad tooltips, such as Adwaita and Yaru, and size every tile alike (thanks ilia-maslakov)
+
 ## 0.11.179 "Reloaded" (2026-12-07)
 
 - Add a Clippy history window with previews, opened from its icon or a shortcut (see the README) and driven by the keyboard; its window role is clipboard (thanks ilia-maslakov)
