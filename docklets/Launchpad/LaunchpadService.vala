@@ -23,50 +23,172 @@ namespace Docky {
    * gdbus call --session --dest net.launchpad.plank.Launchpad
    *   --object-path /net/launchpad/plank/Launchpad
    *   --method net.launchpad.plank.Launchpad.Toggle
+   *
+   * It runs while a Launchpad item is on a dock. The items share one
+   * launchpad, which shows the settings of the item that opened it.
    */
   [DBus (name = "net.launchpad.plank.Launchpad")]
   public class LaunchpadService : GLib.Object {
     const string BUS_NAME = "net.launchpad.plank.Launchpad";
     const string OBJECT_PATH = "/net/launchpad/plank/Launchpad";
 
+    // The items on a dock, in the order they joined one
+    static GLib.List<unowned LaunchpadDockItem> items = null;
     static LaunchpadService? instance = null;
     static LaunchpadWindow? window = null;
+    static uint bus_owner_id = 0U;
+    static uint registration_id = 0U;
+    static GLib.DBusConnection? connection = null;
+    // The item whose settings the launchpad shows and changes
+    static unowned LaunchpadDockItem? owner = null;
+    // The launchpad's settings are being set from the owner's
+    static bool applying = false;
 
     /**
-     * The one launchpad all Launchpad items share.
+     * Counts an item that joined a dock. The first one starts the service.
      */
     [DBus (visible = false)]
-    public static LaunchpadWindow get_window () {
-      if (window == null)
+    public static void register (LaunchpadDockItem item) {
+      items.append (item);
+      if (instance == null)
+        start ();
+    }
+
+    /**
+     * Forgets an item that left its dock. After the last one the shortcut
+     * no longer opens the launchpad and the applications used last are no
+     * longer recorded.
+     */
+    [DBus (visible = false)]
+    public static void unregister (LaunchpadDockItem item) {
+      items.remove (item);
+      if (owner == item) {
+        owner = null;
+        if (window != null)
+          window.hide ();
+      }
+
+      if (items.length () == 0)
+        stop ();
+    }
+
+    /**
+     * Opens the launchpad with the item's settings, or closes it.
+     *
+     * @param item the item that asks for it
+     * @param event_time the time of the event that asked for it, or 0
+     */
+    [DBus (visible = false)]
+    public static void toggle_for (LaunchpadDockItem item, uint32 event_time) {
+      if (instance == null)
+        return;
+
+      unowned LaunchpadWindow launchpad = get_window ();
+      if (!launchpad.visible) {
+        owner = item;
+        apply_settings ();
+      }
+
+      launchpad.toggle (event_time);
+    }
+
+    /**
+     * Shows a change made to an item's settings on the dock, if the
+     * launchpad has that item's settings.
+     */
+    [DBus (visible = false)]
+    public static void settings_changed (LaunchpadDockItem item) {
+      if (item == owner)
+        apply_settings ();
+    }
+
+    static unowned LaunchpadWindow get_window () {
+      if (window == null) {
         window = new LaunchpadWindow ();
+        window.notify["grouped"].connect (window_settings_changed);
+        window.notify["transparency"].connect (window_settings_changed);
+      }
 
       return window;
     }
 
-    /**
-     * Serves the shortcut from now on. With several Plank processes, the
-     * first one does.
-     */
-    [DBus (visible = false)]
-    public static void start () {
-      if (instance != null)
+    static void apply_settings () {
+      if (owner == null || window == null)
         return;
 
-      instance = new LaunchpadService ();
-      GLib.Bus.own_name (GLib.BusType.SESSION, BUS_NAME, GLib.BusNameOwnerFlags.NONE,
-                         (GLib.BusAcquiredCallback) export);
+      unowned LaunchpadPreferences prefs = owner.prefs;
+      applying = true;
+      window.grouped = prefs.GroupByCategory;
+      window.transparency = prefs.Transparency;
+      applying = false;
     }
 
-    static void export (GLib.DBusConnection connection, string name) {
+    // Changed in the launchpad: kept in the settings of its item alone
+    static void window_settings_changed () {
+      if (applying || owner == null)
+        return;
+
+      unowned LaunchpadPreferences prefs = owner.prefs;
+      if (prefs.GroupByCategory != window.grouped)
+        prefs.GroupByCategory = window.grouped;
+      if (prefs.Transparency != window.transparency)
+        prefs.Transparency = window.transparency;
+    }
+
+    // With several Plank processes, the first one serves the shortcut
+    static void start () {
+      instance = new LaunchpadService ();
+      // Methods, not lambdas: Vala compares a lambda passed here against NULL,
+      // and GCC warns that the comparison is always false
+      bus_owner_id = GLib.Bus.own_name (GLib.BusType.SESSION, BUS_NAME, GLib.BusNameOwnerFlags.NONE,
+                                        (GLib.BusAcquiredCallback) export);
+    }
+
+    static void export (GLib.DBusConnection bus, string name) {
+      if (instance == null)
+        return;
+
       try {
-        connection.register_object (OBJECT_PATH, instance);
+        registration_id = bus.register_object (OBJECT_PATH, instance);
+        connection = bus;
       } catch (GLib.IOError e) {
         warning ("Launchpad: could not export the D-Bus service: %s", e.message);
+        // Holding the name without the object would keep another process
+        // from serving the shortcut
+        if (bus_owner_id > 0U) {
+          GLib.Bus.unown_name (bus_owner_id);
+          bus_owner_id = 0U;
+        }
       }
     }
 
+    static void stop () {
+      if (connection != null && registration_id > 0U)
+        connection.unregister_object (registration_id);
+      registration_id = 0U;
+      connection = null;
+
+      if (bus_owner_id > 0U) {
+        GLib.Bus.unown_name (bus_owner_id);
+        bus_owner_id = 0U;
+      }
+
+      if (window != null) {
+        window.notify["grouped"].disconnect (window_settings_changed);
+        window.notify["transparency"].disconnect (window_settings_changed);
+        window.shut_down ();
+        window.destroy ();
+        window = null;
+      }
+
+      owner = null;
+      instance = null;
+    }
+
+    // The shortcut opens the launchpad with the settings of the first item
     public void toggle () throws GLib.DBusError, GLib.IOError {
-      get_window ().toggle (0);
+      if (items != null)
+        toggle_for (items.data, 0);
     }
   }
 }
