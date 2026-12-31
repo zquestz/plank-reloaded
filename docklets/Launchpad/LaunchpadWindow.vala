@@ -21,72 +21,6 @@ using Plank;
 
 namespace Docky {
   /**
-   * The groups the launchpad sorts applications into, by the main categories
-   * of the desktop menu specification. An application goes into the first
-   * one it names, so the telling ones come before the vague ones.
-   */
-  enum LaunchpadGroup {
-    // The user's own, which applications are in besides their category
-    FAVORITES,
-    GAMES,
-    DEVELOPMENT,
-    GRAPHICS,
-    MULTIMEDIA,
-    OFFICE,
-    EDUCATION,
-    INTERNET,
-    SETTINGS,
-    SYSTEM,
-    UTILITIES,
-    OTHER;
-
-    public const int COUNT = OTHER + 1;
-
-    public unowned string title () {
-      switch (this) {
-      case FAVORITES:
-        return _("Favorites");
-      case GAMES:
-        return _("Games");
-      case DEVELOPMENT:
-        return _("Development");
-      case GRAPHICS:
-        return _("Graphics");
-      case MULTIMEDIA:
-        return _("Sound & Video");
-      case OFFICE:
-        return _("Office");
-      case EDUCATION:
-        return _("Education & Science");
-      case INTERNET:
-        return _("Internet");
-      case SETTINGS:
-        return _("Settings");
-      case SYSTEM:
-        return _("System");
-      case UTILITIES:
-        return _("Utilities");
-      default:
-        return _("Other");
-      }
-    }
-
-    public static LaunchpadGroup of (GLib.DesktopAppInfo info) {
-      const string[] CATEGORIES = { "Game", "Development", "Graphics", "AudioVideo", "Office", "Education",
-                                    "Network", "Settings", "System", "Utility" };
-      var categories = (info.get_categories () ?? "").split (";");
-
-      if ("Science" in categories)
-        return EDUCATION;
-      for (var i = 0; i < CATEGORIES.length; i++)
-        if (CATEGORIES[i] in categories)
-          return (LaunchpadGroup) (GAMES + i);
-
-      return OTHER;
-    }
-  }
-
-  /**
    * The user's favorite applications, in the order they were added. Every
    * dock's launchpad shares them, also in another process, through a file
    * with a desktop file ID on each line.
@@ -183,6 +117,13 @@ namespace Docky {
      */
     public void stop () {
       Bamf.Matcher.get_default ().active_application_changed.disconnect (active_changed);
+      flush ();
+    }
+
+    /**
+     * Saves what waits to be saved, at once.
+     */
+    public void flush () {
       if (save_timer_id > 0U) {
         GLib.Source.remove (save_timer_id);
         save ();
@@ -242,16 +183,17 @@ namespace Docky {
    */
   class LaunchpadTile : Gtk.FlowBoxChild {
     public GLib.DesktopAppInfo info { get; construct; }
-    public LaunchpadGroup group { get; private set; }
+    // The menu folder the application is in, as the launchpad's groups count
+    public int group { get; private set; }
 
     // The name as shown, and all the text a search looks through
     string name_key;
     string search_key;
 
-    public LaunchpadTile (GLib.DesktopAppInfo info, int icon_size) {
+    public LaunchpadTile (GLib.DesktopAppInfo info, int group, int icon_size) {
       GLib.Object (info: info);
 
-      group = LaunchpadGroup.of (info);
+      this.group = group;
       name_key = info.get_display_name ().down ();
 
       // The untranslated name too, so "files" finds the file manager in any
@@ -330,7 +272,7 @@ namespace Docky {
     public signal void opened ();
     public signal void menu_requested (GLib.DesktopAppInfo info, Gdk.EventButton event);
 
-    public LaunchpadCard (LaunchpadGroup group, Gee.List<LaunchpadTile> tiles) {
+    public LaunchpadCard (string name, Gee.List<LaunchpadTile> tiles) {
       can_focus = false;
 
       var grid = new Gtk.Grid ();
@@ -355,7 +297,7 @@ namespace Docky {
       }
 
       if (tiles.is_empty) {
-        var hint = new Gtk.Label (_("Right click an application to add it here"));
+        var hint = new Gtk.Label (_("Right-click an application to add it here"));
         hint.wrap = true;
         hint.justify = Gtk.Justification.CENTER;
         hint.max_width_chars = 16;
@@ -370,7 +312,7 @@ namespace Docky {
         for (var i = large; i < int.min (tiles.size, large + 4); i++)
           more.attach (create_image (tiles[i].info, SMALL_SIZE), (i - large) % 2, (i - large) / 2);
 
-        var button = create_button (more, group.title ());
+        var button = create_button (more, name);
         button.clicked.connect (() => opened ());
         grid.attach (button, 1, 1);
       } else {
@@ -382,7 +324,7 @@ namespace Docky {
         }
       }
 
-      var title = new Gtk.Button.with_label (group.title ());
+      var title = new Gtk.Button.with_label (name);
       title.relief = Gtk.ReliefStyle.NONE;
       title.halign = Gtk.Align.CENTER;
       title.get_style_context ().add_class ("card-title");
@@ -422,8 +364,11 @@ namespace Docky {
    */
   public class LaunchpadWindow : Gtk.Window {
     const int ICON_SIZE = 72;
-    // More would leave the names hard to read
-    const int MAX_TRANSPARENCY = 90;
+    // The first group is the user's favorites, and the menu's folders follow
+    const int FAVORITES = 0;
+    const string APPLICATIONS_MENU = "applications.menu";
+    const string CINNAMON_APPLICATIONS_MENU = "cinnamon-applications.menu";
+    const string MATE_APPLICATIONS_MENU = "mate-applications.menu";
     // The desktop is blurred this many times smaller, which is most of the
     // blur by itself and leaves few pixels to work on
     const int BLUR_SHRINK = 8;
@@ -465,6 +410,10 @@ namespace Docky {
     Gtk.ScrolledWindow scrolled;
     Gtk.Popover popover;
     GLib.AppInfoMonitor monitor;
+    // The desktop's applications menu, whose folders are the groups
+    GMenu.Tree menu_tree;
+    // The groups' names, by the index the tiles carry
+    Gee.ArrayList<string> group_names = new Gee.ArrayList<string> ();
     // The search as typed and in the other keyboard layouts; empty for none
     Gee.ArrayList<string> searches = new Gee.ArrayList<string> ();
     LaunchpadTile? first_match = null;
@@ -543,7 +492,7 @@ namespace Docky {
         unowned LaunchpadTile tile = (LaunchpadTile) child;
         if (!searches.is_empty)
           return tile.rank (searches) >= 0;
-        if (open_group == LaunchpadGroup.FAVORITES)
+        if (open_group == FAVORITES)
           return favorites.index_of (tile.info) >= 0;
         return open_group < 0 || tile.group == open_group;
       });
@@ -592,7 +541,7 @@ namespace Docky {
         cr.stroke ();
         return Gdk.EVENT_PROPAGATE;
       });
-      group_name = new Gtk.Label (LaunchpadGroup.OTHER.title ());
+      group_name = new Gtk.Label (null);
       group_name.valign = Gtk.Align.CENTER;
       var title_box = new Gtk.Box (Gtk.Orientation.HORIZONTAL, 10);
       title_box.add (back);
@@ -694,6 +643,21 @@ namespace Docky {
 
       monitor = GLib.AppInfoMonitor.get ();
       monitor.changed.connect (applications_changed);
+
+      // The menu the desktop shows, as the Applications docklet reads it
+      var menu_name = APPLICATIONS_MENU;
+      switch (environment_session_desktop ()) {
+      case XdgSessionDesktop.CINNAMON:
+        menu_name = CINNAMON_APPLICATIONS_MENU;
+        break;
+      case XdgSessionDesktop.MATE:
+        menu_name = MATE_APPLICATIONS_MENU;
+        break;
+      default:
+        break;
+      }
+      menu_tree = new GMenu.Tree (menu_name, GMenu.TreeFlags.SORT_DISPLAY_NAME);
+      menu_tree.changed.connect (applications_changed);
     }
 
     void applications_changed () {
@@ -707,11 +671,20 @@ namespace Docky {
      */
     public void shut_down () {
       monitor.changed.disconnect (applications_changed);
+      menu_tree.changed.disconnect (applications_changed);
       recents.stop ();
       if (focus_timer_id > 0U) {
         GLib.Source.remove (focus_timer_id);
         focus_timer_id = 0U;
       }
+    }
+
+    /**
+     * Saves the applications used last that wait to be saved, as Plank
+     * quits without taking its docks down.
+     */
+    public void save_recents () {
+      recents.flush ();
     }
 
     // At once, without the fading that would outlast the window
@@ -736,7 +709,8 @@ namespace Docky {
 
     // A button with a slider for how much of the desktop shows through
     Gtk.Widget create_transparency_button () {
-      var scale = new Gtk.Scale.with_range (Gtk.Orientation.HORIZONTAL, 0, MAX_TRANSPARENCY, 1);
+      var scale = new Gtk.Scale.with_range (Gtk.Orientation.HORIZONTAL, 0,
+                                            LaunchpadPreferences.MAX_TRANSPARENCY, 1);
       scale.set_size_request (220, -1);
       scale.value_pos = Gtk.PositionType.RIGHT;
       scale.format_value.connect ((value) => "%.0f%%".printf (value));
@@ -770,7 +744,7 @@ namespace Docky {
       });
 
       notify["transparency"].connect (() => {
-        shown_transparency = transparency.clamp (0, MAX_TRANSPARENCY);
+        shown_transparency = transparency.clamp (0, LaunchpadPreferences.MAX_TRANSPARENCY);
         queue_draw ();
       });
 
@@ -781,7 +755,7 @@ namespace Docky {
     void show_group (int group) {
       open_group = group;
       if (group >= 0)
-        group_name.label = ((LaunchpadGroup) group).title ();
+        group_name.label = group_names[group];
 
       update_view ();
       flow.invalidate_filter ();
@@ -808,7 +782,7 @@ namespace Docky {
         var diff = x.rank (searches) - y.rank (searches);
         if (diff != 0)
           return diff;
-      } else if (open_group == LaunchpadGroup.FAVORITES) {
+      } else if (open_group == FAVORITES) {
         return favorites.index_of (x.info) - favorites.index_of (y.info);
       }
 
@@ -824,12 +798,7 @@ namespace Docky {
         stale = false;
         set_hovered (null);
         flow.foreach ((child) => child.destroy ());
-
-        foreach (var info in GLib.AppInfo.get_all ()) {
-          var desktop_info = (info as GLib.DesktopAppInfo);
-          if (desktop_info != null && info.should_show ())
-            flow.add (new LaunchpadTile (desktop_info, ICON_SIZE));
-        }
+        load_applications ();
       } else if (!favorites_changed) {
         return;
       }
@@ -838,32 +807,114 @@ namespace Docky {
       stack.show_all ();
     }
 
+    // The applications of the desktop's menu, in groups by its top folders,
+    // which it names in the user's language. Those not in a folder go under
+    // Other, and so do all of them without a menu to read
+    void load_applications () {
+      group_names.clear ();
+      group_names.add (_("Favorites"));
+
+      var added = new Gee.HashSet<string> ();
+      var loose = new Gee.ArrayList<GLib.DesktopAppInfo> ();
+      GMenu.TreeDirectory? root = null;
+      try {
+        if (menu_tree.load_sync ())
+          root = menu_tree.get_root_directory ();
+      } catch (Error e) {
+        warning ("Launchpad: could not read the applications menu: %s", e.message);
+      }
+
+      if (root != null) {
+        var iter = root.iter ();
+        GMenu.TreeItemType type;
+        while ((type = iter.next ()) != GMenu.TreeItemType.INVALID) {
+          if (type == GMenu.TreeItemType.DIRECTORY) {
+            var folder = iter.get_directory ();
+            var name = folder.get_name () ?? _("Other");
+
+            // The folder's index, given only if it shows any application
+            if (add_folder (folder, group_names.size, added) > 0)
+              group_names.add (name);
+          } else if (type == GMenu.TreeItemType.ENTRY) {
+            var info = iter.get_entry ().get_app_info ();
+            if (info != null)
+              loose.add (info);
+          }
+        }
+      }
+
+      if (added.is_empty && loose.is_empty) {
+        foreach (var info in GLib.AppInfo.get_all ()) {
+          var desktop_info = (info as GLib.DesktopAppInfo);
+          if (desktop_info != null)
+            loose.add (desktop_info);
+        }
+      }
+
+      var other = group_names.size;
+      var others = 0;
+      foreach (var info in loose)
+        if (add_tile (info, other, added))
+          others++;
+      if (others > 0)
+        group_names.add (_("Other"));
+    }
+
+    // Adds a folder's applications, those in its subfolders too, to a group,
+    // and returns how many it added
+    int add_folder (GMenu.TreeDirectory folder, int group, Gee.Set<string> added) {
+      var count = 0;
+      var iter = folder.iter ();
+      GMenu.TreeItemType type;
+      while ((type = iter.next ()) != GMenu.TreeItemType.INVALID) {
+        if (type == GMenu.TreeItemType.DIRECTORY) {
+          count += add_folder (iter.get_directory (), group, added);
+        } else if (type == GMenu.TreeItemType.ENTRY) {
+          var info = iter.get_entry ().get_app_info ();
+          if (info != null && add_tile (info, group, added))
+            count++;
+        }
+      }
+
+      return count;
+    }
+
+    // An application listed twice goes in the first group that lists it
+    bool add_tile (GLib.DesktopAppInfo info, int group, Gee.Set<string> added) {
+      unowned string? id = info.get_id ();
+      if (!info.should_show () || id == null || !added.add (id))
+        return false;
+
+      flow.add (new LaunchpadTile (info, group, ICON_SIZE));
+      return true;
+    }
+
     void create_cards () {
       cards.foreach ((child) => child.destroy ());
 
-      var groups = new Gee.ArrayList<LaunchpadTile>[LaunchpadGroup.COUNT];
-      for (var i = 0; i < groups.length; i++)
-        groups[i] = new Gee.ArrayList<LaunchpadTile> ();
+      var groups = new Gee.ArrayList<Gee.ArrayList<LaunchpadTile>> ();
+      for (var i = 0; i < group_names.size; i++)
+        groups.add (new Gee.ArrayList<LaunchpadTile> ());
 
       foreach (unowned Gtk.Widget child in flow.get_children ()) {
         unowned LaunchpadTile tile = (LaunchpadTile) child;
         groups[tile.group].add (tile);
         if (favorites.index_of (tile.info) >= 0)
-          groups[LaunchpadGroup.FAVORITES].add (tile);
+          groups[FAVORITES].add (tile);
       }
 
-      for (var i = 0; i < groups.length; i++) {
+      for (var i = 0; i < groups.size; i++) {
         // The favorites' card shows how to add them while there are none
-        if (groups[i].is_empty && i != LaunchpadGroup.FAVORITES)
+        if (groups[i].is_empty && i != FAVORITES)
           continue;
 
         var group = i;
-        if (group == LaunchpadGroup.FAVORITES)
+        if (group == FAVORITES)
           groups[i].sort ((a, b) => favorites.index_of (a.info) - favorites.index_of (b.info));
         else
           groups[i].sort ((a, b) => a.info.get_display_name ().collate (b.info.get_display_name ()));
 
-        var card = new LaunchpadCard ((LaunchpadGroup) group, groups[i]);
+        var card = new LaunchpadCard (group_names[i], groups[i]);
         card.get_style_context ().add_class ("card-place");
         card.launched.connect (launch);
         card.opened.connect (() => show_group (group));
@@ -905,6 +956,9 @@ namespace Docky {
         flow.invalidate_sort ();
       });
 
+      // An attached menu lives as long as the window, so the last one goes
+      if (menu != null)
+        menu.destroy ();
       menu = new Gtk.Menu ();
       menu.attach_to_widget (this, null);
       menu.add (item);

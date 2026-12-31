@@ -21,11 +21,17 @@ using Plank;
 
 namespace Docky {
   public class LaunchpadPreferences : DockItemPreferences {
+    // More would leave the names hard to read
+    public const int MAX_TRANSPARENCY = 90;
+
     [Description (nick = "group-by-category", blurb = "Show applications in groups by category until one searches.")]
     public bool GroupByCategory { get; set; default = true; }
 
     [Description (nick = "transparency", blurb = "How much of the desktop shows through, in percent.")]
     public int Transparency { get; set; default = 25; }
+
+    [Description (nick = "custom-icon", blurb = "An icon to show instead of the Launchpad icon.")]
+    public string CustomIcon { get; set; default = ""; }
 
     public LaunchpadPreferences.with_file (GLib.File file) {
       base.with_file (file);
@@ -35,6 +41,15 @@ namespace Docky {
       base.reset_properties ();
       GroupByCategory = true;
       Transparency = 25;
+      CustomIcon = "";
+    }
+
+    // A value edited in by hand is brought to one the slider offers
+    protected override void verify (string prop) {
+      base.verify (prop);
+
+      if (prop == "Transparency" && (Transparency < 0 || Transparency > MAX_TRANSPARENCY))
+        Transparency = Transparency.clamp (0, MAX_TRANSPARENCY);
     }
   }
 }

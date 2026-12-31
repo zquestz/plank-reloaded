@@ -26,7 +26,7 @@ Like its predecessor, Plank Reloaded aims to be the simplest dock on the planet,
   - Battery: Modern UPower integration
   - Clock: Enhanced digital display with new pop-up calendar
   - Clippy: A history window with text, image and color previews, opened from the dock or a keyboard shortcut
-  - Launchpad: Applications on the whole screen, in groups by category or all together, with search
+  - Launchpad: All your applications full screen over the blurred desktop, grouped by category or all together, with search in any keyboard layout, favorites, recently used apps and a keyboard shortcut
   - Notifications: Displays system notifications on the dock
   - Separator: A simple separator so you can set up a macOS-like dock experience
   - Workspaces: A graphical workspace switcher
@@ -503,15 +503,19 @@ Pressing the shortcut again closes the window. To choose where it opens, right-c
 </details>
 
 <details markdown="1">
-<summary><strong>How do I open Launchpad with a shortcut?</strong></summary>
+<summary><strong>How do I use Launchpad?</strong></summary>
 
-Add the Launchpad docklet to a dock, then bind a key such as Super+A to this command in your desktop's keyboard settings:
+Add the Launchpad docklet to a dock and click its icon. To open it with a key such as Super+A instead, bind this command in your desktop's keyboard settings:
 
 ```bash
 gdbus call --session --dest net.launchpad.plank.Launchpad --object-path /net/launchpad/plank/Launchpad --method net.launchpad.plank.Launchpad.Toggle
 ```
 
-Type to search by name, in any language or keyboard layout, press Enter to launch the first match, and Escape to close it. The button next to the search switches between groups and all applications.
+Start typing to search by name, keyword or command, in any keyboard layout. Enter launches the first match. Escape clears the search, leaves a group, and then closes Launchpad.
+
+Right-click an application to add it to Favorites, which show first in the grouped view. The applications you used last appear next to the search. The buttons beside the search switch between groups and all applications, and set how much of the desktop shows through.
+
+Each dock's Launchpad keeps its own settings. Right-click its icon to choose a custom icon or to turn grouping off. If Launchpad is on more than one dock, the shortcut opens it with the settings of the dock that started first.
 
 </details>
 

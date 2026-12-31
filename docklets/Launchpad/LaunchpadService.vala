@@ -142,6 +142,17 @@ namespace Docky {
       // and GCC warns that the comparison is always false
       bus_owner_id = GLib.Bus.own_name (GLib.BusType.SESSION, BUS_NAME, GLib.BusNameOwnerFlags.NONE,
                                         (GLib.BusAcquiredCallback) export);
+
+      unowned GLib.Application? app = GLib.Application.get_default ();
+      if (app != null)
+        app.shutdown.connect (handle_shutdown);
+    }
+
+    // Plank quits without taking its docks down, so the items never leave
+    // them and stop () doesn't run
+    static void handle_shutdown () {
+      if (window != null)
+        window.save_recents ();
     }
 
     static void export (GLib.DBusConnection bus, string name) {
@@ -172,6 +183,10 @@ namespace Docky {
         GLib.Bus.unown_name (bus_owner_id);
         bus_owner_id = 0U;
       }
+
+      unowned GLib.Application? app = GLib.Application.get_default ();
+      if (app != null)
+        app.shutdown.disconnect (handle_shutdown);
 
       if (window != null) {
         window.notify["grouped"].disconnect (window_settings_changed);

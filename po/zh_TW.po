@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plank-reloaded\n"
 "Report-Msgid-Bugs-To: https://github.com/zquestz/plank-reloaded/issues\n"
-"POT-Creation-Date: 2026-12-07 17:45-1000\n"
+"POT-Creation-Date: 2026-12-31 12:33-1000\n"
 "PO-Revision-Date: 2025-10-30 22:54\n"
 "Last-Translator: \n"
 "Language-Team: Chinese Traditional\n"
@@ -300,12 +300,14 @@ msgid "Edit Menu"
 msgstr "編輯選單"
 
 #: docklets/Applications/ApplicationsDockItem.vala:360
+#: docklets/Launchpad/LaunchpadDockItem.vala:87
 #: docklets/Separator/SeparatorDockItem.vala:351
 msgid "Choose Custom Icon..."
 msgstr "選擇自訂圖示..."
 
 #. If custom icon is set, add option to reset to default
 #: docklets/Applications/ApplicationsDockItem.vala:368
+#: docklets/Launchpad/LaunchpadDockItem.vala:92
 #: docklets/Separator/SeparatorDockItem.vala:358
 msgid "Reset to Default Icon"
 msgstr "重設為預設圖示"
@@ -315,11 +317,13 @@ msgid "Large Icons"
 msgstr "大圖示"
 
 #: docklets/Applications/ApplicationsDockItem.vala:391
+#: docklets/Launchpad/LaunchpadDockItem.vala:109
 #: docklets/Separator/SeparatorDockItem.vala:284
 msgid "Choose Custom Icon"
 msgstr "選擇自訂圖示"
 
 #: docklets/Applications/ApplicationsDockItem.vala:394
+#: docklets/Launchpad/LaunchpadDockItem.vala:112
 #: docklets/Trash/TrashDockItem.vala:463
 #: docklets/Separator/SeparatorDockItem.vala:287
 #: lib/Items/FileDockItem.vala:318
@@ -327,11 +331,13 @@ msgid "_Cancel"
 msgstr "取消(_C)"
 
 #: docklets/Applications/ApplicationsDockItem.vala:395
+#: docklets/Launchpad/LaunchpadDockItem.vala:113
 #: docklets/Separator/SeparatorDockItem.vala:288
 msgid "_Select"
 msgstr "選擇(_S)"
 
 #: docklets/Applications/ApplicationsDockItem.vala:413
+#: docklets/Launchpad/LaunchpadDockItem.vala:131
 #: docklets/Separator/SeparatorDockItem.vala:306
 msgid "Image Files"
 msgstr "圖像檔案"
@@ -536,6 +542,51 @@ msgstr "桌面"
 #: docklets/Desktop/DesktopDocklet.vala:35
 msgid "Show your desktop."
 msgstr "顯示您的桌面。"
+
+#: docklets/Launchpad/LaunchpadDockItem.vala:40
+#: docklets/Launchpad/LaunchpadDocklet.vala:33
+#: docklets/Launchpad/LaunchpadWindow.vala:450
+msgid "Launchpad"
+msgstr "啟動台"
+
+#: docklets/Launchpad/LaunchpadDockItem.vala:99
+#: docklets/Launchpad/LaunchpadWindow.vala:567
+msgid "Group by Category"
+msgstr "依類別分組"
+
+#: docklets/Launchpad/LaunchpadDocklet.vala:35
+msgid "Find and start applications on the whole screen."
+msgstr "在全螢幕中尋找並啟動應用程式。"
+
+#: docklets/Launchpad/LaunchpadWindow.vala:300
+msgid "Right-click an application to add it here"
+msgstr "在應用程式上按右鍵即可加入此處"
+
+#: docklets/Launchpad/LaunchpadWindow.vala:523
+msgid "No applications found"
+msgstr "找不到應用程式"
+
+#: docklets/Launchpad/LaunchpadWindow.vala:722
+#: docklets/Launchpad/LaunchpadWindow.vala:732
+msgid "Transparency"
+msgstr "透明度"
+
+#: docklets/Launchpad/LaunchpadWindow.vala:815
+msgid "Favorites"
+msgstr "我的最愛"
+
+#: docklets/Launchpad/LaunchpadWindow.vala:833
+#: docklets/Launchpad/LaunchpadWindow.vala:860
+msgid "Other"
+msgstr "其他"
+
+#: docklets/Launchpad/LaunchpadWindow.vala:949
+msgid "Remove from Favorites"
+msgstr "從我的最愛中移除"
+
+#: docklets/Launchpad/LaunchpadWindow.vala:950
+msgid "Add to Favorites"
+msgstr "加入我的最愛"
 
 #: docklets/Notifications/NotificationsDockItem.vala:313
 #: docklets/Notifications/NotificationsDocklet.vala:28
@@ -816,9 +867,6 @@ msgstr "偏好設定"
 
 #~ msgid "dock"
 #~ msgstr "停靠欄"
-
-#~ msgid "launch"
-#~ msgstr "啟動"
 
 #~ msgid "panel"
 #~ msgstr "面板"

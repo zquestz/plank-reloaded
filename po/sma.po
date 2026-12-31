@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plank-reloaded\n"
 "Report-Msgid-Bugs-To: https://github.com/zquestz/plank-reloaded/issues\n"
-"POT-Creation-Date: 2026-12-07 17:45-1000\n"
+"POT-Creation-Date: 2026-12-31 12:33-1000\n"
 "PO-Revision-Date: 2025-11-13 21:49\n"
 "Last-Translator: \n"
 "Language-Team: Southern Sami\n"
@@ -303,12 +303,14 @@ msgid "Edit Menu"
 msgstr "Redigere lïste"
 
 #: docklets/Applications/ApplicationsDockItem.vala:360
+#: docklets/Launchpad/LaunchpadDockItem.vala:87
 #: docklets/Separator/SeparatorDockItem.vala:351
 msgid "Choose Custom Icon..."
 msgstr "Vïeljedh iedtje guvvie..."
 
 #. If custom icon is set, add option to reset to default
 #: docklets/Applications/ApplicationsDockItem.vala:368
+#: docklets/Launchpad/LaunchpadDockItem.vala:92
 #: docklets/Separator/SeparatorDockItem.vala:358
 msgid "Reset to Default Icon"
 msgstr "Bïevnesh vaaldah guvvien"
@@ -318,11 +320,13 @@ msgid "Large Icons"
 msgstr "Stoerre guvvieh"
 
 #: docklets/Applications/ApplicationsDockItem.vala:391
+#: docklets/Launchpad/LaunchpadDockItem.vala:109
 #: docklets/Separator/SeparatorDockItem.vala:284
 msgid "Choose Custom Icon"
 msgstr "Vïeljedh iedtje guvvie"
 
 #: docklets/Applications/ApplicationsDockItem.vala:394
+#: docklets/Launchpad/LaunchpadDockItem.vala:112
 #: docklets/Trash/TrashDockItem.vala:463
 #: docklets/Separator/SeparatorDockItem.vala:287
 #: lib/Items/FileDockItem.vala:318
@@ -330,11 +334,13 @@ msgid "_Cancel"
 msgstr "_Gaskes"
 
 #: docklets/Applications/ApplicationsDockItem.vala:395
+#: docklets/Launchpad/LaunchpadDockItem.vala:113
 #: docklets/Separator/SeparatorDockItem.vala:288
 msgid "_Select"
 msgstr "_Vïeljedh"
 
 #: docklets/Applications/ApplicationsDockItem.vala:413
+#: docklets/Launchpad/LaunchpadDockItem.vala:131
 #: docklets/Separator/SeparatorDockItem.vala:306
 msgid "Image Files"
 msgstr "Guvvie fielhth"
@@ -541,6 +547,51 @@ msgstr "Bïejedahke"
 #: docklets/Desktop/DesktopDocklet.vala:35
 msgid "Show your desktop."
 msgstr "Vuesieh dov bïejedahkem."
+
+#: docklets/Launchpad/LaunchpadDockItem.vala:40
+#: docklets/Launchpad/LaunchpadDocklet.vala:33
+#: docklets/Launchpad/LaunchpadWindow.vala:450
+msgid "Launchpad"
+msgstr "Launchpad"
+
+#: docklets/Launchpad/LaunchpadDockItem.vala:99
+#: docklets/Launchpad/LaunchpadWindow.vala:567
+msgid "Group by Category"
+msgstr "Juekedh kategorijen mietie"
+
+#: docklets/Launchpad/LaunchpadDocklet.vala:35
+msgid "Find and start applications on the whole screen."
+msgstr "Gaavnedh jïh aalkedh prograammh abpe monitovresne."
+
+#: docklets/Launchpad/LaunchpadWindow.vala:300
+msgid "Right-click an application to add it here"
+msgstr "Åelkies-klikkh prograammem juktie dam daesnie lïhtsedh"
+
+#: docklets/Launchpad/LaunchpadWindow.vala:523
+msgid "No applications found"
+msgstr "Ij prograammh gaavnese"
+
+#: docklets/Launchpad/LaunchpadWindow.vala:722
+#: docklets/Launchpad/LaunchpadWindow.vala:732
+msgid "Transparency"
+msgstr "Transparense"
+
+#: docklets/Launchpad/LaunchpadWindow.vala:815
+msgid "Favorites"
+msgstr "Favorihth"
+
+#: docklets/Launchpad/LaunchpadWindow.vala:833
+#: docklets/Launchpad/LaunchpadWindow.vala:860
+msgid "Other"
+msgstr "Jeatjah"
+
+#: docklets/Launchpad/LaunchpadWindow.vala:949
+msgid "Remove from Favorites"
+msgstr "Domhkestidh favorihtijste"
+
+#: docklets/Launchpad/LaunchpadWindow.vala:950
+msgid "Add to Favorites"
+msgstr "Lïhtsedh favorihtide"
 
 #: docklets/Notifications/NotificationsDockItem.vala:313
 #: docklets/Notifications/NotificationsDocklet.vala:28
@@ -825,9 +876,6 @@ msgstr "Aajterijste"
 
 #~ msgid "dock"
 #~ msgstr "doekesysteme"
-
-#~ msgid "launch"
-#~ msgstr "aalhtedh"
 
 #~ msgid "panel"
 #~ msgstr "paneele"

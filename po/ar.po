@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plank-reloaded\n"
 "Report-Msgid-Bugs-To: https://github.com/zquestz/plank-reloaded/issues\n"
-"POT-Creation-Date: 2026-12-07 17:45-1000\n"
+"POT-Creation-Date: 2026-12-31 12:33-1000\n"
 "PO-Revision-Date: 2025-11-13 01:56\n"
 "Last-Translator: \n"
 "Language-Team: Arabic\n"
@@ -303,12 +303,14 @@ msgid "Edit Menu"
 msgstr "تحرير القائمة"
 
 #: docklets/Applications/ApplicationsDockItem.vala:360
+#: docklets/Launchpad/LaunchpadDockItem.vala:87
 #: docklets/Separator/SeparatorDockItem.vala:351
 msgid "Choose Custom Icon..."
 msgstr "اختر أيقونة مخصصة..."
 
 #. If custom icon is set, add option to reset to default
 #: docklets/Applications/ApplicationsDockItem.vala:368
+#: docklets/Launchpad/LaunchpadDockItem.vala:92
 #: docklets/Separator/SeparatorDockItem.vala:358
 msgid "Reset to Default Icon"
 msgstr "إعادة تعيين إلى الأيقونة الافتراضية"
@@ -318,11 +320,13 @@ msgid "Large Icons"
 msgstr "أيقونات كبيرة"
 
 #: docklets/Applications/ApplicationsDockItem.vala:391
+#: docklets/Launchpad/LaunchpadDockItem.vala:109
 #: docklets/Separator/SeparatorDockItem.vala:284
 msgid "Choose Custom Icon"
 msgstr "اختر أيقونة مخصصة"
 
 #: docklets/Applications/ApplicationsDockItem.vala:394
+#: docklets/Launchpad/LaunchpadDockItem.vala:112
 #: docklets/Trash/TrashDockItem.vala:463
 #: docklets/Separator/SeparatorDockItem.vala:287
 #: lib/Items/FileDockItem.vala:318
@@ -330,11 +334,13 @@ msgid "_Cancel"
 msgstr "إل_غاء"
 
 #: docklets/Applications/ApplicationsDockItem.vala:395
+#: docklets/Launchpad/LaunchpadDockItem.vala:113
 #: docklets/Separator/SeparatorDockItem.vala:288
 msgid "_Select"
 msgstr "_اختيار"
 
 #: docklets/Applications/ApplicationsDockItem.vala:413
+#: docklets/Launchpad/LaunchpadDockItem.vala:131
 #: docklets/Separator/SeparatorDockItem.vala:306
 msgid "Image Files"
 msgstr "ملفات الصور"
@@ -544,6 +550,51 @@ msgstr "سطح المكتب"
 #: docklets/Desktop/DesktopDocklet.vala:35
 msgid "Show your desktop."
 msgstr "اعرض سطح المكتب الخاص بك."
+
+#: docklets/Launchpad/LaunchpadDockItem.vala:40
+#: docklets/Launchpad/LaunchpadDocklet.vala:33
+#: docklets/Launchpad/LaunchpadWindow.vala:450
+msgid "Launchpad"
+msgstr "Launchpad"
+
+#: docklets/Launchpad/LaunchpadDockItem.vala:99
+#: docklets/Launchpad/LaunchpadWindow.vala:567
+msgid "Group by Category"
+msgstr "تجميع حسب الفئة"
+
+#: docklets/Launchpad/LaunchpadDocklet.vala:35
+msgid "Find and start applications on the whole screen."
+msgstr "ابحث عن التطبيقات وشغّلها على كامل الشاشة."
+
+#: docklets/Launchpad/LaunchpadWindow.vala:300
+msgid "Right-click an application to add it here"
+msgstr "انقر بزر الفأرة الأيمن على تطبيق لإضافته هنا"
+
+#: docklets/Launchpad/LaunchpadWindow.vala:523
+msgid "No applications found"
+msgstr "لم يُعثر على أي تطبيقات"
+
+#: docklets/Launchpad/LaunchpadWindow.vala:722
+#: docklets/Launchpad/LaunchpadWindow.vala:732
+msgid "Transparency"
+msgstr "الشفافية"
+
+#: docklets/Launchpad/LaunchpadWindow.vala:815
+msgid "Favorites"
+msgstr "المفضلة"
+
+#: docklets/Launchpad/LaunchpadWindow.vala:833
+#: docklets/Launchpad/LaunchpadWindow.vala:860
+msgid "Other"
+msgstr "أخرى"
+
+#: docklets/Launchpad/LaunchpadWindow.vala:949
+msgid "Remove from Favorites"
+msgstr "إزالة من المفضلة"
+
+#: docklets/Launchpad/LaunchpadWindow.vala:950
+msgid "Add to Favorites"
+msgstr "إضافة إلى المفضلة"
 
 #: docklets/Notifications/NotificationsDockItem.vala:313
 #: docklets/Notifications/NotificationsDocklet.vala:28
@@ -841,9 +892,6 @@ msgstr "التفضيلات"
 
 #~ msgid "dock"
 #~ msgstr "حامل"
-
-#~ msgid "launch"
-#~ msgstr "إطلاق"
 
 #~ msgid "panel"
 #~ msgstr "لوحة"

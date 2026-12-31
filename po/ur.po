@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plank-reloaded\n"
 "Report-Msgid-Bugs-To: https://github.com/zquestz/plank-reloaded/issues\n"
-"POT-Creation-Date: 2026-12-07 17:45-1000\n"
+"POT-Creation-Date: 2026-12-31 12:33-1000\n"
 "PO-Revision-Date: 2025-11-13 22:21\n"
 "Last-Translator: \n"
 "Language-Team: Urdu (India)\n"
@@ -303,12 +303,14 @@ msgid "Edit Menu"
 msgstr "مینو میں ترمیم کریں"
 
 #: docklets/Applications/ApplicationsDockItem.vala:360
+#: docklets/Launchpad/LaunchpadDockItem.vala:87
 #: docklets/Separator/SeparatorDockItem.vala:351
 msgid "Choose Custom Icon..."
 msgstr "حسب ضرورت آئیکن منتخب کریں..."
 
 #. If custom icon is set, add option to reset to default
 #: docklets/Applications/ApplicationsDockItem.vala:368
+#: docklets/Launchpad/LaunchpadDockItem.vala:92
 #: docklets/Separator/SeparatorDockItem.vala:358
 msgid "Reset to Default Icon"
 msgstr "ڈیفالٹ آئیکن پر ری سیٹ کریں"
@@ -318,11 +320,13 @@ msgid "Large Icons"
 msgstr "بڑے آئیکن"
 
 #: docklets/Applications/ApplicationsDockItem.vala:391
+#: docklets/Launchpad/LaunchpadDockItem.vala:109
 #: docklets/Separator/SeparatorDockItem.vala:284
 msgid "Choose Custom Icon"
 msgstr "حسب ضرورت آئیکن منتخب کریں"
 
 #: docklets/Applications/ApplicationsDockItem.vala:394
+#: docklets/Launchpad/LaunchpadDockItem.vala:112
 #: docklets/Trash/TrashDockItem.vala:463
 #: docklets/Separator/SeparatorDockItem.vala:287
 #: lib/Items/FileDockItem.vala:318
@@ -330,11 +334,13 @@ msgid "_Cancel"
 msgstr "_منسوخ کریں"
 
 #: docklets/Applications/ApplicationsDockItem.vala:395
+#: docklets/Launchpad/LaunchpadDockItem.vala:113
 #: docklets/Separator/SeparatorDockItem.vala:288
 msgid "_Select"
 msgstr "م_نتخب کریں"
 
 #: docklets/Applications/ApplicationsDockItem.vala:413
+#: docklets/Launchpad/LaunchpadDockItem.vala:131
 #: docklets/Separator/SeparatorDockItem.vala:306
 msgid "Image Files"
 msgstr "تصویری فائلیں"
@@ -540,6 +546,51 @@ msgstr "ڈیسک ٹاپ"
 #: docklets/Desktop/DesktopDocklet.vala:35
 msgid "Show your desktop."
 msgstr "اپنا ڈیسک ٹاپ دکھائیں۔"
+
+#: docklets/Launchpad/LaunchpadDockItem.vala:40
+#: docklets/Launchpad/LaunchpadDocklet.vala:33
+#: docklets/Launchpad/LaunchpadWindow.vala:450
+msgid "Launchpad"
+msgstr "Launchpad"
+
+#: docklets/Launchpad/LaunchpadDockItem.vala:99
+#: docklets/Launchpad/LaunchpadWindow.vala:567
+msgid "Group by Category"
+msgstr "زمرے کے لحاظ سے گروپ کریں"
+
+#: docklets/Launchpad/LaunchpadDocklet.vala:35
+msgid "Find and start applications on the whole screen."
+msgstr "پوری اسکرین پر ایپلیکیشنز تلاش کریں اور شروع کریں۔"
+
+#: docklets/Launchpad/LaunchpadWindow.vala:300
+msgid "Right-click an application to add it here"
+msgstr "یہاں شامل کرنے کے لیے کسی ایپلیکیشن پر دائیں کلک کریں"
+
+#: docklets/Launchpad/LaunchpadWindow.vala:523
+msgid "No applications found"
+msgstr "کوئی ایپلیکیشن نہیں ملی"
+
+#: docklets/Launchpad/LaunchpadWindow.vala:722
+#: docklets/Launchpad/LaunchpadWindow.vala:732
+msgid "Transparency"
+msgstr "شفافیت"
+
+#: docklets/Launchpad/LaunchpadWindow.vala:815
+msgid "Favorites"
+msgstr "پسندیدہ"
+
+#: docklets/Launchpad/LaunchpadWindow.vala:833
+#: docklets/Launchpad/LaunchpadWindow.vala:860
+msgid "Other"
+msgstr "دیگر"
+
+#: docklets/Launchpad/LaunchpadWindow.vala:949
+msgid "Remove from Favorites"
+msgstr "پسندیدہ سے ہٹائیں"
+
+#: docklets/Launchpad/LaunchpadWindow.vala:950
+msgid "Add to Favorites"
+msgstr "پسندیدہ میں شامل کریں"
 
 #: docklets/Notifications/NotificationsDockItem.vala:313
 #: docklets/Notifications/NotificationsDocklet.vala:28
@@ -820,9 +871,6 @@ msgstr "ترجیحات"
 
 #~ msgid "dock"
 #~ msgstr "ڈاک"
-
-#~ msgid "launch"
-#~ msgstr "شروع کریں"
 
 #~ msgid "panel"
 #~ msgstr "پینل"

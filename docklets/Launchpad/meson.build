@@ -16,7 +16,7 @@ shared_module(
   'docklet-launchpad',
   docklet_launchpad_sources,
   docklet_launchpad_resources,
-  dependencies: [plank_dep, plank_base_dep, wnck_dep],
+  dependencies: [plank_dep, plank_base_dep, wnck_dep, gnomemenu_dep],
   install: true,
   install_dir: docklets_dir,
 )
