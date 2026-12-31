@@ -265,6 +265,21 @@ prefs.notify.connect((pspec) => {
 
 Users edit settings by modifying the `.dockitem` file directly (typically found in `~/.config/plank/dock1/launchers/`).
 
+### Custom Icons
+
+To let users choose their own icon for your docklet, add a `CustomIcon` string to its preferences and call `Plank.CustomIcon.choose()` from a menu item. It shows Plank's own dialog, already translated, and returns the URI of the chosen image, or `null` if the user cancels. It needs Plank Reloaded 0.11.180 or newer.
+
+```vala
+string? uri = Plank.CustomIcon.choose();
+// The docklet can be removed while the dialog is open. Saving then would
+// bring its deleted .dockitem file back
+if (uri != null && Container != null) {
+  prefs.CustomIcon = uri;
+}
+```
+
+Set `Icon` to the URI when `CustomIcon` changes, and to your default icon when it's empty. See the Applications docklet for a complete example.
+
 ### Build System (meson.build)
 
 ```meson

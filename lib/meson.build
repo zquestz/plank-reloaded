@@ -9,6 +9,7 @@ plank_lib_sources = [
   'PreviewManager.vala',
   'DBus/Client.vala',
   'DBus/Interfaces.vala',
+  'Docklets/CustomIcon.vala',
   'Docklets/Docklet.vala',
   'Docklets/DockletItem.vala',
   'Docklets/DockletManager.vala',

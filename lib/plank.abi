@@ -220,6 +220,7 @@ function plank_composited_window_get_type GType plank_composited_window_get_type
 function plank_composited_window_new PlankCompositedWindow* plank_composited_window_new (void)
 function plank_composited_window_new_with_type PlankCompositedWindow* plank_composited_window_new_with_type (GtkWindowType window_type)
 function plank_create_settings GSettings* plank_create_settings (const gchar* schema_id, const gchar* path)
+function plank_custom_icon_choose gchar* plank_custom_icon_choose (void)
 function plank_dbus_client_add_item gboolean plank_dbus_client_add_item (PlankDBusClient* self, const gchar* uri)
 function plank_dbus_client_get_hover_position gboolean plank_dbus_client_get_hover_position (PlankDBusClient* self, const gchar* uri, gint* x, gint* y, GtkPositionType* dock_position)
 function plank_dbus_client_get_instance PlankDBusClient* plank_dbus_client_get_instance (void)
