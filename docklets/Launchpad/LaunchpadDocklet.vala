@@ -22,11 +22,11 @@ public static void docklet_init (Plank.DockletManager manager) {
 }
 
 namespace Docky {
-  public const string G_RESOURCE_PATH = "/net/launchpad/plank/docklets/launchpad";
-
   public class LaunchpadDocklet : Object, Plank.Docklet {
     private const string ID = "launchpad";
-    public const string ICON = "resource://" + G_RESOURCE_PATH + "/icons/launchpad.svg";
+    // From the icon theme, so it fits the theme: an app grid, KDE's own for
+    // its full-screen launcher, then GNOME's grid icons
+    public const string ICON = "app-launcher;;org.kde.plasma.kickerdash;;view-app-grid-symbolic;;view-grid-symbolic";
 
     public unowned string get_id () { return ID; }
 
