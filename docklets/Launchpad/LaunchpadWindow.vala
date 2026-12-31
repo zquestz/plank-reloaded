@@ -613,23 +613,13 @@ namespace Docky {
       var right = new Gtk.Box (Gtk.Orientation.HORIZONTAL, 0);
       left.pack_end (group_title, false, false, 0);
 
-      // The applications used last fill the place up to where the cards end
+      // The applications used last follow the search, as wide as they are
+      // in either view
       recents_box = new Gtk.Box (Gtk.Orientation.HORIZONTAL, 0);
       recents_box.homogeneous = true;
       recents_box.halign = Gtk.Align.START;
       recents_box.valign = Gtk.Align.CENTER;
       right.add (recents_box);
-      cards.size_allocate.connect ((allocation) => {
-        var width = int.max (-1, (allocation.width - search.get_allocated_width ()) / 2 - top.spacing);
-        if (width == recents_box.width_request)
-          return;
-        // Not while sizes are being given out. The _full variant owns its
-        // closure, rather than letting it be freed when this returns
-        Gdk.threads_add_idle_full (GLib.Priority.HIGH_IDLE, () => {
-          recents_box.width_request = width;
-          return GLib.Source.REMOVE;
-        });
-      });
       left.hexpand = right.hexpand = true;
       sides = new Gtk.SizeGroup (Gtk.SizeGroupMode.HORIZONTAL);
       sides.add_widget (left);
