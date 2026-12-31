@@ -87,6 +87,8 @@ namespace Docky {
       title.halign = Gtk.Align.CENTER;
       title.get_style_context ().add_class ("card-title");
       title.clicked.connect (() => opened ());
+      // Nothing to open without favorites yet
+      title.sensitive = !tiles.is_empty;
 
       var box = new Gtk.Box (Gtk.Orientation.VERTICAL, 4);
       box.halign = Gtk.Align.CENTER;

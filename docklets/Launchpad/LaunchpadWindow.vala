@@ -41,26 +41,32 @@ namespace Docky {
     const uint FOCUS_DELAY = 150;
     const int RECENTS = 5;
     const int RECENT_SIZE = 32;
-    // The names' shadows have no blur, which GTK would draw apart for each
-    // name at every redraw
+    // The padding around a card's applications, and the roundest corners a
+    // tile takes from a theme with pill-shaped buttons
+    const int CARD_PADDING = 12;
+    const int MAX_RADIUS = 20;
+    // The colors are the launchpad's own, as it is dark under any theme. The
+    // search and the buttons keep the theme's corners, which the tiles and
+    // cards follow, see load_style (). The names' shadows have no blur, which
+    // GTK would draw apart for each name at every redraw
     const string CSS = """
-      .plank-launchpad flowboxchild { border-radius: 14px; color: white; padding: 0; }
+      .plank-launchpad flowboxchild { color: white; padding: 0; }
       .plank-launchpad flowboxchild:hover, .plank-launchpad flowboxchild:focus,
       .plank-launchpad flowboxchild.first-match { background-color: alpha(white, 0.16); outline: none; }
       .plank-launchpad flowboxchild label { color: white; text-shadow: 0 1px 0 alpha(black, 0.6); }
       .plank-launchpad .hint { color: alpha(white, 0.6); }
       .plank-launchpad .nothing-found { color: alpha(white, 0.7); font-size: 130%; }
       .plank-launchpad scrolledwindow, .plank-launchpad viewport, .plank-launchpad flowbox { background: transparent; }
-      .plank-launchpad entry { border-radius: 10px; min-height: 34px; caret-color: white; box-shadow: none;
+      .plank-launchpad entry { min-height: 34px; caret-color: white; box-shadow: none;
         background-color: alpha(white, 0.14); background-image: none; color: white; border: 1px solid alpha(white, 0.25); }
       .plank-launchpad entry image { color: alpha(white, 0.7); }
       .plank-launchpad button { color: white; background: none; border: none; box-shadow: none; text-shadow: none;
-        -gtk-icon-shadow: none; border-radius: 14px; padding: 4px; }
+        -gtk-icon-shadow: none; padding: 4px; }
       .plank-launchpad button:hover, .plank-launchpad button:focus, .plank-launchpad button:checked {
         background-color: alpha(white, 0.16); outline: none; }
       .plank-launchpad button.card-title, .plank-launchpad button.group-title { padding: 4px 14px; }
       .plank-launchpad button.group-title { font-size: 140%; font-weight: 600; }
-      .plank-launchpad .card { background-color: alpha(white, 0.09); border-radius: 26px; padding: 12px; }
+      .plank-launchpad .card { background-color: alpha(white, 0.09); }
       .plank-launchpad popover, .plank-launchpad popover label { color: white; }
       .plank-launchpad popover { background-color: #2b2d34; }
       .plank-launchpad flowboxchild.card-place:hover { background: none; }
@@ -88,6 +94,8 @@ namespace Docky {
     bool composing = false;
     // The group whose applications show, or -1 for none
     int open_group = -1;
+    // Whether the favorites' group has any application to show
+    bool has_favorites = false;
     bool stale = true;
 
     /**
@@ -122,6 +130,8 @@ namespace Docky {
     Gtk.Menu? menu = null;
     // Added to the screen once for all the launchpads a process makes
     static Gtk.CssProvider? css_provider = null;
+    // The corners it was made with, in pixels
+    static int corner_radius = 0;
 
     internal LaunchpadWindow (LaunchpadRecents recents) {
       GLib.Object (type: Gtk.WindowType.TOPLEVEL);
@@ -141,19 +151,9 @@ namespace Docky {
       set_visual (screen.get_rgba_visual () ?? screen.get_system_visual ());
       get_style_context ().add_class ("plank-launchpad");
 
-      // A launchpad made again, after the docklet was taken off every dock
-      // and put back, shares the one style
-      if (css_provider == null) {
-        css_provider = new Gtk.CssProvider ();
-        try {
-          css_provider.load_from_data (CSS, -1);
-          Gtk.StyleContext.add_provider_for_screen (screen, css_provider, Gtk.STYLE_PROVIDER_PRIORITY_APPLICATION);
-        } catch (Error e) {
-          warning ("Launchpad style: %s", e.message);
-        }
-      }
-
       entry = new Gtk.SearchEntry ();
+      // Shaped as the theme's other text fields, as some make a search a pill
+      entry.get_style_context ().remove_class ("search");
       entry.halign = Gtk.Align.CENTER;
       entry.width_request = 340;
       // Not search_changed, which waits: Enter right after typing would
@@ -230,6 +230,9 @@ namespace Docky {
       });
       group_name = new Gtk.Label (null);
       group_name.valign = Gtk.Align.CENTER;
+      // Its room is kept on both sides of the search, which a long name could
+      // push past the edges of a narrow monitor
+      group_name.ellipsize = Pango.EllipsizeMode.END;
       var title_box = new Gtk.Box (Gtk.Orientation.HORIZONTAL, 10);
       title_box.add (back);
       title_box.add (group_name);
@@ -348,6 +351,32 @@ namespace Docky {
       }
       menu_tree = new GMenu.Tree (menu_name, GMenu.TreeFlags.SORT_DISPLAY_NAME);
       menu_tree.changed.connect (applications_changed);
+    }
+
+    // Adds the style, with the tiles' corners as round as the theme's buttons,
+    // since themes hardly style tiles. A card's run parallel to theirs, around
+    // its padding. Made again only when another theme has other corners
+    void load_style () {
+      var radius = group_title.get_style_context ().get_property ("border-radius", Gtk.StateFlags.NORMAL).get_int ()
+         .clamp (0, MAX_RADIUS);
+      if (css_provider != null && radius == corner_radius)
+        return;
+      corner_radius = radius;
+
+      if (css_provider == null) {
+        css_provider = new Gtk.CssProvider ();
+        Gtk.StyleContext.add_provider_for_screen (get_screen (), css_provider,
+                                                  Gtk.STYLE_PROVIDER_PRIORITY_APPLICATION);
+      }
+
+      try {
+        css_provider.load_from_data (CSS + """
+          .plank-launchpad flowboxchild { border-radius: %dpx; }
+          .plank-launchpad .card { border-radius: %dpx; padding: %dpx; }
+        """.printf (radius, radius + CARD_PADDING, CARD_PADDING), -1);
+      } catch (Error e) {
+        warning ("Launchpad style: %s", e.message);
+      }
     }
 
     void applications_changed () {
@@ -590,6 +619,7 @@ namespace Docky {
         if (favorites.index_of (tile.info) >= 0)
           groups[FAVORITES].add (tile);
       }
+      has_favorites = !groups[FAVORITES].is_empty;
 
       for (var i = 0; i < groups.size; i++) {
         // The favorites' card shows how to add them while there are none
@@ -680,6 +710,9 @@ namespace Docky {
           cards.show_all ();
           flow.invalidate_filter ();
           flow.invalidate_sort ();
+          // The last one gone leaves an empty page
+          if (open_group == FAVORITES && !has_favorites)
+            show_group (-1);
         });
         menu.add (item);
       }
@@ -857,6 +890,7 @@ namespace Docky {
 
       // A check left from the last time could close it as it opens
       cancel_focus_check ();
+      load_style ();
       reload ();
       update_recents ();
 
