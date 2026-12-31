@@ -28,6 +28,8 @@ namespace Docky {
   class LaunchpadFavorites : GLib.Object {
     Gee.ArrayList<string> ids = new Gee.ArrayList<string> ();
     GLib.File file;
+    // Whether the file could be read, or there is none yet
+    bool readable = true;
 
     construct {
       file = Paths.AppConfigFolder.get_child ("launchpad-favorites");
@@ -46,9 +48,13 @@ namespace Docky {
         foreach (unowned string line in contents.split ("\n"))
           if (line.strip () != "" && !(line.strip () in loaded))
             loaded.add (line.strip ());
+        readable = true;
       } catch (GLib.FileError e) {
-        if (!(e is GLib.FileError.NOENT))
+        readable = (e is GLib.FileError.NOENT);
+        if (!readable) {
           warning ("Launchpad: could not read the favorites: %s", e.message);
+          return false;
+        }
       }
 
       var changed = (string.joinv ("\n", loaded.to_array ()) != string.joinv ("\n", ids.to_array ()));
@@ -70,6 +76,10 @@ namespace Docky {
         return;
 
       load ();
+      // Saving would replace favorites that are there, but can't be read now
+      if (!readable)
+        return;
+
       if (!ids.remove (id))
         ids.add (id);
 
@@ -428,6 +438,8 @@ namespace Docky {
     // The search as typed and in the other keyboard layouts; empty for none
     Gee.ArrayList<string> searches = new Gee.ArrayList<string> ();
     LaunchpadTile? first_match = null;
+    // An input method is composing text, which isn't in the entry's text yet
+    bool composing = false;
     // The group whose applications show, or -1 for none
     int open_group = -1;
     bool stale = true;
@@ -501,6 +513,7 @@ namespace Docky {
       // Not search_changed, which waits: Enter right after typing would
       // launch the match for what was typed before
       entry.changed.connect (search_changed);
+      entry.preedit_changed.connect ((preedit) => composing = (preedit != ""));
       entry.activate.connect (() => {
         if (first_match != null)
           launch (first_match.info);
@@ -664,6 +677,9 @@ namespace Docky {
         // The focus left with the launchpad: a check still waiting would
         // close it again if it were shown at once
         cancel_focus_check ();
+        // Text left half composed would keep Escape to itself the next time
+        entry.reset_im_context ();
+        composing = false;
         set_hovered (null);
         blurred = null;
         background = null;
@@ -1077,11 +1093,8 @@ namespace Docky {
         for (var i = 0; text.get_next_char (ref i, out c);) {
           Gdk.KeymapKey[] keys = {};
           unichar typed = 0;
-          if (c != ' ' && keymap.get_entries_for_keyval (Gdk.unicode_to_keyval (c), out keys) && keys.length > 0) {
-            Gdk.KeymapKey key = keys[0];
-            key.group = group;
-            typed = (unichar) Gdk.keyval_to_unicode (keymap.lookup_key (key));
-          }
+          if (c != ' ' && keymap.get_entries_for_keyval (Gdk.unicode_to_keyval (c), out keys) && keys.length > 0)
+            typed = typed_in_layout (keymap, keys[0], group);
           other.append_unichar (typed != 0 ? typed : c);
         }
 
@@ -1089,6 +1102,23 @@ namespace Docky {
         if (search != "" && !(search in searches))
           searches.add (search);
       }
+    }
+
+    // What a key types in another layout with the same modifiers, or 0 without
+    // that layout. Not lookup_key (), which doesn't check that the key has the
+    // layout, and returns what the keys after it type
+    static unichar typed_in_layout (Gdk.Keymap keymap, Gdk.KeymapKey key, int group) {
+      Gdk.KeymapKey[] entries;
+      uint[] keyvals;
+      if (!keymap.get_entries_for_keycode (key.keycode, out entries, out keyvals))
+        return 0;
+
+      // Both are as long, but the binding only sets the length of the last
+      for (var i = 0; i < keyvals.length; i++)
+        if (entries[i].group == group && entries[i].level == key.level)
+          return (unichar) Gdk.keyval_to_unicode (keyvals[i]);
+
+      return 0;
     }
 
     // Blurs what the monitor shows now. Window managers without a blur of
@@ -1250,6 +1280,10 @@ namespace Docky {
         close_popover ();
         return true;
       }
+
+      // An input method's own Escape and BackSpace, for the text it composes
+      if (composing)
+        return base.key_press_event (event);
 
       if (event.keyval == Gdk.Key.Escape) {
         go_back ();
