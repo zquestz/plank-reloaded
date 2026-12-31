@@ -1040,17 +1040,25 @@ namespace Docky {
       unowned Gdk.Display display = get_display ();
       int x, y;
       display.get_default_seat ().get_pointer ().get_position (null, out x, out y);
-      var geometry = display.get_monitor_at_point (x, y).get_geometry ();
+      var monitor = display.get_monitor_at_point (x, y);
+      var geometry = monitor.get_geometry ();
 
       take_background (geometry);
 
-      // The window manager makes it full-screen on the monitor it is on
+      // Placed on that monitor before it maps, and made full-screen there
       unfullscreen ();
       set_default_size (geometry.width, geometry.height);
       move (geometry.x, geometry.y);
       show_all ();
       update_view ();
-      fullscreen ();
+      // Named, as the window manager may otherwise pick the monitor it
+      // was on last
+      for (int i = 0; i < display.get_n_monitors (); i++) {
+        if (display.get_monitor (i) == monitor) {
+          fullscreen_on_monitor (get_screen (), i);
+          break;
+        }
+      }
 
       // A shortcut brings no event time, and without one the window manager
       // may keep the keyboard with the window used last
