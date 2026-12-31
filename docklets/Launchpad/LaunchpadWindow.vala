@@ -185,6 +185,11 @@ namespace Docky {
     public GLib.DesktopAppInfo info { get; construct; }
     // The menu folder the application is in, as the launchpad's groups count
     public int group { get; private set; }
+    // How well it matches the search, worked out once for each change of it
+    // rather than at every comparison of the sort; -1 when it doesn't
+    public int search_rank = -1;
+    // The name as the sort compares it, worked out once
+    public string sort_key;
 
     // The name as shown, and all the text a search looks through
     string name_key;
@@ -194,6 +199,7 @@ namespace Docky {
       GLib.Object (info: info);
 
       this.group = group;
+      sort_key = info.get_display_name ().collate_key ();
       name_key = info.get_display_name ().down ();
 
       // The untranslated name too, so "files" finds the file manager in any
@@ -373,14 +379,19 @@ namespace Docky {
     // blur by itself and leaves few pixels to work on
     const int BLUR_SHRINK = 8;
     const int BLUR_RADIUS = 5;
+    // The edge pixels are repeated this far around the picture, or the blur
+    // would take in the emptiness past them and darken the edges
+    const int BLUR_MARGIN = 3 * BLUR_RADIUS;
     const uint FOCUS_DELAY = 150;
     const int RECENTS = 5;
     const int RECENT_SIZE = 32;
+    // The names' shadows have no blur, which GTK would draw apart for each
+    // name at every redraw
     const string CSS = """
       .plank-launchpad flowboxchild { border-radius: 14px; color: white; padding: 0; }
       .plank-launchpad flowboxchild:hover, .plank-launchpad flowboxchild:focus,
       .plank-launchpad flowboxchild.first-match { background-color: alpha(white, 0.16); outline: none; }
-      .plank-launchpad flowboxchild label { color: white; text-shadow: 0 1px 2px alpha(black, 0.6); }
+      .plank-launchpad flowboxchild label { color: white; text-shadow: 0 1px 0 alpha(black, 0.6); }
       .plank-launchpad .hint { color: alpha(white, 0.6); }
       .plank-launchpad .nothing-found { color: alpha(white, 0.7); font-size: 130%; }
       .plank-launchpad scrolledwindow, .plank-launchpad viewport, .plank-launchpad flowbox { background: transparent; }
@@ -433,13 +444,21 @@ namespace Docky {
 
     // The same while the slider is being moved
     int shown_transparency = 25;
-    // The blurred desktop behind the launchpad, taken as it opens
+    // The blurred desktop, small, taken as the launchpad opens, and how much
+    // larger it is drawn
+    Surface? blurred = null;
+    double blurred_scale_x = 1.0;
+    double blurred_scale_y = 1.0;
+    // The blurred desktop at full size with the dark layer over it, drawn
+    // once, as the window is drawn again at every hover
     Cairo.Surface? background = null;
     Gtk.FlowBoxChild? hovered = null;
     uint focus_timer_id = 0U;
     LaunchpadFavorites favorites = new LaunchpadFavorites ();
     LaunchpadRecents recents = new LaunchpadRecents ();
     Gtk.Box recents_box;
+    // The files of the applications the recents show, one on each line
+    string recents_shown = "";
     Gtk.Menu? menu = null;
 
     public LaunchpadWindow () {
@@ -491,7 +510,7 @@ namespace Docky {
       flow.set_filter_func ((child) => {
         unowned LaunchpadTile tile = (LaunchpadTile) child;
         if (!searches.is_empty)
-          return tile.rank (searches) >= 0;
+          return tile.search_rank >= 0;
         if (open_group == FAVORITES)
           return favorites.index_of (tile.info) >= 0;
         return open_group < 0 || tile.group == open_group;
@@ -557,8 +576,8 @@ namespace Docky {
 
       stack = new Gtk.Stack ();
       stack.vhomogeneous = false;
-      stack.transition_type = Gtk.StackTransitionType.CROSSFADE;
-      stack.transition_duration = 120;
+      // At once, as a fade draws both full-screen views at every frame
+      stack.transition_type = Gtk.StackTransitionType.NONE;
       stack.add_named (flow, "all");
       stack.add_named (cards, "groups");
 
@@ -624,6 +643,7 @@ namespace Docky {
       box.pack_start (nothing, false, false, 0);
       box.pack_start (scrolled, true, true, 0);
       add (box);
+      box.show_all ();
 
       add_events (Gdk.EventMask.BUTTON_PRESS_MASK | Gdk.EventMask.KEY_PRESS_MASK);
       focus_out_event.connect (() => {
@@ -638,6 +658,7 @@ namespace Docky {
         close_popover ();
         if (menu != null)
           menu.popdown ();
+        blurred = null;
         background = null;
       });
 
@@ -716,6 +737,7 @@ namespace Docky {
       scale.format_value.connect ((value) => "%.0f%%".printf (value));
       scale.value_changed.connect (() => {
         shown_transparency = (int) scale.get_value ();
+        paint_background ();
         queue_draw ();
       });
 
@@ -745,6 +767,7 @@ namespace Docky {
 
       notify["transparency"].connect (() => {
         shown_transparency = transparency.clamp (0, LaunchpadPreferences.MAX_TRANSPARENCY);
+        paint_background ();
         queue_draw ();
       });
 
@@ -779,14 +802,14 @@ namespace Docky {
     int compare_tiles (Gtk.FlowBoxChild a, Gtk.FlowBoxChild b) {
       unowned LaunchpadTile x = (LaunchpadTile) a, y = (LaunchpadTile) b;
       if (!searches.is_empty) {
-        var diff = x.rank (searches) - y.rank (searches);
+        var diff = x.search_rank - y.search_rank;
         if (diff != 0)
           return diff;
       } else if (open_group == FAVORITES) {
         return favorites.index_of (x.info) - favorites.index_of (y.info);
       }
 
-      return x.info.get_display_name ().collate (y.info.get_display_name ());
+      return strcmp (x.sort_key, y.sort_key);
     }
 
     // The tiles are kept between showings, as loading every icon takes a
@@ -912,7 +935,7 @@ namespace Docky {
         if (group == FAVORITES)
           groups[i].sort ((a, b) => favorites.index_of (a.info) - favorites.index_of (b.info));
         else
-          groups[i].sort ((a, b) => a.info.get_display_name ().collate (b.info.get_display_name ()));
+          groups[i].sort ((a, b) => strcmp (a.sort_key, b.sort_key));
 
         var card = new LaunchpadCard (group_names[i], groups[i]);
         card.get_style_context ().add_class ("card-place");
@@ -923,10 +946,19 @@ namespace Docky {
       }
     }
 
+    // Made anew only when other applications were used since the last time
     void update_recents () {
+      var latest = recents.get_latest (RECENTS);
+      var files = new GLib.StringBuilder ();
+      foreach (var info in latest)
+        files.append (info.get_filename ()).append_c ('\n');
+      if (files.str == recents_shown)
+        return;
+      recents_shown = files.str;
+
       recents_box.foreach ((child) => child.destroy ());
 
-      foreach (var info in recents.get_latest (RECENTS)) {
+      foreach (var info in latest) {
         var button = new Gtk.Button ();
         button.add (LaunchpadCard.create_image (info, RECENT_SIZE));
         button.relief = Gtk.ReliefStyle.NONE;
@@ -943,6 +975,7 @@ namespace Docky {
         });
         recents_box.add (button);
       }
+      recents_box.show_all ();
     }
 
     void show_app_menu (GLib.DesktopAppInfo info, Gdk.EventButton event) {
@@ -975,6 +1008,11 @@ namespace Docky {
         add_other_layouts (text);
       }
 
+      foreach (unowned Gtk.Widget child in flow.get_children ()) {
+        unowned LaunchpadTile tile = (LaunchpadTile) child;
+        tile.search_rank = (searches.is_empty ? -1 : tile.rank (searches));
+      }
+
       flow.invalidate_filter ();
       flow.invalidate_sort ();
       scrolled.vadjustment.value = 0;
@@ -988,7 +1026,7 @@ namespace Docky {
           var child = flow.get_child_at_index (i);
           if (child == null)
             break;
-          if (((LaunchpadTile) child).rank (searches) >= 0)
+          if (((LaunchpadTile) child).search_rank >= 0)
             first_match = (LaunchpadTile) child;
         }
         if (first_match != null)
@@ -1026,33 +1064,59 @@ namespace Docky {
     // Blurs what the monitor shows now. Window managers without a blur of
     // their own get one too, and a still picture costs nothing once made
     void take_background (Gdk.Rectangle geometry) {
+      blurred = null;
       background = null;
 
-      var root = get_screen ().get_root_window ();
-      var picture = Gdk.pixbuf_get_from_window (root, geometry.x, geometry.y, geometry.width, geometry.height);
-      if (picture == null)
-        return;
-
       var width = int.max (1, geometry.width / BLUR_SHRINK), height = int.max (1, geometry.height / BLUR_SHRINK);
-      picture = picture.scale_simple (width, height, Gdk.InterpType.BILINEAR);
 
-      // With its edge pixels repeated around it, or the blur would take in
-      // the emptiness past them and darken the edges
-      const int MARGIN = 3 * BLUR_RADIUS;
-      var small = new Surface (width + 2 * MARGIN, height + 2 * MARGIN);
+      // Made smaller by the X server, which then sends a 64th of the
+      // monitor's pixels rather than all of them. The fast scaling is enough
+      // for a picture that is blurred next
+      var root = get_screen ().get_root_window ();
+      var shrunk = root.create_similar_surface (Cairo.Content.COLOR, width, height);
+      var shrunk_cr = new Cairo.Context (shrunk);
+      shrunk_cr.scale ((double) width / geometry.width, (double) height / geometry.height);
+      Gdk.cairo_set_source_window (shrunk_cr, root, -geometry.x, -geometry.y);
+      shrunk_cr.get_source ().set_filter (Cairo.Filter.BILINEAR);
+      shrunk_cr.paint ();
+
+      var small = new Surface (width + 2 * BLUR_MARGIN, height + 2 * BLUR_MARGIN);
       unowned Cairo.Context small_cr = small.Context;
-      Gdk.cairo_set_source_pixbuf (small_cr, picture, MARGIN, MARGIN);
+      small_cr.set_source_surface (shrunk, BLUR_MARGIN, BLUR_MARGIN);
       small_cr.get_source ().set_extend (Cairo.Extend.PAD);
       small_cr.paint ();
       small.gaussian_blur (BLUR_RADIUS);
 
-      // Drawn in full once, as the window is drawn again at every hover
+      blurred = small;
+      blurred_scale_x = (double) geometry.width / width;
+      blurred_scale_y = (double) geometry.height / height;
       background = root.create_similar_surface (Cairo.Content.COLOR, geometry.width, geometry.height);
+      paint_background ();
+    }
+
+    // The blurred desktop at full size, with the dark layer over it at the
+    // transparency shown
+    void paint_background () {
+      if (blurred == null || background == null)
+        return;
+
       var cr = new Cairo.Context (background);
-      cr.scale ((double) geometry.width / width, (double) geometry.height / height);
-      cr.set_source_surface (small.Internal, -MARGIN, -MARGIN);
+      cr.set_operator (Cairo.Operator.SOURCE);
+      cr.save ();
+      cr.scale (blurred_scale_x, blurred_scale_y);
+      cr.set_source_surface (blurred.Internal, -BLUR_MARGIN, -BLUR_MARGIN);
       cr.get_source ().set_filter (Cairo.Filter.BILINEAR);
       cr.paint ();
+      cr.restore ();
+
+      cr.set_operator (Cairo.Operator.OVER);
+      set_shade (cr, 1.0 - shown_transparency / 100.0);
+      cr.paint ();
+    }
+
+    // The dark layer the launchpad's contents are on
+    static void set_shade (Cairo.Context cr, double alpha) {
+      cr.set_source_rgba (0.07, 0.07, 0.10, alpha);
     }
 
     // The focus also goes for a moment while something grabs the keyboard, as
@@ -1087,9 +1151,18 @@ namespace Docky {
 
       reload ();
       update_recents ();
+
+      // Back to the start. The tiles are filtered and sorted again only when
+      // that changes them, as clearing the search does by itself
+      var in_group = (open_group >= 0);
       open_group = -1;
-      entry.text = "";
-      search_changed ();
+      if (entry.text != "") {
+        entry.text = "";
+      } else if (in_group) {
+        flow.invalidate_filter ();
+        flow.invalidate_sort ();
+      }
+      scrolled.vadjustment.value = 0;
 
       unowned Gdk.Display display = get_display ();
       int x, y;
@@ -1103,7 +1176,8 @@ namespace Docky {
       unfullscreen ();
       set_default_size (geometry.width, geometry.height);
       move (geometry.x, geometry.y);
-      show_all ();
+      // Its contents were shown as they were made
+      show ();
       update_view ();
       // Named, as the window manager may otherwise pick the monitor it
       // was on last
@@ -1206,15 +1280,13 @@ namespace Docky {
     }
 
     public override bool draw (Cairo.Context cr) {
+      // One paint: the background has the dark layer in it already
       cr.save ();
       cr.set_operator (Cairo.Operator.SOURCE);
-      if (background != null) {
+      if (background != null)
         cr.set_source_surface (background, 0, 0);
-        cr.paint ();
-        cr.set_operator (Cairo.Operator.OVER);
-      }
-      cr.set_source_rgba (0.07, 0.07, 0.10,
-                          background != null || get_screen ().is_composited () ? 1.0 - shown_transparency / 100.0 : 1.0);
+      else
+        set_shade (cr, get_screen ().is_composited () ? 1.0 - shown_transparency / 100.0 : 1.0);
       cr.paint ();
       cr.restore ();
       return base.draw (cr);
