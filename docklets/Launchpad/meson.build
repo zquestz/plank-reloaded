@@ -1,8 +1,12 @@
 docklet_launchpad_sources = [
+  'LaunchpadCard.vala',
   'LaunchpadDockItem.vala',
   'LaunchpadDocklet.vala',
+  'LaunchpadFavorites.vala',
   'LaunchpadPreferences.vala',
+  'LaunchpadRecents.vala',
   'LaunchpadService.vala',
+  'LaunchpadTile.vala',
   'LaunchpadWindow.vala',
 ]
 
