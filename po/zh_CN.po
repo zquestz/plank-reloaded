@@ -865,18 +865,3 @@ msgstr "退出(_Q)"
 #: lib/Widgets/PreferencesWindow.vala:119
 msgid "Preferences"
 msgstr "首选项"
-
-#~ msgid "_Clear"
-#~ msgstr "_清除"
-
-#~ msgid "dock"
-#~ msgstr "底座"
-
-#~ msgid "panel"
-#~ msgstr "面板"
-
-#~ msgid "start"
-#~ msgstr "开始"
-
-#~ msgid "The Plank Reloaded Developers"
-#~ msgstr "Plank Reloaded 开发者团队"

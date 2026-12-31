@@ -868,18 +868,3 @@ msgstr "வெ_ளியேறு"
 #: lib/Widgets/PreferencesWindow.vala:119
 msgid "Preferences"
 msgstr "முன்னுரிமைகள்"
-
-#~ msgid "_Clear"
-#~ msgstr "_அழி"
-
-#~ msgid "dock"
-#~ msgstr "டாக்"
-
-#~ msgid "panel"
-#~ msgstr "பேனல்"
-
-#~ msgid "start"
-#~ msgstr "ஆரம்பம்"
-
-#~ msgid "The Plank Reloaded Developers"
-#~ msgstr "பிளாங்க் ரீலோடெட் உருவாக்குநர்கள்"

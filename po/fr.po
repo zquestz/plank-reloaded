@@ -886,18 +886,3 @@ msgstr "_Quitter"
 #: lib/Widgets/PreferencesWindow.vala:119
 msgid "Preferences"
 msgstr "Préférences"
-
-#~ msgid "_Clear"
-#~ msgstr "_Vider"
-
-#~ msgid "dock"
-#~ msgstr "dock"
-
-#~ msgid "panel"
-#~ msgstr "panneau"
-
-#~ msgid "start"
-#~ msgstr "début"
-
-#~ msgid "The Plank Reloaded Developers"
-#~ msgstr "Les développeurs de Plank Reloaded"

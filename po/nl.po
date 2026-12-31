@@ -878,18 +878,3 @@ msgstr "A_fsluiten"
 #: lib/Widgets/PreferencesWindow.vala:119
 msgid "Preferences"
 msgstr "Voorkeuren"
-
-#~ msgid "_Clear"
-#~ msgstr "_Wissen"
-
-#~ msgid "dock"
-#~ msgstr "dock"
-
-#~ msgid "panel"
-#~ msgstr "paneel"
-
-#~ msgid "start"
-#~ msgstr "start"
-
-#~ msgid "The Plank Reloaded Developers"
-#~ msgstr "De ontwikkelaars van Plank Reloaded"

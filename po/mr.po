@@ -864,18 +864,3 @@ msgstr "_बाहेर पडा"
 #: lib/Widgets/PreferencesWindow.vala:119
 msgid "Preferences"
 msgstr "प्राधान्ये"
-
-#~ msgid "_Clear"
-#~ msgstr "_साफ करा"
-
-#~ msgid "dock"
-#~ msgstr "डॉक"
-
-#~ msgid "panel"
-#~ msgstr "पॅनेल"
-
-#~ msgid "start"
-#~ msgstr "सुरू करा"
-
-#~ msgid "The Plank Reloaded Developers"
-#~ msgstr "प्लँक रीलोडेड विकासक"

@@ -866,18 +866,3 @@ msgstr "_Lopeta"
 #: lib/Widgets/PreferencesWindow.vala:119
 msgid "Preferences"
 msgstr "Asetukset"
-
-#~ msgid "_Clear"
-#~ msgstr "_Tyhjennä"
-
-#~ msgid "dock"
-#~ msgstr "telakka"
-
-#~ msgid "panel"
-#~ msgstr "paneeli"
-
-#~ msgid "start"
-#~ msgstr "käynnistä"
-
-#~ msgid "The Plank Reloaded Developers"
-#~ msgstr "Plank Reloaded -kehittäjät"

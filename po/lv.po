@@ -872,18 +872,3 @@ msgstr "I_ziet"
 #: lib/Widgets/PreferencesWindow.vala:119
 msgid "Preferences"
 msgstr "Iestatījumi"
-
-#~ msgid "_Clear"
-#~ msgstr "_Notīrīt"
-
-#~ msgid "dock"
-#~ msgstr "doks"
-
-#~ msgid "panel"
-#~ msgstr "panelis"
-
-#~ msgid "start"
-#~ msgstr "sākt"
-
-#~ msgid "The Plank Reloaded Developers"
-#~ msgstr "Plank Reloaded izstrādātāji"

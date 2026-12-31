@@ -870,18 +870,3 @@ msgstr "_Kilépés"
 #: lib/Widgets/PreferencesWindow.vala:119
 msgid "Preferences"
 msgstr "Beállítások"
-
-#~ msgid "_Clear"
-#~ msgstr "_Törlés"
-
-#~ msgid "dock"
-#~ msgstr "dokk"
-
-#~ msgid "panel"
-#~ msgstr "panel"
-
-#~ msgid "start"
-#~ msgstr "start"
-
-#~ msgid "The Plank Reloaded Developers"
-#~ msgstr "A Plank Reloaded fejlesztői"

@@ -861,18 +861,3 @@ msgstr "_ออก"
 #: lib/Widgets/PreferencesWindow.vala:119
 msgid "Preferences"
 msgstr "ปรับแต่ง"
-
-#~ msgid "_Clear"
-#~ msgstr "_ล้าง"
-
-#~ msgid "dock"
-#~ msgstr "ด็อก"
-
-#~ msgid "panel"
-#~ msgstr "แผง"
-
-#~ msgid "start"
-#~ msgstr "เริ่ม"
-
-#~ msgid "The Plank Reloaded Developers"
-#~ msgstr "ทีมผู้พัฒนา Plank Reloaded"

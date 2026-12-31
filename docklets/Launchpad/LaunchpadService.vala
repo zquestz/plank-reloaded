@@ -36,6 +36,9 @@ namespace Docky {
     static GLib.List<unowned LaunchpadDockItem> items = null;
     static LaunchpadService? instance = null;
     static LaunchpadWindow? window = null;
+    // The applications used last, recorded while the service runs, whether
+    // or not the launchpad was shown yet
+    static LaunchpadRecents? recents = null;
     static uint bus_owner_id = 0U;
     static uint registration_id = 0U;
     static GLib.DBusConnection? connection = null;
@@ -104,7 +107,7 @@ namespace Docky {
 
     static unowned LaunchpadWindow get_window () {
       if (window == null) {
-        window = new LaunchpadWindow ();
+        window = new LaunchpadWindow (recents);
         window.notify["grouped"].connect (window_settings_changed);
         window.notify["transparency"].connect (window_settings_changed);
       }
@@ -138,6 +141,7 @@ namespace Docky {
     // With several Plank processes, the first one serves the shortcut
     static void start () {
       instance = new LaunchpadService ();
+      recents = new LaunchpadRecents ();
       // Methods, not lambdas: Vala compares a lambda passed here against NULL,
       // and GCC warns that the comparison is always false
       bus_owner_id = GLib.Bus.own_name (GLib.BusType.SESSION, BUS_NAME, GLib.BusNameOwnerFlags.NONE,
@@ -151,8 +155,8 @@ namespace Docky {
     // Plank quits without taking its docks down, so the items never leave
     // them and stop () doesn't run
     static void handle_shutdown () {
-      if (window != null)
-        window.save_recents ();
+      if (recents != null)
+        recents.flush ();
     }
 
     static void export (GLib.DBusConnection bus, string name) {
@@ -194,6 +198,11 @@ namespace Docky {
         window.shut_down ();
         window.destroy ();
         window = null;
+      }
+
+      if (recents != null) {
+        recents.stop ();
+        recents = null;
       }
 
       owner = null;

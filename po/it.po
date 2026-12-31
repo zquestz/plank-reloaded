@@ -880,18 +880,3 @@ msgstr "_Esci"
 #: lib/Widgets/PreferencesWindow.vala:119
 msgid "Preferences"
 msgstr "Preferenze"
-
-#~ msgid "_Clear"
-#~ msgstr "_Cancella"
-
-#~ msgid "dock"
-#~ msgstr "dock"
-
-#~ msgid "panel"
-#~ msgstr "pannello"
-
-#~ msgid "start"
-#~ msgstr "avvio"
-
-#~ msgid "The Plank Reloaded Developers"
-#~ msgstr "Gli sviluppatori di Plank Reloaded"

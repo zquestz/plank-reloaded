@@ -863,18 +863,3 @@ msgstr "دەر_چوون"
 #: lib/Widgets/PreferencesWindow.vala:119
 msgid "Preferences"
 msgstr "ڕێکخستنەکان"
-
-#~ msgid "_Clear"
-#~ msgstr "_پاککردنەوە"
-
-#~ msgid "dock"
-#~ msgstr "دۆک"
-
-#~ msgid "panel"
-#~ msgstr "پانێل"
-
-#~ msgid "start"
-#~ msgstr "دەست پێکردن"
-
-#~ msgid "The Plank Reloaded Developers"
-#~ msgstr "گەشەپێدەرانی پلانک ڕیلۆدەد"

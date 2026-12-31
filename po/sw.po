@@ -865,18 +865,3 @@ msgstr "_Toka"
 #: lib/Widgets/PreferencesWindow.vala:119
 msgid "Preferences"
 msgstr "Mapendeleo"
-
-#~ msgid "_Clear"
-#~ msgstr "_Futa"
-
-#~ msgid "dock"
-#~ msgstr "dock"
-
-#~ msgid "panel"
-#~ msgstr "paneli"
-
-#~ msgid "start"
-#~ msgstr "anza"
-
-#~ msgid "The Plank Reloaded Developers"
-#~ msgstr "Watengenezaji wa Plank Reloaded"

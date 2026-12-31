@@ -886,18 +886,3 @@ msgstr "_خروج"
 #: lib/Widgets/PreferencesWindow.vala:119
 msgid "Preferences"
 msgstr "التفضيلات"
-
-#~ msgid "_Clear"
-#~ msgstr "_مسح"
-
-#~ msgid "dock"
-#~ msgstr "حامل"
-
-#~ msgid "panel"
-#~ msgstr "لوحة"
-
-#~ msgid "start"
-#~ msgstr "بدء"
-
-#~ msgid "The Plank Reloaded Developers"
-#~ msgstr "مطورو بلانك ريلوديد"

@@ -861,18 +861,3 @@ msgstr "_መውጫ"
 #: lib/Widgets/PreferencesWindow.vala:119
 msgid "Preferences"
 msgstr "ምርጫዎች"
-
-#~ msgid "_Clear"
-#~ msgstr "_ማጽጃ"
-
-#~ msgid "dock"
-#~ msgstr "መትከያ"
-
-#~ msgid "panel"
-#~ msgstr "ፓነል"
-
-#~ msgid "start"
-#~ msgstr "መጀመሪያ"
-
-#~ msgid "The Plank Reloaded Developers"
-#~ msgstr "የ ፕላንክ እንደገና ተጭኗል ገንቢዎች"

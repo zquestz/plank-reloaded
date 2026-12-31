@@ -872,18 +872,3 @@ msgstr "_Thoát"
 #: lib/Widgets/PreferencesWindow.vala:119
 msgid "Preferences"
 msgstr "Tùy chỉnh"
-
-#~ msgid "_Clear"
-#~ msgstr "_Xóa"
-
-#~ msgid "dock"
-#~ msgstr "thanh Dock"
-
-#~ msgid "panel"
-#~ msgstr "bảng điều khiển"
-
-#~ msgid "start"
-#~ msgstr "đầu"
-
-#~ msgid "The Plank Reloaded Developers"
-#~ msgstr "Các Nhà Phát Triển Plank Reloaded"

@@ -869,18 +869,3 @@ msgstr "終了(_Q)"
 #: lib/Widgets/PreferencesWindow.vala:119
 msgid "Preferences"
 msgstr "設定"
-
-#~ msgid "_Clear"
-#~ msgstr "クリア(_C)"
-
-#~ msgid "dock"
-#~ msgstr "ドック"
-
-#~ msgid "panel"
-#~ msgstr "パネル"
-
-#~ msgid "start"
-#~ msgstr "上/左寄せ"
-
-#~ msgid "The Plank Reloaded Developers"
-#~ msgstr "The Plank Reloaded デベロッパーズ"

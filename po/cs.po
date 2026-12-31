@@ -879,18 +879,3 @@ msgstr "_Ukončit"
 #: lib/Widgets/PreferencesWindow.vala:119
 msgid "Preferences"
 msgstr "Předvolby"
-
-#~ msgid "_Clear"
-#~ msgstr "_Vymazat"
-
-#~ msgid "dock"
-#~ msgstr "dok"
-
-#~ msgid "panel"
-#~ msgstr "panel"
-
-#~ msgid "start"
-#~ msgstr "start"
-
-#~ msgid "The Plank Reloaded Developers"
-#~ msgstr "Vývojáři Plank Reloaded"

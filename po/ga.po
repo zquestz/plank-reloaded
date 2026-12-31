@@ -881,18 +881,3 @@ msgstr "_Scoir"
 #: lib/Widgets/PreferencesWindow.vala:119
 msgid "Preferences"
 msgstr "Sainroghanna"
-
-#~ msgid "_Clear"
-#~ msgstr "_Glan"
-
-#~ msgid "dock"
-#~ msgstr "duga"
-
-#~ msgid "panel"
-#~ msgstr "painéal"
-
-#~ msgid "start"
-#~ msgstr "tosaigh"
-
-#~ msgid "The Plank Reloaded Developers"
-#~ msgstr "Forbróirí Plank Reloaded"

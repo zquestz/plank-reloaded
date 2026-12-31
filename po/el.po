@@ -872,18 +872,3 @@ msgstr "Έ_ξοδος"
 #: lib/Widgets/PreferencesWindow.vala:119
 msgid "Preferences"
 msgstr "Προτιμήσεις"
-
-#~ msgid "_Clear"
-#~ msgstr "_Καθαρισμός"
-
-#~ msgid "dock"
-#~ msgstr "υποδοχή"
-
-#~ msgid "panel"
-#~ msgstr "πάνελ"
-
-#~ msgid "start"
-#~ msgstr "έναρξη"
-
-#~ msgid "The Plank Reloaded Developers"
-#~ msgstr "Οι προγραμματιστές του Plank Reloaded"

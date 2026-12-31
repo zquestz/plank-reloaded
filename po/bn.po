@@ -863,18 +863,3 @@ msgstr "_প্রস্থান"
 #: lib/Widgets/PreferencesWindow.vala:119
 msgid "Preferences"
 msgstr "পছন্দসমূহ"
-
-#~ msgid "_Clear"
-#~ msgstr "_সাফ করুন"
-
-#~ msgid "dock"
-#~ msgstr "ডক"
-
-#~ msgid "panel"
-#~ msgstr "প্যানেল"
-
-#~ msgid "start"
-#~ msgstr "শুরু"
-
-#~ msgid "The Plank Reloaded Developers"
-#~ msgstr "প্ল্যাঙ্ক রিলোডেড ডেভেলপারগণ"

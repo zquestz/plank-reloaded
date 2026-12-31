@@ -18,8 +18,8 @@ These live in the `docklets/` directory of the Plank Reloaded source tree:
 - **CPUMonitor**: Main-loop timer sampling of /proc with custom gauge rendering.
 - **Notifications**: D-Bus service integration for system notifications.
 - **Workspaces**: Wnck workspace management with graphical previews.
-- **Launchpad**: A full-screen window with search and its own styling, and a D-Bus method for a global shortcut.
 - **Applications**: Menu tree parsing and app launching.
+- **Launchpad**: A full-screen window grouped by the desktop's menu folders, with search and its own styling, per-dock settings for one shared window, applications used last followed through BAMF, and a D-Bus method for a global shortcut.
 - **Clippy**: The most complex built-in docklet, with clipboard monitoring, image handling, a popup history window, a D-Bus method for a global hotkey, and worker threads that save the history to disk.
 
 ### Third-Party Docklets

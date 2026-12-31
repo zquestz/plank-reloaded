@@ -869,18 +869,3 @@ msgstr "_बाहर जाएं"
 #: lib/Widgets/PreferencesWindow.vala:119
 msgid "Preferences"
 msgstr "वरीयताएँ"
-
-#~ msgid "_Clear"
-#~ msgstr "_साफ करें"
-
-#~ msgid "dock"
-#~ msgstr "डॉक"
-
-#~ msgid "panel"
-#~ msgstr "पैनल"
-
-#~ msgid "start"
-#~ msgstr "स्टार्ट"
-
-#~ msgid "The Plank Reloaded Developers"
-#~ msgstr "प्लैंक रिलोडेड डेवलपर्स"

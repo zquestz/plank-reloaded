@@ -867,18 +867,3 @@ msgstr "_Keluar"
 #: lib/Widgets/PreferencesWindow.vala:119
 msgid "Preferences"
 msgstr "Preferensi"
-
-#~ msgid "_Clear"
-#~ msgstr "_Bersihkan"
-
-#~ msgid "dock"
-#~ msgstr "dok"
-
-#~ msgid "panel"
-#~ msgstr "panel"
-
-#~ msgid "start"
-#~ msgstr "mulai"
-
-#~ msgid "The Plank Reloaded Developers"
-#~ msgstr "Para Pengembang Plank Reloaded"

@@ -868,18 +868,3 @@ msgstr "_Välju"
 #: lib/Widgets/PreferencesWindow.vala:119
 msgid "Preferences"
 msgstr "Eelistused"
-
-#~ msgid "_Clear"
-#~ msgstr "_Tühjenda"
-
-#~ msgid "dock"
-#~ msgstr "dokk"
-
-#~ msgid "panel"
-#~ msgstr "paneel"
-
-#~ msgid "start"
-#~ msgstr "alusta"
-
-#~ msgid "The Plank Reloaded Developers"
-#~ msgstr "Plank Reloaded arendajad"

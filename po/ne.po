@@ -865,18 +865,3 @@ msgstr "बाहिर _निस्कनुहोस्"
 #: lib/Widgets/PreferencesWindow.vala:119
 msgid "Preferences"
 msgstr "प्राथमिकताहरू"
-
-#~ msgid "_Clear"
-#~ msgstr "_खाली गर्नुहोस्"
-
-#~ msgid "dock"
-#~ msgstr "डक"
-
-#~ msgid "panel"
-#~ msgstr "प्यानल"
-
-#~ msgid "start"
-#~ msgstr "सुरु"
-
-#~ msgid "The Plank Reloaded Developers"
-#~ msgstr "प्लान्क रिलोडेड विकासकर्ताहरू"

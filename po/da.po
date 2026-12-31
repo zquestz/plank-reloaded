@@ -867,18 +867,3 @@ msgstr "_Afslut"
 #: lib/Widgets/PreferencesWindow.vala:119
 msgid "Preferences"
 msgstr "Indstillinger"
-
-#~ msgid "_Clear"
-#~ msgstr "_Ryd"
-
-#~ msgid "dock"
-#~ msgstr "dok"
-
-#~ msgid "panel"
-#~ msgstr "panel"
-
-#~ msgid "start"
-#~ msgstr "start"
-
-#~ msgid "The Plank Reloaded Developers"
-#~ msgstr "Plank Reloaded-udviklerne"

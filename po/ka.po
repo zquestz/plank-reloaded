@@ -867,18 +867,3 @@ msgstr "_გასვლა"
 #: lib/Widgets/PreferencesWindow.vala:119
 msgid "Preferences"
 msgstr "პარამეტრები"
-
-#~ msgid "_Clear"
-#~ msgstr "_გასუფთავება"
-
-#~ msgid "dock"
-#~ msgstr "დოკი"
-
-#~ msgid "panel"
-#~ msgstr "პანელი"
-
-#~ msgid "start"
-#~ msgstr "დაწყება"
-
-#~ msgid "The Plank Reloaded Developers"
-#~ msgstr "Plank Reloaded-ის შემქმნელები"

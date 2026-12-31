@@ -870,18 +870,3 @@ msgstr "_Loptedh"
 #: lib/Widgets/PreferencesWindow.vala:119
 msgid "Preferences"
 msgstr "Aajterijste"
-
-#~ msgid "_Clear"
-#~ msgstr "_Sïevedh"
-
-#~ msgid "dock"
-#~ msgstr "doekesysteme"
-
-#~ msgid "panel"
-#~ msgstr "paneele"
-
-#~ msgid "start"
-#~ msgstr "aalkedh"
-
-#~ msgid "The Plank Reloaded Developers"
-#~ msgstr "Plank Reloaded buvleles"

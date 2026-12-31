@@ -874,18 +874,3 @@ msgstr "_Izlaz"
 #: lib/Widgets/PreferencesWindow.vala:119
 msgid "Preferences"
 msgstr "Postavke"
-
-#~ msgid "_Clear"
-#~ msgstr "_Očisti"
-
-#~ msgid "dock"
-#~ msgstr "dok"
-
-#~ msgid "panel"
-#~ msgstr "ploča"
-
-#~ msgid "start"
-#~ msgstr "start"
-
-#~ msgid "The Plank Reloaded Developers"
-#~ msgstr "Plank Reloaded programeri"

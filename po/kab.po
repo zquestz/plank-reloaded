@@ -866,18 +866,3 @@ msgstr "_Ffeɣ"
 #: lib/Widgets/PreferencesWindow.vala:119
 msgid "Preferences"
 msgstr "Iɣewwaren"
-
-#~ msgid "_Clear"
-#~ msgstr "_Sfeḍ"
-
-#~ msgid "dock"
-#~ msgstr "adukkar"
-
-#~ msgid "panel"
-#~ msgstr "agalis"
-
-#~ msgid "start"
-#~ msgstr "bdu"
-
-#~ msgid "The Plank Reloaded Developers"
-#~ msgstr "Ineflayen n Plank Reloaded"

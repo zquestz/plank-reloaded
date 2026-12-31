@@ -871,18 +871,3 @@ msgstr "_Surt"
 #: lib/Widgets/PreferencesWindow.vala:119
 msgid "Preferences"
 msgstr "Preferències"
-
-#~ msgid "_Clear"
-#~ msgstr "_Neteja"
-
-#~ msgid "dock"
-#~ msgstr "acoblador"
-
-#~ msgid "panel"
-#~ msgstr "plafó"
-
-#~ msgid "start"
-#~ msgstr "inici"
-
-#~ msgid "The Plank Reloaded Developers"
-#~ msgstr "Els desenvolupadors de Plank Reloaded"

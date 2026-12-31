@@ -877,18 +877,3 @@ msgstr "_Sair"
 #: lib/Widgets/PreferencesWindow.vala:119
 msgid "Preferences"
 msgstr "Preferências"
-
-#~ msgid "_Clear"
-#~ msgstr "_Limpar"
-
-#~ msgid "dock"
-#~ msgstr "ancorar"
-
-#~ msgid "panel"
-#~ msgstr "painel"
-
-#~ msgid "start"
-#~ msgstr "início"
-
-#~ msgid "The Plank Reloaded Developers"
-#~ msgstr "Os programadores da Plank Reloaded"

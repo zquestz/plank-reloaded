@@ -511,11 +511,11 @@ Add the Launchpad docklet to a dock and click its icon. To open it with a key su
 gdbus call --session --dest net.launchpad.plank.Launchpad --object-path /net/launchpad/plank/Launchpad --method net.launchpad.plank.Launchpad.Toggle
 ```
 
-Start typing to search by name, keyword or command, in any keyboard layout. Enter launches the first match. Escape clears the search, leaves a group, and then closes Launchpad.
+Start typing to search by name, keyword or command, in any keyboard layout. Enter launches the first match. Escape, the mouse's back button, or a click on empty space clears the search, leaves a group, and then closes Launchpad.
 
-Right-click an application to add it to Favorites, which show first in the grouped view. The applications you used last appear next to the search. The buttons beside the search switch between groups and all applications, and set how much of the desktop shows through.
+Right-click an application for its own actions, such as a new window, and in the grouped view to add it to Favorites, which show first there. The applications you used last appear next to the search. The buttons beside the search switch between groups and all applications, and set how much of the desktop shows through.
 
-Each dock's Launchpad keeps its own settings. Right-click its icon to choose a custom icon or to turn grouping off. If Launchpad is on more than one dock, the shortcut opens it with the settings of the dock that started first.
+Each dock's Launchpad keeps its own settings. Right-click its icon to choose a custom icon or to turn grouping off. If Launchpad is on more than one dock, the shortcut opens it with the settings of the dock that started first. Favorites and recently used applications are shared by every dock.
 
 </details>
 

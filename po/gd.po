@@ -878,18 +878,3 @@ msgstr "_Fàg an-seo"
 #: lib/Widgets/PreferencesWindow.vala:119
 msgid "Preferences"
 msgstr "Roghainnean"
-
-#~ msgid "_Clear"
-#~ msgstr "_Falamhaich"
-
-#~ msgid "dock"
-#~ msgstr "doca"
-
-#~ msgid "panel"
-#~ msgstr "panail"
-
-#~ msgid "start"
-#~ msgstr "tòisich"
-
-#~ msgid "The Plank Reloaded Developers"
-#~ msgstr "Luchd-leasachaidh Plank Reloaded"

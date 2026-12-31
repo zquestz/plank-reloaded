@@ -868,18 +868,3 @@ msgstr "나가기 (_Q)"
 #: lib/Widgets/PreferencesWindow.vala:119
 msgid "Preferences"
 msgstr "기본 설정"
-
-#~ msgid "_Clear"
-#~ msgstr "지우기 (_C)"
-
-#~ msgid "dock"
-#~ msgstr "독"
-
-#~ msgid "panel"
-#~ msgstr "패널"
-
-#~ msgid "start"
-#~ msgstr "시작"
-
-#~ msgid "The Plank Reloaded Developers"
-#~ msgstr "플랭크 리로디드 개발자"

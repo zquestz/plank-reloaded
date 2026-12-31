@@ -872,18 +872,3 @@ msgstr "_Ieșire"
 #: lib/Widgets/PreferencesWindow.vala:119
 msgid "Preferences"
 msgstr "Preferințe"
-
-#~ msgid "_Clear"
-#~ msgstr "_Șterge"
-
-#~ msgid "dock"
-#~ msgstr "dock"
-
-#~ msgid "panel"
-#~ msgstr "panou"
-
-#~ msgid "start"
-#~ msgstr "pornire"
-
-#~ msgid "The Plank Reloaded Developers"
-#~ msgstr "Programatorii Plank Reloaded"

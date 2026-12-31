@@ -863,18 +863,3 @@ msgstr "Ke_luar"
 #: lib/Widgets/PreferencesWindow.vala:119
 msgid "Preferences"
 msgstr "Keutamaan"
-
-#~ msgid "_Clear"
-#~ msgstr "_Kosongkan"
-
-#~ msgid "dock"
-#~ msgstr "dok"
-
-#~ msgid "panel"
-#~ msgstr "panel"
-
-#~ msgid "start"
-#~ msgstr "mula"
-
-#~ msgid "The Plank Reloaded Developers"
-#~ msgstr "Pembangun Plank Reloaded"

@@ -866,18 +866,3 @@ msgstr "_Lumabas"
 #: lib/Widgets/PreferencesWindow.vala:119
 msgid "Preferences"
 msgstr "Mga Kagustuhan"
-
-#~ msgid "_Clear"
-#~ msgstr "_Burahin"
-
-#~ msgid "dock"
-#~ msgstr "dock"
-
-#~ msgid "panel"
-#~ msgstr "panel"
-
-#~ msgid "start"
-#~ msgstr "simulan"
-
-#~ msgid "The Plank Reloaded Developers"
-#~ msgstr "Ang Mga Developer ng Plank Reloaded"

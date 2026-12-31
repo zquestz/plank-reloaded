@@ -876,18 +876,3 @@ msgstr "_Išeiti"
 #: lib/Widgets/PreferencesWindow.vala:119
 msgid "Preferences"
 msgstr "Nuostatos"
-
-#~ msgid "_Clear"
-#~ msgstr "_Išvalyti"
-
-#~ msgid "dock"
-#~ msgstr "dokas"
-
-#~ msgid "panel"
-#~ msgstr "skydelis"
-
-#~ msgid "start"
-#~ msgstr "pradėti"
-
-#~ msgid "The Plank Reloaded Developers"
-#~ msgstr "Plank Reloaded kūrėjai"

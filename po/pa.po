@@ -864,18 +864,3 @@ msgstr "ਬੰਦ _ਕਰੋ"
 #: lib/Widgets/PreferencesWindow.vala:119
 msgid "Preferences"
 msgstr "ਪਸੰਦਾਂ"
-
-#~ msgid "_Clear"
-#~ msgstr "_ਸਾਫ਼ ਕਰੋ"
-
-#~ msgid "dock"
-#~ msgstr "ਡੌਕ"
-
-#~ msgid "panel"
-#~ msgstr "ਪੈਨਲ"
-
-#~ msgid "start"
-#~ msgstr "ਸ਼ੁਰੂ"
-
-#~ msgid "The Plank Reloaded Developers"
-#~ msgstr "ਪਲੈਂਕ ਰੀਲੋਡਡ ਵਿਕਾਸਕਾਰ"

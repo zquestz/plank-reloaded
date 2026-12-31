@@ -870,38 +870,3 @@ msgstr "_Wylyź"
 #: lib/Widgets/PreferencesWindow.vala:119
 msgid "Preferences"
 msgstr "Preferyncyje"
-
-#~ msgid "_Clear"
-#~ msgstr "_Wyczyść"
-
-#~ msgid "dock"
-#~ msgstr "doka"
-
-#~ msgid "panel"
-#~ msgstr "panel"
-
-#~ msgid "start"
-#~ msgstr "poczōntek"
-
-#~ msgid "The Plank Reloaded Developers"
-#~ msgstr "Programiści Plank Reloaded"
-
-#~ msgid ""
-#~ "Plank is meant to be the simplest dock on the planet. The goal is to "
-#~ "provide just what a dock needs and absolutely nothing more."
-#~ msgstr ""
-#~ "Plank mo być nojprostszym dokym na świecie. Cyl to je dać ino to, co dok "
-#~ "potrzebuje i nic wiyncyj."
-
-#~ msgid ""
-#~ "It is, however, a library which can be extended to create other dock "
-#~ "programs with more advanced features. Thus, Plank is the underlying "
-#~ "technology for Docky (starting in version 3.0.0) and aims to provide all "
-#~ "the core features while Docky extends it to add fancier things like "
-#~ "Docklets, painters, settings dialogs, etc."
-#~ msgstr ""
-#~ "Je to ale bibliotyka, co może być rozszyrzōno do tworzynio nowych dokōw "
-#~ "ze srogszymi funkcyjami. Beztōż Plank to je technologijo, co spiyro Docky "
-#~ "(ôd wersyje 3.0.0) i chce dać wszyjske podstawowe funkcyje, a Docky "
-#~ "rozszyrzo je, żeby przidać fajniyjsze rzeczy, jak Docklety, tymaty, ôkna "
-#~ "sztelōnkōw itp."

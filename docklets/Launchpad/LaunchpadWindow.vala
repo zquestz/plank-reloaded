@@ -455,14 +455,19 @@ namespace Docky {
     Gtk.FlowBoxChild? hovered = null;
     uint focus_timer_id = 0U;
     LaunchpadFavorites favorites = new LaunchpadFavorites ();
-    LaunchpadRecents recents = new LaunchpadRecents ();
+    // Recorded by the service from the moment it starts, before the
+    // launchpad is first shown
+    LaunchpadRecents recents;
     Gtk.Box recents_box;
     // The files of the applications the recents show, one on each line
     string recents_shown = "";
     Gtk.Menu? menu = null;
+    // Added to the screen once for all the launchpads a process makes
+    static Gtk.CssProvider? css_provider = null;
 
-    public LaunchpadWindow () {
+    internal LaunchpadWindow (LaunchpadRecents recents) {
       GLib.Object (type: Gtk.WindowType.TOPLEVEL);
+      this.recents = recents;
     }
 
     construct {
@@ -478,12 +483,16 @@ namespace Docky {
       set_visual (screen.get_rgba_visual () ?? screen.get_system_visual ());
       get_style_context ().add_class ("plank-launchpad");
 
-      var provider = new Gtk.CssProvider ();
-      try {
-        provider.load_from_data (CSS, -1);
-        Gtk.StyleContext.add_provider_for_screen (screen, provider, Gtk.STYLE_PROVIDER_PRIORITY_APPLICATION);
-      } catch (Error e) {
-        warning ("Launchpad style: %s", e.message);
+      // A launchpad made again, after the docklet was taken off every dock
+      // and put back, shares the one style
+      if (css_provider == null) {
+        css_provider = new Gtk.CssProvider ();
+        try {
+          css_provider.load_from_data (CSS, -1);
+          Gtk.StyleContext.add_provider_for_screen (screen, css_provider, Gtk.STYLE_PROVIDER_PRIORITY_APPLICATION);
+        } catch (Error e) {
+          warning ("Launchpad style: %s", e.message);
+        }
       }
 
       entry = new Gtk.SearchEntry ();
@@ -633,6 +642,9 @@ namespace Docky {
       scrolled = new Gtk.ScrolledWindow (null, null);
       scrolled.hscrollbar_policy = Gtk.PolicyType.NEVER;
       scrolled.add (stack);
+      // Keyboard focus scrolls the tile or card it moves to into view
+      flow.set_vadjustment (scrolled.vadjustment);
+      cards.set_vadjustment (scrolled.vadjustment);
 
       var box = new Gtk.Box (Gtk.Orientation.VERTICAL, 28);
       box.margin_top = 60;
@@ -647,7 +659,8 @@ namespace Docky {
 
       add_events (Gdk.EventMask.BUTTON_PRESS_MASK | Gdk.EventMask.KEY_PRESS_MASK);
       focus_out_event.connect (() => {
-        if (focus_timer_id == 0U)
+        // Not for the focus a hide takes away
+        if (visible && focus_timer_id == 0U)
           focus_timer_id = Gdk.threads_add_timeout (FOCUS_DELAY, check_focus);
         return Gdk.EVENT_PROPAGATE;
       });
@@ -658,6 +671,10 @@ namespace Docky {
         close_popover ();
         if (menu != null)
           menu.popdown ();
+        // The focus left with the launchpad: a check still waiting would
+        // close it again if it were shown at once
+        cancel_focus_check ();
+        set_hovered (null);
         blurred = null;
         background = null;
       });
@@ -687,25 +704,19 @@ namespace Docky {
 
     /**
      * Stops what goes on while the launchpad is closed, before it is
-     * destroyed: watching the installed applications and recording the ones
-     * used last.
+     * destroyed: watching the installed applications.
      */
     public void shut_down () {
       monitor.changed.disconnect (applications_changed);
       menu_tree.changed.disconnect (applications_changed);
-      recents.stop ();
+      cancel_focus_check ();
+    }
+
+    void cancel_focus_check () {
       if (focus_timer_id > 0U) {
         GLib.Source.remove (focus_timer_id);
         focus_timer_id = 0U;
       }
-    }
-
-    /**
-     * Saves the applications used last that wait to be saved, as Plank
-     * quits without taking its docks down.
-     */
-    public void save_recents () {
-      recents.flush ();
     }
 
     // At once, without the fading that would outlast the window
@@ -780,6 +791,8 @@ namespace Docky {
       if (group >= 0)
         group_name.label = group_names[group];
 
+      // The tiles move, so the one under the pointer is another
+      set_hovered (null);
       update_view ();
       flow.invalidate_filter ();
       flow.invalidate_sort ();
@@ -978,23 +991,47 @@ namespace Docky {
       recents_box.show_all ();
     }
 
+    // The application's own actions, such as a new private window, then
+    // whether it is a favorite. Favorites only show in groups, so that choice
+    // is left out without them
     void show_app_menu (GLib.DesktopAppInfo info, Gdk.EventButton event) {
-      var item = new Gtk.MenuItem.with_label (favorites.index_of (info) >= 0 ? _("Remove from Favorites")
-                                                                             : _("Add to Favorites"));
-      item.activate.connect (() => {
-        favorites.toggle (info);
-        create_cards ();
-        cards.show_all ();
-        flow.invalidate_filter ();
-        flow.invalidate_sort ();
-      });
+      unowned string[] actions = info.list_actions ();
+      if (actions.length == 0 && !grouped)
+        return;
 
       // An attached menu lives as long as the window, so the last one goes
       if (menu != null)
         menu.destroy ();
       menu = new Gtk.Menu ();
       menu.attach_to_widget (this, null);
-      menu.add (item);
+
+      foreach (unowned string action in actions) {
+        // Its own copy, as the closure outlives the loop
+        var name = action;
+        var action_item = new Gtk.MenuItem.with_label (info.get_action_name (name));
+        action_item.activate.connect (() => {
+          hide ();
+          info.launch_action (name, get_display ().get_app_launch_context ());
+        });
+        menu.add (action_item);
+      }
+
+      if (grouped) {
+        if (actions.length > 0)
+          menu.add (new Gtk.SeparatorMenuItem ());
+
+        var item = new Gtk.MenuItem.with_label (favorites.index_of (info) >= 0 ? _("Remove from Favorites")
+                                                                               : _("Add to Favorites"));
+        item.activate.connect (() => {
+          favorites.toggle (info);
+          create_cards ();
+          cards.show_all ();
+          flow.invalidate_filter ();
+          flow.invalidate_sort ();
+        });
+        menu.add (item);
+      }
+
       menu.show_all ();
       menu.popup_at_pointer (event);
     }
@@ -1012,6 +1049,9 @@ namespace Docky {
         unowned LaunchpadTile tile = (LaunchpadTile) child;
         tile.search_rank = (searches.is_empty ? -1 : tile.rank (searches));
       }
+
+      // The tiles move, so the one under the pointer is another
+      set_hovered (null);
 
       flow.invalidate_filter ();
       flow.invalidate_sort ();
@@ -1149,6 +1189,8 @@ namespace Docky {
         return;
       }
 
+      // A check left from the last time could close it as it opens
+      cancel_focus_check ();
       reload ();
       update_recents ();
 
@@ -1174,7 +1216,8 @@ namespace Docky {
 
       // Placed on that monitor before it maps, and made full-screen there
       unfullscreen ();
-      set_default_size (geometry.width, geometry.height);
+      // Not set_default_size (), which only counts the first time it shows
+      resize (geometry.width, geometry.height);
       move (geometry.x, geometry.y);
       // Its contents were shown as they were made
       show ();
@@ -1197,10 +1240,13 @@ namespace Docky {
       entry.grab_focus ();
     }
 
-    // From a group to all of them, and from there out of the launchpad
+    // From a search to what showed before it, from a group to all of them,
+    // and from there out of the launchpad, for Escape and the mouse alike
     void go_back () {
       close_popover ();
-      if (open_group >= 0 && searches.is_empty)
+      if (entry.text != "")
+        entry.text = "";
+      else if (open_group >= 0)
         show_group (-1);
       else
         hide ();
@@ -1216,10 +1262,7 @@ namespace Docky {
       }
 
       if (event.keyval == Gdk.Key.Escape) {
-        if (entry.text != "")
-          entry.text = "";
-        else
-          go_back ();
+        go_back ();
         return true;
       }
 
@@ -1242,6 +1285,11 @@ namespace Docky {
     }
 
     public override bool button_press_event (Gdk.EventButton event) {
+      // A double or triple click also sends an event of its own after its
+      // presses, which would go back once more
+      if (event.type != Gdk.EventType.BUTTON_PRESS)
+        return Gdk.EVENT_PROPAGATE;
+
       // A press outside the slider only closes it
       if (close_popover ())
         return true;
@@ -1258,10 +1306,12 @@ namespace Docky {
       var x = (int) event.x_root - ox;
       var y = (int) event.y_root - oy;
 
-      int fx, fy, ex, ey;
+      // Only where the list shows: above and below it, the list's own
+      // coordinates reach tiles scrolled out of view
+      int fx = 0, fy = 0;
       unowned Gtk.FlowBox shown = (Gtk.FlowBox) stack.visible_child;
       unowned Gtk.FlowBoxChild? child = null;
-      if (translate_coordinates (shown, x, y, out fx, out fy))
+      if (is_on (scrolled, x, y) && translate_coordinates (shown, x, y, out fx, out fy))
         child = shown.get_child_at_pos (fx, fy);
       if (child is LaunchpadTile && event.button == Gdk.BUTTON_SECONDARY) {
         show_app_menu (((LaunchpadTile) child).info, event);
@@ -1270,13 +1320,20 @@ namespace Docky {
       // Only a click goes back below, not a right click that missed
       if (child != null || event.button != Gdk.BUTTON_PRIMARY)
         return false;
-      if (translate_coordinates (entry, x, y, out ex, out ey)
-          && ex >= 0 && ey >= 0 && ex < entry.get_allocated_width () && ey < entry.get_allocated_height ())
+      if (is_on (entry, x, y))
         return false;
 
       // a press that missed every tile goes back, or closes the launchpad
       go_back ();
       return true;
+    }
+
+    // Whether a point in the window is on a widget, which a translation of
+    // its coordinates alone doesn't tell
+    bool is_on (Gtk.Widget widget, int x, int y) {
+      int wx, wy;
+      return translate_coordinates (widget, x, y, out wx, out wy)
+        && wx >= 0 && wy >= 0 && wx < widget.get_allocated_width () && wy < widget.get_allocated_height ();
     }
 
     public override bool draw (Cairo.Context cr) {
