@@ -206,15 +206,20 @@ namespace PlankTests {
   }
 
   void environment_desktop_from_string_multi () {
-    // Semicolon-separated values should OR together
-    var result = XdgSessionDesktop.from_string ("ubuntu;xfce");
-    assert ((result & XdgSessionDesktop.UBUNTU) != 0);
-    assert ((result & XdgSessionDesktop.XFCE) != 0);
-    assert ((result & XdgSessionDesktop.KDE) == 0);
+    // Values are separated by colons, as the desktop entry specification has
+    // it for XDG_CURRENT_DESKTOP, and OR together
+    assert (XdgSessionDesktop.from_string ("ubuntu:GNOME") == (XdgSessionDesktop.UBUNTU | XdgSessionDesktop.GNOME));
+    assert (XdgSessionDesktop.from_string ("ubuntu:xfce") == (XdgSessionDesktop.UBUNTU | XdgSessionDesktop.XFCE));
 
     // Single unknown in a list shouldn't break the known ones
-    var result2 = XdgSessionDesktop.from_string ("lightdm-xsession;XFCE");
-    assert ((result2 & XdgSessionDesktop.XFCE) != 0);
+    assert (XdgSessionDesktop.from_string ("Budgie:GNOME") == XdgSessionDesktop.GNOME);
+    assert (XdgSessionDesktop.from_string ("lightdm-xsession:XFCE") == XdgSessionDesktop.XFCE);
+
+    // Nor should an empty one
+    assert (XdgSessionDesktop.from_string (":KDE:") == XdgSessionDesktop.KDE);
+
+    // Semicolons are for the DesktopNames of a session's file, not here
+    assert (XdgSessionDesktop.from_string ("ubuntu;xfce") == XdgSessionDesktop.UNKNOWN);
   }
 
   void environment_desktop_bitmask () {

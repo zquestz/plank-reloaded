@@ -92,16 +92,16 @@ namespace Plank {
       return result;
     }
 
+    /**
+     * @param s a desktop's name, or several with colons between them, as
+     *   XDG_CURRENT_DESKTOP has them, such as Budgie:GNOME
+     * @return all the desktops among them that are known
+     */
     public static XdgSessionDesktop from_string (string s) {
       XdgSessionDesktop result = 0;
 
-      if (s.contains (";")) {
-        foreach (unowned string e in s.split (";"))
-          if (e != null)
-            result |= from_single_string (e);
-      } else {
-        result = from_single_string (s);
-      }
+      foreach (unowned string e in s.split (":"))
+        result |= from_single_string (e);
 
       return result;
     }
@@ -186,22 +186,25 @@ namespace Plank {
    * @return the file's name, which is "applications.menu" if there is none
    */
   public static string environment_applications_menu () {
+    // A desktop can go by several names. GNOME comes last, as those based on
+    // it have its name too
     string? own = null;
-    switch (session_desktop) {
-    case XdgSessionDesktop.CINNAMON: own = "cinnamon-"; break;
-    case XdgSessionDesktop.MATE: own = "mate-"; break;
-    case XdgSessionDesktop.GNOME:
-    case XdgSessionDesktop.UBUNTU:
-    case XdgSessionDesktop.UNITY: own = "gnome-"; break;
-    case XdgSessionDesktop.XFCE: own = "xfce-"; break;
-    case XdgSessionDesktop.KDE: own = "plasma-"; break;
-    case XdgSessionDesktop.LXDE: own = "lxde-"; break;
-    default: break;
-    }
+    if (environment_is_session_desktop (XdgSessionDesktop.CINNAMON))
+      own = "cinnamon-";
+    else if (environment_is_session_desktop (XdgSessionDesktop.MATE))
+      own = "mate-";
+    else if (environment_is_session_desktop (XdgSessionDesktop.XFCE))
+      own = "xfce-";
+    else if (environment_is_session_desktop (XdgSessionDesktop.KDE))
+      own = "plasma-";
+    else if (environment_is_session_desktop (XdgSessionDesktop.LXDE))
+      own = "lxde-";
+    else if (environment_is_session_desktop (XdgSessionDesktop.GNOME | XdgSessionDesktop.UBUNTU | XdgSessionDesktop.UNITY))
+      own = "gnome-";
 
     // These two are asked for by name, as they may not set XDG_MENU_PREFIX.
     // Others may set one that is more exact, such as gnome-flashback-
-    var own_first = (session_desktop == XdgSessionDesktop.CINNAMON || session_desktop == XdgSessionDesktop.MATE);
+    var own_first = environment_is_session_desktop (XdgSessionDesktop.CINNAMON | XdgSessionDesktop.MATE);
 
     // Where GMenu looks for it, the user's first
     string[] config_dirs = { Environment.get_user_config_dir () };

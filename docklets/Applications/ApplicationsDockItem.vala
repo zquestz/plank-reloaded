@@ -288,39 +288,26 @@ namespace Docky {
     public override Gee.ArrayList<Gtk.MenuItem> get_menu_items() {
       var items = new Gee.ArrayList<Gtk.MenuItem> ();
 
-      var desktop = environment_session_desktop();
-
       string? editor_desktop_file = null;
       string? editor_command = null;
 
-      switch (desktop) {
-      case XdgSessionDesktop.CINNAMON:
+      // A desktop can go by several names. GNOME comes last, as those based on
+      // it have its name too
+      if (environment_is_session_desktop(XdgSessionDesktop.CINNAMON)) {
         editor_desktop_file = "cinnamon-menu-editor.desktop";
         editor_command = "cinnamon-menu-editor";
-        break;
-
-      case XdgSessionDesktop.MATE:
+      } else if (environment_is_session_desktop(XdgSessionDesktop.MATE)) {
         editor_desktop_file = "mozo.desktop";
         editor_command = "mozo";
-        break;
-
-      case XdgSessionDesktop.XFCE:
+      } else if (environment_is_session_desktop(XdgSessionDesktop.XFCE)) {
         editor_desktop_file = "menulibre.desktop";
         editor_command = "menulibre";
-        break;
-
-      case XdgSessionDesktop.GNOME:
-        editor_desktop_file = "alacarte.desktop";
-        editor_command = "alacarte";
-        break;
-
-      case XdgSessionDesktop.KDE:
+      } else if (environment_is_session_desktop(XdgSessionDesktop.KDE)) {
         editor_desktop_file = "kmenuedit.desktop";
         editor_command = "kmenuedit";
-        break;
-
-      default:
-        break;
+      } else if (environment_is_session_desktop(XdgSessionDesktop.GNOME)) {
+        editor_desktop_file = "alacarte.desktop";
+        editor_command = "alacarte";
       }
 
       if (editor_desktop_file != null && editor_command != null) {
