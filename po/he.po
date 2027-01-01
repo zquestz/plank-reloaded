@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plank-reloaded\n"
 "Report-Msgid-Bugs-To: https://github.com/zquestz/plank-reloaded/issues\n"
-"POT-Creation-Date: 2026-12-31 12:33-1000\n"
+"POT-Creation-Date: 2026-12-31 14:05-1000\n"
 "PO-Revision-Date: 2025-11-13 03:12\n"
 "Last-Translator: \n"
 "Language-Team: Hebrew\n"
@@ -47,19 +47,19 @@ msgstr ""
 "שמעגן צריך ולא שום דבר מעבר לכך. הוא גם נשאר ספרייה שניתן להרחיב ליצירת "
 "תוכניות מעגן אחרות עם תכונות מתקדמות יותר."
 
-#: data/plank.appdata.xml.in:142
+#: data/plank.appdata.xml.in:143
 msgid "Dock with Matte Theme"
 msgstr "מעגן עם ערכת נושא Matte"
 
-#: data/plank.appdata.xml.in:147
+#: data/plank.appdata.xml.in:148
 msgid "Appearance Preferences"
 msgstr "העדפות מראה"
 
-#: data/plank.appdata.xml.in:152
+#: data/plank.appdata.xml.in:153
 msgid "Behavior Preferences"
 msgstr "העדפות התנהגות"
 
-#: data/plank.appdata.xml.in:157
+#: data/plank.appdata.xml.in:158
 msgid "Docklets Preferences"
 msgstr "העדפות גאדג'טים"
 
@@ -302,14 +302,14 @@ msgstr "עריכת תפריט"
 
 #: docklets/Applications/ApplicationsDockItem.vala:360
 #: docklets/Launchpad/LaunchpadDockItem.vala:87
-#: docklets/Separator/SeparatorDockItem.vala:351
+#: docklets/Separator/SeparatorDockItem.vala:293
 msgid "Choose Custom Icon..."
 msgstr "בחירת סמל מותאם..."
 
 #. If custom icon is set, add option to reset to default
 #: docklets/Applications/ApplicationsDockItem.vala:368
 #: docklets/Launchpad/LaunchpadDockItem.vala:92
-#: docklets/Separator/SeparatorDockItem.vala:358
+#: docklets/Separator/SeparatorDockItem.vala:300
 msgid "Reset to Default Icon"
 msgstr "איפוס לסמל ברירת מחדל"
 
@@ -317,34 +317,8 @@ msgstr "איפוס לסמל ברירת מחדל"
 msgid "Large Icons"
 msgstr "סמלים גדולים"
 
-#: docklets/Applications/ApplicationsDockItem.vala:391
-#: docklets/Launchpad/LaunchpadDockItem.vala:109
-#: docklets/Separator/SeparatorDockItem.vala:284
-msgid "Choose Custom Icon"
-msgstr "בחירת סמל מותאם"
-
-#: docklets/Applications/ApplicationsDockItem.vala:394
-#: docklets/Launchpad/LaunchpadDockItem.vala:112
-#: docklets/Trash/TrashDockItem.vala:463
-#: docklets/Separator/SeparatorDockItem.vala:287
-#: lib/Items/FileDockItem.vala:318
-msgid "_Cancel"
-msgstr "_ביטול"
-
-#: docklets/Applications/ApplicationsDockItem.vala:395
-#: docklets/Launchpad/LaunchpadDockItem.vala:113
-#: docklets/Separator/SeparatorDockItem.vala:288
-msgid "_Select"
-msgstr "ב_חירה"
-
-#: docklets/Applications/ApplicationsDockItem.vala:413
-#: docklets/Launchpad/LaunchpadDockItem.vala:131
-#: docklets/Separator/SeparatorDockItem.vala:306
-msgid "Image Files"
-msgstr "קבצי תמונה"
-
-#: docklets/Applications/ApplicationsDockItem.vala:532
-#: docklets/Applications/ApplicationsDockItem.vala:586
+#: docklets/Applications/ApplicationsDockItem.vala:474
+#: docklets/Applications/ApplicationsDockItem.vala:528
 msgid "Unknown"
 msgstr "לא ידוע"
 
@@ -545,14 +519,18 @@ msgstr "שולחן עבודה"
 msgid "Show your desktop."
 msgstr "הצג את שולחן העבודה שלך."
 
+#: docklets/Launchpad/LaunchpadCard.vala:53
+msgid "Right-click an application to add it here"
+msgstr "יש ללחוץ לחיצה ימנית על יישום כדי להוסיף אותו לכאן"
+
 #: docklets/Launchpad/LaunchpadDockItem.vala:40
 #: docklets/Launchpad/LaunchpadDocklet.vala:33
-#: docklets/Launchpad/LaunchpadWindow.vala:450
+#: docklets/Launchpad/LaunchpadWindow.vala:126
 msgid "Launchpad"
 msgstr "Launchpad"
 
 #: docklets/Launchpad/LaunchpadDockItem.vala:99
-#: docklets/Launchpad/LaunchpadWindow.vala:567
+#: docklets/Launchpad/LaunchpadWindow.vala:240
 msgid "Group by Category"
 msgstr "קיבוץ לפי קטגוריה"
 
@@ -560,33 +538,29 @@ msgstr "קיבוץ לפי קטגוריה"
 msgid "Find and start applications on the whole screen."
 msgstr "חיפוש והפעלה של יישומים על כל המסך."
 
-#: docklets/Launchpad/LaunchpadWindow.vala:300
-msgid "Right-click an application to add it here"
-msgstr "יש ללחוץ לחיצה ימנית על יישום כדי להוסיף אותו לכאן"
-
-#: docklets/Launchpad/LaunchpadWindow.vala:523
+#: docklets/Launchpad/LaunchpadWindow.vala:194
 msgid "No applications found"
 msgstr "לא נמצאו יישומים"
 
-#: docklets/Launchpad/LaunchpadWindow.vala:722
-#: docklets/Launchpad/LaunchpadWindow.vala:732
+#: docklets/Launchpad/LaunchpadWindow.vala:416
+#: docklets/Launchpad/LaunchpadWindow.vala:426
 msgid "Transparency"
 msgstr "שקיפות"
 
-#: docklets/Launchpad/LaunchpadWindow.vala:815
+#: docklets/Launchpad/LaunchpadWindow.vala:512
 msgid "Favorites"
 msgstr "מועדפים"
 
-#: docklets/Launchpad/LaunchpadWindow.vala:833
-#: docklets/Launchpad/LaunchpadWindow.vala:860
+#: docklets/Launchpad/LaunchpadWindow.vala:530
+#: docklets/Launchpad/LaunchpadWindow.vala:557
 msgid "Other"
 msgstr "אחר"
 
-#: docklets/Launchpad/LaunchpadWindow.vala:949
+#: docklets/Launchpad/LaunchpadWindow.vala:677
 msgid "Remove from Favorites"
 msgstr "הסרה מהמועדפים"
 
-#: docklets/Launchpad/LaunchpadWindow.vala:950
+#: docklets/Launchpad/LaunchpadWindow.vala:678
 msgid "Add to Favorites"
 msgstr "הוספה למועדפים"
 
@@ -652,6 +626,11 @@ msgstr "לרוקן את כל הפריטים מסל המחזור?"
 msgid "All items in the Trash will be permanently deleted."
 msgstr "כל הפריטים בסל המחזור יימחקו לצמיתות."
 
+#: docklets/Trash/TrashDockItem.vala:463 lib/Docklets/CustomIcon.vala:32
+#: lib/Items/FileDockItem.vala:318
+msgid "_Cancel"
+msgstr "_ביטול"
+
 #: docklets/Trash/TrashDockItem.vala:464 docklets/Trash/TrashDockItem.vala:612
 msgid "Empty _Trash"
 msgstr "ריקון _סל המחזור"
@@ -672,23 +651,23 @@ msgstr "סל מחזור"
 msgid "Have a look at your trash!"
 msgstr "הסתכל על סל המחזור שלך!"
 
-#: docklets/Separator/SeparatorDockItem.vala:367
+#: docklets/Separator/SeparatorDockItem.vala:309
 msgid "_Style"
 msgstr "_סגנון"
 
-#: docklets/Separator/SeparatorDockItem.vala:372
+#: docklets/Separator/SeparatorDockItem.vala:314
 msgid "_Line"
 msgstr "_קו"
 
-#: docklets/Separator/SeparatorDockItem.vala:382
+#: docklets/Separator/SeparatorDockItem.vala:324
 msgid "_Dot"
 msgstr "_נקודה"
 
-#: docklets/Separator/SeparatorDockItem.vala:392
+#: docklets/Separator/SeparatorDockItem.vala:334
 msgid "_Space"
 msgstr "_רווח"
 
-#: docklets/Separator/SeparatorDockItem.vala:405
+#: docklets/Separator/SeparatorDockItem.vala:347
 #: docklets/Workspaces/WorkspacesDockItem.vala:656
 msgid "_Invert Color"
 msgstr "_היפוך צבע"
@@ -735,6 +714,18 @@ msgstr "תצוגות _מקדימות חיות"
 #: docklets/Workspaces/WorkspacesDocklet.vala:54
 msgid "A graphical workspace switcher."
 msgstr "מחליף משטחי עבודה גרפי."
+
+#: lib/Docklets/CustomIcon.vala:31
+msgid "Choose Custom Icon"
+msgstr "בחירת סמל מותאם"
+
+#: lib/Docklets/CustomIcon.vala:33
+msgid "_Select"
+msgstr "ב_חירה"
+
+#: lib/Docklets/CustomIcon.vala:49
+msgid "Image Files"
+msgstr "קבצי תמונה"
 
 #: lib/DragManager.vala:474 lib/Items/PlaceholderDockItem.vala:51
 msgid "Drop to add to dock"

@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plank-reloaded\n"
 "Report-Msgid-Bugs-To: https://github.com/zquestz/plank-reloaded/issues\n"
-"POT-Creation-Date: 2026-12-31 12:33-1000\n"
+"POT-Creation-Date: 2026-12-31 14:05-1000\n"
 "PO-Revision-Date: 2025-11-13 04:30\n"
 "Last-Translator: \n"
 "Language-Team: Serbian (Cyrillic)\n"
@@ -50,19 +50,19 @@ msgstr ""
 "остаје библиотека која се може проширити за креирање других док програма са "
 "напреднијим могућностима."
 
-#: data/plank.appdata.xml.in:142
+#: data/plank.appdata.xml.in:143
 msgid "Dock with Matte Theme"
 msgstr "Док са Matte темом"
 
-#: data/plank.appdata.xml.in:147
+#: data/plank.appdata.xml.in:148
 msgid "Appearance Preferences"
 msgstr "Подешавања изгледа"
 
-#: data/plank.appdata.xml.in:152
+#: data/plank.appdata.xml.in:153
 msgid "Behavior Preferences"
 msgstr "Подешавања понашања"
 
-#: data/plank.appdata.xml.in:157
+#: data/plank.appdata.xml.in:158
 msgid "Docklets Preferences"
 msgstr "Подешавања доклета"
 
@@ -305,14 +305,14 @@ msgstr "Уреди мени"
 
 #: docklets/Applications/ApplicationsDockItem.vala:360
 #: docklets/Launchpad/LaunchpadDockItem.vala:87
-#: docklets/Separator/SeparatorDockItem.vala:351
+#: docklets/Separator/SeparatorDockItem.vala:293
 msgid "Choose Custom Icon..."
 msgstr "Изабери прилагођену икону..."
 
 #. If custom icon is set, add option to reset to default
 #: docklets/Applications/ApplicationsDockItem.vala:368
 #: docklets/Launchpad/LaunchpadDockItem.vala:92
-#: docklets/Separator/SeparatorDockItem.vala:358
+#: docklets/Separator/SeparatorDockItem.vala:300
 msgid "Reset to Default Icon"
 msgstr "Врати на подразумевану икону"
 
@@ -320,34 +320,8 @@ msgstr "Врати на подразумевану икону"
 msgid "Large Icons"
 msgstr "Велике иконе"
 
-#: docklets/Applications/ApplicationsDockItem.vala:391
-#: docklets/Launchpad/LaunchpadDockItem.vala:109
-#: docklets/Separator/SeparatorDockItem.vala:284
-msgid "Choose Custom Icon"
-msgstr "Изабери прилагођену икону"
-
-#: docklets/Applications/ApplicationsDockItem.vala:394
-#: docklets/Launchpad/LaunchpadDockItem.vala:112
-#: docklets/Trash/TrashDockItem.vala:463
-#: docklets/Separator/SeparatorDockItem.vala:287
-#: lib/Items/FileDockItem.vala:318
-msgid "_Cancel"
-msgstr "_Откажи"
-
-#: docklets/Applications/ApplicationsDockItem.vala:395
-#: docklets/Launchpad/LaunchpadDockItem.vala:113
-#: docklets/Separator/SeparatorDockItem.vala:288
-msgid "_Select"
-msgstr "_Изабери"
-
-#: docklets/Applications/ApplicationsDockItem.vala:413
-#: docklets/Launchpad/LaunchpadDockItem.vala:131
-#: docklets/Separator/SeparatorDockItem.vala:306
-msgid "Image Files"
-msgstr "Фајлови слика"
-
-#: docklets/Applications/ApplicationsDockItem.vala:532
-#: docklets/Applications/ApplicationsDockItem.vala:586
+#: docklets/Applications/ApplicationsDockItem.vala:474
+#: docklets/Applications/ApplicationsDockItem.vala:528
 msgid "Unknown"
 msgstr "Непознато"
 
@@ -549,14 +523,18 @@ msgstr "Радна површина"
 msgid "Show your desktop."
 msgstr "Приказује вашу радну површину."
 
+#: docklets/Launchpad/LaunchpadCard.vala:53
+msgid "Right-click an application to add it here"
+msgstr "Кликните десним тастером на апликацију да бисте је додали овде"
+
 #: docklets/Launchpad/LaunchpadDockItem.vala:40
 #: docklets/Launchpad/LaunchpadDocklet.vala:33
-#: docklets/Launchpad/LaunchpadWindow.vala:450
+#: docklets/Launchpad/LaunchpadWindow.vala:126
 msgid "Launchpad"
 msgstr "Launchpad"
 
 #: docklets/Launchpad/LaunchpadDockItem.vala:99
-#: docklets/Launchpad/LaunchpadWindow.vala:567
+#: docklets/Launchpad/LaunchpadWindow.vala:240
 msgid "Group by Category"
 msgstr "Групиши по категоријама"
 
@@ -564,33 +542,29 @@ msgstr "Групиши по категоријама"
 msgid "Find and start applications on the whole screen."
 msgstr "Проналази и покреће апликације преко целог екрана."
 
-#: docklets/Launchpad/LaunchpadWindow.vala:300
-msgid "Right-click an application to add it here"
-msgstr "Кликните десним тастером на апликацију да бисте је додали овде"
-
-#: docklets/Launchpad/LaunchpadWindow.vala:523
+#: docklets/Launchpad/LaunchpadWindow.vala:194
 msgid "No applications found"
 msgstr "Нису пронађене апликације"
 
-#: docklets/Launchpad/LaunchpadWindow.vala:722
-#: docklets/Launchpad/LaunchpadWindow.vala:732
+#: docklets/Launchpad/LaunchpadWindow.vala:416
+#: docklets/Launchpad/LaunchpadWindow.vala:426
 msgid "Transparency"
 msgstr "Провидност"
 
-#: docklets/Launchpad/LaunchpadWindow.vala:815
+#: docklets/Launchpad/LaunchpadWindow.vala:512
 msgid "Favorites"
 msgstr "Омиљено"
 
-#: docklets/Launchpad/LaunchpadWindow.vala:833
-#: docklets/Launchpad/LaunchpadWindow.vala:860
+#: docklets/Launchpad/LaunchpadWindow.vala:530
+#: docklets/Launchpad/LaunchpadWindow.vala:557
 msgid "Other"
 msgstr "Остало"
 
-#: docklets/Launchpad/LaunchpadWindow.vala:949
+#: docklets/Launchpad/LaunchpadWindow.vala:677
 msgid "Remove from Favorites"
 msgstr "Уклони из омиљених"
 
-#: docklets/Launchpad/LaunchpadWindow.vala:950
+#: docklets/Launchpad/LaunchpadWindow.vala:678
 msgid "Add to Favorites"
 msgstr "Додај у омиљене"
 
@@ -659,6 +633,11 @@ msgstr "Испразнити све ставке из корпе?"
 msgid "All items in the Trash will be permanently deleted."
 msgstr "Све ставке у корпи ће бити трајно обрисане."
 
+#: docklets/Trash/TrashDockItem.vala:463 lib/Docklets/CustomIcon.vala:32
+#: lib/Items/FileDockItem.vala:318
+msgid "_Cancel"
+msgstr "_Откажи"
+
 #: docklets/Trash/TrashDockItem.vala:464 docklets/Trash/TrashDockItem.vala:612
 msgid "Empty _Trash"
 msgstr "Испразни _корпу"
@@ -679,23 +658,23 @@ msgstr "Корпа"
 msgid "Have a look at your trash!"
 msgstr "Погледајте вашу корпу!"
 
-#: docklets/Separator/SeparatorDockItem.vala:367
+#: docklets/Separator/SeparatorDockItem.vala:309
 msgid "_Style"
 msgstr "_Стил"
 
-#: docklets/Separator/SeparatorDockItem.vala:372
+#: docklets/Separator/SeparatorDockItem.vala:314
 msgid "_Line"
 msgstr "_Линија"
 
-#: docklets/Separator/SeparatorDockItem.vala:382
+#: docklets/Separator/SeparatorDockItem.vala:324
 msgid "_Dot"
 msgstr "_Тачка"
 
-#: docklets/Separator/SeparatorDockItem.vala:392
+#: docklets/Separator/SeparatorDockItem.vala:334
 msgid "_Space"
 msgstr "_Размак"
 
-#: docklets/Separator/SeparatorDockItem.vala:405
+#: docklets/Separator/SeparatorDockItem.vala:347
 #: docklets/Workspaces/WorkspacesDockItem.vala:656
 msgid "_Invert Color"
 msgstr "_Инвертуј боју"
@@ -742,6 +721,18 @@ msgstr "_Преглед уживо"
 #: docklets/Workspaces/WorkspacesDocklet.vala:54
 msgid "A graphical workspace switcher."
 msgstr "Графички пребацивач радних простора."
+
+#: lib/Docklets/CustomIcon.vala:31
+msgid "Choose Custom Icon"
+msgstr "Изабери прилагођену икону"
+
+#: lib/Docklets/CustomIcon.vala:33
+msgid "_Select"
+msgstr "_Изабери"
+
+#: lib/Docklets/CustomIcon.vala:49
+msgid "Image Files"
+msgstr "Фајлови слика"
 
 #: lib/DragManager.vala:474 lib/Items/PlaceholderDockItem.vala:51
 msgid "Drop to add to dock"

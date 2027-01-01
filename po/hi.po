@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plank-reloaded\n"
 "Report-Msgid-Bugs-To: https://github.com/zquestz/plank-reloaded/issues\n"
-"POT-Creation-Date: 2026-12-31 12:33-1000\n"
+"POT-Creation-Date: 2026-12-31 14:05-1000\n"
 "PO-Revision-Date: 2025-10-30 22:55\n"
 "Last-Translator: \n"
 "Language-Team: Hindi\n"
@@ -49,19 +49,19 @@ msgstr ""
 "है जिसे अधिक उन्नत सुविधाओं के साथ अन्य डॉक प्रोग्राम बनाने के लिए विस्तारित किया जा "
 "सकता है।"
 
-#: data/plank.appdata.xml.in:142
+#: data/plank.appdata.xml.in:143
 msgid "Dock with Matte Theme"
 msgstr "मैट थीम के साथ डॉक"
 
-#: data/plank.appdata.xml.in:147
+#: data/plank.appdata.xml.in:148
 msgid "Appearance Preferences"
 msgstr "दिखावट प्राथमिकताएँ"
 
-#: data/plank.appdata.xml.in:152
+#: data/plank.appdata.xml.in:153
 msgid "Behavior Preferences"
 msgstr "व्यवहार प्राथमिकताएँ"
 
-#: data/plank.appdata.xml.in:157
+#: data/plank.appdata.xml.in:158
 msgid "Docklets Preferences"
 msgstr "डॉकलेट्स प्राथमिकताएँ"
 
@@ -304,14 +304,14 @@ msgstr "मेन्यू संपादित करें"
 
 #: docklets/Applications/ApplicationsDockItem.vala:360
 #: docklets/Launchpad/LaunchpadDockItem.vala:87
-#: docklets/Separator/SeparatorDockItem.vala:351
+#: docklets/Separator/SeparatorDockItem.vala:293
 msgid "Choose Custom Icon..."
 msgstr "कस्टम आइकन चुनें..."
 
 #. If custom icon is set, add option to reset to default
 #: docklets/Applications/ApplicationsDockItem.vala:368
 #: docklets/Launchpad/LaunchpadDockItem.vala:92
-#: docklets/Separator/SeparatorDockItem.vala:358
+#: docklets/Separator/SeparatorDockItem.vala:300
 msgid "Reset to Default Icon"
 msgstr "डिफ़ॉल्ट आइकन पर रीसेट करें"
 
@@ -319,34 +319,8 @@ msgstr "डिफ़ॉल्ट आइकन पर रीसेट करे�
 msgid "Large Icons"
 msgstr "बड़े आइकन"
 
-#: docklets/Applications/ApplicationsDockItem.vala:391
-#: docklets/Launchpad/LaunchpadDockItem.vala:109
-#: docklets/Separator/SeparatorDockItem.vala:284
-msgid "Choose Custom Icon"
-msgstr "कस्टम आइकन चुनें"
-
-#: docklets/Applications/ApplicationsDockItem.vala:394
-#: docklets/Launchpad/LaunchpadDockItem.vala:112
-#: docklets/Trash/TrashDockItem.vala:463
-#: docklets/Separator/SeparatorDockItem.vala:287
-#: lib/Items/FileDockItem.vala:318
-msgid "_Cancel"
-msgstr "_रद्द करें"
-
-#: docklets/Applications/ApplicationsDockItem.vala:395
-#: docklets/Launchpad/LaunchpadDockItem.vala:113
-#: docklets/Separator/SeparatorDockItem.vala:288
-msgid "_Select"
-msgstr "_चयन करें"
-
-#: docklets/Applications/ApplicationsDockItem.vala:413
-#: docklets/Launchpad/LaunchpadDockItem.vala:131
-#: docklets/Separator/SeparatorDockItem.vala:306
-msgid "Image Files"
-msgstr "छवि फाइलें"
-
-#: docklets/Applications/ApplicationsDockItem.vala:532
-#: docklets/Applications/ApplicationsDockItem.vala:586
+#: docklets/Applications/ApplicationsDockItem.vala:474
+#: docklets/Applications/ApplicationsDockItem.vala:528
 msgid "Unknown"
 msgstr "अज्ञात"
 
@@ -547,14 +521,18 @@ msgstr "डेस्कटॉप"
 msgid "Show your desktop."
 msgstr "अपना डेस्कटॉप दिखाएं।"
 
+#: docklets/Launchpad/LaunchpadCard.vala:53
+msgid "Right-click an application to add it here"
+msgstr "यहाँ जोड़ने के लिए किसी एप्लिकेशन पर राइट-क्लिक करें"
+
 #: docklets/Launchpad/LaunchpadDockItem.vala:40
 #: docklets/Launchpad/LaunchpadDocklet.vala:33
-#: docklets/Launchpad/LaunchpadWindow.vala:450
+#: docklets/Launchpad/LaunchpadWindow.vala:126
 msgid "Launchpad"
 msgstr "Launchpad"
 
 #: docklets/Launchpad/LaunchpadDockItem.vala:99
-#: docklets/Launchpad/LaunchpadWindow.vala:567
+#: docklets/Launchpad/LaunchpadWindow.vala:240
 msgid "Group by Category"
 msgstr "श्रेणी के अनुसार समूहित करें"
 
@@ -562,33 +540,29 @@ msgstr "श्रेणी के अनुसार समूहित कर�
 msgid "Find and start applications on the whole screen."
 msgstr "पूरी स्क्रीन पर एप्लिकेशन खोजें और शुरू करें।"
 
-#: docklets/Launchpad/LaunchpadWindow.vala:300
-msgid "Right-click an application to add it here"
-msgstr "यहाँ जोड़ने के लिए किसी एप्लिकेशन पर राइट-क्लिक करें"
-
-#: docklets/Launchpad/LaunchpadWindow.vala:523
+#: docklets/Launchpad/LaunchpadWindow.vala:194
 msgid "No applications found"
 msgstr "कोई एप्लिकेशन नहीं मिला"
 
-#: docklets/Launchpad/LaunchpadWindow.vala:722
-#: docklets/Launchpad/LaunchpadWindow.vala:732
+#: docklets/Launchpad/LaunchpadWindow.vala:416
+#: docklets/Launchpad/LaunchpadWindow.vala:426
 msgid "Transparency"
 msgstr "पारदर्शिता"
 
-#: docklets/Launchpad/LaunchpadWindow.vala:815
+#: docklets/Launchpad/LaunchpadWindow.vala:512
 msgid "Favorites"
 msgstr "पसंदीदा"
 
-#: docklets/Launchpad/LaunchpadWindow.vala:833
-#: docklets/Launchpad/LaunchpadWindow.vala:860
+#: docklets/Launchpad/LaunchpadWindow.vala:530
+#: docklets/Launchpad/LaunchpadWindow.vala:557
 msgid "Other"
 msgstr "अन्य"
 
-#: docklets/Launchpad/LaunchpadWindow.vala:949
+#: docklets/Launchpad/LaunchpadWindow.vala:677
 msgid "Remove from Favorites"
 msgstr "पसंदीदा से हटाएं"
 
-#: docklets/Launchpad/LaunchpadWindow.vala:950
+#: docklets/Launchpad/LaunchpadWindow.vala:678
 msgid "Add to Favorites"
 msgstr "पसंदीदा में जोड़ें"
 
@@ -654,6 +628,11 @@ msgstr "क्या सभी आइटम कचरे से हटाए ज
 msgid "All items in the Trash will be permanently deleted."
 msgstr "कचरे में सभी आइटम स्थायी रूप से हटा दिए जाएंगे।"
 
+#: docklets/Trash/TrashDockItem.vala:463 lib/Docklets/CustomIcon.vala:32
+#: lib/Items/FileDockItem.vala:318
+msgid "_Cancel"
+msgstr "_रद्द करें"
+
 #: docklets/Trash/TrashDockItem.vala:464 docklets/Trash/TrashDockItem.vala:612
 msgid "Empty _Trash"
 msgstr "कचरा _खाली करें"
@@ -674,23 +653,23 @@ msgstr "कचरा"
 msgid "Have a look at your trash!"
 msgstr "अपने कचरे पर एक नजर डालें!"
 
-#: docklets/Separator/SeparatorDockItem.vala:367
+#: docklets/Separator/SeparatorDockItem.vala:309
 msgid "_Style"
 msgstr "_शैली"
 
-#: docklets/Separator/SeparatorDockItem.vala:372
+#: docklets/Separator/SeparatorDockItem.vala:314
 msgid "_Line"
 msgstr "_रेखा"
 
-#: docklets/Separator/SeparatorDockItem.vala:382
+#: docklets/Separator/SeparatorDockItem.vala:324
 msgid "_Dot"
 msgstr "_बिंदु"
 
-#: docklets/Separator/SeparatorDockItem.vala:392
+#: docklets/Separator/SeparatorDockItem.vala:334
 msgid "_Space"
 msgstr "_स्पेस"
 
-#: docklets/Separator/SeparatorDockItem.vala:405
+#: docklets/Separator/SeparatorDockItem.vala:347
 #: docklets/Workspaces/WorkspacesDockItem.vala:656
 msgid "_Invert Color"
 msgstr "_रंग पलटें"
@@ -737,6 +716,18 @@ msgstr "_लाइव प्रीव्यू"
 #: docklets/Workspaces/WorkspacesDocklet.vala:54
 msgid "A graphical workspace switcher."
 msgstr "एक ग्राफिकल कार्यस्थान स्विचर।"
+
+#: lib/Docklets/CustomIcon.vala:31
+msgid "Choose Custom Icon"
+msgstr "कस्टम आइकन चुनें"
+
+#: lib/Docklets/CustomIcon.vala:33
+msgid "_Select"
+msgstr "_चयन करें"
+
+#: lib/Docklets/CustomIcon.vala:49
+msgid "Image Files"
+msgstr "छवि फाइलें"
 
 #: lib/DragManager.vala:474 lib/Items/PlaceholderDockItem.vala:51
 msgid "Drop to add to dock"

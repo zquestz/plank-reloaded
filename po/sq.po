@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plank-reloaded\n"
 "Report-Msgid-Bugs-To: https://github.com/zquestz/plank-reloaded/issues\n"
-"POT-Creation-Date: 2026-12-31 12:33-1000\n"
+"POT-Creation-Date: 2026-12-31 14:05-1000\n"
 "PO-Revision-Date: 2025-11-13 04:45\n"
 "Last-Translator: \n"
 "Language-Team: Albanian\n"
@@ -49,19 +49,19 @@ msgstr ""
 "shumë. Gjithashtu mbetet një bibliotekë që mund të zgjerohet për të krijuar "
 "programe të tjera doku me veçori më të avancuara."
 
-#: data/plank.appdata.xml.in:142
+#: data/plank.appdata.xml.in:143
 msgid "Dock with Matte Theme"
 msgstr "Dok me temën Matte"
 
-#: data/plank.appdata.xml.in:147
+#: data/plank.appdata.xml.in:148
 msgid "Appearance Preferences"
 msgstr "Preferencat e pamjes"
 
-#: data/plank.appdata.xml.in:152
+#: data/plank.appdata.xml.in:153
 msgid "Behavior Preferences"
 msgstr "Preferencat e sjelljes"
 
-#: data/plank.appdata.xml.in:157
+#: data/plank.appdata.xml.in:158
 msgid "Docklets Preferences"
 msgstr "Preferencat e docklet-eve"
 
@@ -305,14 +305,14 @@ msgstr "Modifiko menunë"
 
 #: docklets/Applications/ApplicationsDockItem.vala:360
 #: docklets/Launchpad/LaunchpadDockItem.vala:87
-#: docklets/Separator/SeparatorDockItem.vala:351
+#: docklets/Separator/SeparatorDockItem.vala:293
 msgid "Choose Custom Icon..."
 msgstr "Zgjidh ikonë të personalizuar..."
 
 #. If custom icon is set, add option to reset to default
 #: docklets/Applications/ApplicationsDockItem.vala:368
 #: docklets/Launchpad/LaunchpadDockItem.vala:92
-#: docklets/Separator/SeparatorDockItem.vala:358
+#: docklets/Separator/SeparatorDockItem.vala:300
 msgid "Reset to Default Icon"
 msgstr "Rikthe te ikona e parazgjedhur"
 
@@ -320,34 +320,8 @@ msgstr "Rikthe te ikona e parazgjedhur"
 msgid "Large Icons"
 msgstr "Ikona të mëdha"
 
-#: docklets/Applications/ApplicationsDockItem.vala:391
-#: docklets/Launchpad/LaunchpadDockItem.vala:109
-#: docklets/Separator/SeparatorDockItem.vala:284
-msgid "Choose Custom Icon"
-msgstr "Zgjidh ikonë të personalizuar"
-
-#: docklets/Applications/ApplicationsDockItem.vala:394
-#: docklets/Launchpad/LaunchpadDockItem.vala:112
-#: docklets/Trash/TrashDockItem.vala:463
-#: docklets/Separator/SeparatorDockItem.vala:287
-#: lib/Items/FileDockItem.vala:318
-msgid "_Cancel"
-msgstr "_Anulo"
-
-#: docklets/Applications/ApplicationsDockItem.vala:395
-#: docklets/Launchpad/LaunchpadDockItem.vala:113
-#: docklets/Separator/SeparatorDockItem.vala:288
-msgid "_Select"
-msgstr "_Zgjidh"
-
-#: docklets/Applications/ApplicationsDockItem.vala:413
-#: docklets/Launchpad/LaunchpadDockItem.vala:131
-#: docklets/Separator/SeparatorDockItem.vala:306
-msgid "Image Files"
-msgstr "Skedarë imazhi"
-
-#: docklets/Applications/ApplicationsDockItem.vala:532
-#: docklets/Applications/ApplicationsDockItem.vala:586
+#: docklets/Applications/ApplicationsDockItem.vala:474
+#: docklets/Applications/ApplicationsDockItem.vala:528
 msgid "Unknown"
 msgstr "E panjohur"
 
@@ -548,14 +522,18 @@ msgstr "Desktop"
 msgid "Show your desktop."
 msgstr "Shfaq desktop-in tuaj."
 
+#: docklets/Launchpad/LaunchpadCard.vala:53
+msgid "Right-click an application to add it here"
+msgstr "Kliko me të djathtën mbi një aplikacion për ta shtuar këtu"
+
 #: docklets/Launchpad/LaunchpadDockItem.vala:40
 #: docklets/Launchpad/LaunchpadDocklet.vala:33
-#: docklets/Launchpad/LaunchpadWindow.vala:450
+#: docklets/Launchpad/LaunchpadWindow.vala:126
 msgid "Launchpad"
 msgstr "Launchpad"
 
 #: docklets/Launchpad/LaunchpadDockItem.vala:99
-#: docklets/Launchpad/LaunchpadWindow.vala:567
+#: docklets/Launchpad/LaunchpadWindow.vala:240
 msgid "Group by Category"
 msgstr "Grupo sipas kategorisë"
 
@@ -563,33 +541,29 @@ msgstr "Grupo sipas kategorisë"
 msgid "Find and start applications on the whole screen."
 msgstr "Gjej dhe nis aplikacione në gjithë ekranin."
 
-#: docklets/Launchpad/LaunchpadWindow.vala:300
-msgid "Right-click an application to add it here"
-msgstr "Kliko me të djathtën mbi një aplikacion për ta shtuar këtu"
-
-#: docklets/Launchpad/LaunchpadWindow.vala:523
+#: docklets/Launchpad/LaunchpadWindow.vala:194
 msgid "No applications found"
 msgstr "Nuk u gjet asnjë aplikacion"
 
-#: docklets/Launchpad/LaunchpadWindow.vala:722
-#: docklets/Launchpad/LaunchpadWindow.vala:732
+#: docklets/Launchpad/LaunchpadWindow.vala:416
+#: docklets/Launchpad/LaunchpadWindow.vala:426
 msgid "Transparency"
 msgstr "Tejdukshmëria"
 
-#: docklets/Launchpad/LaunchpadWindow.vala:815
+#: docklets/Launchpad/LaunchpadWindow.vala:512
 msgid "Favorites"
 msgstr "Të preferuarat"
 
-#: docklets/Launchpad/LaunchpadWindow.vala:833
-#: docklets/Launchpad/LaunchpadWindow.vala:860
+#: docklets/Launchpad/LaunchpadWindow.vala:530
+#: docklets/Launchpad/LaunchpadWindow.vala:557
 msgid "Other"
 msgstr "Të tjera"
 
-#: docklets/Launchpad/LaunchpadWindow.vala:949
+#: docklets/Launchpad/LaunchpadWindow.vala:677
 msgid "Remove from Favorites"
 msgstr "Hiqe nga të preferuarat"
 
-#: docklets/Launchpad/LaunchpadWindow.vala:950
+#: docklets/Launchpad/LaunchpadWindow.vala:678
 msgid "Add to Favorites"
 msgstr "Shtoje te të preferuarat"
 
@@ -655,6 +629,11 @@ msgstr "Zbraz të gjitha objektet nga koshi?"
 msgid "All items in the Trash will be permanently deleted."
 msgstr "Të gjitha objektet në kosh do të fshihen përgjithmonë."
 
+#: docklets/Trash/TrashDockItem.vala:463 lib/Docklets/CustomIcon.vala:32
+#: lib/Items/FileDockItem.vala:318
+msgid "_Cancel"
+msgstr "_Anulo"
+
 #: docklets/Trash/TrashDockItem.vala:464 docklets/Trash/TrashDockItem.vala:612
 msgid "Empty _Trash"
 msgstr "Zbraz _koshin"
@@ -675,23 +654,23 @@ msgstr "Koshi"
 msgid "Have a look at your trash!"
 msgstr "Hidh një sy në koshin tënd!"
 
-#: docklets/Separator/SeparatorDockItem.vala:367
+#: docklets/Separator/SeparatorDockItem.vala:309
 msgid "_Style"
 msgstr "_Stili"
 
-#: docklets/Separator/SeparatorDockItem.vala:372
+#: docklets/Separator/SeparatorDockItem.vala:314
 msgid "_Line"
 msgstr "_Vijë"
 
-#: docklets/Separator/SeparatorDockItem.vala:382
+#: docklets/Separator/SeparatorDockItem.vala:324
 msgid "_Dot"
 msgstr "_Pikë"
 
-#: docklets/Separator/SeparatorDockItem.vala:392
+#: docklets/Separator/SeparatorDockItem.vala:334
 msgid "_Space"
 msgstr "_Hapësirë"
 
-#: docklets/Separator/SeparatorDockItem.vala:405
+#: docklets/Separator/SeparatorDockItem.vala:347
 #: docklets/Workspaces/WorkspacesDockItem.vala:656
 msgid "_Invert Color"
 msgstr "_Ktheje ngjyrën"
@@ -738,6 +717,18 @@ msgstr "_Pamje të drejtpërdrejta"
 #: docklets/Workspaces/WorkspacesDocklet.vala:54
 msgid "A graphical workspace switcher."
 msgstr "Një ndërrues grafik i hapësirave të punës."
+
+#: lib/Docklets/CustomIcon.vala:31
+msgid "Choose Custom Icon"
+msgstr "Zgjidh ikonë të personalizuar"
+
+#: lib/Docklets/CustomIcon.vala:33
+msgid "_Select"
+msgstr "_Zgjidh"
+
+#: lib/Docklets/CustomIcon.vala:49
+msgid "Image Files"
+msgstr "Skedarë imazhi"
 
 #: lib/DragManager.vala:474 lib/Items/PlaceholderDockItem.vala:51
 msgid "Drop to add to dock"

@@ -2,11 +2,11 @@
 
 **Note:** There is no stability of ABI/API until further notice!
 
-## 0.11.180 "Reloaded" (Unreleased)
+## 0.11.180 "Reloaded" (2026-12-31)
 
-- Keep window previews on the screen with themes that pad tooltips, such as Adwaita and Yaru, and size every tile alike (thanks ilia-maslakov)
-- Add a Launchpad docklet: a full-screen grid of applications with search over the blurred desktop, grouped like your applications menu with favorites of your own, or all together, and the applications used last, opened from the dock or a shortcut (see the README); its window role is launchpad (thanks ChrisAmx and ilia-maslakov)
-- Add Plank.CustomIcon.choose () for docklets, the dialog to choose an icon of one's own, and stop a docklet removed while it's open from coming back
+- Add a Launchpad docklet: your applications full screen over the blurred desktop, grouped like your applications menu or all together, with search, favorites and recently used apps, opened from the dock or a shortcut (see the README); its window role is launchpad (thanks ChrisAmx and ilia-maslakov)
+- Keep window previews on the screen with themes that pad tooltips, such as Adwaita and Yaru, and make every tile the same size (thanks ilia-maslakov)
+- Add Plank.CustomIcon.choose (), an icon picker any docklet can use, and stop a docklet removed while it's open from coming back
 
 ## 0.11.179 "Reloaded" (2026-12-07)
 

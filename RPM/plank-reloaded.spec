@@ -117,6 +117,11 @@ if [ $1 -eq 0 ] ; then
 fi
 
 %changelog
+* Thu Dec 31 2026 Josh Ellithorpe <quest@mac.com> - 0.11.180-1
+- Add a Launchpad docklet: your applications full screen over the blurred desktop, grouped like your applications menu or all together, with search, favorites and recently used apps, opened from the dock or a shortcut (see the README); its window role is launchpad (thanks ChrisAmx and ilia-maslakov)
+- Keep window previews on the screen with themes that pad tooltips, such as Adwaita and Yaru, and make every tile the same size (thanks ilia-maslakov)
+- Add Plank.CustomIcon.choose (), an icon picker any docklet can use, and stop a docklet removed while it's open from coming back
+
 * Mon Dec 07 2026 Josh Ellithorpe <quest@mac.com> - 0.11.179-1
 - Add a Clippy history window with previews, opened from its icon or a shortcut (see the README) and driven by the keyboard; its window role is clipboard (thanks ilia-maslakov)
 - Add Clippy options for preview size, window position, saving history to disk and pasting automatically

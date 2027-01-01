@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plank-reloaded\n"
 "Report-Msgid-Bugs-To: https://github.com/zquestz/plank-reloaded/issues\n"
-"POT-Creation-Date: 2026-12-31 12:33-1000\n"
+"POT-Creation-Date: 2026-12-31 14:05-1000\n"
 "PO-Revision-Date: 2025-11-13 03:00\n"
 "Last-Translator: \n"
 "Language-Team: Malayalam\n"
@@ -49,19 +49,19 @@ msgstr ""
 "സവിശേഷതകളുള്ള മറ്റ് ഡോക്ക് പ്രോഗ്രാമുകൾ സൃഷ്ടിക്കുന്നതിന് വിപുലീകരിക്കാവുന്ന ഒരു ലൈബ്രറിയായി ഇത് "
 "തുടരുന്നു."
 
-#: data/plank.appdata.xml.in:142
+#: data/plank.appdata.xml.in:143
 msgid "Dock with Matte Theme"
 msgstr "മാറ്റ് തീം ഉള്ള ഡോക്ക്"
 
-#: data/plank.appdata.xml.in:147
+#: data/plank.appdata.xml.in:148
 msgid "Appearance Preferences"
 msgstr "കാഴ്ച മുൻഗണനകൾ"
 
-#: data/plank.appdata.xml.in:152
+#: data/plank.appdata.xml.in:153
 msgid "Behavior Preferences"
 msgstr "പെരുമാറ്റ മുൻഗണനകൾ"
 
-#: data/plank.appdata.xml.in:157
+#: data/plank.appdata.xml.in:158
 msgid "Docklets Preferences"
 msgstr "ഡോക്ക്‌ലെറ്റുകളുടെ മുൻഗണനകൾ"
 
@@ -304,14 +304,14 @@ msgstr "മെനു എഡിറ്റുചെയ്യുക"
 
 #: docklets/Applications/ApplicationsDockItem.vala:360
 #: docklets/Launchpad/LaunchpadDockItem.vala:87
-#: docklets/Separator/SeparatorDockItem.vala:351
+#: docklets/Separator/SeparatorDockItem.vala:293
 msgid "Choose Custom Icon..."
 msgstr "ഇഷ്‌ടാനുസൃത ഐക്കൺ തിരഞ്ഞെടുക്കുക..."
 
 #. If custom icon is set, add option to reset to default
 #: docklets/Applications/ApplicationsDockItem.vala:368
 #: docklets/Launchpad/LaunchpadDockItem.vala:92
-#: docklets/Separator/SeparatorDockItem.vala:358
+#: docklets/Separator/SeparatorDockItem.vala:300
 msgid "Reset to Default Icon"
 msgstr "സ്ഥിര ഐക്കണിലേക്ക് പുനഃസജ്ജമാക്കുക"
 
@@ -319,34 +319,8 @@ msgstr "സ്ഥിര ഐക്കണിലേക്ക് പുനഃസജ�
 msgid "Large Icons"
 msgstr "വലിയ ഐക്കണുകൾ"
 
-#: docklets/Applications/ApplicationsDockItem.vala:391
-#: docklets/Launchpad/LaunchpadDockItem.vala:109
-#: docklets/Separator/SeparatorDockItem.vala:284
-msgid "Choose Custom Icon"
-msgstr "ഇഷ്‌ടാനുസൃത ഐക്കൺ തിരഞ്ഞെടുക്കുക"
-
-#: docklets/Applications/ApplicationsDockItem.vala:394
-#: docklets/Launchpad/LaunchpadDockItem.vala:112
-#: docklets/Trash/TrashDockItem.vala:463
-#: docklets/Separator/SeparatorDockItem.vala:287
-#: lib/Items/FileDockItem.vala:318
-msgid "_Cancel"
-msgstr "_റദ്ദാക്കുക"
-
-#: docklets/Applications/ApplicationsDockItem.vala:395
-#: docklets/Launchpad/LaunchpadDockItem.vala:113
-#: docklets/Separator/SeparatorDockItem.vala:288
-msgid "_Select"
-msgstr "_തിരഞ്ഞെടുക്കുക"
-
-#: docklets/Applications/ApplicationsDockItem.vala:413
-#: docklets/Launchpad/LaunchpadDockItem.vala:131
-#: docklets/Separator/SeparatorDockItem.vala:306
-msgid "Image Files"
-msgstr "ഇമേജ് ഫയലുകൾ"
-
-#: docklets/Applications/ApplicationsDockItem.vala:532
-#: docklets/Applications/ApplicationsDockItem.vala:586
+#: docklets/Applications/ApplicationsDockItem.vala:474
+#: docklets/Applications/ApplicationsDockItem.vala:528
 msgid "Unknown"
 msgstr "അജ്ഞാതം"
 
@@ -547,14 +521,18 @@ msgstr "ഡെസ്ക്‌ടോപ്പ്"
 msgid "Show your desktop."
 msgstr "നിങ്ങളുടെ ഡെസ്ക്‌ടോപ്പ് കാണിക്കുക."
 
+#: docklets/Launchpad/LaunchpadCard.vala:53
+msgid "Right-click an application to add it here"
+msgstr "ഇവിടെ ചേർക്കാൻ ഒരു ആപ്ലിക്കേഷനിൽ വലത്-ക്ലിക്ക് ചെയ്യുക"
+
 #: docklets/Launchpad/LaunchpadDockItem.vala:40
 #: docklets/Launchpad/LaunchpadDocklet.vala:33
-#: docklets/Launchpad/LaunchpadWindow.vala:450
+#: docklets/Launchpad/LaunchpadWindow.vala:126
 msgid "Launchpad"
 msgstr "Launchpad"
 
 #: docklets/Launchpad/LaunchpadDockItem.vala:99
-#: docklets/Launchpad/LaunchpadWindow.vala:567
+#: docklets/Launchpad/LaunchpadWindow.vala:240
 msgid "Group by Category"
 msgstr "വിഭാഗമനുസരിച്ച് ഗ്രൂപ്പ് ചെയ്യുക"
 
@@ -562,33 +540,29 @@ msgstr "വിഭാഗമനുസരിച്ച് ഗ്രൂപ്പ് �
 msgid "Find and start applications on the whole screen."
 msgstr "സ്ക്രീൻ മുഴുവൻ ആപ്ലിക്കേഷനുകൾ കണ്ടെത്തി തുറക്കുക."
 
-#: docklets/Launchpad/LaunchpadWindow.vala:300
-msgid "Right-click an application to add it here"
-msgstr "ഇവിടെ ചേർക്കാൻ ഒരു ആപ്ലിക്കേഷനിൽ വലത്-ക്ലിക്ക് ചെയ്യുക"
-
-#: docklets/Launchpad/LaunchpadWindow.vala:523
+#: docklets/Launchpad/LaunchpadWindow.vala:194
 msgid "No applications found"
 msgstr "ആപ്ലിക്കേഷനുകളൊന്നും കണ്ടെത്തിയില്ല"
 
-#: docklets/Launchpad/LaunchpadWindow.vala:722
-#: docklets/Launchpad/LaunchpadWindow.vala:732
+#: docklets/Launchpad/LaunchpadWindow.vala:416
+#: docklets/Launchpad/LaunchpadWindow.vala:426
 msgid "Transparency"
 msgstr "സുതാര്യത"
 
-#: docklets/Launchpad/LaunchpadWindow.vala:815
+#: docklets/Launchpad/LaunchpadWindow.vala:512
 msgid "Favorites"
 msgstr "പ്രിയപ്പെട്ടവ"
 
-#: docklets/Launchpad/LaunchpadWindow.vala:833
-#: docklets/Launchpad/LaunchpadWindow.vala:860
+#: docklets/Launchpad/LaunchpadWindow.vala:530
+#: docklets/Launchpad/LaunchpadWindow.vala:557
 msgid "Other"
 msgstr "മറ്റുള്ളവ"
 
-#: docklets/Launchpad/LaunchpadWindow.vala:949
+#: docklets/Launchpad/LaunchpadWindow.vala:677
 msgid "Remove from Favorites"
 msgstr "പ്രിയപ്പെട്ടവയിൽ നിന്ന് നീക്കം ചെയ്യുക"
 
-#: docklets/Launchpad/LaunchpadWindow.vala:950
+#: docklets/Launchpad/LaunchpadWindow.vala:678
 msgid "Add to Favorites"
 msgstr "പ്രിയപ്പെട്ടവയിലേക്ക് ചേർക്കുക"
 
@@ -654,6 +628,11 @@ msgstr "ചവറ്റുകുട്ടയിൽ നിന്ന് എല്�
 msgid "All items in the Trash will be permanently deleted."
 msgstr "ചവറ്റുകുട്ടയിലെ എല്ലാ ഇനങ്ങളും സ്ഥിരമായി ഇല്ലാതാക്കപ്പെടും."
 
+#: docklets/Trash/TrashDockItem.vala:463 lib/Docklets/CustomIcon.vala:32
+#: lib/Items/FileDockItem.vala:318
+msgid "_Cancel"
+msgstr "_റദ്ദാക്കുക"
+
 #: docklets/Trash/TrashDockItem.vala:464 docklets/Trash/TrashDockItem.vala:612
 msgid "Empty _Trash"
 msgstr "ചവറ്റുകുട്ട _ശൂന്യമാക്കുക"
@@ -674,23 +653,23 @@ msgstr "ചവറ്റുകുട്ട"
 msgid "Have a look at your trash!"
 msgstr "നിങ്ങളുടെ ചവറ്റുകുട്ടയിൽ ഒന്ന് നോക്കൂ!"
 
-#: docklets/Separator/SeparatorDockItem.vala:367
+#: docklets/Separator/SeparatorDockItem.vala:309
 msgid "_Style"
 msgstr "_ശൈലി"
 
-#: docklets/Separator/SeparatorDockItem.vala:372
+#: docklets/Separator/SeparatorDockItem.vala:314
 msgid "_Line"
 msgstr "_വര"
 
-#: docklets/Separator/SeparatorDockItem.vala:382
+#: docklets/Separator/SeparatorDockItem.vala:324
 msgid "_Dot"
 msgstr "_ഡോട്ട്"
 
-#: docklets/Separator/SeparatorDockItem.vala:392
+#: docklets/Separator/SeparatorDockItem.vala:334
 msgid "_Space"
 msgstr "_സ്‌പെയ്‌സ്"
 
-#: docklets/Separator/SeparatorDockItem.vala:405
+#: docklets/Separator/SeparatorDockItem.vala:347
 #: docklets/Workspaces/WorkspacesDockItem.vala:656
 msgid "_Invert Color"
 msgstr "_നിറം മറിക്കുക"
@@ -737,6 +716,18 @@ msgstr "_തത്സമയ പ്രിവ്യൂകൾ"
 #: docklets/Workspaces/WorkspacesDocklet.vala:54
 msgid "A graphical workspace switcher."
 msgstr "ഒരു ഗ്രാഫിക്കൽ വർക്ക്‌സ്‌പെയ്‌സ് സ്വിച്ചർ."
+
+#: lib/Docklets/CustomIcon.vala:31
+msgid "Choose Custom Icon"
+msgstr "ഇഷ്‌ടാനുസൃത ഐക്കൺ തിരഞ്ഞെടുക്കുക"
+
+#: lib/Docklets/CustomIcon.vala:33
+msgid "_Select"
+msgstr "_തിരഞ്ഞെടുക്കുക"
+
+#: lib/Docklets/CustomIcon.vala:49
+msgid "Image Files"
+msgstr "ഇമേജ് ഫയലുകൾ"
 
 #: lib/DragManager.vala:474 lib/Items/PlaceholderDockItem.vala:51
 msgid "Drop to add to dock"

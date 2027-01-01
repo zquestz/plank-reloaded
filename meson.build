@@ -2,7 +2,7 @@ project(
   'plank-reloaded',
   'c',
   'vala',
-  version: '0.11.179',
+  version: '0.11.180',
   meson_version: '>= 0.59.0',
   license: 'GPL3',
 )

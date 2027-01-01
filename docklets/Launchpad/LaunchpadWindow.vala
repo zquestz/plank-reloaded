@@ -34,9 +34,8 @@ namespace Docky {
     const uint FOCUS_DELAY = 150;
     const int RECENTS = 5;
     const int RECENT_SIZE = 32;
-    // The padding around a card's applications, and the roundest corners a
-    // tile takes from a theme with pill-shaped buttons
-    const int CARD_PADDING = 12;
+    // The roundest corners tiles and cards take from a theme with pill-shaped
+    // buttons
     const int MAX_RADIUS = 20;
     // The colors are the launchpad's own, as it is dark under any theme. The
     // search and the buttons keep the theme's corners, which the tiles and
@@ -59,7 +58,7 @@ namespace Docky {
         background-color: alpha(white, 0.16); outline: none; }
       .plank-launchpad button.card-title, .plank-launchpad button.group-title { padding: 4px 14px; }
       .plank-launchpad button.group-title { font-size: 140%; font-weight: 600; }
-      .plank-launchpad .card { background-color: alpha(white, 0.09); }
+      .plank-launchpad .card { background-color: alpha(white, 0.09); padding: 12px; }
       .plank-launchpad popover, .plank-launchpad popover label { color: white; }
       .plank-launchpad popover { background-color: #2b2d34; }
       .plank-launchpad flowboxchild.card-place:hover { background: none; }
@@ -336,9 +335,9 @@ namespace Docky {
       menu_tree.changed.connect (applications_changed);
     }
 
-    // Adds the style, with the tiles' corners as round as the theme's buttons,
-    // since themes hardly style tiles. A card's run parallel to theirs, around
-    // its padding. Made again only when another theme has other corners
+    // Adds the style, with the tiles' and cards' corners as round as the
+    // theme's buttons, since themes hardly style tiles and don't know cards.
+    // Made again only when another theme has other corners
     void load_style () {
       var radius = group_title.get_style_context ().get_property ("border-radius", Gtk.StateFlags.NORMAL).get_int ()
          .clamp (0, MAX_RADIUS);
@@ -354,9 +353,8 @@ namespace Docky {
 
       try {
         css_provider.load_from_data (CSS + """
-          .plank-launchpad flowboxchild { border-radius: %dpx; }
-          .plank-launchpad .card { border-radius: %dpx; padding: %dpx; }
-        """.printf (radius, radius + CARD_PADDING, CARD_PADDING), -1);
+          .plank-launchpad flowboxchild, .plank-launchpad .card { border-radius: %dpx; }
+        """.printf (radius), -1);
       } catch (Error e) {
         warning ("Launchpad style: %s", e.message);
       }
