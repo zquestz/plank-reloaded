@@ -179,6 +179,38 @@ namespace Plank {
     return session_desktop;
   }
 
+  /**
+   * The name of the file with the applications menu of the desktop in use, or
+   * without one, of any desktop that is installed. For GMenu.Tree.
+   *
+   * @return the file's name, which is "applications.menu" if there is none
+   */
+  public static string environment_applications_menu () {
+    string? own = null;
+    switch (session_desktop) {
+    case XdgSessionDesktop.CINNAMON: own = "cinnamon-"; break;
+    case XdgSessionDesktop.MATE: own = "mate-"; break;
+    case XdgSessionDesktop.GNOME:
+    case XdgSessionDesktop.UBUNTU:
+    case XdgSessionDesktop.UNITY: own = "gnome-"; break;
+    case XdgSessionDesktop.XFCE: own = "xfce-"; break;
+    case XdgSessionDesktop.KDE: own = "plasma-"; break;
+    case XdgSessionDesktop.LXDE: own = "lxde-"; break;
+    default: break;
+    }
+
+    // These two are asked for by name, as they may not set XDG_MENU_PREFIX.
+    // Others may set one that is more exact, such as gnome-flashback-
+    var own_first = (session_desktop == XdgSessionDesktop.CINNAMON || session_desktop == XdgSessionDesktop.MATE);
+
+    // Where GMenu looks for it, the user's first
+    string[] config_dirs = { Environment.get_user_config_dir () };
+    foreach (unowned string dir in Environment.get_system_config_dirs ())
+      config_dirs += dir;
+
+    return find_applications_menu (own, own_first, Environment.get_variable ("XDG_MENU_PREFIX"), config_dirs);
+  }
+
   public static XdgSessionType environment_session_type () {
     return session_type;
   }

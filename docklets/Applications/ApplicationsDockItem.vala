@@ -28,9 +28,6 @@ namespace Docky {
     private bool reload_requested = false;
     private Gtk.IconTheme icon_theme = Gtk.IconTheme.get_default();
 
-    private const string APPLICATIONS_MENU = "applications.menu";
-    private const string CINNAMON_APPLICATIONS_MENU = "cinnamon-applications.menu";
-    private const string MATE_APPLICATIONS_MENU = "mate-applications.menu";
     private const string NO_APPS_MESSAGE = _("No applications available");
 
     private ApplicationsPreferences prefs {
@@ -52,18 +49,7 @@ namespace Docky {
 
       Text = _("Applications");
 
-      string menu_name = APPLICATIONS_MENU;
-
-      switch (environment_session_desktop()) {
-      case XdgSessionDesktop.CINNAMON :
-        menu_name = CINNAMON_APPLICATIONS_MENU;
-        break;
-      case XdgSessionDesktop.MATE:
-        menu_name = MATE_APPLICATIONS_MENU;
-        break;
-      }
-
-      menu_tree = new GMenu.Tree(menu_name, GMenu.TreeFlags.SORT_DISPLAY_NAME);
+      menu_tree = new GMenu.Tree(environment_applications_menu(), GMenu.TreeFlags.SORT_DISPLAY_NAME);
       menu_tree.changed.connect(on_apps_menu_changed);
 
       icon_theme.changed.connect(on_apps_menu_changed);

@@ -142,6 +142,7 @@ namespace PlankTests {
     Test.add_func ("/Services/DBusNames/application_id", dbus_names_application_id);
     Test.add_func ("/Services/DBusNames/object_path", dbus_names_object_path);
     Test.add_func ("/Services/AppImage/header", appimage_header);
+    Test.add_func ("/Services/Menu/find", menu_find);
     Test.add_func ("/Services/WindowOnMonitor/inside", window_on_monitor_inside);
     Test.add_func ("/Services/WindowOnMonitor/spanning", window_on_monitor_spanning);
     Test.add_func ("/Services/WindowOnMonitor/edges", window_on_monitor_edges);
@@ -2432,6 +2433,73 @@ namespace PlankTests {
 
     // A file too short to hold the type isn't one either
     assert (!is_appimage_header (type2[0:10]));
+  }
+
+  // The menu found with only the given files installed
+  string menu_with (string[] files, string? own, bool own_first, string? prefix) {
+    string root;
+    try {
+      root = DirUtils.make_tmp ("plank-menus-XXXXXX");
+    } catch (FileError e) {
+      assert_not_reached ();
+    }
+
+    // The user's folder, which has no menus, comes before the system's
+    string[] config_dirs = { Path.build_filename (root, "user"), Path.build_filename (root, "system") };
+    var menus = Path.build_filename (config_dirs[1], "menus");
+    assert (DirUtils.create_with_parents (menus, 0755) == 0);
+    try {
+      foreach (unowned string file in files)
+        FileUtils.set_contents (Path.build_filename (menus, file), "");
+    } catch (FileError e) {
+      assert_not_reached ();
+    }
+
+    var found = find_applications_menu (own, own_first, prefix, config_dirs);
+
+    foreach (unowned string file in files)
+      FileUtils.unlink (Path.build_filename (menus, file));
+    DirUtils.remove (menus);
+    DirUtils.remove (config_dirs[1]);
+    DirUtils.remove (root);
+
+    return found;
+  }
+
+  void menu_find () {
+    // Cinnamon and MATE are asked for by name, whatever XDG_MENU_PREFIX says
+    string[] all = { "applications.menu", "gnome-applications.menu", "xfce-applications.menu",
+                     "plasma-applications.menu", "mate-applications.menu", "cinnamon-applications.menu",
+                     "gnome-flashback-applications.menu" };
+    assert (menu_with (all, "cinnamon-", true, null) == "cinnamon-applications.menu");
+    assert (menu_with (all, "mate-", true, "gnome-") == "mate-applications.menu");
+
+    // The others set the prefix, which GMenu adds itself
+    assert (menu_with (all, "xfce-", false, "xfce-") == "applications.menu");
+    assert (menu_with (all, "gnome-", false, "gnome-flashback-") == "applications.menu");
+    assert (menu_with ({ "gnome-applications.menu", "plasma-applications.menu" }, "plasma-", false, "plasma-")
+            == "applications.menu");
+
+    // One without the prefix set still gets its own, not another's
+    assert (menu_with ({ "gnome-applications.menu", "xfce-applications.menu" }, "xfce-", false, null)
+            == "xfce-applications.menu");
+
+    // So does one whose prefix names no menu
+    assert (menu_with ({ "gnome-applications.menu", "xfce-applications.menu" }, "xfce-", false, "missing-")
+            == "xfce-applications.menu");
+
+    // A window manager alone gets the plain menu, or any that is installed
+    assert (menu_with ({ "applications.menu", "gnome-applications.menu" }, null, false, null)
+            == "applications.menu");
+    assert (menu_with ({ "cinnamon-applications.menu", "gnome-applications.menu" }, null, false, null)
+            == "gnome-applications.menu");
+    assert (menu_with ({ "lxqt-applications.menu" }, null, false, null) == "lxqt-applications.menu");
+
+    // As does a desktop whose own menu is missing
+    assert (menu_with ({ "xfce-applications.menu" }, "cinnamon-", true, null) == "xfce-applications.menu");
+
+    // Without any, the name GMenu would report as missing
+    assert (menu_with ({}, null, false, null) == "applications.menu");
   }
 
   void window_on_monitor_inside () {

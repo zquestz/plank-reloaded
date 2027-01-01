@@ -612,6 +612,7 @@ function plank_drawing_service_load_icon GdkPixbuf* plank_drawing_service_load_i
 function plank_drawing_service_load_icon_for_scale cairo_surface_t* plank_drawing_service_load_icon_for_scale (const gchar* names, gint width, gint height, gint scale)
 function plank_drawing_service_try_get_icon_file GFile* plank_drawing_service_try_get_icon_file (const gchar* name)
 function plank_easing_for_mode gdouble plank_easing_for_mode (PlankAnimationMode mode, gdouble t, gdouble d)
+function plank_environment_applications_menu gchar* plank_environment_applications_menu (void)
 function plank_environment_initialize void plank_environment_initialize (void)
 function plank_environment_is_session_class gboolean plank_environment_is_session_class (PlankXdgSessionClass type)
 function plank_environment_is_session_desktop gboolean plank_environment_is_session_desktop (PlankXdgSessionDesktop type)

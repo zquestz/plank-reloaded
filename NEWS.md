@@ -5,6 +5,7 @@
 ## 0.11.181 "Reloaded" (Unreleased)
 
 - Open Launchpad smoothly: at its full size, and with its icons and text made ready in the background, so the window manager's opening animation no longer stutters
+- Find an applications menu for Applications and Launchpad on any desktop or window manager, using another desktop's if it has none of its own
 
 ## 0.11.180 "Reloaded" (2026-12-31)
 

@@ -28,9 +28,6 @@ namespace Docky {
     const int ICON_SIZE = 72;
     // The first group is the user's favorites, and the menu's folders follow
     const int FAVORITES = 0;
-    const string APPLICATIONS_MENU = "applications.menu";
-    const string CINNAMON_APPLICATIONS_MENU = "cinnamon-applications.menu";
-    const string MATE_APPLICATIONS_MENU = "mate-applications.menu";
     const uint FOCUS_DELAY = 150;
     // In seconds, as applications are often installed or updated together
     const uint PREPARE_DELAY = 3;
@@ -329,18 +326,7 @@ namespace Docky {
       monitor.changed.connect (applications_changed);
 
       // The menu the desktop shows, as the Applications docklet reads it
-      var menu_name = APPLICATIONS_MENU;
-      switch (environment_session_desktop ()) {
-      case XdgSessionDesktop.CINNAMON:
-        menu_name = CINNAMON_APPLICATIONS_MENU;
-        break;
-      case XdgSessionDesktop.MATE:
-        menu_name = MATE_APPLICATIONS_MENU;
-        break;
-      default:
-        break;
-      }
-      menu_tree = new GMenu.Tree (menu_name, GMenu.TreeFlags.SORT_DISPLAY_NAME);
+      menu_tree = new GMenu.Tree (environment_applications_menu (), GMenu.TreeFlags.SORT_DISPLAY_NAME);
       menu_tree.changed.connect (applications_changed);
       Gtk.IconTheme.get_default ().changed.connect (icon_theme_changed);
     }
