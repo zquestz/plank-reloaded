@@ -318,7 +318,7 @@ namespace Docky {
         set_hovered (null);
         background.clear ();
         // Applications or the icon theme changed while it was open
-        if (stale || !prepared)
+        if (stale)
           prepare_later ();
       });
 
@@ -328,7 +328,8 @@ namespace Docky {
       // The menu the desktop shows, as the Applications docklet reads it
       menu_tree = new GMenu.Tree (environment_applications_menu (), GMenu.TreeFlags.SORT_DISPLAY_NAME);
       menu_tree.changed.connect (applications_changed);
-      Gtk.IconTheme.get_default ().changed.connect (icon_theme_changed);
+      // An icon that was missing may be there now, or the other way around
+      Gtk.IconTheme.get_default ().changed.connect (applications_changed);
     }
 
     // Adds the style, with the tiles' and cards' corners as round as the
@@ -358,13 +359,6 @@ namespace Docky {
 
     void applications_changed () {
       stale = true;
-      prepare_later ();
-    }
-
-    // The images find their new icons themselves, but would load them only as
-    // they are drawn
-    void icon_theme_changed () {
-      prepared = false;
       prepare_later ();
     }
 
@@ -416,7 +410,7 @@ namespace Docky {
     public void shut_down () {
       monitor.changed.disconnect (applications_changed);
       menu_tree.changed.disconnect (applications_changed);
-      Gtk.IconTheme.get_default ().changed.disconnect (icon_theme_changed);
+      Gtk.IconTheme.get_default ().changed.disconnect (applications_changed);
       cancel_focus_check ();
       cancel_prepare ();
       preloader.clear ();
