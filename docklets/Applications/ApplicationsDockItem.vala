@@ -367,29 +367,35 @@ namespace Docky {
       }
     }
 
-    private Gtk.MenuItem create_applications_menu_item(string title, string? icon, bool force_show_icon) {
-      if (icon == null || icon == "") {
-        icon = "application-x-executable";
-      }
-
+    // Loaded by GTK as the menu that shows it opens. Loading the icons of all
+    // applications here would stop the dock for most of a second
+    private Gtk.Image create_menu_image(GLib.Icon? icon) {
+      var icon_size = (prefs.LargeIcons ? Gtk.IconSize.LARGE_TOOLBAR : Gtk.IconSize.MENU);
       int width, height;
-      if (prefs.LargeIcons) {
-        Gtk.icon_size_lookup(Gtk.IconSize.LARGE_TOOLBAR, out width, out height);
-      } else {
-        Gtk.icon_size_lookup(Gtk.IconSize.MENU, out width, out height);
-      }
+      Gtk.icon_size_lookup(icon_size, out width, out height);
 
+      // GTK shows a broken image for an icon that is missing
+      unowned FileIcon? file_icon = (icon as FileIcon);
+      var found = (file_icon != null ? file_icon.file.query_exists()
+                                     : icon != null && icon_theme.lookup_by_gicon(icon, width, 0) != null);
+
+      var image = new Gtk.Image.from_gicon(found ? icon : new ThemedIcon("application-x-executable"), icon_size);
+      image.pixel_size = width;
+
+      return image;
+    }
+
+    private Gtk.MenuItem create_applications_menu_item(string title, GLib.Icon? icon, bool force_show_icon) {
       var item = new Gtk.MenuItem();
       var box = new Gtk.Box(Gtk.Orientation.HORIZONTAL, 6);
 
-      var image = new Gtk.Image.from_pixbuf(DrawingService.load_icon(icon, width, height));
       var label = new Gtk.Label.with_mnemonic(title);
 
       label.halign = Gtk.Align.START;
       label.valign = Gtk.Align.CENTER;
 
       if (force_show_icon) {
-        box.pack_start(image, false, false, 0);
+        box.pack_start(create_menu_image(icon), false, false, 0);
       }
       box.pack_start(label, true, true, 0);
 
@@ -443,7 +449,6 @@ namespace Docky {
         return null;
       }
 
-      var icon = DrawingService.get_icon_from_gicon(category.get_icon()) ?? "";
       var name = category.get_name() ?? _("Unknown");
 
       var submenu = new Gtk.Menu();
@@ -457,7 +462,7 @@ namespace Docky {
         return null;
       }
 
-      var item = create_applications_menu_item(name, icon, true);
+      var item = create_applications_menu_item(name, category.get_icon(), true);
       item.submenu = submenu;
       submenu.show();
       item.show();
@@ -497,9 +502,8 @@ namespace Docky {
             continue;
           }
 
-          var icon = DrawingService.get_icon_from_gicon(info.get_icon()) ?? "";
           var display_name = info.get_display_name() ?? _("Unknown");
-          var item = create_applications_menu_item(display_name, icon, true);
+          var item = create_applications_menu_item(display_name, info.get_icon(), true);
 
           // Capture desktop_path by value for the closure
           var path_copy = desktop_path;
