@@ -117,6 +117,17 @@ if [ $1 -eq 0 ] ; then
 fi
 
 %changelog
+* Fri Jan 01 2027 Josh Ellithorpe <quest@mac.com> - 0.11.181-1
+- Open Launchpad smoothly: at its full size, and with its icons and text made ready in the background, so the window manager's opening animation no longer stutters
+- Find an applications menu for Applications and Launchpad on any desktop or window manager, using another desktop's if it has none of its own
+- Recognize desktops that go by several names, such as Budgie, by splitting XDG_CURRENT_DESKTOP at colons as the specification says
+- Applications no longer freezes the dock when Plank starts or an app is installed
+- Applications shows apps that are in no category, and underscores in app names
+- Clock shows the right time within seconds of waking from sleep, or of a time or time zone change
+- Notifications keeps entries after their popups time out, unless Enable Expiry is on, up to the latest 100
+- Notifications shows more apps' icons and images, without stretching them, and symbolic icons in the color of the text
+- Workspaces previews follow windows moved to another workspace, and Battery says No battery instead of 0%% without one
+
 * Thu Dec 31 2026 Josh Ellithorpe <quest@mac.com> - 0.11.180-1
 - Add a Launchpad docklet: your applications full screen over the blurred desktop, grouped like your applications menu or all together, with search, favorites and recently used apps, opened from the dock or a shortcut (see the README); its window role is launchpad (thanks ChrisAmx and ilia-maslakov)
 - Keep window previews on the screen with themes that pad tooltips, such as Adwaita and Yaru, and make every tile the same size (thanks ilia-maslakov)
