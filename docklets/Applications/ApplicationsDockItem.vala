@@ -310,11 +310,17 @@ namespace Docky {
         editor_command = "alacarte";
       }
 
-      if (editor_desktop_file != null && editor_command != null) {
+      // Only when it is installed, as it often comes separately
+      DesktopAppInfo? app_info = null;
+      if (editor_desktop_file != null) {
+        app_info = new DesktopAppInfo(editor_desktop_file);
+      }
+
+      if (app_info != null
+          || (editor_command != null && Environment.find_program_in_path(editor_command) != null)) {
         var menu_editor_item = create_menu_item(_("Edit Menu"), "document-edit", false);
         menu_editor_item.activate.connect(() => {
           try {
-            var app_info = new DesktopAppInfo(editor_desktop_file);
             if (app_info != null) {
               app_info.launch(null, null);
             } else {
@@ -389,7 +395,8 @@ namespace Docky {
       var item = new Gtk.MenuItem();
       var box = new Gtk.Box(Gtk.Orientation.HORIZONTAL, 6);
 
-      var label = new Gtk.Label.with_mnemonic(title);
+      // No mnemonics: an underscore is part of an application's name
+      var label = new Gtk.Label(title);
 
       label.halign = Gtk.Align.START;
       label.valign = Gtk.Align.CENTER;
@@ -432,11 +439,17 @@ namespace Docky {
               items.add(submenu_item);
             }
           }
+        } else if (type == GMenu.TreeItemType.ENTRY) {
+          // An application that is in no category
+          var entry_item = get_entry_item(iter.get_entry());
+          if (entry_item != null) {
+            items.add(entry_item);
+          }
         }
       }
 
-      // A valid menu can still yield no visible categories (all NoDisplay, or
-      // only top-level entries); show the placeholder so clicks are not dead
+      // A valid menu can still have nothing to show (all NoDisplay); show the
+      // placeholder so clicks are not dead
       if (items.size == 0) {
         items.add(create_applications_menu_item(NO_APPS_MESSAGE, null, false));
       }
@@ -487,34 +500,34 @@ namespace Docky {
             }
           }
         } else if (type == GMenu.TreeItemType.ENTRY) {
-          var entry = iter.get_entry();
-          if (entry == null) {
-            continue;
+          var entry_item = get_entry_item(iter.get_entry());
+          if (entry_item != null) {
+            menu.add(entry_item);
           }
-
-          var info = entry.get_app_info();
-          if (info == null) {
-            continue;
-          }
-
-          var desktop_path = entry.get_desktop_file_path();
-          if (desktop_path == null) {
-            continue;
-          }
-
-          var display_name = info.get_display_name() ?? _("Unknown");
-          var item = create_applications_menu_item(display_name, info.get_icon(), true);
-
-          // Capture desktop_path by value for the closure
-          var path_copy = desktop_path;
-          item.activate.connect(() => {
-            System.get_default().launch(File.new_for_path(path_copy));
-          });
-
-          item.show();
-          menu.add(item);
         }
       }
+    }
+
+    private Gtk.MenuItem? get_entry_item(GMenu.TreeEntry? entry) {
+      if (entry == null) {
+        return null;
+      }
+
+      var info = entry.get_app_info();
+      // Owned, for the closure
+      string? desktop_path = entry.get_desktop_file_path();
+      if (info == null || desktop_path == null) {
+        return null;
+      }
+
+      var display_name = info.get_display_name() ?? _("Unknown");
+      var item = create_applications_menu_item(display_name, info.get_icon(), true);
+      item.activate.connect(() => {
+        System.get_default().launch(File.new_for_path(desktop_path));
+      });
+
+      item.show();
+      return item;
     }
   }
 }

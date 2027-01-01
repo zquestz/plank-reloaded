@@ -139,7 +139,7 @@ namespace Plank {
     session_desktop = get_xdg_session_desktop ();
     session_type = get_xdg_session_type ();
 
-    if (session_desktop == XdgSessionDesktop.XFCE) {
+    if (environment_is_session_desktop (XdgSessionDesktop.XFCE)) {
       disable_xfce_dock_shadow ();
     }
   }

@@ -99,7 +99,13 @@ namespace Docky {
     }
 
     public static Gtk.Image create_image (GLib.DesktopAppInfo info, int size) {
-      var image = new Gtk.Image.from_gicon (info.get_icon () ?? new GLib.ThemedIcon ("application-x-executable"),
+      var icon = info.get_icon ();
+      // GTK shows a broken image for an icon that is missing
+      unowned GLib.FileIcon? file_icon = (icon as GLib.FileIcon);
+      var found = (file_icon != null ? file_icon.file.query_exists ()
+                                     : icon != null && Gtk.IconTheme.get_default ().lookup_by_gicon (icon, size, 0) != null);
+
+      var image = new Gtk.Image.from_gicon (found ? icon : new GLib.ThemedIcon ("application-x-executable"),
                                             Gtk.IconSize.DIALOG);
       image.pixel_size = size;
 
