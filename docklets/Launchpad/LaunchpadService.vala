@@ -39,6 +39,9 @@ namespace Docky {
     // The applications used last, recorded while the service runs, whether
     // or not the launchpad was shown yet
     static LaunchpadRecents? recents = null;
+    // Seconds after the service starts, when the docks have settled
+    const uint PREPARE_DELAY = 5;
+    static uint prepare_timer_id = 0U;
     static uint bus_owner_id = 0U;
     static uint registration_id = 0U;
     static GLib.DBusConnection? connection = null;
@@ -150,6 +153,22 @@ namespace Docky {
       unowned GLib.Application? app = GLib.Application.get_default ();
       if (app != null)
         app.shutdown.connect (handle_shutdown);
+
+      prepare_timer_id = GLib.Timeout.add_seconds (PREPARE_DELAY, prepare);
+    }
+
+    // Makes the launchpad before it is first opened, as the first item has it
+    static bool prepare () {
+      prepare_timer_id = 0U;
+
+      unowned LaunchpadWindow launchpad = get_window ();
+      if (owner == null) {
+        owner = items.data;
+        apply_settings ();
+      }
+      launchpad.prepare_later ();
+
+      return GLib.Source.REMOVE;
     }
 
     // Plank quits without taking its docks down, so the items never leave
@@ -191,6 +210,11 @@ namespace Docky {
       unowned GLib.Application? app = GLib.Application.get_default ();
       if (app != null)
         app.shutdown.disconnect (handle_shutdown);
+
+      if (prepare_timer_id > 0U) {
+        GLib.Source.remove (prepare_timer_id);
+        prepare_timer_id = 0U;
+      }
 
       if (window != null) {
         window.notify["grouped"].disconnect (window_settings_changed);

@@ -4,7 +4,7 @@
 
 ## 0.11.181 "Reloaded" (Unreleased)
 
-- Open Launchpad at its full size, so the window manager's opening animation no longer stutters as it is resized
+- Open Launchpad smoothly: at its full size, and with its icons and text made ready in the background, so the window manager's opening animation no longer stutters
 
 ## 0.11.180 "Reloaded" (2026-12-31)
 

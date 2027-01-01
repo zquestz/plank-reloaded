@@ -6,6 +6,7 @@ docklet_launchpad_sources = [
   'LaunchpadDocklet.vala',
   'LaunchpadFavorites.vala',
   'LaunchpadPreferences.vala',
+  'LaunchpadPreloader.vala',
   'LaunchpadRecents.vala',
   'LaunchpadService.vala',
   'LaunchpadTile.vala',

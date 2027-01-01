@@ -32,6 +32,8 @@ namespace Docky {
     const string CINNAMON_APPLICATIONS_MENU = "cinnamon-applications.menu";
     const string MATE_APPLICATIONS_MENU = "mate-applications.menu";
     const uint FOCUS_DELAY = 150;
+    // In seconds, as applications are often installed or updated together
+    const uint PREPARE_DELAY = 3;
     const int RECENTS = 5;
     const int RECENT_SIZE = 32;
     // The roundest corners tiles and cards take from a theme with pill-shaped
@@ -104,6 +106,10 @@ namespace Docky {
     LaunchpadBackground background = new LaunchpadBackground ();
     Gtk.FlowBoxChild? hovered = null;
     uint focus_timer_id = 0U;
+    uint prepare_timer_id = 0U;
+    LaunchpadPreloader preloader = new LaunchpadPreloader ();
+    // Whether the preloader was given the tiles and icons there are now
+    bool prepared = false;
     LaunchpadFavorites favorites = new LaunchpadFavorites ();
     // Recorded by the service from the moment it starts, before the
     // launchpad is first shown
@@ -314,6 +320,9 @@ namespace Docky {
         composing = false;
         set_hovered (null);
         background.clear ();
+        // Applications or the icon theme changed while it was open
+        if (stale || !prepared)
+          prepare_later ();
       });
 
       monitor = GLib.AppInfoMonitor.get ();
@@ -333,6 +342,7 @@ namespace Docky {
       }
       menu_tree = new GMenu.Tree (menu_name, GMenu.TreeFlags.SORT_DISPLAY_NAME);
       menu_tree.changed.connect (applications_changed);
+      Gtk.IconTheme.get_default ().changed.connect (icon_theme_changed);
     }
 
     // Adds the style, with the tiles' and cards' corners as round as the
@@ -362,16 +372,68 @@ namespace Docky {
 
     void applications_changed () {
       stale = true;
+      prepare_later ();
+    }
+
+    // The images find their new icons themselves, but would load them only as
+    // they are drawn
+    void icon_theme_changed () {
+      prepared = false;
+      prepare_later ();
+    }
+
+    /**
+     * Makes the launchpad ready in a moment, so that it opens smoothly.
+     */
+    public void prepare_later () {
+      cancel_prepare ();
+      prepare_timer_id = GLib.Timeout.add_seconds (PREPARE_DELAY, prepare);
+    }
+
+    bool prepare () {
+      prepare_timer_id = 0U;
+      // What shows now isn't changed. It is made ready once it closes
+      if (!visible)
+        refresh ();
+
+      return GLib.Source.REMOVE;
+    }
+
+    // Brings what it will show up to date
+    void refresh () {
+      load_style ();
+      reload ();
+      update_recents ();
+
+      if (!prepared) {
+        prepared = true;
+        // What opens first, then the other view, which a search or a group
+        // switches to
+        if (grouped)
+          preloader.prepare ({ recents_box, cards, flow });
+        else
+          preloader.prepare ({ recents_box, flow, cards });
+      }
+    }
+
+    void cancel_prepare () {
+      if (prepare_timer_id > 0U) {
+        GLib.Source.remove (prepare_timer_id);
+        prepare_timer_id = 0U;
+      }
     }
 
     /**
      * Stops what goes on while the launchpad is closed, before it is
-     * destroyed: watching the installed applications.
+     * destroyed: watching the installed applications, and making it ready.
      */
     public void shut_down () {
       monitor.changed.disconnect (applications_changed);
       menu_tree.changed.disconnect (applications_changed);
+      Gtk.IconTheme.get_default ().changed.disconnect (icon_theme_changed);
       cancel_focus_check ();
+      cancel_prepare ();
+      preloader.clear ();
     }
 
     void cancel_focus_check () {
@@ -492,6 +554,7 @@ namespace Docky {
 
       if (stale) {
         stale = false;
+        prepared = false;
         recents_shown = "";
         set_hovered (null);
         flow.foreach ((child) => child.destroy ());
@@ -804,9 +867,7 @@ namespace Docky {
 
       // A check left from the last time could close it as it opens
       cancel_focus_check ();
-      load_style ();
-      reload ();
-      update_recents ();
+      refresh ();
 
       // Back to the start. The tiles are filtered and sorted again only when
       // that changes them, as clearing the search does by itself

@@ -28,6 +28,7 @@ docklets/Launchpad/LaunchpadDockItem.vala
 docklets/Launchpad/LaunchpadDocklet.vala
 docklets/Launchpad/LaunchpadFavorites.vala
 docklets/Launchpad/LaunchpadPreferences.vala
+docklets/Launchpad/LaunchpadPreloader.vala
 docklets/Launchpad/LaunchpadRecents.vala
 docklets/Launchpad/LaunchpadService.vala
 docklets/Launchpad/LaunchpadTile.vala
