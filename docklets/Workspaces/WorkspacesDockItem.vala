@@ -288,8 +288,14 @@ namespace Docky {
     }
 
     [CCode (instance_pos = -1)]
+    private void handle_window_workspace_changed (Wnck.Window window) {
+      queue_redraw ();
+    }
+
+    [CCode (instance_pos = -1)]
     private void handle_window_state_changed (Wnck.Window window, Wnck.WindowState changed_mask, Wnck.WindowState new_state) {
       Wnck.WindowState interesting_states = Wnck.WindowState.MINIMIZED
+        | Wnck.WindowState.STICKY
         | Wnck.WindowState.MAXIMIZED_HORIZONTALLY
         | Wnck.WindowState.MAXIMIZED_VERTICALLY;
 
@@ -319,6 +325,10 @@ namespace Docky {
           // Connect to state changes
           ulong state_handler_id = new_window.state_changed.connect (handle_window_state_changed);
           window_signals[new_window].add (state_handler_id);
+
+          // Moving to another workspace, or to all of them, changes neither
+          ulong workspace_handler_id = new_window.workspace_changed.connect (handle_window_workspace_changed);
+          window_signals[new_window].add (workspace_handler_id);
         }
         return;
       }

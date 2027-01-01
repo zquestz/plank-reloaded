@@ -12,6 +12,7 @@
 - Clock shows the right time within seconds of waking from sleep, or of a time or time zone change
 - Notifications keeps entries after their popups time out, unless Enable Expiry is on, up to the latest 100
 - Notifications shows more apps' icons and images, without stretching them, and symbolic icons in the color of the text
+- Workspaces previews follow windows moved to another workspace, and Battery says No battery instead of 0% without one
 
 ## 0.11.180 "Reloaded" (2026-12-31)
 

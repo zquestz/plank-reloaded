@@ -33,6 +33,9 @@ namespace Docky {
 
     [DBus(name = "IconName")]
     public abstract string icon_name { owned get; }
+
+    [DBus(name = "IsPresent")]
+    public abstract bool is_present { get; }
   }
 
   public class BatteryUPowerDockItem : DockletItem {
@@ -237,8 +240,9 @@ namespace Docky {
       }
 
       // Keep the poll alive while the device is gone (e.g. upowerd restart);
-      // on_device_changed re-resolves it when it comes back
-      if (power_device == null) {
+      // on_device_changed re-resolves it when it comes back. Without a battery
+      // UPower still has a device, at 0%
+      if (power_device == null || !power_device.is_present) {
         Icon = ICON_MISSING;
         Text = NO_BATTERY_TEXT;
         return true;
