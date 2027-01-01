@@ -31,13 +31,6 @@ namespace Docky {
     const string APPLICATIONS_MENU = "applications.menu";
     const string CINNAMON_APPLICATIONS_MENU = "cinnamon-applications.menu";
     const string MATE_APPLICATIONS_MENU = "mate-applications.menu";
-    // The desktop is blurred this many times smaller, which is most of the
-    // blur by itself and leaves few pixels to work on
-    const int BLUR_SHRINK = 8;
-    const int BLUR_RADIUS = 5;
-    // The edge pixels are repeated this far around the picture, or the blur
-    // would take in the emptiness past them and darken the edges
-    const int BLUR_MARGIN = 3 * BLUR_RADIUS;
     const uint FOCUS_DELAY = 150;
     const int RECENTS = 5;
     const int RECENT_SIZE = 32;
@@ -108,16 +101,8 @@ namespace Docky {
      */
     public int transparency { get; set; default = 25; }
 
-    // The same while the slider is being moved
-    int shown_transparency = 25;
-    // The blurred desktop, small, taken as the launchpad opens, and how much
-    // larger it is drawn
-    Surface? blurred = null;
-    double blurred_scale_x = 1.0;
-    double blurred_scale_y = 1.0;
-    // The blurred desktop at full size with the dark layer over it, drawn
-    // once, as the window is drawn again at every hover
-    Cairo.Surface? background = null;
+    // Has a transparency of its own, which follows the slider as it is moved
+    LaunchpadBackground background = new LaunchpadBackground ();
     Gtk.FlowBoxChild? hovered = null;
     uint focus_timer_id = 0U;
     LaunchpadFavorites favorites = new LaunchpadFavorites ();
@@ -236,7 +221,6 @@ namespace Docky {
       var title_box = new Gtk.Box (Gtk.Orientation.HORIZONTAL, 10);
       title_box.add (back);
       title_box.add (group_name);
-      title_box.show_all ();
 
       group_title = new Gtk.Button ();
       group_title.add (title_box);
@@ -330,8 +314,7 @@ namespace Docky {
         entry.reset_im_context ();
         composing = false;
         set_hovered (null);
-        blurred = null;
-        background = null;
+        background.clear ();
       });
 
       monitor = GLib.AppInfoMonitor.get ();
@@ -428,8 +411,7 @@ namespace Docky {
       scale.value_pos = Gtk.PositionType.RIGHT;
       scale.format_value.connect ((value) => "%.0f%%".printf (value));
       scale.value_changed.connect (() => {
-        shown_transparency = (int) scale.get_value ();
-        paint_background ();
+        background.transparency = (int) scale.get_value ();
         queue_draw ();
       });
 
@@ -453,13 +435,12 @@ namespace Docky {
       popover.show.connect (() => scale.set_value (transparency));
       // Kept once chosen, not at every step of the slider
       popover.closed.connect (() => {
-        transparency = shown_transparency;
+        transparency = background.transparency;
         entry.grab_focus_without_selecting ();
       });
 
       notify["transparency"].connect (() => {
-        shown_transparency = transparency.clamp (0, LaunchpadPreferences.MAX_TRANSPARENCY);
-        paint_background ();
+        background.transparency = transparency.clamp (0, LaunchpadPreferences.MAX_TRANSPARENCY);
         queue_draw ();
       });
 
@@ -513,6 +494,7 @@ namespace Docky {
 
       if (stale) {
         stale = false;
+        recents_shown = "";
         set_hovered (null);
         flow.foreach ((child) => child.destroy ());
         load_applications ();
@@ -641,7 +623,8 @@ namespace Docky {
       }
     }
 
-    // Made anew only when other applications were used since the last time
+    // Made anew only when other applications were used since the last time, or
+    // some were changed
     void update_recents () {
       var latest = recents.get_latest (RECENTS);
       var files = new GLib.StringBuilder ();
@@ -654,20 +637,11 @@ namespace Docky {
       recents_box.foreach ((child) => child.destroy ());
 
       foreach (var info in latest) {
-        var button = new Gtk.Button ();
-        button.add (LaunchpadCard.create_image (info, RECENT_SIZE));
-        button.relief = Gtk.ReliefStyle.NONE;
+        var button = new LaunchpadButton (info, RECENT_SIZE);
         button.halign = Gtk.Align.CENTER;
         button.can_focus = false;
-        button.tooltip_text = info.get_display_name ();
-        button.get_accessible ().set_name (info.get_display_name ());
-        button.clicked.connect (() => launch (info));
-        button.button_press_event.connect ((event) => {
-          if (event.button != Gdk.BUTTON_SECONDARY)
-            return Gdk.EVENT_PROPAGATE;
-          show_app_menu (info, event);
-          return Gdk.EVENT_STOP;
-        });
+        button.launched.connect (launch);
+        button.menu_requested.connect (show_app_menu);
         recents_box.add (button);
       }
       recents_box.show_all ();
@@ -800,64 +774,6 @@ namespace Docky {
       return 0;
     }
 
-    // Blurs what the monitor shows now. Window managers without a blur of
-    // their own get one too, and a still picture costs nothing once made
-    void take_background (Gdk.Rectangle geometry) {
-      blurred = null;
-      background = null;
-
-      var width = int.max (1, geometry.width / BLUR_SHRINK), height = int.max (1, geometry.height / BLUR_SHRINK);
-
-      // Made smaller by the X server, which then sends a 64th of the
-      // monitor's pixels rather than all of them. The fast scaling is enough
-      // for a picture that is blurred next
-      var root = get_screen ().get_root_window ();
-      var shrunk = root.create_similar_surface (Cairo.Content.COLOR, width, height);
-      var shrunk_cr = new Cairo.Context (shrunk);
-      shrunk_cr.scale ((double) width / geometry.width, (double) height / geometry.height);
-      Gdk.cairo_set_source_window (shrunk_cr, root, -geometry.x, -geometry.y);
-      shrunk_cr.get_source ().set_filter (Cairo.Filter.BILINEAR);
-      shrunk_cr.paint ();
-
-      var small = new Surface (width + 2 * BLUR_MARGIN, height + 2 * BLUR_MARGIN);
-      unowned Cairo.Context small_cr = small.Context;
-      small_cr.set_source_surface (shrunk, BLUR_MARGIN, BLUR_MARGIN);
-      small_cr.get_source ().set_extend (Cairo.Extend.PAD);
-      small_cr.paint ();
-      small.gaussian_blur (BLUR_RADIUS);
-
-      blurred = small;
-      blurred_scale_x = (double) geometry.width / width;
-      blurred_scale_y = (double) geometry.height / height;
-      background = root.create_similar_surface (Cairo.Content.COLOR, geometry.width, geometry.height);
-      paint_background ();
-    }
-
-    // The blurred desktop at full size, with the dark layer over it at the
-    // transparency shown
-    void paint_background () {
-      if (blurred == null || background == null)
-        return;
-
-      var cr = new Cairo.Context (background);
-      cr.set_operator (Cairo.Operator.SOURCE);
-      cr.save ();
-      cr.scale (blurred_scale_x, blurred_scale_y);
-      cr.set_source_surface (blurred.Internal, -BLUR_MARGIN, -BLUR_MARGIN);
-      cr.get_source ().set_filter (Cairo.Filter.BILINEAR);
-      cr.paint ();
-      cr.restore ();
-
-      cr.set_operator (Cairo.Operator.OVER);
-      set_shade (cr, 1.0 - shown_transparency / 100.0);
-      cr.paint ();
-    }
-
-    // The dark layer the launchpad's contents are on
-    static void set_shade (Cairo.Context cr, double alpha) {
-      cr.set_source_rgba (0.07, 0.07, 0.10, alpha);
-    }
-
     // The focus also goes for a moment while something grabs the keyboard, as
     // switching its layout does, so only another active window closes this one
     bool check_focus () {
@@ -912,7 +828,7 @@ namespace Docky {
       var monitor = display.get_monitor_at_point (x, y);
       var geometry = monitor.get_geometry ();
 
-      take_background (geometry);
+      background.take (get_screen (), geometry);
 
       // Placed on that monitor before it maps, and made full-screen there
       unfullscreen ();
@@ -1041,15 +957,7 @@ namespace Docky {
     }
 
     public override bool draw (Cairo.Context cr) {
-      // One paint: the background has the dark layer in it already
-      cr.save ();
-      cr.set_operator (Cairo.Operator.SOURCE);
-      if (background != null)
-        cr.set_source_surface (background, 0, 0);
-      else
-        set_shade (cr, get_screen ().is_composited () ? 1.0 - shown_transparency / 100.0 : 1.0);
-      cr.paint ();
-      cr.restore ();
+      background.draw (cr, get_screen ().is_composited ());
       return base.draw (cr);
     }
   }

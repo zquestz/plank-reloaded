@@ -42,15 +42,10 @@ namespace Docky {
 
       var large = (tiles.size > 4 ? 3 : tiles.size);
       for (var i = 0; i < large; i++) {
-        var info = tiles[i].info;
-        var button = create_button (create_image (info, LARGE_SIZE), info.get_display_name ());
-        button.clicked.connect (() => launched (info));
-        button.button_press_event.connect ((event) => {
-          if (event.button != Gdk.BUTTON_SECONDARY)
-            return Gdk.EVENT_PROPAGATE;
-          menu_requested (info, event);
-          return Gdk.EVENT_STOP;
-        });
+        var button = new LaunchpadButton (tiles[i].info, LARGE_SIZE);
+        button.set_size_request (LARGE_SIZE + 20, LARGE_SIZE + 20);
+        button.launched.connect ((info) => launched (info));
+        button.menu_requested.connect ((info, event) => menu_requested (info, event));
         grid.attach (button, i % 2, i / 2);
       }
 
@@ -70,7 +65,12 @@ namespace Docky {
         for (var i = large; i < int.min (tiles.size, large + 4); i++)
           more.attach (create_image (tiles[i].info, SMALL_SIZE), (i - large) % 2, (i - large) / 2);
 
-        var button = create_button (more, name);
+        var button = new Gtk.Button ();
+        button.add (more);
+        button.relief = Gtk.ReliefStyle.NONE;
+        button.set_size_request (LARGE_SIZE + 20, LARGE_SIZE + 20);
+        button.tooltip_text = name;
+        button.get_accessible ().set_name (name);
         button.clicked.connect (() => opened ());
         grid.attach (button, 1, 1);
       } else {
@@ -104,17 +104,6 @@ namespace Docky {
       image.pixel_size = size;
 
       return image;
-    }
-
-    static Gtk.Button create_button (Gtk.Widget child, string name) {
-      var button = new Gtk.Button ();
-      button.add (child);
-      button.relief = Gtk.ReliefStyle.NONE;
-      button.set_size_request (LARGE_SIZE + 20, LARGE_SIZE + 20);
-      button.tooltip_text = name;
-      button.get_accessible ().set_name (name);
-
-      return button;
     }
   }
 }
