@@ -481,12 +481,25 @@ namespace Docky {
 
     private void mark_closed(uint32 id) {
       lock (notification_lock) {
-        foreach (unowned NotificationData? notification in notifications) {
-          if (notification != null && notification.id == id) {
-            notification.closed = true;
-          }
+        var notification = find_notification(id);
+        if (notification != null) {
+          notification.closed = true;
         }
       }
+    }
+
+    // The newest with that ID, as the notification service starts over when it
+    // restarts, while older entries stay listed. The lock has to be held
+    private NotificationData? find_notification(uint32 id) {
+      NotificationData? found = null;
+
+      foreach (unowned NotificationData? notification in notifications) {
+        if (notification != null && notification.id == id) {
+          found = notification;
+        }
+      }
+
+      return found;
     }
 
     private void parse_notification_response(owned GLib.DBusMessage message) {
@@ -609,31 +622,36 @@ namespace Docky {
       }
     }
 
-    private void remove_notification(uint32 id,bool send_close = false) {
+    private void remove_notification(uint32 id) {
       lock (notification_lock) {
         if (id == 0) {
           return;
         }
 
-        NotificationData? to_remove = null;
-
-        foreach (unowned NotificationData? notification in notifications) {
-          if (notification == null) { continue; }
-
-          if (notification.id == id) {
-            to_remove = notification;
-            break;
-          }
-        }
+        var to_remove = find_notification(id);
 
         if (to_remove != null) {
           to_remove.cancel_expiry_timer();
           notifications.remove(to_remove);
           update_display();
+        }
+      }
+    }
 
-          if (send_close && !to_remove.closed) {
-            close_notification(to_remove.id,2);
-          }
+    // Exactly this entry, whatever its ID
+    private void dismiss_notification(NotificationData notification) {
+      lock (notification_lock) {
+        // It can be gone by now, as the menu shows what was there as it opened
+        if (notifications.index(notification) < 0) {
+          return;
+        }
+
+        notification.cancel_expiry_timer();
+        notifications.remove(notification);
+        update_display();
+
+        if (!notification.closed) {
+          close_notification(notification.id,2);
         }
       }
     }
@@ -930,7 +948,7 @@ namespace Docky {
       item.add(hbox);
 
       item.activate.connect((event) => {
-        remove_notification(notification.id, true);
+        dismiss_notification(notification);
       });
 
       return item;
