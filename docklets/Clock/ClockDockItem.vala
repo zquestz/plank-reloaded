@@ -27,6 +27,7 @@ namespace Docky {
     private const double FONT_SIZE_RATIO = 1.0 / 3.0;
     private const double SHADOW_OPACITY = 0.4;
     private const double SCALE_FACTOR = 0.9;
+    private const uint MAX_TICK = 10; // seconds
 
     // SVG resources
     private const string SVG_DROP_SHADOW = "/clock-drop-shadow.svg";
@@ -111,10 +112,11 @@ namespace Docky {
     }
 
     private void schedule_next_tick() {
-      // Wake at the next minute boundary instead of polling every second;
-      // recomputing now() each fire keeps DST and clock changes correct
+      // Wake at the next minute boundary instead of polling every second, but
+      // look in between too: timers stand still while the computer sleeps, and
+      // don't know of changes to the clock or the time zone
       var now = new DateTime.now_local();
-      timer_id = Gdk.threads_add_timeout_seconds(60 - (uint) now.get_second(), () => {
+      timer_id = Gdk.threads_add_timeout_seconds(uint.min(MAX_TICK, 60 - (uint) now.get_second()), () => {
         timer_id = 0;
         check_minute_changed();
         schedule_next_tick();
@@ -139,9 +141,11 @@ namespace Docky {
 
     private void check_minute_changed() {
       var now = new DateTime.now_local();
-      if (minute != now.get_minute()) {
+      // Of the year, as after a sleep the same minute can be of another hour
+      var now_minute = (now.get_day_of_year() * 24 + now.get_hour()) * 60 + now.get_minute();
+      if (minute != now_minute) {
         reset_icon_buffer();
-        minute = now.get_minute();
+        minute = now_minute;
       }
     }
 

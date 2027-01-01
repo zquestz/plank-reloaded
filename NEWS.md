@@ -9,6 +9,7 @@
 - Recognize desktops that go by several names, such as Budgie, by splitting XDG_CURRENT_DESKTOP at colons as the specification says
 - Applications no longer freezes the dock when Plank starts or an app is installed
 - Applications shows apps that are in no category, and underscores in app names
+- Clock shows the right time within seconds of waking from sleep, or of a time or time zone change
 
 ## 0.11.180 "Reloaded" (2026-12-31)
 
