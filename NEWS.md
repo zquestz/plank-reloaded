@@ -5,6 +5,8 @@
 ## 0.11.181 "Reloaded" (Unreleased)
 
 - Open Launchpad at its full size, so the window manager's opening animation no longer stutters as it is resized
+- Add screenshots to Clippy: pick an area of the screen from its history window, its icon's menu or a shortcut (see the README), draw on it with a pencil, then copy it into the history or save it as a PNG (thanks ilia-maslakov)
+- Draw on an image in Clippy's history with the pencil next to it or E
 
 ## 0.11.180 "Reloaded" (2026-12-31)
 

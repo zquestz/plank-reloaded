@@ -20,7 +20,7 @@ These live in the `docklets/` directory of the Plank Reloaded source tree:
 - **Workspaces**: Wnck workspace management with graphical previews.
 - **Applications**: Menu tree parsing and app launching.
 - **Launchpad**: A full-screen window grouped by the desktop's menu folders, with search and its own styling, per-dock settings for one shared window, applications used last followed through BAMF, and a D-Bus method for a global shortcut.
-- **Clippy**: The most complex built-in docklet, with clipboard monitoring, image handling, a popup history window, a D-Bus method for a global hotkey, and worker threads that save the history to disk.
+- **Clippy**: The most complex built-in docklet, with clipboard monitoring, image handling, a popup history window, D-Bus methods for global hotkeys, worker threads that save the history to disk, and a screenshot tool with a full-screen area selector and a Cairo drawing canvas.
 
 ### Third-Party Docklets
 

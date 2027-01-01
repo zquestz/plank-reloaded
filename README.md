@@ -25,7 +25,7 @@ Like its predecessor, Plank Reloaded aims to be the simplest dock on the planet,
   - Applications: Better reliability and fixed duplicate items issue
   - Battery: Modern UPower integration
   - Clock: Enhanced digital display with new pop-up calendar
-  - Clippy: A history window with text, image and color previews, opened from the dock or a keyboard shortcut
+  - Clippy: A history window with text, image and color previews, opened from the dock or a keyboard shortcut, and screenshots of an area to draw on with a pencil
   - Launchpad: All your applications full screen over the blurred desktop, grouped by category or all together, with search in any keyboard layout, favorites, recently used apps and a keyboard shortcut
   - Notifications: Displays system notifications on the dock
   - Separator: A simple separator so you can set up a macOS-like dock experience
@@ -516,6 +516,23 @@ Start typing to search by name, keyword or command, in any keyboard layout. Ente
 Right-click an application for its own actions, such as a new window, and in the grouped view to add it to Favorites, which show first there. The applications you used last appear next to the search. The buttons beside the search switch between groups and all applications, and set how much of the desktop shows through.
 
 Each dock's Launchpad keeps its own settings. Right-click its icon to choose a custom icon or to turn grouping off. If Launchpad is on more than one dock, the shortcut opens it with the settings of the dock that started first. Favorites and recently used applications are shared by every dock.
+
+</details>
+
+<details markdown="1">
+<summary><strong>How do I take a screenshot with Clippy?</strong></summary>
+
+Click the scissors in Clippy's history window, or right-click the Clippy icon and pick **Take Screenshot**. The screen freezes and dims: drag out an area, click to take the whole monitor, or press Enter for all monitors. Escape or the right mouse button cancels.
+
+The area opens in a window where you can draw on it with a pencil in six colors and three widths, and undo with Ctrl+Z. **Copy** (Ctrl+C) puts the result on the clipboard and in Clippy's history, even when clipboard tracking is off, and the save button (Ctrl+S) saves it as a PNG. The scissors next to **Copy** take another screenshot in place of this one; cancelling brings this one back.
+
+To draw on an image already in the history, click the pencil next to it or select it and press E. Copying adds the result as a new entry and keeps the original.
+
+For a keyboard shortcut, add a custom shortcut that runs:
+
+```bash
+gdbus call --session --dest net.launchpad.plank.Clippy --object-path /net/launchpad/plank/Clippy --method net.launchpad.plank.Clippy.TakeScreenshot
+```
 
 </details>
 
