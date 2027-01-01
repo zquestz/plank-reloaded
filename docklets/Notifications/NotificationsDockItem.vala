@@ -167,12 +167,13 @@ namespace Docky {
         resident = resident_variant.get_boolean();
       }
 
-      var image_data_variant = hints.lookup("image-data");
+      // Older versions of the specification have these with an underscore
+      var image_data_variant = hints.lookup("image-data") ?? hints.lookup("image_data");
       if (image_data_variant != null) {
         image_data = parse_image_data(image_data_variant);
       }
 
-      var image_path_variant = hints.lookup("image-path");
+      var image_path_variant = hints.lookup("image-path") ?? hints.lookup("image_path");
       if (image_path_variant != null && image_path_variant.is_of_type(VariantType.STRING)) {
         image_path = image_path_variant.get_string();
       }
@@ -236,7 +237,8 @@ namespace Docky {
       }
 
       var data_variant = variant.get_child_value(6);
-      int64 required_size = (int64) height * rowstride;
+      // The last row can come without padding, as libnotify sends it
+      int64 required_size = (int64) (height - 1) * rowstride + minimum_rowstride;
 
       // Check the serialized byte-array size before materializing a copy.
       if (required_size > MAX_IMAGE_DATA_BYTES ||
@@ -299,7 +301,6 @@ namespace Docky {
     private bool display_updates_stopped = false;
     private static Object notification_lock = new Object();
     private static string base_icon = NotificationsDocklet.ICON;
-    private Bamf.Matcher bamf_matcher = Bamf.Matcher.get_default();
 
     private const int ICON_SIZE = 32;
     private const int IMAGE_SIZE = 128;
@@ -973,9 +974,11 @@ namespace Docky {
       );
 
       if (image_data.width != target_size || image_data.height != target_size) {
+        // As large as fits, keeping its shape
+        var scale = double.min((double) target_size / image_data.width, (double) target_size / image_data.height);
         var scaled_pixbuf = pixbuf.scale_simple(
-                                                target_size,
-                                                target_size,
+                                                int.max(1, (int) Math.round(image_data.width * scale)),
+                                                int.max(1, (int) Math.round(image_data.height * scale)),
                                                 Gdk.InterpType.BILINEAR
         );
         return scaled_pixbuf;
@@ -984,15 +987,50 @@ namespace Docky {
       return pixbuf;
     }
 
-    private string ? get_desktop_entry_icon(NotificationData notification) {
-      if (notification.desktop_entry.length > 0) {
-        var app = bamf_matcher.get_application_for_desktop_file(notification.desktop_entry + ".desktop", false);
-        if (app != null) {
-          return app.get_icon();
-        }
+    // An image by its path or file:// address, or an icon by its name, as the
+    // specification allows either
+    private Gtk.Image? create_named_image(string name, int size) {
+      if (name.length == 0) {
+        return null;
       }
 
-      return null;
+      var path = name.has_prefix("file://") ? File.new_for_uri(name).get_path() : name;
+      if (path != null && Path.is_absolute(path)) {
+        var pixbuf = load_image_from_path(path, size);
+        return pixbuf != null ? new Gtk.Image.from_pixbuf(pixbuf) : null;
+      }
+
+      return create_icon_image(new ThemedIcon(name), ICON_SIZE);
+    }
+
+    // Loaded by GTK, which gives symbolic icons the color of the text
+    private Gtk.Image? create_icon_image(GLib.Icon icon, int size) {
+      if (Gtk.IconTheme.get_default().lookup_by_gicon(icon, size, 0) == null) {
+        return null;
+      }
+
+      var image = new Gtk.Image.from_gicon(icon, Gtk.IconSize.DND);
+      image.pixel_size = size;
+
+      return image;
+    }
+
+    private Gtk.Image? create_desktop_entry_image(NotificationData notification) {
+      if (notification.desktop_entry.length == 0) {
+        return null;
+      }
+
+      var icon = new DesktopAppInfo(notification.desktop_entry + ".desktop")?.get_icon();
+      if (icon == null) {
+        return null;
+      }
+
+      unowned FileIcon? file_icon = (icon as FileIcon);
+      if (file_icon != null) {
+        return create_named_image(file_icon.file.get_path() ?? "", ICON_SIZE);
+      }
+
+      return create_icon_image(icon, ICON_SIZE);
     }
 
     private Gtk.Widget create_notification_icon(NotificationData notification) {
@@ -1006,28 +1044,10 @@ namespace Docky {
         }
       }
 
-      if (notification.image_path.length > 0) {
-        pixbuf = load_image_from_path(notification.image_path, image_size);
-        if (pixbuf != null) {
-          return new Gtk.Image.from_pixbuf(pixbuf);
-        }
-      }
-
-      if (notification.app_icon.length > 0) {
-        pixbuf = load_image_from_path(notification.app_icon, ICON_SIZE);
-        if (pixbuf != null) {
-          return new Gtk.Image.from_pixbuf(pixbuf);
-        }
-
-        try {
-          var icon_theme = Gtk.IconTheme.get_default();
-          if (icon_theme.has_icon(notification.app_icon)) {
-            pixbuf = icon_theme.load_icon(notification.app_icon, ICON_SIZE, Gtk.IconLookupFlags.FORCE_SYMBOLIC);
-            return new Gtk.Image.from_pixbuf(pixbuf);
-          }
-        } catch (Error e) {
-          warning("Failed to load theme icon '%s': %s", notification.app_icon, e.message);
-        }
+      var image = create_named_image(notification.image_path, image_size)
+        ?? create_named_image(notification.app_icon, ICON_SIZE);
+      if (image != null) {
+        return image;
       }
 
       if (notification.icon_data != null) {
@@ -1037,30 +1057,10 @@ namespace Docky {
         }
       }
 
-      var desktop_icon = get_desktop_entry_icon(notification);
-      if (desktop_icon != null) {
-        pixbuf = load_image_from_path(desktop_icon, ICON_SIZE);
-        if (pixbuf != null) {
-          return new Gtk.Image.from_pixbuf(pixbuf);
-        }
-
-        try {
-          var icon_theme = Gtk.IconTheme.get_default();
-          if (icon_theme.has_icon(desktop_icon)) {
-            pixbuf = icon_theme.load_icon(desktop_icon, ICON_SIZE, 0);
-            return new Gtk.Image.from_pixbuf(pixbuf);
-          }
-        } catch (Error e) {
-          debug("Failed to load BAMF icon '%s': %s", desktop_icon, e.message);
-        }
-      }
-
-      return create_placeholder_icon(notification, ICON_SIZE);
+      return create_desktop_entry_image(notification) ?? create_placeholder_icon(notification, ICON_SIZE);
     }
 
     private Gtk.Image create_placeholder_icon(NotificationData notification, int size) {
-      var icon_theme = Gtk.IconTheme.get_default();
-
       string[] fallback_icons;
 
       if (notification.urgency == 2) {
@@ -1078,13 +1078,9 @@ namespace Docky {
       };
 
       foreach (var icon_name in fallback_icons) {
-        if (icon_theme.has_icon(icon_name)) {
-          try {
-            var pixbuf = icon_theme.load_icon(icon_name, size, 0);
-            return new Gtk.Image.from_pixbuf(pixbuf);
-          } catch (Error e) {
-            continue;
-          }
+        var image = create_icon_image(new ThemedIcon(icon_name), size);
+        if (image != null) {
+          return image;
         }
       }
 
