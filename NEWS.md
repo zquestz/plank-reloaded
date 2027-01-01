@@ -10,6 +10,7 @@
 - Applications no longer freezes the dock when Plank starts or an app is installed
 - Applications shows apps that are in no category, and underscores in app names
 - Clock shows the right time within seconds of waking from sleep, or of a time or time zone change
+- Notifications keeps entries after their popups time out, unless Enable Expiry is on, up to the latest 100
 
 ## 0.11.180 "Reloaded" (2026-12-31)
 

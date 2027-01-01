@@ -40,6 +40,8 @@ namespace Docky {
     public bool resident { get; set; default = false; }
     public uint32 serial { get; set; }
     public bool id_assigned { get; set; default = false; }
+    // Whether the notification service let go of it, while it is still listed
+    public bool closed { get; set; default = false; }
     public string sender { get; set; default = ""; }
     private Mutex expiry_timer_lock;
     private uint expiry_timer_id = 0;
@@ -301,6 +303,10 @@ namespace Docky {
 
     private const int ICON_SIZE = 32;
     private const int IMAGE_SIZE = 128;
+    // The oldest go first, as each can hold an image
+    private const uint MAX_NOTIFICATIONS = 100;
+    // Why a notification was closed, by the specification
+    private const uint32 CLOSED_EXPIRED = 1;
 
     public NotificationsDockItem.with_dockitem_file(GLib.File file) {
       GLib.Object(Prefs : new NotificationsPreferences.with_file(file));
@@ -462,7 +468,24 @@ namespace Docky {
       }
 
       var id = body.get_child_value(0).get_uint32();
-      remove_notification(id);
+      var reason = body.get_child_value(1).get_uint32();
+
+      // Only its popup timed out. Without expiry it stays listed
+      if (reason == CLOSED_EXPIRED && !prefs.EnableExpiry) {
+        mark_closed(id);
+      } else {
+        remove_notification(id);
+      }
+    }
+
+    private void mark_closed(uint32 id) {
+      lock (notification_lock) {
+        foreach (unowned NotificationData? notification in notifications) {
+          if (notification != null && notification.id == id) {
+            notification.closed = true;
+          }
+        }
+      }
     }
 
     private void parse_notification_response(owned GLib.DBusMessage message) {
@@ -571,6 +594,12 @@ namespace Docky {
 
         notifications.append(notification);
 
+        if (notifications.length() > MAX_NOTIFICATIONS) {
+          NotificationData oldest = notifications.data;
+          oldest.cancel_expiry_timer();
+          notifications.remove(oldest);
+        }
+
         if (prefs.EnableExpiry) {
           notification.setup_expiry_timer(this);
         }
@@ -601,7 +630,7 @@ namespace Docky {
           notifications.remove(to_remove);
           update_display();
 
-          if (send_close) {
+          if (send_close && !to_remove.closed) {
             close_notification(to_remove.id,2);
           }
         }
@@ -664,7 +693,7 @@ namespace Docky {
       }
 
       foreach (unowned NotificationData notification in snapshot) {
-        if (notification.id_assigned) {
+        if (notification.id_assigned && !notification.closed) {
           close_notification(notification.id,2);
         }
       }
@@ -1106,7 +1135,7 @@ namespace Docky {
         bool changed = false;
 
         foreach (unowned NotificationData n in notifications) {
-          if (n.is_expired()) {
+          if (n.closed || n.is_expired()) {
             n.cancel_expiry_timer();
             changed = true;
           } else {
