@@ -828,14 +828,14 @@ namespace Docky {
 
       background.take (get_screen (), geometry);
 
-      // Placed on that monitor before it maps, and made full-screen there
+      // Placed on that monitor and made full-screen before it maps, so that it
+      // opens at its size, rather than taking it during the window manager's
+      // animation
+      update_view ();
       unfullscreen ();
       // Not set_default_size (), which only counts the first time it shows
       resize (geometry.width, geometry.height);
       move (geometry.x, geometry.y);
-      // Its contents were shown as they were made
-      show ();
-      update_view ();
       // Named, as the window manager may otherwise pick the monitor it
       // was on last
       for (int i = 0; i < display.get_n_monitors (); i++) {
@@ -844,6 +844,8 @@ namespace Docky {
           break;
         }
       }
+      // Its contents were shown as they were made
+      show ();
 
       // A shortcut brings no event time, and without one the window manager
       // may keep the keyboard with the window used last

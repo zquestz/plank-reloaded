@@ -2,6 +2,10 @@
 
 **Note:** There is no stability of ABI/API until further notice!
 
+## 0.11.181 "Reloaded" (Unreleased)
+
+- Open Launchpad at its full size, so the window manager's opening animation no longer stutters as it is resized
+
 ## 0.11.180 "Reloaded" (2026-12-31)
 
 - Add a Launchpad docklet: your applications full screen over the blurred desktop, grouped like your applications menu or all together, with search, favorites and recently used apps, opened from the dock or a shortcut (see the README); its window role is launchpad (thanks ChrisAmx and ilia-maslakov)
