@@ -20,7 +20,8 @@
 namespace Plank {
   public enum DirStyle {
     SIMPLE,
-    TILE
+    TILE,
+    GRID
   }
 
   /**
