@@ -91,6 +91,8 @@ namespace Plank {
     [GtkChild]
     unowned Gtk.Switch sw_lock_items;
     [GtkChild]
+    unowned Gtk.Switch sw_hold_to_move;
+    [GtkChild]
     unowned Gtk.Switch sw_tooltips_enabled;
     [GtkChild]
     unowned Gtk.Switch sw_previews_enabled;
@@ -174,6 +176,10 @@ namespace Plank {
         break;
       case "LockItems":
         sw_lock_items.set_active (prefs.LockItems);
+        sw_hold_to_move.sensitive = !prefs.LockItems;
+        break;
+      case "HoldToMove":
+        sw_hold_to_move.set_active (prefs.HoldToMove);
         break;
       case "TooltipsEnabled":
         sw_tooltips_enabled.set_active (prefs.TooltipsEnabled);
@@ -327,6 +333,10 @@ namespace Plank {
       prefs.LockItems = ((Gtk.Switch) widget).get_active ();
     }
 
+    void hold_to_move_toggled (GLib.Object widget, ParamSpec param) {
+      prefs.HoldToMove = ((Gtk.Switch) widget).get_active ();
+    }
+
     void tooltips_enabled_toggled (GLib.Object widget, ParamSpec param) {
       prefs.TooltipsEnabled = ((Gtk.Switch) widget).get_active ();
     }
@@ -478,6 +488,7 @@ namespace Plank {
       sw_monitor_only.notify["active"].connect (monitor_only_toggled);
       sw_show_unpinned.notify["active"].connect (show_unpinned_toggled);
       sw_lock_items.notify["active"].connect (lock_items_toggled);
+      sw_hold_to_move.notify["active"].connect (hold_to_move_toggled);
       sw_tooltips_enabled.notify["active"].connect (tooltips_enabled_toggled);
       sw_previews_enabled.notify["active"].connect (previews_enabled_toggled);
       adj_preview_delay.value_changed.connect (preview_delay_changed);
@@ -516,6 +527,7 @@ namespace Plank {
       sw_monitor_only.notify["active"].disconnect (monitor_only_toggled);
       sw_show_unpinned.notify["active"].disconnect (show_unpinned_toggled);
       sw_lock_items.notify["active"].disconnect (lock_items_toggled);
+      sw_hold_to_move.notify["active"].disconnect (hold_to_move_toggled);
       sw_tooltips_enabled.notify["active"].disconnect (tooltips_enabled_toggled);
       sw_previews_enabled.notify["active"].disconnect (previews_enabled_toggled);
       adj_preview_delay.value_changed.disconnect (preview_delay_changed);
@@ -575,6 +587,8 @@ namespace Plank {
       sw_monitor_only.set_active (prefs.RestrictToMonitor);
       sw_show_unpinned.set_active (!prefs.PinnedOnly);
       sw_lock_items.set_active (prefs.LockItems);
+      sw_hold_to_move.set_active (prefs.HoldToMove);
+      sw_hold_to_move.sensitive = !prefs.LockItems;
       sw_tooltips_enabled.set_active (prefs.TooltipsEnabled);
       sw_previews_enabled.set_active (prefs.PreviewsEnabled);
       adj_preview_delay.value = prefs.PreviewDelay;

@@ -5,6 +5,7 @@
 ## 0.11.181 "Reloaded" (Unreleased)
 
 - Open Launchpad at its full size, so the window manager's opening animation no longer stutters as it is resized
+- Add Hold to Move Icons: an icon can be dragged only after holding it until the icons jiggle, so a quick pull no longer moves it or takes it off the dock
 
 ## 0.11.180 "Reloaded" (2026-12-31)
 

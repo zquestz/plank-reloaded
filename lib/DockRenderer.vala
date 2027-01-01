@@ -22,6 +22,11 @@ namespace Plank {
    * Handles all of the drawing for a dock.
    */
   public class DockRenderer : Renderer {
+    // How far icons swing while they can be moved, in radians, and how long
+    // a swing there and back takes, in microseconds
+    const double JIGGLE_ANGLE = 0.06;
+    const int64 JIGGLE_PERIOD = 240000;
+
     public DockController controller { private get; construct; }
 
     public DockTheme theme { get; private set; }
@@ -857,6 +862,14 @@ namespace Plank {
         theme.draw_active_glow (item_buffer, background_rect, draw_value.background_region, color, opacity, position);
       }
 
+      var jiggling = controller.drag_manager.MoveReady;
+      if (jiggling) {
+        cr.save ();
+        cr.translate (draw_value.center.x, draw_value.center.y);
+        cr.rotate (jiggle_angle (item, frame_time));
+        cr.translate (-draw_value.center.x, -draw_value.center.y);
+      }
+
       if (window_scale_factor > 1) {
         cr.save ();
         cr.scale (1.0 / window_scale_factor, 1.0 / window_scale_factor);
@@ -871,9 +884,21 @@ namespace Plank {
       if (window_scale_factor > 1)
         cr.restore ();
 
+      if (jiggling)
+        cr.restore ();
+
       // draw indicators
       if (draw_value.show_indicator)
         draw_indicator_state (cr, draw_value.hover_region, item.Indicator, item.State);
+    }
+
+    // How far an icon is turned while the items can be moved. Each has a
+    // phase of its own, so they don't swing as one
+    static double jiggle_angle (DockItem item, int64 frame_time) {
+      var phase = (direct_hash (item) >> 4) % 16 / 16.0;
+      var turn = (frame_time % JIGGLE_PERIOD) / (double) JIGGLE_PERIOD;
+
+      return JIGGLE_ANGLE * Math.sin (2.0 * Math.PI * (turn + phase));
     }
 
     void draw_item_shadow (Cairo.Context cr, DockItem item, DockItemDrawValue draw_value) {
@@ -1121,6 +1146,9 @@ namespace Plank {
       }
 
       if (transient_items.size > 0)
+        return true;
+
+      if (controller.drag_manager.MoveReady)
         return true;
 
       foreach (var item in current_items)

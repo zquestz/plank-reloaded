@@ -108,6 +108,11 @@
 			<summary>Lock dock items</summary>
 			<description>If true, prevent drag'n'drop actions and lock dock items in place.</description>
 		</key>
+		<key name="hold-to-move" type="b">
+			<default>false</default>
+			<summary>Move dock items only after holding them</summary>
+			<description>If true, a dock item can be dragged only after holding the mouse button on it for a moment, until the items start to jiggle.</description>
+		</key>
 		<key name="anchor-docklets" type="b">
 			<default>true</default>
 			<summary>Anchor docklets to edge of the dock</summary>

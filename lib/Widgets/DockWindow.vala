@@ -24,6 +24,8 @@ namespace Plank {
   public class DockWindow : CompositedWindow {
     const uint LONG_PRESS_TIME = 750U;
     const uint HOVER_DELAY_TIME = 200U;
+    // How long an item is held before it can be dragged, with hold to move
+    const uint HOLD_TIME = 400U;
 
     /**
      * The controller for this dock.
@@ -68,6 +70,10 @@ namespace Plank {
     uint long_press_timer_id = 0U;
     bool long_press_active = false;
     uint long_press_button = 0U;
+
+    uint hold_timer_id = 0U;
+    int press_x = 0;
+    int press_y = 0;
 
     Gdk.Rectangle input_rect;
     int requested_x;
@@ -133,6 +139,31 @@ namespace Plank {
         GLib.Source.remove (long_press_timer_id);
         long_press_timer_id = 0U;
       }
+
+      stop_hold_timer ();
+    }
+
+    void stop_hold_timer () {
+      if (hold_timer_id > 0U) {
+        GLib.Source.remove (hold_timer_id);
+        hold_timer_id = 0U;
+      }
+    }
+
+    void start_hold_timer () {
+      stop_hold_timer ();
+
+      hold_timer_id = Gdk.threads_add_timeout (HOLD_TIME, () => {
+        hold_timer_id = 0U;
+
+        if (HoveredItem != null && HoveredItem == ClickedItem && !menu_is_visible ()) {
+          controller.hover.hide ();
+          controller.preview_manager.dismiss ();
+          controller.drag_manager.ready_move (HoveredItem);
+        }
+
+        return false;
+      });
     }
 
     /**
@@ -173,6 +204,12 @@ namespace Plank {
         return false;
       });
 
+      if (event.button == Gdk.BUTTON_PRIMARY && controller.drag_manager.can_hold (ClickedItem)) {
+        press_x = (int) event.x;
+        press_y = (int) event.y;
+        start_hold_timer ();
+      }
+
       return Gdk.EVENT_PROPAGATE;
     }
 
@@ -180,6 +217,19 @@ namespace Plank {
      * {@inheritDoc}
      */
     public override bool button_release_event (Gdk.EventButton event) {
+      stop_hold_timer ();
+
+      // A held item let go without a drag stays, and is not clicked
+      if (controller.drag_manager.MoveReady && !controller.drag_manager.InternalDragActive) {
+        controller.drag_manager.cancel_move ();
+        long_press_active = false;
+        if (long_press_timer_id > 0U) {
+          Source.remove (long_press_timer_id);
+          long_press_timer_id = 0U;
+        }
+        return Gdk.EVENT_STOP;
+      }
+
       // If the dock is hidden we should ignore it.
       if (controller.hide_manager.Hidden)
         return Gdk.EVENT_STOP;
@@ -260,6 +310,18 @@ namespace Plank {
     public override bool motion_notify_event (Gdk.EventMotion event) {
       if (menu_is_visible ())
         return Gdk.EVENT_STOP;
+
+      unowned DragManager drag_manager = controller.drag_manager;
+      if ((hold_timer_id > 0U || (drag_manager.MoveReady && !drag_manager.InternalDragActive))
+          && Gtk.drag_check_threshold (this, press_x, press_y, (int) event.x, (int) event.y)) {
+        // Moving before the item was held long enough is not a drag
+        stop_hold_timer ();
+
+        if (drag_manager.MoveReady) {
+          drag_manager.begin_move (Gtk.get_current_event (), press_x, press_y);
+          return Gdk.EVENT_STOP;
+        }
+      }
 
       controller.renderer.update_local_cursor ((int) event.x, (int) event.y);
       update_hovered ((int) event.x, (int) event.y);
